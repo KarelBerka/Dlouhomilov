@@ -270,8 +270,8 @@ Staticka webova aplikace (Leaflet.js + Tailwind CSS) nasazena pres GitHub Pages.
 - Interaktivni mapa usedlosti na Leaflet.js se zvyraznenim lokalit (zlute pruhledne polygony).
 - Historicky atlas map s prolinalem vrstev:
   - Stabilni katastr 1834 (cadastre1834)
-  - I. vojenske mapovani 1764 (vojenske1_1764) - Benkov a Medelske skryty
-  - II. vojenske mapovani 1838 (vojenske2_1838) - Benkov a Medelske skryty
+  - I. vojenske mapovani 1764 (vojenske1_1764) - Benkov a Medelské skryty
+  - II. vojenske mapovani 1838 (vojenske2_1838) - Benkov a Medelské skryty
   - III. vojenske mapovani 1874 (vojenske3_1874)
   - Topograficka mapa CSR 1937 (vojenske3_1937)
   - Topograficka mapa S-1952 (topo1952)
@@ -328,14 +328,14 @@ Staticka webova aplikace (Leaflet.js + Tailwind CSS) nasazena pres GitHub Pages.
 
 ## AKTUALNI UKOL
 
-Dokonceno zpracovani dedicne rychty cp. 7, usedlosti cp. 10 (Jilkovi a Safarovi), usedlosti cp. 22 (u Dvoraku), domkarskeho staveni cp. 46 (Dvorakovi), staveni cp. 110 (Podhorni) a domkarskeho staveni Medelske cp. 1 (rod Minaru). Rejstrik byl kompletne vycisten od vsech starych OCR posunu a nesmyslnych cisel (zbylych phantom cisel 2, 4, 31, 567, null). Dalsim krokem je zamereni na Faru cp. 2 a pristup do ZAO Opava (digi.archives.cz) podle bezpecnostniho protokolu proti blokovani robotu.
+Dokonceno zpracovani dedicne rychty cp. 7, usedlosti cp. 10 (Jilkovi a Safarovi), usedlosti cp. 22 (u Dvoraku), domkarskeho staveni cp. 46 (Dvorakovi), staveni cp. 110 (Podhorni) a domkarskeho staveni Medelské cp. 1 (rod Minaru). Rejstrik byl kompletne vycisten od vsech starych OCR posunu a nesmyslnych cisel (zbylych phantom cisel 2, 4, 31, 567, null). Dalsim krokem je zamereni na Faru cp. 47 (a historický objekt čp. 2) a pristup do ZAO Opava (digi.archives.cz) podle bezpecnostniho protokolu proti blokovani robotu.
 
-**Dokonceno u Medelske cp. 1 (rod Minaru):**
+**Dokonceno u Medelské cp. 1 (rod Minaru):**
 - Skeny z roku 1921 zmenseny a ulozeny v `assets/archives/cp1/` (4 ilustracni nahledy, ~102–158 kB).
 - Integrovano 13 overenych obyvatel ve dvou bytech:
-  - Byt 1: Jan Minar ml. (*1876, tovarni delic u firmy Eduard Oberleitner a synove), manzelka Anezka (*1884), syn Jan (*1906, zamecnicky ucen v Lesnici) a 6 dalsich deti.
+  - Byt 1: Jan Minar ml. (*1876, tovarni delic u firmy Eduard Oberleithner a synove), manzelka Anezka (*1884), syn Jan (*1906, zamecnicky ucen v Lesnici) a 6 dalsich deti.
   - Byt 2: Jan Minar st. (*1847, malorolnik na vlastnim hospodarstvi), syn Josef (*1884, delnik), dcera Marie a vnucka Jarmila.
-- Doplneny 2 mikrohistoricke pribehy a plna archivalni citace (SOkA Sumperk, OSP Zabreh, scitani 1921, Medelske).
+- Doplneny 2 mikrohistoricke pribehy a plna archivalni citace (SOkA Sumperk, OSP Zabreh, scitani 1921, Medelské).
 
 **Stav databaze a rejstriku:**
 - `data/houses.js`: 12 detailne zpracovanych objektu.
@@ -355,12 +355,12 @@ Dokonceno zpracovani dedicne rychty cp. 7, usedlosti cp. 10 (Jilkovi a Safarovi)
 ## KONTEXT
 
 ### Kriticka pravidla
-- Nazev osady: vzdy **Medelske** (nikdy Nedelske, nikdy bez diakritiky)
+- Nazev osady: vzdy **Medelské** (nikdy Nedelske, nikdy bez diakritiky)
 - **Zveřejňování archiválií a scanů online:** Nikdy nevystavovat online originální plné scany ve vysokém rozlišení (4000+ px, 3–5 MB). Do složky `assets/archives/` pro web a GitHub vkládat výhradně komprimované zmenšené náhledy (max rozměr ~1400 px, JPEG kvalita 65–70, cílová velikost ~100–180 kB) sloužící jako ilustrace zjištění.
 - **Přesná provenience a citace zdrojů:** U každého operátu a dokumentu striktně uvádět kompletní archivní citaci (archiv, fond, číslo pomůcky, inv. číslo, karton/fascikl, série a čísla snímků).
 - Validace JS pred commitem: node -c app.js a node -c data/maps.js a node -c data/houses.js a node -c data/census_registry.js
 - PowerShell heredoc: pro soubory s backticky vzdy @'...'@ (single-quoted), nikdy @"..."@
-- Historicke mapy 1764 a 1838 nezahrnuji Benkov a Medelske - toponyma maji hodnotu null
+- Historicke mapy 1764 a 1838 nezahrnuji Benkov a Medelské - toponyma maji hodnotu null
 
 ### Technicke detaily
 - GitHub Issue prefill: https://github.com/KarelBerka/Dlouhomilov/issues/new?title=...&body=...

@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Demografie (1275–2026: Archiv & ČSÚ) & Majetková struktura – Dlouhomilov & Benkov</title>
+  <title>Demografie (odhad 1275 / 1356–2026: Archiv & ČSÚ) & Majetková struktura – Dlouhomilov & Benkov</title>
   
   <!-- Ikonka a erb obce Dlouhomilov & Benkov (REKOS č. 37/2004) -->
   <link rel="icon" type="image/svg+xml" href="assets/icons/dlouhomilov_erb.svg">
@@ -139,7 +139,7 @@
   <nav aria-label="Drobečková navigace" class="flex items-center gap-1.5 text-xs text-slate-600 font-semibold">
     <a href="index.html" class="hover:text-amber-900 hover:underline flex items-center gap-1"><span>🏠</span> <span>Zpět na rozcestník</span></a>
     <span class="text-slate-400">›</span>
-    <span class="text-amber-950 font-extrabold">Demografie (1275–2026: Domy, katastry & ČSÚ) & Majetkové vrstvy</span>
+    <span class="text-amber-950 font-extrabold">Demografie (odhad 1275 / 1356–2026: Domy, katastry & ČSÚ) & Majetkové vrstvy</span>
   </nav>
   <div class="flex flex-wrap items-center gap-1.5"><a href="obyvatele.html" class="px-2.5 py-1 rounded-lg bg-white hover:bg-amber-100 text-amber-950 border border-amber-200 text-xs font-bold">👥 Rejstřík obyvatel →</a>
 <a href="reference.html" class="px-2.5 py-1 rounded-lg bg-white hover:bg-amber-100 text-amber-950 border border-amber-200 text-xs font-bold">📚 Prameny ČSÚ →</a></div>
@@ -156,11 +156,11 @@
                 Historická demografie &amp; Statistiky ČSÚ
               </span>
               <span id="demography-header-meta" class="hidden sm:inline-block text-[11px] font-mono text-slate-500 bg-white px-2 py-0.5 rounded border border-amber-200">
-                1275–2026 • Dlouhomilov, Medelské &amp; Benkov • Archiv &amp; ČSÚ
+                Odhad 1275 / 1356–2026 • Dlouhomilov, Medelské &amp; Benkov • Archiv &amp; ČSÚ
               </span>
             </div>
             <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 font-heading">
-              Demografická a majetková analýza obce (1275–2026)
+              Demografická a majetková analýza obce (1275 [odhad]–2026)
             </h2>
             <p id="demography-header-subtitle" class="text-xs sm:text-sm text-slate-600 mt-1 max-w-4xl leading-relaxed">
               Propojení historických sčítacích operátů (1857–1921) s oficiálními sčítáními lidu a nejnovější roční bilancí Českého statistického úřadu (až k 1. 1. 2026) pro Dlouhomilov, osadu Medelské i Benkov.
@@ -173,7 +173,7 @@
               <span>📑</span> <span>Zobrazit vše</span>
             </button>
             <button onclick="switchDemographyTab('csu')" id="demo-tab-csu" class="demo-tab-btn px-3 py-1.5 text-xs font-bold rounded-lg bg-amber-800 text-white transition-all shadow-xs flex items-center gap-1.5 cursor-pointer">
-              <span>📈</span> <span id="demo-tab-csu-label">Vývoj &amp; ČSÚ (1275–2026)</span>
+              <span>📈</span> <span id="demo-tab-csu-label">Vývoj &amp; ČSÚ (odhad 1275–2026)</span>
             </button>
             <button onclick="switchDemographyTab('histogram')" id="demo-tab-histogram" class="demo-tab-btn px-3 py-1.5 text-xs font-bold rounded-lg bg-white hover:bg-amber-200 text-slate-700 transition-all flex items-center gap-1.5 cursor-pointer">
               <span>🎂</span> <span>Věk &amp; Obživa v komiksu (1857–1921)</span>
@@ -186,6 +186,9 @@
             </button>
           </div>
         </div>
+
+        <!-- Epistemická legenda a hypertextové citace -->
+        <div id="epistemic-legend-bar" class="mb-5"></div>
 
         <!-- Souhrnné rychlé KPI karty (Statistický přehled obce ze sčítacích operátů) -->
         <div id="demography-kpi-grid" class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 mb-8">
@@ -352,7 +355,7 @@
               <!-- Dynamicky plněno v app.js -->
             </div>
 
-            <!-- Interaktivní vyhledávač a tabulka všech 158 stavení -->
+            <!-- Interaktivní vyhledávač a tabulka všech 170 stavení -->
             <div class="bg-white rounded-xl border border-amber-200 overflow-hidden shadow-2xs space-y-3 p-4">
               <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                 <div class="relative w-full sm:w-80">
@@ -363,7 +366,7 @@
                 </div>
                 <div class="flex items-center gap-2 text-xs text-slate-600">
                   <span id="demography-house-table-count" class="font-bold text-amber-950 bg-amber-100 px-2.5 py-1 rounded border border-amber-200">
-                    Zobrazeno: 158 stavení
+                    Zobrazeno: 170 stavení
                   </span>
                   <span class="text-slate-400 hidden sm:inline">• Kliknutím na stavení otevřete jeho detail a mapu</span>
                 </div>
@@ -649,7 +652,7 @@
           </h4>
           <div class="space-y-1.5 text-xs font-mono bg-white p-2.5 rounded border border-slate-300 text-slate-800">
             <p><strong>I. vojenské mapování:</strong> <em>I. vojenské mapování (1764–1783): Morava.</em> [1 : 28 800]. Uloženo: Österreichisches Staatsarchiv / FŽP UJEP. Digitalizoval VÚGTK / PřF UK (NAKI DF11P01OVV021). Dostupné z: <a href="https://chartae-antiquae.cz/cs/maps/12689/" target="_blank" rel="noopener noreferrer" class="underline text-blue-800 hover:text-blue-600">https://chartae-antiquae.cz/cs/maps/12689/</a></p>
-            <p class="pt-1 border-t border-slate-200"><strong>Stabilní katastr:</strong> <em>Císařské povinné otisky stabilního katastru 1 : 2 880 – Morava a Slezsko: k. ú. Lomigsdorf (Dlouhomilov).</em> 1834, sign. MOR102618340. Ústřední archiv zeměměřictví a katastru (ÚAZK ČÚZK). Dostupné z: <a href="https://ags.cuzk.gov.cz/archiv/openmap.html?typ=skicm&amp;idrastru=MOR102618340" target="_blank" rel="noopener noreferrer" class="underline text-blue-800 hover:text-blue-600">https://ags.cuzk.gov.cz/archiv/openmap.html?typ=skicm&amp;idrastru=MOR102618340</a></p>
+            <p class="pt-1 border-t border-slate-200"><strong>Stabilní katastr:</strong> <em>Císařské povinné otisky stabilního katastru 1 : 2 880 – Morava a Slezsko: k. ú. Lomigsdorf (Dlouhomilov).</em> 1834, sign. MOR102618340. Ústřední archiv zeměměřictví a katastru (ÚAZK ČÚZK). Dostupné z: <a href="https://ags.cuzk.gov.cz/archiv/openmap.html?typ=skic&amp;idrastru=MOR102618340" target="_blank" rel="noopener noreferrer" class="underline text-blue-800 hover:text-blue-600">https://ags.cuzk.gov.cz/archiv/openmap.html?typ=skic&amp;idrastru=MOR102618340</a></p>
             <p class="pt-1 border-t border-slate-200"><strong>Letecké měřické snímky (LMS) &amp; Archivní ortofoto:</strong> <em>Archivní aplikace ČÚZK – Letecké měřické snímky (LMS 1937–2026) a WMS-ORTOARCHIV (2000–2022).</em> ČÚZK / ÚAZK / MO ČR. Dostupné z: <a href="https://ags.cuzk.gov.cz/archiv/" target="_blank" rel="noopener noreferrer" class="underline text-blue-800 hover:text-blue-600">https://ags.cuzk.gov.cz/archiv/</a> | <a href="https://geoportal.cuzk.gov.cz/geoserver/wms_ortofoto_archiv/wms?SERVICE=WMS&amp;REQUEST=GetCapabilities" target="_blank" rel="noopener noreferrer" class="underline text-blue-800 hover:text-blue-600">WMS-ORTOARCHIV</a></p>
             <p class="pt-1 border-t border-slate-200"><strong>Historická ortofotomapa (50. léta):</strong> <em>Historická ortofotomapa ČR (1953–1954).</em> [WMS vrstva orto, CC-BY 4.0]. CENIA / VGHMÚř Dobruška / MO ČR. Dostupné z: <a href="https://gis.cenia.cz/mapcache/ortofotomapa_historicka/wms?SERVICE=WMS&amp;REQUEST=GetCapabilities" target="_blank" rel="noopener noreferrer" class="underline text-blue-800 hover:text-blue-600">https://gis.cenia.cz/mapcache/ortofotomapa_historicka/wms</a></p>
           </div>
@@ -691,6 +694,7 @@
   <script src="data/people.js"></script>
   <script src="data/houses.js"></script>
   <script src="data/comic.js"></script>
+  <script src="data/references.js"></script>
   <script src="data/i18n.js"></script>
   <script src="app.js"></script>
 </body>

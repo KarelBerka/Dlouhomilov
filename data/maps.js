@@ -529,11 +529,11 @@ const historicalMapsData = [
       benkov: "Bentke",
       medelske: null
     },
-    description: "Nejstarší monumentální topografické dílo Moravy vytvořené na císařský příkaz Karla VI. Zobrazuje Dlouhomilov pod dobovým názvem Lomigsdorf a sousední Benkov jako Bentke. Obsahuje zákres farního kostela Všech svatých, tvrziště/rychtu a starou formanskou stezku spojující Zábřeh se Šumperskem.",
+    description: "Nejstarší monumentální topografické dílo Moravy vytvořené na císařský příkaz Karla VI. [[ref:ref_chartae_antiquae|Chartae Antiquae|inv]]. Zobrazuje Dlouhomilov pod dobovým názvem Lomigsdorf a sousední Benkov jako Bentke v podobě prostých neparochiálních osad (kroužek); farní správa údolí tehdy spadala ještě pod Dubicko a Rohli (samostatná lokálie vznikla až 1785/1786).",
     keyFeatures: [
       "Dobové toponymum: Lomigsdorf & Bentke",
-      "Symbol farního kostela a fary",
-      "Původní průběh formanské stezky údolím",
+      "Prosté znaky vesnických sídel (bez farního kostela před r. 1786)",
+      "Terénní reliéf Zábřežské vrchoviny a povodí Moravy",
       "První exaktní vyměření moravských krajů"
     ]
   },
@@ -556,9 +556,9 @@ const historicalMapsData = [
       benkov: "Bentke / B. Bentkow",
       medelske: null
     },
-    description: "Rukopisné a tiskové dílo vojenského inženýra J. W. Wielanda. Vyznačuje Dlouhomilov (Bomigsdorf / Dlohomilow) i Benkov (Bentkow / Bentke) s důrazem na lesní porosty, vodní toky a terénní konfiguraci Zábřežské vrchoviny.",
+    description: "Rukopisné a tiskové dílo vojenského inženýra J. W. Wielanda [[ref:ref_chartae_antiquae|Chartae Antiquae|inv]]. Vyznačuje Dlouhomilov s rytcovým zkomolením počátečního L → B (Bomigsdorf / B. Dlohomilow, tj. Böhmisch) i Benkov (Bentke / B. Bentkow) s důrazem na lesní porosty, vodní toky a terénní konfiguraci Zábřežské vrchoviny.",
     keyFeatures: [
-      "Dvojjazyčné označení obcí (česky i německy)",
+      "Dvojjazyčné označení obcí s rytcovou chybou Bomigsdorf (L→B) a přídomkem B. (Böhmisch)",
       "Zákres zalesnění kopců v okolí Dlouhomilova",
       "Detailní konfigurace údolí Dlouhomilovského potoka"
     ]
@@ -604,15 +604,15 @@ const historicalMapsData = [
     isOverlay: false,
     category: "regional",
     toponyms: {
-      dlouhomilov: "Dlouhomilov",
+      dlouhomilov: "Lomigsdorf",
       benkov: "Bentke",
-      medelske: "Medelské"
+      medelske: null
     },
-    description: "Církevní správní mapa znázorňující hranice děkanátů a farností. Kostel Všech svatých v Dlouhomilově je zde vyznačen jako významné duchovní centrum se spádovými obcemi Benkov a Medelské.",
+    description: "Církevní správní mapa znázorňující hranice děkanátů a farností [[ref:ref_chartae_antiquae|Chartae Antiquae|inv]]. Oba sídelní body – Lomigsdorf (Dlouhomilov) i Bentke (Benkov) – jsou v roce 1762 ještě zakresleny znakem filiální vsi (bez farního kříže, před vznikem samostatné lokálie r. 1785/1786) v rámci děkanátu a okolních mateřských farností Rohle (Rohle Steine), Brníčko (Brünles) a Bludov (Blauda).",
     keyFeatures: [
-      "Vyznačení farního obvodu Dlouhomilov",
-      "Vazba na děkanát Zábřeh / Šumperk",
-      "Historické hranice církevních panství"
+      "Filiální označení sídel Lomigsdorf a Bentke před vznikem farnosti r. 1785/1786",
+      "Farní kříže v okolních centrech (Brníčko, Strupšín, Rohle, Bludov)",
+      "Historické hranice děkanátů olomoucké diecéze"
     ]
   },
   {
@@ -668,13 +668,13 @@ const historicalMapsData = [
     isOverlay: false,
     category: "regional",
     toponyms: {
-      dlouhomilov: "Dlouhomilov",
+      dlouhomilov: "Lomigsdorf",
       benkov: "Bentka",
       medelske: null
     },
-    description: "Mědirytinová mapa Moravy a rakouského Slezska na 4 listech doplněná tabelárním přehledem astronomicky zjištěných poloh a vlastivědným obsahem z období napoleonských válek.",
+    description: "Mědirytinová mapa Moravy a rakouského Slezska na 4 listech doplněná tabelárním přehledem astronomicky zjištěných poloh a vlastivědným obsahem z období napoleonských válek [[ref:ref_chartae_antiquae|Chartae Antiquae|inv]].",
     keyFeatures: [
-      "Toponyma: Dlouhomilov & Bentka",
+      "Toponyma: Lomigsdorf & Bentka",
       "Zeměpisná síť se souřadnicemi a stupňovým dělením",
       "Císařské silnice a poštovní trasy severní Moravy"
     ]
@@ -1042,10 +1042,6 @@ const historicalMapsData = [
         [49.9020, 16.9845],
         [49.9130, 16.9965]
       ],
-      benkov: [
-        [49.8935, 16.9805],
-        [49.9005, 16.9915]
-      ],
       medelske: [
         [49.9165, 16.9920],
         [49.9230, 17.0015]
@@ -1057,7 +1053,7 @@ const historicalMapsData = [
       benkov: null,
       medelske: "Medelské"
     },
-    description: "Poválečná vojenská mapa v systému S-1952 (oříznutý západní list v projekci EPSG:3857, LOOCV 12,9 m). Zobrazuje Dlouhomilov, Medelské, Brníčko a Kolšov; navazující východní list s Benkovem doplníme v další etapě.",
+    description: "Poválečná vojenská mapa v systému S-1952 (oříznutý západní list v projekci EPSG:3857, LOOCV 12,9 m) [[ref:ref_mapy_20stol|Mapy 20. století|doc]]. Zobrazuje Dlouhomilov, Medelské, Brníčko a Kolšov; navazující východní list s Benkovem doplníme v další etapě.",
     keyFeatures: [
       "Souřadnicový systém S-1952 (Gaussovo-Krügerovo zobrazení)",
       "Poválečný stav zástavby v 50. letech",
@@ -1066,16 +1062,16 @@ const historicalMapsData = [
   },
   {
     id: "en1960",
-    title: "Mapa evidence nemovitostí (EN)",
-    subTitle: "Katastrální hospodářská mapa z období socialistického hospodaření",
+    title: "Hospodářská mapa JEP / PK (předchůdce EN 1964)",
+    subTitle: "Katastrální hospodářská mapa z období socialistického hospodaření (kolem r. 1960)",
     year: "1960",
     period: "Socialistické období",
     scale: "1 : 2 880",
-    author: "Středisko geodézie Šumperk",
+    author: "Okresní ústav geodézie / Středisko geodézie Šumperk",
     archive: "Katastrální úřad pro Olomoucký kraj / SOkA Šumperk",
-    annotation: "Hospodářská mapa evidence nemovitostí (EN) navazující na stabilní katastr. Dokumentuje zakládání JZD a slučování pozemků.",
+    annotation: "Katastrální hospodářská mapa z doby Jednotné evidence půdy (JEP, 1956–1964) a přechodu k Evidenci nemovitostí (EN uzákoněné až r. 1964 zákonem č. 22/1964 Sb.) [[ref:ref_mapy_20stol|Mapy 20. století|doc]]. Dokumentuje zakládání JZD a slučování pozemků.",
     imageFile: "assets/maps/dlouhomilov_1960_en.jpg",
-    externalUrl: "https://ags.cuzk.cz/archiv/",
+    externalUrl: "https://ags.cuzk.gov.cz/archiv/",
     isOverlay: false,
     category: "cadastral",
     toponyms: {
@@ -1083,7 +1079,7 @@ const historicalMapsData = [
       benkov: "Benkov",
       medelske: "Medelské"
     },
-    description: "Katastrální mapa z období vzniku JZD v Dlouhomilově dokumentující sloučení pozemků a nové hospodářské objekty.",
+    description: "Katastrální hospodářská mapa z období vzniku JZD v Dlouhomilově (kolem r. 1960, etapa JEP / pozemkového katastru před zavedením Evidence nemovitostí zákonem č. 22/1964 Sb.) dokumentující sloučení pozemků a nové hospodářské objekty [[ref:ref_mapy_20stol|ČÚZK / SOkA|doc]].",
     keyFeatures: [
       "Slučování polností do družstevních lánů",
       "Stavební parcely a nové bytovky",

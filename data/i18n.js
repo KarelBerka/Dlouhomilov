@@ -363,25 +363,25 @@ i18nData.story = {
     title: "The Story of Dlouhomilov, Medelské and Benkov",
     subtitle: "From a medieval forest-field village beneath Brníčko Castle through a Baroque parish, hereditary farmsteads, and the hamlet of Medelské to coexistence with German-speaking Benkov and 20th-century transformations (1356–2006).",
     stats: [
-      { label: "First Written Mention", value: "1356", detail: "ZDO I, No. 482 • Local Squires" },
-      { label: "Historical Settlements", value: "3 Villages", detail: "Dlouhomilov • Medelské • Benkov" },
-      { label: "Continuity at No. 22 & 29", value: "1679–1949", detail: "Dvořák family for over 270 years" },
-      { label: "Processed Registers & Sheets", value: "928 + 5,258", detail: "Parish entries & census records" }
+      { label: "First Written Mention", value: "1356", detail: "[[ref:ref_mzd_1356_1447|ZDO I, No. 482|ed]] • Local Squires" },
+      { label: "Historical Settlements", value: "3 Villages", detail: "Dlouhomilov • Medelské • Benkov [[ref:ref_csu_lexikon|CZSO|inv]]" },
+      { label: "Continuity at No. 22 & 29", value: "1679–1949", detail: "Dvořák family for over 270 years [[ref:ref_mza_pozemkove|ZAO GK|doc]]" },
+      { label: "Processed Censuses & Registers", value: "5,258 + 577", detail: "Census entries (1857–1921) & parish records [[ref:ref_zao_scitani_dlouhomilov|ZAO|doc]]" }
     ],
     chapters: {
       "kap-0": {
         badge: "Dlúhomil, Beneda's Retinue & Squires",
         title: "Founder Dlúhomil of Haná, Beneda of Dubicko's Retinue, Three Squire Courts & the Hereditary Rychta",
-        imageCaption: "Illustration for Chapter I (1269–1602): Granting of the location charter at Olomouc Castle and departure of the colonizing expedition through the Litovel Gate into the foothills.",
-        secondaryImageCaption: "Colonization Map (1266–1356): Forested foothills, marshes near Brníčko (Old Czech brnie = forest marsh, above which Ctibor Morava built Brníčko Castle only in the 1330s–1340s), and dry settlement routes — across Bukovická hora ridge via Kolšov, Sluhoňov, and Dlouhomilov to Olešná and Frankštát, via Rohle and the U Cikánského buku ridge crossroads to Benkov, and from Úsov to Hrabišín.",
-        summary: "Where founder Dlúhomil came from in the 1270–1277 window, how the four-tier hierarchy around royal huntsman Beneda of Dubicko (magnate – noble squire – druho – sluhoň) imprinted Benkov, Dlouhomilov, and Sluhoňov on the landscape, and what all 32 Land Register entries (1356–1447) reveal.",
+        imageCaption: "Illustration for Chapter I (ca. 1275 [hyp.]–1602): Granting of the location charter at Olomouc Castle and departure of the colonizing expedition through the Litovel Gate into the foothills.",
+        secondaryImageCaption: "Colonization Map (1266–1356): Forested foothills, marshes near Brníčko (Old Czech brnie = forest marsh, above which Ctibor Morava built Brníčko Castle only in the 1330s–1340s), and dry settlement routes — across Bukovická hora ridge via Kolšov, Sluhoňov, and Dlouhomilov to Olešná and Frankštát, via Rohle and the U Cikánského buku ridge crossroads to Benkov, and from Úsov to Hrabišín [hyp].",
+        summary: "Where founder Dlúhomil may have come from in the 1270–1277 window [hyp], how the four-tier model around royal huntsman Beneda of Dubicko (magnate – noble squire – druho – sluhoň) corresponds to Benkov, Dlouhomilov, and Sluhoňov, and what all 32 Land Register entries (1356–1447) reveal.",
         paragraphs: [
           "The forest-field layout of the valley and linguistic-diplomatic screening demonstrate that Dlouhomilov (<em>Dluhomilow</em>) arose in the <strong>last third of the 13th century — within a primary founding window of 1270–1277 (at the latest 1286–1295, after the 1278–1285 war freeze)</strong>. The Old Czech compound name of its founder <strong>Dlúhomil</strong> (<em>'long/enduringly beloved'</em>, b. ca. 1240–1265, † ca. 1295–1320) was an aristocratic status name of native gentry; its central Moravian (Haná) sound shift <em>Dlúhomilov → Dlóhomilov → Dlómilov</em> produced the early-modern German exonym <em>Lomigsdorf</em>, while alternating forms <em>dvuor Dlúhomiluov / za dvuor v Dluhomile</em> prove that his free squire court formed the settlement's core. The Olomouc Castle charter of <strong>1269</strong> (<em>CDM IV, p. 36 / RBM II, No. 672</em>, alongside the May 26, 1266 Mírov charter, <em>RBM II, No. 517</em>, and the Nov 26, 1279 Mohelnice charter, <em>CDM IV, p. 232</em>) brings together the colonizers of these foothills from <strong>southern and central Haná</strong>: <strong>Všebor and Hrabiše I of Úsov</strong> of the Lords of Švábenice (who held Úsov only in the narrow <em>1269–1274/1275</em> window, <em>CDM IV, p. 178</em>; cf. <em>Hrabišín</em>), cousins <strong>Vilém of Náměšť and Kojata of Drnovice</strong> (cf. <em>Kojišov = Kolšov</em>, lying west across Bukovická hora ridge, from which a transverse strip crossed via Studénky and Sluhoňov into Dlouhomilov before Brníčko Castle existed), locator <strong>Sudek</strong> (<em>Sudkov</em>), and royal master huntsman <strong>Beneda of Dubicko with his sons</strong> – precisely in whose Haná heartland (between Švábenice, Ivanovice na Hané, Soběbřichy, and Olomouc) the rare name <em>Dlúhomil</em> circulated. Locator privileges – free hides, tavern, butchery, smithy, and mill – later anchored at <button onclick=\"openHouseDetail('cp7')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">Hereditary Rychta (No. 7)</button> and <button onclick=\"openHouseDetail('cp3')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">Mill (No. 3)</button>.",
           "Full screening of the charters in <em>CDM II–VII &amp; XV</em> reconstructed both the biography of <strong>Beneda of Dubicko (1226–1269+)</strong> and the <strong>four-tier social and legal hierarchy in his immediate circle</strong> directly imprinted upon local village names (<a href=\"docs/puvod_dluhomila_a_zdo_1356_1447.md\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-amber-800 font-bold underline hover:text-amber-950\">detailed study ↗</a>). Attested from <strong>1226</strong> as <em>Beneda filius Stibor</em> (Ctibor's son), he served as royal master huntsman (<em>magister venatorum</em>, Old Czech gloss 1253/1256 <em>Lowci / Lowcki</em>) and explicitly as royal <strong>boundary perambulator and colonization land assignor</strong> (<em>'perambulator terrarum et assignator simul et metarum distinctor'</em> in <strong>1239</strong>, <em>CDM II, pp. 361–362</em>). He held the early Gothic stronghold in <strong>Dubicko</strong>, the entire village of <strong>Krčmaň</strong> near Olomouc (donated in 1259 and 1266 under his own seal to Olomouc Cathedral for his late son Canon Markvart), and a <strong>noble townhouse inside Olomouc Castle</strong> (1267, <em>CDM III, p. 391</em>), leaving sons <em>Předbor, Vilém, Mikuláš</em> (builders of Otaslavice Castle; cf. Boniface VIII's March 31, 1297 bull in the <em>Velehrad Codex</em>, <em>MZA Brno E 7, sign. G 191, fol. 107v–108r</em> naming <em>Nicolaus</em> and enigmatic <em>Lubominus de Dubich</em>) and <em>Přešek</em>, while his great-grandson <em>Ctibor Morava</em> built <strong>Brníčko Castle</strong> only in the 1330s–1340s above the marshy basin (<em>Old Czech brnie = forest marsh</em>). Around Beneda stood four distinct tiers: (<strong>1. Magnates – <em>domini</em>:</strong> <em>Beneda of Dubicko</em>, <em>Hrabiše of Úsov</em>, and <em>Kojata of Drnovice</em> → <em>Hrabišín</em>, <em>Kolšov</em>, and upland <strong>Benkov</strong> (<em>Benkow</em> from the same root <em>Benek/Beneda</em>, planted on a sunny 440–470 m plateau via the dry Dubicko–Rohle ridge and the medieval crossroads <em>U Cikánského buku</em> – the tri-border of forests <em>Silua Wenkowsky, Silua nigra</em>, and <em>Žďár</em> in <em>ZDO X, No. 560</em> – likely alongside Dlouhomilov in the late 13th century, remaining unsplit until 1385); <strong>2. Top Tier of Retinue – Fully Noble Squires (<em>nobiles minores</em>):</strong> bearers of prestigious compound names holding <strong>free allodial estates recorded directly in the Land Tables</strong> (<em>Curia allodialis</em>) → founder <strong>Dlúhomil (Dlouhomilov)</strong>, whose 1356–1397 descendants share five given names 1:1 with Beneda's Dubicko-Otaslavice line (<em>Ondřej, Pešek/Přešek, Vilém, Ctibor, Mikšík</em>); <strong>3. Middle Tier – Personally Free Retainers (<em>druho / druhones</em>):</strong> armed horsemen on the threshold of nobility defined in the 1229/1237 Moravian statutes (<em>'nobilis vir, et non druho'</em>) and directly attested with Beneda in <strong>1263</strong> as <em><strong>Cunratecz, druho domini Benede</strong></em> (<em>CDM III, p. 353</em>), the recruiting pool for lesser squires, episcopal vassals, and <strong>hereditary reeves (<em>rychtáři / fojtové</em>)</strong>; <strong>4. Lower Tier – Manorial Servants (<em>sluhoň / zluhones</em>):</strong> non-noble huntsmen and foresters settled on tithe-exempt service hides without a free court in Bishop Bruno's charters of <strong>1263–1272</strong> (<em>'de allodio tuo, de zluhonibus et de manso iudicis nichil dabis'</em>) → neighboring <strong>Sluhoňov</strong> (attested 1349, <em>Sluchunowek</em> 1412, only six tributary holdings without a single squire court).",
           "<div class=\"my-4 p-4 sm:p-5 rounded-2xl bg-amber-50/70 border border-amber-200/90 shadow-xs space-y-3\"><div class=\"grid grid-cols-1 md:grid-cols-12 gap-4 items-center\"><figure class=\"md:col-span-5 rounded-xl overflow-hidden border border-amber-300 bg-stone-900 shadow-xs group\"><div class=\"relative cursor-pointer overflow-hidden\" onclick=\"openArchiveViewer('assets/comic/rekonstrukce_dluhomil_1275.jpg', 'Visual Reconstruction of Founder Dlúhomil (ca. 1275)', 'Anthropological, sartorial, and heraldic reconstruction of Haná squire Dlúhomil surveying the Loučka valley ca. 1275 with the per-pale fretty shield of the Lords of Dubicko and Otaslavice (Sedláček, ČMH II, p. 310).')\"><img src=\"assets/comic/rekonstrukce_dluhomil_1275.jpg\" alt=\"Reconstruction of founder Dlúhomil ca. 1275\" loading=\"lazy\" class=\"w-full h-auto object-cover aspect-[4/3] transition-transform duration-300 group-hover:scale-[1.03]\"><span class=\"absolute bottom-2 right-2 px-2 py-0.5 rounded-md bg-stone-900/85 text-amber-100 text-[10px] font-sans font-bold\">🔍 Enlarge reconstruction</span></div><figcaption class=\"px-2.5 py-1.5 text-[11px] font-sans text-amber-950 bg-amber-100/80 border-t border-amber-200\">🛡️ Visual reconstruction of squire <strong>Dlúhomil (ca. 1275)</strong> surveying <em>dvuor Dlúhomiluov</em> beside the Loučka stream</figcaption></figure><div class=\"md:col-span-7 text-sm sm:text-[15px] text-slate-800 space-y-2 leading-relaxed\"><h4 class=\"font-heading font-extrabold text-amber-950 text-base\">What could founder Dlúhomil have looked like around 1275?</h4><p>No realistic portrait or grave survives from the 13th or 14th century for <strong>Beneda of Dubicko</strong>, <strong>Ctibor Morava</strong>, or their kin (individual portraiture arrived in Central Europe only with the Parler workshop ca. 1375, and the castles of Otaslavice and Brníčko fell in 1423 and 1471). Yet the appearance of a Haná squire aged <code>25–40</code> (standing <code>~172–178 cm</code>, typical of protein-fed Moravian mounted gentry) can be faithfully reconstructed from Premyslid court iconography, finds from nearby <strong>Hoštejn Castle († 1286)</strong>, and family seals:</p><ul class=\"list-disc pl-5 space-y-1 text-xs sm:text-sm\"><li><strong>Clean-shaven face &amp; haircut:</strong> Courtly knightly fashion of <code>1260–1295</code> favored a clean-shaven face (not a full beard) and jaw-to-nape hair with a straight fringe.</li><li><strong>Attire &amp; gear (Hoštejn † 1286 horizon):</strong> Madder-dyed wool tunic (<em>cotte</em>), folded chainmail coif (plate armor did not yet exist), fur-lined mantle clasped on the right shoulder (freeing the right arm for surveyor's rope, stake, and wheel-pommel sword), and boots with <strong>prick spurs</strong>.</li><li><strong>Dubicko–Otaslavice heraldry (<em>Sedláček, ČMH II, p. 310</em>):</strong> Wax seals of Beneda's descendants at Otaslavice and Brníčko (<em>Vojtěch 1353, Mikuláš &amp; Jimram 1367, Mikeš Morava 1388–1414, Ctibor 1450</em>) display a <strong>per-pale triangular heater shield with one half diagonally fretty</strong> – slung at Dlúhomil's saddle as settlers raise <em>dvuor Dlúhomiluov</em>.</li></ul></div></div></div>",
           "When the village enters the Olomouc <strong>Moravian Land Registers</strong> in <strong>1356</strong> (<em>ZDO I, Nos. 482 &amp; 484</em>), Dlúhomil's original estate had already split after two to three generations into <strong>three free squire courts</strong>, while non-overlapping Land-Table units indicate roughly <strong>25–30 independent households (ca. 130–180 permanent inhabitants)</strong>. <strong>Ondřej of Dlouhomilov</strong> sold to <strong>Arnold of Dlouhomilov</strong> for <strong>60 marks groschen</strong> the first court (<em>curia</em>), six hides (<em>lanei</em>), and one tavern (<em>taberna</em>), while <strong>Pešek of Dlouhomilov</strong> sold for 60 marks to <strong>Bohuněk and Dětmar of Kolšov</strong> a second court, one mark of rent, and a <strong>watermill</strong>; in 1358, <strong>Bohuněk of Dlouhomilov</strong> settled 100 marks of dower on his wife Gertruda on a court with two tributary hides and Kolšov forest (<em>No. 493</em>). As many as <strong>two to three taverns</strong> (<em>duas tabernas</em> in 1368 <em>No. 1124</em> plus a tavern on Petr Šišma's share in 1371 <em>ZDO II, No. 44</em>) reflect each squire's beer monopoly (alongside bakery and butchery rights) as well as pack-horse and miner traffic toward the Hrabišín ironworks.",
           "Complete extraction of all <strong>32 entries in ZDO I–X (1356–1447)</strong> traced both the <strong>third squire court with a quarter-hide</strong> – from widow <em>Čáslava of Dlouhomilov</em> (1365, <em>Nos. 859–860</em>) via <em>Vilém</em> (1368, <em>No. 1028</em>), <em>Ondřej &amp; Hyluš</em>, and <em>Ondřejek Chylec</em> to <em>Martin</em> and <em>Ctibor of Dlouhomilov</em> (1371–1378, <em>ZDO II, No. 23; III, No. 435</em>) – and the main allodial court: in 1368 <strong>Bohuněk of Kolšov</strong> sold to <strong>Vok [of Sovinec] and his brothers</strong> a court, five hides, <strong>two taverns</strong>, nine crofts (<em>curticulae</em>), 1.5 quarters, five gardens, mill, and forest (<em>ZDO I, No. 1124</em>), passing via brothers <strong>Doman, Svatobor, and Výšek of Závořice called Ganzar</strong> until in <strong>1398</strong> (<em>ZDO VI, No. 879</em>) <strong>Doman of Závořice</strong> sold the main allodial court to <strong>Proček of Bouzov (Wildenberg)</strong>. In <strong>1385</strong> (<em>ZDO IV, No. 543</em>), <strong>Mikuláš of Brníčko called Morava</strong> settled 24 sexagenae dower on his wife Markéta on nearby <strong>Benkov (<em>Benkow</em>) and Medelské (<em>Medilsk</em>)</strong> (cf. <button onclick=\"openHouseDetail('medelske_cp3')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">Homestead No. 3 in Medelské</button>).",
-          "The fragmented squire holdings were consolidated in the mid-15th century by the rising <strong>Tunkl family of Brníčko and Drahanovice</strong> in two documented steps (<em>Sitta 2018</em>): in <strong>1436</strong> Jan Tunkl of Eichholz married Eliška of Lesnice, gaining half of Dlouhomilov (entered in the 1437 Land Tables, <em>ZDO X, Nos. 311 &amp; 348</em>, and bought in <strong>1446</strong> by Jan Sr. Tunkl, <em>No. 449</em>); in <strong>1447</strong> he acquired the second half with an allodial court and fishponds from the guarantors of late Proček of Wildenberg (<em>No. 566</em>), alongside Brníčko, <strong>Medelské</strong> (incl. the Medelské forest), and <strong>Benkov</strong> from the estate of Jan of Šumvald (<em>No. 560</em>). Lawsuits over the hereditary <em>dvuor Dluhomiluov</em> continued in 1463–1466 (<em>KP IV/2, Nos. 525, 543, 866</em>; in the 1466 partition all three villages fell to Jan Jr. Tunkl). The <strong>1490</strong> Tunkl intabulation (<em>ZDO XIII, No. 84</em>) already names emphyteutic reeve seats (<em>se všemi rychtami zákupními</em>), and two <strong>1492</strong> peasant flights (ploughman <strong>Jan Števík</strong>, <em>KP VI, No. 1775</em>, and beadle <strong>Duchek</strong> to a mill near Šilperk, <em>No. 1962</em>) reveal harsh labor pressure. In <strong>1510</strong> (the original parchment <em>MZA A 3 Kniha XVII, sn. 10/32</em> reads <em>'wes dluhomilow s kaplu ... trzy lany w olessnem, wes medelske, wes wenkow'</em>, correcting later printed regests linking those three hides to Hrabišín) and on <strong>June 24, 1513</strong> (<em>sn. 22/32</em>), the estate passed via Mikuláš Trčka of Lípa to <strong>Ladislav of Boskovice</strong>, descending to <strong>Jan of Boskovice († Aug 1, 1589)</strong>, his sister <strong>Kunhuta</strong>, and <strong>Ladislav Velen of Žerotín</strong>. Freed peasants (<em>dvořáci</em> / <em>Befreytte Bauern</em>) endured: the <strong>1585 Urbarial Register</strong> (<em>URB00015585</em>) lists all <strong>22 settlers</strong> in Dlouhomilov, <strong>8 holders</strong> on 5 entries in Medelské, and <strong>10 settlers</strong> in Benkov led by reeve <em>Mikuláš</em>, followed by land registers from <strong>1584</strong>/<strong>1617</strong> and the <strong>1602</strong> hereditary <em>rychta</em> record (<button onclick=\"openHouseDetail('cp7')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">House No. 7</button>, held in 1657/1677 by <em>Jíra Blahařek(?)</em> and <em>Ilia Zaoralný</em>) plus ancient holdings <button onclick=\"openHouseDetail('cp29')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">No. 29</button> and <button onclick=\"openHouseDetail('benkov_cp5')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">Benkov No. 5</button>."
+          "The fragmented squire holdings were consolidated in the mid-15th century by the rising <strong>Tunkl family of Brníčko and Drahanovice</strong> in two documented steps (<em>Sitta 2018</em>): in <strong>1436</strong> Jan Tunkl of Eichholz married Eliška of Lesnice, gaining half of Dlouhomilov (entered in the 1437 Land Tables, <em>ZDO X, Nos. 311 &amp; 348</em>, and bought in <strong>1446</strong> by Jan Sr. Tunkl, <em>No. 449</em>); in <strong>1447</strong> he acquired the second half with an allodial court and fishponds from the guarantors of late Proček of Wildenberg (<em>No. 566</em>), alongside Brníčko, <strong>Medelské</strong> (incl. the Medelské forest), and <strong>Benkov</strong> from the estate of Jan of Šumvald (<em>No. 560</em>). Lawsuits over the hereditary <em>dvuor Dluhomiluov</em> continued in 1463–1466 (<em>KP IV/2, Nos. 525, 543, 866</em>; in the 1466 partition all three villages fell to Jan Jr. Tunkl). The <strong>1490</strong> Tunkl intabulation (<em>ZDO XIII, No. 84</em>) already names emphyteutic reeve seats (<em>se všemi rychtami zákupními</em>), and two <strong>1492</strong> peasant flights (ploughman <strong>Jan Števík</strong>, <em>KP VI, No. 1775</em>, and beadle <strong>Duchek</strong> to a mill near Šilperk, <em>No. 1962</em>) reveal harsh labor pressure. In <strong>1510</strong> (the original parchment <em>MZA A 3 Kniha XVII, sn. 10/32</em> reads <em>'wes dluhomilow s kaplu ... trzy lany w olessnem, wes medelske, wes wenkow'</em>, correcting later printed regests linking those three hides to Hrabišín) and on <strong>June 24, 1513</strong> (<em>sn. 22/32</em>), the estate passed via Mikuláš Trčka of Lípa to <strong>Ladislav of Boskovice</strong>, descending to <strong>Jan of Boskovice († Aug 1, 1589)</strong>, his sister <strong>Kunhuta</strong>, and <strong>Ladislav Velen of Žerotín</strong>. Freed peasants (<em>dvořáci</em> / <em>Befreytte Bauern</em>) endured: the <strong>1585 Urbarial Register</strong> (<em>URB00015585</em>) lists all <strong>22 settlers</strong> in Dlouhomilov, <strong>8 holders</strong> on 5 entries in Medelské, and <strong>10 settlers</strong> in Benkov led by reeve <em>Mikuláš</em>, followed in <strong>1584</strong> → <strong>(1596) 1635</strong> (Inv. No. 164) / <strong>1617</strong> (Benkov) and the <strong>1602</strong> hereditary <em>rychta</em> record (<button onclick=\"openHouseDetail('cp7')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">House No. 7</button>, held in 1657/1677 by <em>Jíra Blahařek(?)</em> and <em>Ilia Zaoralný</em>) plus ancient holdings <button onclick=\"openHouseDetail('cp29')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">No. 29</button> and <button onclick=\"openHouseDetail('benkov_cp5')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">Benkov No. 5</button> [[ref:ref_mza_pozemkove|ZAO Land Books|doc]]."
         ],
         links: [
           "🧭 Illustrated Map of Colonization",
@@ -417,7 +417,7 @@ i18nData.story = {
           "Across the parish registers of <strong>Rohle</strong> (which kept Benkov until 1932) and <strong>Dlouhomilov</strong> (<em>Zá II 1</em> to <em>Zá II 10</em>, 1786–1949) as well as the census sheets, the fates of <strong>three distinct settlements</strong> intertwine, each with its own house numbering and its own landscape and linguistic character:",
           "<strong>1. Dlouhomilov (<em>Lomigsdorf</em>, Nos. 1–133):</strong> A prosperous Czech farming and craft village in the valley with an exceptionally preserved ensemble of North Moravian brick folk architecture (today Village Heritage Zone ÚSKP 2350). The house numbering introduced under Maria Theresa in <strong>1770–1771</strong> (Nos. 1–80) was never renumbered – newer cottages simply received numbers at the end of the sequence (1834: 80 houses, 1900: 106 houses, 1921: 118 houses).",
           "<strong>2. Hamlet of Medelské (<em>Dreihofen</em> / <em>Three Farms</em>, own series Nos. 1–10):</strong> A cluster of farmsteads and cottages on the southern edge of the cadastre toward Brníčko, home for generations to the <strong>Šafář</strong> (<em>Schafarz</em>), <strong>Minář</strong> (<button onclick=\"openHouseDetail('medelske_cp1')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">Medelské No. 1</button>), and <strong>Nejedlý</strong> (<button onclick=\"openHouseDetail('medelske_cp2')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">Medelské No. 2</button>) families. Because Medelské had its own numbering starting from No. 1, only the 1921 census solved the mystery of 1938–1948 parish entries where 'No. 2' for the Nejedlý family meant not the Baroque rectory, but Medelské No. 2!",
-          "<strong>3. Benkov (<em>Benke</em> / <em>Bentkow</em>, own series Nos. 1–49):</strong> An upland village on the plateau southeast above Dlouhomilov around the <button onclick=\"openHouseDetail('kaple_benkov')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">Chapel of St. Anthony of Padua</button>. On <strong>Chytil's Nationality Map of Moravia (1906)</strong>, the linguistic border ran between the valley and the hill: Dlouhomilov and Medelské are marked in red as Czech, while Benkov is marked in green as German (families <em>Kauer, Heger, Rössner, Blaschke, Bischof, Weiser, Schmid, Körner, Mertlík</em>, alongside Czech families <em>Crhák, Halámek, and Krobot</em>)."
+          "<strong>3. Benkov (<em>Benke</em> / <em>Bentkow</em>, own series Nos. 1–49):</strong> An upland village on the plateau southeast above Dlouhomilov around the <button onclick=\"openHouseDetail('kaple_benkov')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">Chapel with Bell Tower (ÚSKP 28584/8-871)</button> [[ref:ref_npu_uskp2350|NPÚ Monument Catalog|inv]]. On <strong>Chytil's Nationality Map of Moravia (1906)</strong> [[ref:ref_mapy_20stol|Chytil 1906|inv]], the linguistic border ran between the valley and the hill: Dlouhomilov and Medelské are marked in red as Czech, while Benkov is marked in green as German (families <em>Kauer, Heger, Rössner, Blaschke, Bischof, Weiser, Schmid, Körner, Mertlík</em>, alongside Czech families <em>Crhák, Halámek, and Krobot</em> [[ref:ref_zao_scitani_benkov|Benkov Census|doc]])."
         ],
         links: [
           "🏡 Medelské No. 1 (Minář family)",
@@ -458,12 +458,12 @@ i18nData.story = {
       "kap-5": {
         badge: "Dvořák Family • No. 29",
         title: "Farmstead No. 29 (Dvořák Estate): From 1679 via a Prague Lawyer to the Bludov Fire",
-        imageCaption: "Illustration for Chapter VI (1679–1947): A farmer with the land book, Prague lawyer JUDr. Jan Dvořák, and Fr. Alois Dvořák before Farmstead No. 29.",
-        summary: "The oldest land-book entries from 1679, Prague lawyer JUDr. Jan Dvořák (*1826), Zábřeh dean Fr. Alois Dvořák, and the heroic death of wheelwright Antonín Motyka.",
+        imageCaption: "Illustration for Chapter VI (1679–1947): A farmer with the land book, Prague lawyer Dr. Jan Dvořák, and Fr. Alois Dvořák before Farmstead No. 29.",
+        summary: "The oldest land-book entries from 1679, Prague doctor of law Dr. Jan Dvořák (*1826), Zábřeh dean Fr. Alois Dvořák, and family memory of the Bludov fire [lit].",
         paragraphs: [
-          "Among the six listed heritage farmsteads in Dlouhomilov, <button onclick=\"openHouseDetail('cp29')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">Homestead No. 29 (Dvořák Estate)</button> stands out for the breadth of its preserved sources. Entries in the <strong>Zábřeh Manor Land Book (Inv. No. 164, fol. 191)</strong> trace the <strong>Dvořák</strong> (<em>Dworzak</em>) family here back to <strong>1679</strong> (Jan Dvořák, from 1720 Pavel Dvořák).",
-          "In the oldest census sheet of <strong>1857</strong>, farmer <button onclick=\"openPersonModal('p_johann_dvorak_1795')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">Johann Dvořák (*1795)</button> headed No. 29. His elder son <button onclick=\"openPersonModal('p_dr_jan_dvorak_1826')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">Jan Dvořák (*1826)</button> studied law at Charles-Ferdinand University in Prague and is recorded in the 1857 census as <em>'Jurist in Prag II'</em>, later earning his doctorate in law (listed in 1869 as <em>'Doktor'</em>). The farm passed to younger brother <button onclick=\"openPersonModal('p_alois_dvorak_1830')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">Alois Dvořák (*1830)</button>, while a related branch produced Zábřeh parish priest <strong>Fr. Alois Dvořák</strong>, who on July 15, 1907 personally officiated the wedding of the new farmer <button onclick=\"openPersonModal('p_josef_dvorak_1877')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">Josef Dvořák (*1879)</button> to 19-year-old <strong>Amálie Motyková</strong> (*1888 from Bludov).",
-          "Bride Amálie Motyková brought a dramatic family memory to No. 29: her father <strong>Antonín Motyka</strong>, wheelwright at Bludov No. 113, died a hero's death when, during a great fire at Bludov Chateau, he ran back into the burning stables to save the manor cattle. His widow Františka Motyková (*1844 in Chromeč) spent her retirement at No. 29. Josef and Amálie Dvořák raised son Josef (*1913) and daughter <strong>Marie Dvořáková (*June 15, 1920)</strong>, who married pharmacist <strong>PhMr. Jaroslav Berka</strong>, born on the exact same day and year (June 15, 1920)."
+          "Among the six listed heritage farmsteads in Dlouhomilov, <button onclick=\"openHouseDetail('cp29')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">Homestead No. 29 (Dvořák Estate)</button> stands out for the breadth of its preserved sources. Entries in the <strong>Zábřeh Manor Land Book (Inv. No. 164, fol. 194 / scan 191)</strong> [[ref:ref_mza_pozemkove|ZAO Land Book Inv. 164, fol. 194|doc]] trace the direct <strong>Dvořák</strong> (<em>Dworzak</em>) line back to <strong>1679</strong> (after the late Jan Dvořák, his son Pavel Dvořák took over the farm; earlier ancestors are documented in the Lán Cadastres 1654–1677 [[ref:ref_mza_d1_d2_lanove_rektifikacni|MZA D 1|doc]]).",
+          "In the oldest census sheet of <strong>1857</strong>, farmer <button onclick=\"openPersonModal('p_johann_dvorak_1795')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">Johann Dvořák (*1795)</button> headed No. 29. His elder son <button onclick=\"openPersonModal('p_dr_jan_dvorak_1826')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">Jan Dvořák (*1826)</button> studied law at Charles-Ferdinand University in Prague and is recorded in the 1857 census as <em>'Jurist in Prag II'</em>, later earning his doctorate in law (listed in 1869 as <em>'Doktor'</em>) [[ref:ref_zao_scitani_dlouhomilov|1857 & 1869 Census|doc]]. The farm passed to younger brother <button onclick=\"openPersonModal('p_alois_dvorak_1830')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">Alois Dvořák (*1830)</button>, while a related branch produced Zábřeh parish priest <strong>Fr. Alois Dvořák</strong>, who on July 15, 1907 personally officiated the wedding of the new farmer <button onclick=\"openPersonModal('p_josef_dvorak_1877')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">Josef Dvořák (*1879)</button> to 19-year-old <strong>Amálie Motyková</strong> (*1888 from Bludov) [[ref:ref_zao_matriky|ZAO Zá II 7 (O)|doc]].",
+          "Bride Amálie Motyková brought a dramatic family tradition to No. 29 [lit]: her father <strong>Antonín Motyka</strong>, wheelwright at Bludov No. 113, is remembered to have died when he ran back into a burning manorial stable in Bludov to save the cattle. His widow Františka Motyková (*1844 in Chromeč) spent her retirement at No. 29 [[ref:ref_zao_scitani_dlouhomilov|1910 & 1921 Census|doc]]. Josef and Amálie Dvořák raised son Josef (*1913) and daughter <strong>Marie Dvořáková (*June 15, 1920)</strong>, who married pharmacist <strong>PhMr. Jaroslav Berka</strong>, born on the exact same day and year (June 15, 1920)."
         ],
         links: [
           "🏡 Farmstead No. 29 (Dvořák Estate)",
@@ -514,29 +514,29 @@ i18nData.story = {
         paragraphs: [
           "From the second half of the 19th century, smaller cottager homes grew on the slopes and edges of the village, whose residents combined smallholding with crafts or employment in the textile mills of Šumperk (<em>Mährisch Schönberg</em>).",
           "At house <button onclick=\"openHouseDetail('cp110')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">No. 110</button>, village blacksmith <strong>František Berka (*1866 from Leština)</strong> worked in 1910 with his wife Marie (*1864 from Hrabová) and son, blacksmith's assistant <strong>Jan Berka (*1894)</strong>; in 1921, 87-year-old retiree <strong>Terezie Podhorná (*1834)</strong> and weaver Anna Podhorná (*1877) lived here. In cottage <button onclick=\"openHouseDetail('cp46')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">No. 46</button>, cottager <button onclick=\"openPersonModal('p_alois_dvorak_1840')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">Alois Dvořák (*1840)</button> lived with his son, bricklayer <button onclick=\"openPersonModal('p_jan_dvorak_1873')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">Jan Dvořák (*1873)</button>.",
-          "The 1921 census sheets reveal that the largest industrial employer of local cottagers was the renowned firm <strong>'Eduard Oberleithner & Sons, Weaving Mill and Bleachery in Šumperk'</strong>. Commuting there daily were bleachery worker <button onclick=\"openPersonModal('p_jan_minar_1861')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">Jan Minář (*1861)</button>, yarn bleacher Josef Minář (*1886), and weaver Pavlína Minářová (*1894) from <button onclick=\"openHouseDetail('medelske_cp1')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">Medelské No. 1</button>, as well as their neighbors Josef and Marie Nejedlý from <button onclick=\"openHouseDetail('medelske_cp2')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">Medelské No. 2</button>."
+          "The 1921 census sheets reveal [[ref:ref_prumysl_sumperk_postrelmov|Archival Factory Survey|inv]] that the largest industrial employer of local cottagers was the firm <strong>'Eduard Oberleithner & Sons, Weaving Mill and Bleachery in Šumperk'</strong>. Commuting there daily were bleachery worker <button onclick=\"openPersonModal('p_jan_minar_1861')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">Jan Minář (*1876)</button>, brother Josef Minář (*1884), and weaver Pavlína Minářová from <button onclick=\"openHouseDetail('medelske_cp1')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">Medelské No. 1</button>, as well as their neighbors Alois Nejedlý (*1869) and spinner Ludmila Minářová (*1895) from <button onclick=\"openHouseDetail('medelske_cp2')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">Medelské No. 2</button>."
         ],
         links: [
           "🔨 Smithy No. 110 (Berka & Podhorný)",
           "🏡 Cottage No. 46",
-          "👤 Jan Minář (*1861, Medelské No. 1)"
+          "👤 Jan Minář (*1876, Medelské No. 1)"
         ]
       },
       "kap-9": {
         badge: "1921 Census",
         title: "February 1921: Mirror of the Village on the Threshold of Czechoslovakia",
-        imageCaption: "Illustration for Chapter X (Feb 15, 1921): The census commissioner before Langr's inn with Dean Fr. Kožušníček, a ČSD railwayman, and a war widow.",
-        summary: "Handwritten signatures on census sheets, Dean Fr. František Kožušníček at the rectory, railwaymen, apprentices, and the scars of World War I.",
+        imageCaption: "Illustration for Chapter X (Feb 15, 1921): The census commissioner before farmsteads and Rectory No. 47 with Fr. Matěj Vaněk, a ČSD railwayman, and post-WWI villagers.",
+        summary: "Handwritten signatures on census sheets, parish priest Fr. Matěj Vaněk at Rectory No. 47, railwaymen, Realschule students, apprentices, and three households at No. 8.",
         paragraphs: [
-          "The first Czechoslovak census at midnight between <strong>February 15 and 16, 1921</strong> lets us peer directly into each household. At the Baroque rectory <button onclick=\"openHouseDetail('cp2')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">No. 2</button> served Dean <strong>Fr. František Kožušníček (*1860 from Tovačov)</strong>, while <button onclick=\"openHouseDetail('cp4')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">No. 4</button> was home to locksmith <strong>Josef Vénos (*1877)</strong> working at the Czechoslovak State Railways depot in Šumperk and lodger <strong>Julie Janků (*1879)</strong> serving at the post office in Brníčko.",
-          "From farmstead <button onclick=\"openHouseDetail('cp5')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">No. 5</button> (home to the Koš and Lukas families), 10-year-old <strong>Josef Koš (*1911)</strong> commuted to the secondary school (Realschule) in Šumperk, while his brother František (*1904) apprenticed as a locksmith in Dolní Olešná.",
-          "At <button onclick=\"openHouseDetail('cp8')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">No. 8</button>, the scars of World War I were still visible: alongside widower Josef Hošek (*1856) and his mute daughter Anna (*1900) lived war widow <strong>Amálie Šafářová (*1885)</strong> with three young daughters and unmarried farmer and <strong>war invalid František Drlík (*1876)</strong>."
+          "The first Czechoslovak census at midnight between <strong>February 15 and 16, 1921</strong> lets us peer directly into each household [[ref:ref_zao_scitani_dlouhomilov|ZAO 1921 Census|doc]]. At Rectory <button onclick=\"openHouseDetail('cp47')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">No. 47</button> lived parish priest <strong>Fr. Matěj Vaněk (*1868 from Určice)</strong> with housekeeper Božena Obrátilová (*1871), nephew Ladislav Vaněk (*1913), and 9-year-old German foster pupil Erhard Fiedler (*1912 from Šternberk), while <button onclick=\"openHouseDetail('cp4')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">No. 4</button> was home to railway depot worker <strong>Josef Vénos (*1871)</strong> and his son, locksmith apprentice František Vénos (*1906, training in Dolní Olešná).",
+          "In another flat of <button onclick=\"openHouseDetail('cp4')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">No. 4</button> lived yarn bleacher <strong>Antonín Koš (*1873)</strong>, whose 10-year-old son <strong>Josef Koš (*1911)</strong> commuted to the Czech State Realschule in Šumperk, while nearby landmark farmstead <button onclick=\"openHouseDetail('cp5')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">No. 5</button> was farmed by <strong>Karel Lukas (*1860)</strong> and his wife Filomena.",
+          "Listed three-wing farmstead <button onclick=\"openHouseDetail('cp8')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">No. 8</button> was shared in 1921 by three households (14 entries) — farmers <strong>Isidor Braný (*1860)</strong>, factory bleacher <strong>Petr Dvořák (*1886)</strong>, and farmer <strong>Isidor Krestin (*1887)</strong> — while at <button onclick=\"openHouseDetail('cp27')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">No. 27</button>, widowed farmer <strong>Amalie Šafářová (*1864)</strong> ran the homestead with her four daughters."
         ],
         links: [
-          "🏛️ Rectory No. 2 (Dean Fr. Kožušníček)",
-          "🏡 Homestead No. 4 (Vénos family)",
-          "🏡 Farmstead No. 5 (Koš & Lukas)",
-          "🏡 Homestead No. 8 (Hošek & Šafář)"
+          "🏛️ Rectory No. 47 (Fr. Matěj Vaněk)",
+          "🏡 Homestead No. 4 (Koš & Vénos)",
+          "🏡 Farmstead No. 8 (Braný, Dvořák, Krestin)",
+          "🏡 Farmstead No. 27 (Amalie Šafářová)"
         ]
       },
       "kap-10": {
@@ -545,11 +545,11 @@ i18nData.story = {
         imageCaption: "Illustration for Chapter XI (1938–1960): Post-war expulsion of original German residents and the uncertain arrival of new settlers in Benkov in 1946.",
         summary: "Sudetenland annexation and loss of Sokol in 1938, liberation on May 7, 1945, Benkov resettlement, resistance at Rectory No. 2 in the 1950s, ČJA dialect point 647 & 650th anniversary.",
         paragraphs: [
-          "In autumn <strong>1938</strong>, the Munich Agreement incorporated the entire valley into the Reichsgau <em>Sudetenland</em> (Landkreis Hohenstadt under Landrat Gerhard Hotop), as shown on the <button onclick=\"openMapCompareModal('sudety1940')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">1940 administrative map of the Zábřeh and Šumperk districts</button>. Dissertation research confirmed that <strong>Sokol Dlouhomilov</strong> (founded 1907, Sokol Hall 1925) was among the <strong>42 Sokol branches of Župa Severomoravská</strong> lost in 1938 (<em>Uhlíř 2006</em>). Liberation reached neighboring Strupšín and Brníčko on <strong>May 7, 1945</strong> (<em>Stejskal 2010</em>).",
-          "After <strong>1945</strong>, neighboring German-speaking <strong>Benkov (Benke)</strong> underwent profound transformation during the 1946 expulsion and arrival of settlers from inland Bohemia and Moravia (<em>Zbranek, Mičulka, Chrastina, Sitař, Rýznar, and Krejčí</em> families in <em>Zá II 10</em>), alongside Zábřeh retribution courts (<em>Lukáč 2017</em>) and the 1952–1953 collectivization crisis (<em>Mrňka 2013</em>). On <strong>Sept 11, 1946</strong>, longtime Dlouhomilov priest <strong>Fr. František Reichel (1934–1964)</strong> took interim charge of Rohle and later defied Communist church secretaries—securing one of only two public Corpus Christi processions in the entire Šumperk district in <strong>1959</strong> (revived <strong>June 16, 1968</strong>; followed in 1979–1980 by former PTP priest <strong>Mons. Antonín Pospíšil</strong>). United with Benkov in <strong>1960</strong>, recorded as point <strong>No. 647 Dlouhomilov</strong> of the <em>Czech Linguistic Atlas</em>, the village marked its 650th anniversary in <strong>2006</strong>."
+          "In autumn <strong>1938</strong>, the Munich Agreement incorporated the entire valley into the Reichsgau <em>Sudetenland</em> (Landkreis Hohenstadt under Landrat Gerhard Hotop), as shown on the <button onclick=\"openMapCompareModal('sudety1940')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">1940 administrative map of the Zábřeh and Šumperk districts</button> [[ref:ref_mapy_20stol|1940 Sudetenland Map|inv]]. Dissertation research confirmed that <strong>Sokol Dlouhomilov</strong> (founded 1907, Sokol Hall 1925) was among the <strong>42 Sokol branches of Župa Severomoravská</strong> lost in 1938 (<em>Uhlíř 2006</em>) [[ref:ref_kvalifikacni_prace_upol_uk|Theses (Uhlíř)|lit]]. Liberation reached neighboring Strupšín and Brníčko on <strong>May 7, 1945</strong> (<em>Stejskal 2010</em>).",
+          "After <strong>1945</strong>, neighboring German-speaking <strong>Benkov (Benke)</strong> underwent profound transformation during the 1946 expulsion and arrival of settlers from inland Bohemia and Moravia (<em>Zbranek, Mičulka, Chrastina, Sitař, Rýznar, and Krejčí</em> families in <em>Zá II 10</em>) [[ref:ref_zao_matriky|ZAO Zá II 10|doc]], alongside Zábřeh retribution courts (<em>Lukáč 2017</em>) and the 1952–1953 collectivization crisis (<em>Mrňka 2013</em>) [[ref:ref_kvalifikacni_prace_upol_uk|Lukáč & Mrňka|lit]]. On <strong>Sept 11, 1946</strong>, longtime Dlouhomilov priest <strong>Fr. František Reichel (1934–1964)</strong> took interim charge of Rohle and later defied Communist church secretaries—securing one of only two public Corpus Christi processions in the entire Šumperk district in <strong>1959</strong> (revived <strong>June 16, 1968</strong>; followed in 1979–1980 by former PTP priest <strong>Mons. Antonín Pospíšil</strong>). United with Benkov in <strong>1960</strong> [[ref:ref_csu_lexikon|CZSO Lexicon|inv]], recorded as point <strong>No. 647 Dlouhomilov</strong> of the <em>Czech Linguistic Atlas</em>, the village marked its 650th anniversary in <strong>2006</strong> [[ref:ref_jarmarova_2006|Jarmarová 2006|lit]]."
         ],
         links: [
-          "🏛️ Rectory No. 2 (Fr. Reichel 1934–1964)",
+          "🏛️ Rectory No. 47 (and Complex No. 2)",
           "⛪ Church of All Saints (No. 1)",
           "🗺️ Map of Zábřeh & Šumperk Districts (1940)",
           "🗺️ Topographic Map of Czechoslovakia (1937)"
@@ -588,9 +588,9 @@ i18nData.story = {
         actionLabel: "Profile of Dr. Jan Dvořák (*1826)"
       },
       "fact-6": {
-        tag: "Family Memory",
-        title: "Heroic Death in the Flames of Bludov Chateau",
-        text: "Retired widow Františka Motyková (*1844) at No. 29 lost her husband under dramatic circumstances: Antonín Motyka, wheelwright at Bludov No. 113, ran into the burning stables during a great fire at Bludov Chateau to rescue the manor cattle and perished in the flames.",
+        tag: "Family Memory [lit]",
+        title: "Oral Tradition of Death in the Flames at Bludov [lit]",
+        text: "According to family oral tradition, retired widow Františka Motyková (*1844) at No. 29 lost her husband under dramatic circumstances: Antonín Motyka, wheelwright at Bludov No. 113, is remembered to have run into burning manorial stables in Bludov to save the cattle and perished in the flames [lit] (her retirement at No. 29 is documented by the 1910 & 1921 censuses [[ref:ref_zao_scitani_dlouhomilov|1910 & 1921 Census|doc]]).",
         actionLabel: "Open Farmstead No. 29"
       },
       "fact-7": {
@@ -632,7 +632,7 @@ i18nData.story = {
       "fact-13": {
         tag: "1585 Urbar & Land Books 1617–1946",
         title: "The 1585 Linguistic Border and Seven Generations of the Schön Family at Benkov No. 5",
-        text: "Comparison of the 1585 Zábřeh Estate Urbar (URB00015585) reveals a sharp pre-Thirty Years' War linguistic divide: in Dlouhomilov (22 holders, pp. 82–84; incl. Vokšan, Vlček, Vachutka, Sládek, Pospíšil) and Medelské (8 holders across 5 entries with co-holdings, pp. 80–81; incl. Kouřil, Horníček, Šumerda) 28 of 30 names were Czech, while neighboring Benkov (Venkov, p. 47, 10 holders led by reeve Mikuláš) already combined German and Czech names (Knaur, Khaur/Kauer, Šmid, Hayndl). Land books (Dlouhomilov from 1584, inv. No. 164; Benkov 1617–1879), registers of Dubicko (Zá IV 1 from 1617) and Zábřeh (Zá I 1: 1651 Pavel Dvořák in Dlouhomilov, 1658 Martin Schön in Benkov), and the 1669–1671 Lán Cadastre (MZA D 1, sign. 141, fol. 79: Tobias Schön) trace seven unbroken generations of the Schön family at Benkov No. 5 – from Georg Schön's purchase on Feb 5, 1696 for 175 marks (fol. 210) and Johann Schön's 1837 marriage to Eleonora Dworžák of Dlouhomilov up to the 1921 census and the expulsion of Adolf Schön on July 11, 1946.",
+        text: "Comparison of the 1585 Zábřeh Estate Urbar (URB00015585) [[ref:ref_urbar_zabreh_1585|1585 Urbar|doc]] reveals a sharp pre-Thirty Years' War linguistic divide: in Dlouhomilov (22 holders, pp. 82–84; incl. Vokšan, Vlček, Vachutka, Sládek, Pospíšil) and Medelské (8 holders across 5 entries with co-holdings, pp. 80–81; incl. Kouřil, Horníček, Šumerda) 28 of 30 names were Czech, while neighboring Benkov (Venkov, p. 47, 10 holders led by reeve Mikuláš) already combined German and Czech names (Knaur, Khaur/Kauer, Šmid, Hayndl). Land books (Dlouhomilov (1596) 1635–1767, inv. No. 164; Benkov 1617–1879) [[ref:ref_mza_pozemkove|ZAO Land Books|doc]], registers of Dubicko (Zá IV 1 from 1617) and Zábřeh (Zá I 1: 1651 Pavel Dvořák in Dlouhomilov, 1658 Martin Schön in Benkov) [[ref:ref_zao_matriky_dubicko_rohle_1650_1785|Dubicko & Zábřeh Registers|doc]], and the 1669–1671 Lán Cadastre (MZA D 1, sign. 141, fol. 79: Tobias Schön) trace seven unbroken generations of the Schön family at Benkov No. 5 – from Georg Schön's purchase on Feb 5, 1696 for 175 marks (fol. 210) and Johann Schön's 1837 marriage to Eleonora Dworžák of Dlouhomilov up to the 1921 census and the expulsion of Adolf Schön on July 11, 1946.",
         actionLabel: "Open Benkov Homestead No. 5"
       },
       "fact-14": {
@@ -654,15 +654,15 @@ i18nData.story = {
         actionLabel: "Open Profile of Petr Dvořák (*1793)"
       },
       "fact-17": {
-        tag: "Rectory No. 2 & Parish History (1707–1968)",
+        tag: "Rectory No. 47 / No. 2 & Parish History (1707–1968)",
         title: "Émile Zola's Letter to the Dlouhomilov Rectory, 64,800 Bricks & the District's Last Corpus Christi Processions",
-        text: "Mining 15 open university theses and archdiocesan archives uncovered vivid stories of Church No. 1 and Rectory No. 2: 64,800 bricks were fired in June 1707 for the Baroque church; out of four 1910 bells only the 1752 bell survived WWI requisitions (21 organ pipes were also seized on Feb 28, 1918), and the village produced 7 native priests incl. Fr. Alois Dvořák (1830–1908). From 1891–1907 priest-writer Fr. František Kužela (pen name Adam Chlumecký) lived at the cold hilltop rectory with its 24m rock-cut well: he founded the St. Roch Society (1897), started the Czech parish chronicle (1899–1986), navigated fierce Czech–German pew disputes with Olešná, and received a personal congratulatory letter from Émile Zola! In 1958, successor Fr. František Reichel (1934–1964) told Communist officials he worked for peace 'out in the field', and in 1959 held Dlouhomilov's Corpus Christi procession as one of just two parishes left in the entire Šumperk district.",
-        actionLabel: "Open Rectory No. 2"
+        text: "Mining university theses and archdiocesan archives [[ref:ref_kvalifikacni_prace_upol_uk|Theses KTF UK & UPOL|lit]] uncovered vivid stories of Church No. 1 and Rectory No. 47 (complex No. 2): 64,800 bricks were fired in June 1707 for the Baroque church; out of four 1910 bells only the 1752 bell survived WWI requisitions (21 organ pipes were also seized on Feb 28, 1918), and the village produced 7 native priests incl. Fr. Alois Dvořák (1830–1908) [[ref:ref_kohout_2009_kuzela|Kohout 2009|lit]]. From 1891–1907 priest-writer Fr. František Kužela (pen name Adam Chlumecký) lived at the cold hilltop rectory with its 24m rock-cut well: he founded the St. Roch Society (1897), started the Czech parish chronicle (1899–1986) [[ref:ref_zao_arcibiskupstvi_farni_kronika|Parish Chronicle|doc]], navigated fierce Czech–German pew disputes with Olešná, and received a personal congratulatory letter from Émile Zola! In 1958, successor Fr. František Reichel (1934–1964) told Communist officials he worked for peace 'out in the field', and in 1959 held Dlouhomilov's Corpus Christi procession as one of just two parishes left in the entire Šumperk district.",
+        actionLabel: "Open Rectory No. 47 (and Complex No. 2)"
       },
       "fact-18": {
-        tag: "Onomastics & Beneda's Retinue 1226–1398",
-        title: "Who Was Founder Dlúhomil & How Huntsman Beneda of Dubicko's Retinue (Squire – Druho – Sluhoň) Imprinted Village Names on the Valley",
-        text: "Historical phonology combined with full screening of Moravian diplomataries (CDM II–VII, XV; RBM II) and all 32 entries in ZDO I–X (1356–1447) narrowed Dlouhomilov's founding to the primary window of 1270–1277 (at the latest 1286–1295 after the 1278–1285 war freeze). The Old Czech compound name Dlúhomil ('long/enduringly beloved') was an exclusive status name of native gentry; Haná shift Dlúhomilov → Dlóhomilov → Dlómilov → Lomigsdorf proves Central Moravian settlers, and dvuor Dlúhomiluov confirms a free squire allodium. Central to colonization from Haná was royal master huntsman Beneda of Dubicko (1226–1269+, styled 'perambulator terrarum et assignator simul et metarum distinctor' in 1239, lord of Dubicko stronghold, Krčmaň, and an Olomouc Castle townhouse in 1267). His circle formed an exact four-tier hierarchy mirrored in neighboring settlement names: (1) magnates Beneda of Dubicko, Hrabiše of Úsov (1269–1275), and Kojata of Drnovice → Benkov (Benkow < Benek/Beneda via the dry Rohle–U Cikánského buku ridge), Hrabišín, and Kolšov (Kojišov); (2) fully noble squires holding allodial estates (nobiles minores) → founder Dlúhomil (Dlouhomilov), whose 1356–1397 descendants share five given names 1:1 with Beneda's line (Ondřej, Pešek/Přešek, Vilém, Ctibor, Mikšík; cf. Lubominus de Dubich in the 1297 Velehrad Codex MZA Brno E 7, G 191, fol. 107v–108r); (3) personally free armed retainers called druho (Moravian statutes 1229/1237 'nobilis vir, et non druho'; Cunratecz, druho domini Benede in 1263) → recruiting pool for lesser squires and hereditary reeves; (4) non-noble manorial servants called sluhones (Bishop Bruno's charters 1263–1272 'de zluhonibus') → neighboring Sluhoňov (1349) without any free squire court.",
+        tag: "Onomastics & Beneda's Retinue 1226–1398 [hyp]",
+        title: "Hypothetical Origins of Founder Dlúhomil & Four Tiers Around Beneda of Dubicko [hyp]",
+        text: "Historical phonology [[ref:ref_hosak_sramek_1970_1980|Hosák–Šrámek|lit]] combined with Moravian diplomataries (CDM II–VII, XV; RBM II) and all 32 entries in ZDO I–X (1356–1447) [[ref:ref_mzd_1356_1447|ZDO & CDM|ed]] narrows Dlouhomilov's likely founding window to 1270–1277 (at the latest 1286–1295 after the 1278–1285 war freeze) [hyp]. The Old Czech compound name Dlúhomil ('long/enduringly beloved') was an exclusive status name of native gentry; Haná shift Dlúhomilov → Dlóhomilov → Dlómilov → Lomigsdorf points to Central Moravian settlers, and dvuor Dlúhomiluov confirms a free squire allodium. Central to colonization from Haná was royal master huntsman Beneda of Dubicko (1226–1269+, styled 'perambulator terrarum et assignator simul et metarum distinctor' in 1239, lord of Dubicko stronghold, Krčmaň, and an Olomouc Castle townhouse in 1267). The following four-tier socio-onomastic model [hyp] explains how this circle is reflected in local settlement names: (1) magnates Beneda of Dubicko, Hrabiše of Úsov (1269–1275), and Kojata of Drnovice → Benkov (Benkow < Benek/Beneda via the dry Rohle–U Cikánského buku ridge), Hrabišín, and Kolšov (Kojišov); (2) fully noble squires holding allodial estates (nobiles minores) → founder Dlúhomil (Dlouhomilov), whose 1356–1397 descendants share five given names 1:1 with Beneda's line (Ondřej, Pešek/Přešek, Vilém, Ctibor, Mikšík; cf. Lubominus de Dubich in the 1297 Velehrad Codex MZA Brno E 7, G 191, fol. 107v–108r); (3) personally free armed retainers called druho (Moravian statutes 1229/1237 'nobilis vir, et non druho'; Cunratecz, druho domini Benede in 1263) → recruiting pool for lesser squires and hereditary reeves; (4) non-noble manorial servants called sluhones (Bishop Bruno's charters 1263–1272 'de zluhonibus') → neighboring Sluhoňov (1349) without any free squire court.",
         actionLabel: "Inspect 1834 Stable Cadastre Strip-Fields"
       }
     }
@@ -671,25 +671,25 @@ i18nData.story = {
     title: "Die Geschichte von Lomigsdorf (Dlouhomilov), Dreihofen (Medelské) und Benke (Benkov)",
     subtitle: "Vom mittelalterlichen Waldhufendorf unter der Burg Brünles (Brníčko) über die barocke Pfarre, die Erbhöfe und den Weiler Dreihofen (Medelské) bis zum Zusammenleben mit der deutschen Nachbargemeinde Benke (Benkov) und den Wandlungen des 20. Jahrhunderts (1356–2006).",
     stats: [
-      { label: "Erste urkundliche Erwähnung", value: "1356", detail: "ZDO I, Nr. 482 • Ortsadel" },
-      { label: "Historische Ortsteile", value: "3 Orte", detail: "Lomigsdorf • Dreihofen • Benke" },
-      { label: "Kontinuität Nr. 22 & 29", value: "1679–1949", detail: "Geschlecht Dvořák über 270 Jahre" },
-      { label: "Erfasste Matriken & Bögen", value: "928 + 5.258", detail: "Matrikeneinträge & Zählbögen" }
+      { label: "Erste urkundliche Erwähnung", value: "1356", detail: "[[ref:ref_mzd_1356_1447|ZDO I, Nr. 482|ed]] • Ortsadel" },
+      { label: "Historische Ortsteile", value: "3 Orte", detail: "Lomigsdorf • Dreihofen • Benke [[ref:ref_csu_lexikon|ČSÚ|inv]]" },
+      { label: "Kontinuität Nr. 22 & 29", value: "1679–1949", detail: "Geschlecht Dvořák über 270 Jahre [[ref:ref_mza_pozemkove|ZAO Grundbuch|doc]]" },
+      { label: "Erfasste Zählungen & Matriken", value: "5.258 + 577", detail: "Zählbögen (1857–1921) & Matrikeneinträge [[ref:ref_zao_scitani_dlouhomilov|ZAO|doc]]" }
     ],
     chapters: {
       "kap-0": {
         badge: "Dlúhomil, Benedas Gefolge & Landadel",
         title: "Gründer Dlúhomil aus der Hanna, Gefolgschaft Benedas von Dubitzko, drei Freihöfe & das Erbgericht",
-        imageCaption: "Illustration zu Kapitel I (1269–1602): Verleihung der Lokationsurkunde auf der Olmützer Burg und Aufbruch des Kolonisationszugs durch das Littauer Tor in das Vorgebirge.",
-        secondaryImageCaption: "Kolonisationskarte (1266–1356): Urwald, Sümpfe bei Brünles (alttschech. brnie = Waldsumpf, über dem Ctibor Morava Burg Brünles erst in den 1330er–1340er Jahren erbaute) und trockene Besiedlungswege – über den Kamm der Bukovická hora durch Kolšov, Sluhoňov und Lomigsdorf nach Olešná und Frankstadt, über Rohle und den Kammknoten U Cikánského buku nach Benke sowie von Aussee (Úsov) nach Rabenseifen (Hrabišín).",
-        summary: "Woher Gründer Dlúhomil im Zeitfenster 1270–1277 stammte, wie die vierstufige Hierarchie um Jägermeister Beneda von Dubitzko (Magnat – Edelmann – Druho – Sluhoň) die Namen Benke, Dlouhomilov und Sluhoňov prägte und was alle 32 Landtafeleinträge (1356–1447) belegen.",
+        imageCaption: "Illustration zu Kapitel I (um 1275 [hyp.]–1602): Verleihung der Lokationsurkunde auf der Olmützer Burg und Aufbruch des Kolonisationszugs durch das Littauer Tor in das Vorgebirge.",
+        secondaryImageCaption: "Kolonisationskarte (1266–1356): Urwald, Sümpfe bei Brünles (alttschech. brnie = Waldsumpf, über dem Ctibor Morava Burg Brünles erst in den 1330er–1340er Jahren erbaute) und trockene Besiedlungswege – über den Kamm der Bukovická hora durch Kolšov, Sluhoňov und Lomigsdorf nach Olešná und Frankstadt, über Rohle und den Kammknoten U Cikánského buku nach Benke sowie von Aussee (Úsov) nach Rabenseifen (Hrabišín) [hyp].",
+        summary: "Woher Gründer Dlúhomil im Zeitfenster 1270–1277 kommen konnte [hyp], wie ein vierstufiges Modell um Jägermeister Beneda von Dubitzko (Magnat – Edelmann – Druho – Sluhoň) mit den Namen Benke, Dlouhomilov und Sluhoňov korrespondiert und was alle 32 Landtafeleinträge (1356–1447) belegen.",
         paragraphs: [
           "Der Grundriss des Waldhufendorfes und die sprachlich-urkundliche Analyse belegen, dass Lomigsdorf (tschechisch <strong>Dlouhomilov</strong>, älter <em>Dluhomilow</em>) im <strong>letzten Drittel des 13. Jahrhunderts – im primären Zeitfenster 1270–1277 (spätestens 1286–1295, nach dem Kriegsstillstand 1278–1285)</strong> angelegt wurde. Der alttschechische zweigliedrige Name des Gründers <strong>Dlúhomil</strong> (<em>„lange/beständig lieb“</em>, * um 1240–1265, † um 1295–1320) war ein Standesname des heimischen Landadels; seine mittelmährische (hannakische) Lautentwicklung <em>Dlúhomilov → Dlóhomilov → Dlómilov</em> führte frühneuzeitlich zum deutschen Exonym <em>Lomigsdorf</em>, und der Wechsel <em>dvuor Dlúhomiluov / za dvuor v Dluhomile</em> zeigt, dass sein freier Edelhof den Siedlungskern bildete. Die Olmützer Burgurkunde von <strong>1269</strong> (<em>CDM IV, S. 36 / RBM II, Nr. 672</em>, neben der Mürauer Urkunde vom 26. 5. 1266, <em>RBM II, Nr. 517</em>, und der Müglitzer Urkunde vom 26. 11. 1279, <em>CDM IV, S. 232</em>) vereint die Kolonisatoren dieses Vorlandes aus der <strong>südlichen und mittleren Hanna</strong>: <strong>Všebor und Hrabiše I. von Aussee (Úsov)</strong> aus dem Haus Švábenice (der Aussee nur im engen Fenster <em>1269–1274/1275</em> hielt, <em>CDM IV, S. 178</em>; vgl. <em>Hrabišín</em>), die Vettern <strong>Wilhelm von Náměšť und Kojata von Drnovice</strong> (vgl. <em>Kojišov = Kolšov</em> westlich hinter der Bukovická hora, von wo ein Querstreifen über Studénky und Sluhoňov nach Dlouhomilov reichte, ehe Burg Brünles entstand), den Lokator <strong>Sudek</strong> (<em>Sudkov</em>) sowie den landesfürstlichen Jägermeister <strong>Beneda von Dubitzko (Dubicko) mit seinen Söhnen</strong> – genau in deren hannakischem Hinterland (zwischen Švábenice, Ivanovice na Hané, Soběbřichy und Olmütz) vererbte sich der Name <em>Dlúhomil</em>. Die Lokatorenrechte – Freihufen, Schank-, Metzger-, Schmiede- und Mühlrecht – lebten im <button onclick=\"openHouseDetail('cp7')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">Erbgericht Nr. 7</button> und der <button onclick=\"openHouseDetail('cp3')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">Mühle Nr. 3</button> fort.",
           "Die vollständige Auswertung der Urkunden in <em>CDM II–VII &amp; XV</em> erschloss sowohl die Biografie <strong>Benedas von Dubitzko (1226–1269+)</strong> als auch die <strong>vierstufige Sozial- und Rechtshierarchie seines Umfelds</strong>, die sich direkt in den umliegenden Ortsnamen niederschlug (<a href=\"docs/puvod_dluhomila_a_zdo_1356_1447.md\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-amber-800 font-bold underline hover:text-amber-950\">ausführliche Studie ↗</a>). Seit <strong>1226</strong> als <em>Beneda filius Stibor</em> bezeugt, amtierte er als königlicher Oberjägermeister (<em>magister venatorum</em>, alttschech. Glosse 1253/1256 <em>Lowci / Lowcki</em>) sowie ausdrücklich als königlicher <strong>Landesgrenzvermesser und Rodungsland-Zuteiler</strong> (<em>„perambulator terrarum et assignator simul et metarum distinctor“</em> <strong>1239</strong>, <em>CDM II, S. 361–362</em>). Er besaß die frühgotische Feste in <strong>Dubitzko (Dubicko)</strong>, das Dorf <strong>Krčmaň</strong> bei Olmütz (1259/1266 unter eigenem Siegel dem Olmützer Domkapitel für seinen verstorbenen Sohn, Domherrn Markvart, gestiftet) sowie ein <strong>Adelshaus direkt auf der Olmützer Burg</strong> (1267, <em>CDM III, S. 391</em>); seine Söhne <em>Předbor, Wilhelm, Nikolaus</em> (Erbauer von Otaslavice; vgl. Bulle Bonifaz' VIII. vom 31. 3. 1297 im <em>Velehrader Codex</em>, <em>MZA Brünn E 7, Sign. G 191, Fol. 107v–108r</em> mit <em>Nicolaus</em> und dem rätselhaften <em>Lubominus de Dubich</em>) und <em>Přešek</em> gingen voraus, ehe sein Urenkel <em>Ctibor Morava</em> erst in den 1330er–1340er Jahren <strong>Burg Brünles (Brníčko)</strong> über der versumpften Aue (<em>alttschech. brnie = Waldsumpf</em>) errichtete. Benedas Kreis gliederte sich in vier klare Schichten: (<strong>1. Hochadel / Landesbeamte – <em>domini</em>:</strong> <em>Beneda von Dubitzko</em>, <em>Hrabiše von Aussee</em> und <em>Kojata von Drnovice</em> → <em>Hrabišín</em>, <em>Kolšov</em> sowie die Höhensiedlung <strong>Benke / Benkov</strong> (<em>Benkow</em> vom selben Stamm <em>Benek/Beneda</em>, auf der sonnigen Hochfläche 440–470 m ü. M. über den trockenen Kammweg Dubitzko–Rohle und den Knoten <em>U Cikánského buku</em> – Dreiländereck der Wälder <em>Silua Wenkowsky, Silua nigra</em> und <em>Žďár</em> in <em>ZDO X, Nr. 560</em> – wahrscheinlich schon Ende des 13. Jh. zeitgleich gegründet, aber bis 1385 im ungeteilten Herrschaftsbesitz verborgen); <strong>2. Spitzengruppe des Gefolges – vollfreie Kleinadelige (<em>nobiles minores</em>):</strong> Träger zweigliedriger Standesnamen mit <strong>freien Allodialhöfen direkt in der Landtafel</strong> (<em>Curia allodialis</em>) → Gründer <strong>Dlúhomil (Dlouhomilov)</strong>, dessen Nachkommen sich 1356–1397 mit denselben fünf Rufnamen wie Benedas Sippe schmücken (<em>Ondřej, Pešek/Přešek, Wilhelm, Ctibor, Mikšík</em>); <strong>3. Mittelschicht – persönlich freie Gefolgsleute (<em>druho / druhones</em>):</strong> berittene Klienten an der Adelsschwelle laut mährischen Landstatuten 1229/1237 (<em>„nobilis vir, et non druho“</em>) und bei Beneda <strong>1263</strong> direkt bezeugt als <em><strong>Cunratecz, druho domini Benede</strong></em> (<em>CDM III, S. 353</em>) – Nährboden für niedere Knappen, bischöfliche Lehensleute und <strong>Erbrichter (<em>rychtáři / fojtové</em>)</strong>; <strong>4. Unterschicht – herrschaftliche Dienstleute (<em>sluhoň / zluhones</em>):</strong> unfreie Jäger und Waldhüter auf zehentfreien Diensthufen ohne Freihof laut Urkunden Bischof Brunos <strong>1263–1272</strong> (<em>„de allodio tuo, de zluhonibus et de manso iudicis nichil dabis“</em>) → das benachbarte <strong>Sluhoňov</strong> (belegt 1349, <em>Sluchunowek</em> 1412, nur sechs Zinsstellen ohne Edelhof).",
           "<div class=\"my-4 p-4 sm:p-5 rounded-2xl bg-amber-50/70 border border-amber-200/90 shadow-xs space-y-3\"><div class=\"grid grid-cols-1 md:grid-cols-12 gap-4 items-center\"><figure class=\"md:col-span-5 rounded-xl overflow-hidden border border-amber-300 bg-stone-900 shadow-xs group\"><div class=\"relative cursor-pointer overflow-hidden\" onclick=\"openArchiveViewer('assets/comic/rekonstrukce_dluhomil_1275.jpg', 'Visuelle Rekonstruktion des Gründers Dlúhomil (um 1275)', 'Anthropologische, tracht- und wappenkundliche Rekonstruktion des hannakischen Edelmanns Dlúhomil bei der Vermessung des Loučka-Tals um 1275 mit dem gespaltenen und geschrägt gegitterten Schild der Herren von Dubitzko und Otaslavice (Sedláček, ČMH II, S. 310).')\"><img src=\"assets/comic/rekonstrukce_dluhomil_1275.jpg\" alt=\"Rekonstruktion des Gründers Dlúhomil um 1275\" loading=\"lazy\" class=\"w-full h-auto object-cover aspect-[4/3] transition-transform duration-300 group-hover:scale-[1.03]\"><span class=\"absolute bottom-2 right-2 px-2 py-0.5 rounded-md bg-stone-900/85 text-amber-100 text-[10px] font-sans font-bold\">🔍 Rekonstruktion vergrößern</span></div><figcaption class=\"px-2.5 py-1.5 text-[11px] font-sans text-amber-950 bg-amber-100/80 border-t border-amber-200\">🛡️ Visuelle Rekonstruktion des Edelmanns <strong>Dlúhomil (um 1275)</strong> bei der Vermessung des <em>dvuor Dlúhomiluov</em> am Bach Loučka</figcaption></figure><div class=\"md:col-span-7 text-sm sm:text-[15px] text-slate-800 space-y-2 leading-relaxed\"><h4 class=\"font-heading font-extrabold text-amber-950 text-base\">Wie könnte Gründer Dlúhomil um 1275 ausgesehen haben?</h4><p>Aus dem 13. und 14. Jahrhundert ist weder von <strong>Beneda von Dubitzko</strong> noch von <strong>Ctibor Morava</strong> oder deren Sippe ein Porträt oder Grab erhalten (das Individualporträt kam erst um 1375 mit der Parler-Hütte auf, und die Burgen Otaslavice sowie Brünles fielen 1423 bzw. 1471). Das Erscheinungsbild eines <code>25–40</code>-jährigen hannakischen Landedelmanns (mit <code>~172–178 cm</code> typischer Reiterstatur des mährischen Kleinadels) lässt sich jedoch aus der Hofikonographie Přemysl Otakars II., Funden von <strong>Burg Hoštejn († 1286)</strong> und den Familiensiegeln ableiten:</p><ul class=\"list-disc pl-5 space-y-1 text-xs sm:text-sm\"><li><strong>Glattrasiertes Gesicht &amp; Haartracht:</strong> Die ritterliche Mode um <code>1260–1295</code> verlangte bei aktiven Edelleuten ein glattrasiertes Gesicht (keinen Vollbart) und kinn- bis nackenlanges Haar mit geradem Stirnpony.</li><li><strong>Kleidung &amp; Bewaffnung (Horizont Hoštejn † 1286):</strong> Krappgefärbter Wolltunika-Rock (<em>cotte</em>), zurückgeschlagene Kettenhaube (Plattenrüstungen existierten noch nicht), pelzgefütterter Mantel mit Fibel auf der rechten Schulter (für die freie Rechte mit Messseil, Grenzpfahl und Scheibenknaufschwert) sowie Reitstiefel mit <strong>Stachelsporen</strong>.</li><li><strong>Wappen des Hauses Dubitzko–Otaslavice (<em>Sedláček, ČMH II, S. 310</em>):</strong> Wachssiegel der Nachkommen Benedas auf Otaslavice und Brünles (<em>Vojtěch 1353, Mikuláš &amp; Jimram 1367, Mikeš Morava 1388–1414, Ctibor 1450</em>) zeigen einen <strong>gespaltenen Dreiecksschild mit schräg gegitterter Hälfte</strong> – am Sattel hängend, während Siedler den <em>dvuor Dlúhomiluov</em> aufrichten.</li></ul></div></div></div>",
           "Als das Dorf <strong>1356</strong> erstmals in der Olmützer Reihe der <strong>Mährischen Landtafeln</strong> erscheint (<em>ZDO I, Nr. 482 &amp; 484</em>), ist Dlúhomils ursprüngliches Gut nach zwei bis drei Generationen bereits in <strong>drei freie Edelhöfe</strong> geteilt, wobei die nicht überlappenden Landtafeleinheiten rund <strong>25–30 eigenständige Haushalte (ca. 130–180 ständige Einwohner)</strong> anzeigen. <strong>Ondřej von Dlouhomilov</strong> verkaufte an <strong>Arnold von Dlouhomilov</strong> für <strong>60 Mark Groschen</strong> den ersten Hof (<em>curia</em>), sechs Hufen und eine Schenke (<em>taberna</em>), während <strong>Pešek von Dlouhomilov</strong> ebenfalls für 60 Mark an die Brüder <strong>Bohuněk und Dětmar von Kolšov</strong> einen zweiten Hof, eine Mark Zins und eine <strong>Wassermühle</strong> veräußerte; 1358 verschrieb <strong>Bohuněk von Dlouhomilov</strong> seiner Frau Gertruda 100 Mark Wittum auf einem Hof mit zwei Zinshufen und Kolšover Wald (<em>Nr. 493</em>). Gleich <strong>zwei bis drei Schenken</strong> (<em>duas tabernas</em> 1368 in <em>Nr. 1124</em> plus eine Schenke bei Petr Šišma 1371 in <em>ZDO II, Nr. 44</em>) spiegeln sowohl das Brau-, Back- und Schlachtmonopol jedes Edelmanns als auch den regen Fuhr- und Bergbaubetrieb auf dem Weg von Dubitzko und Kolšov ins Eisenerzrevier von Hrabišín wider.",
           "Die Gesamtauswertung aller <strong>32 Einträge in ZDO I–X (1356–1447)</strong> legte sowohl die Linie des <strong>dritten Freihofs mit Viertelhufe</strong> frei – von der Witwe <em>Čáslava von Dlouhomilov</em> (1365, <em>Nr. 859–860</em>) über <em>Wilhelm</em> (1368, <em>Nr. 1028</em>), <em>Ondřej &amp; Hyluš</em> und <em>Ondřejek Chylec</em> bis zu <em>Martin</em> und <em>Ctibor von Dlouhomilov</em> (1371–1378, <em>ZDO II, Nr. 23; III, Nr. 435</em>) – als auch den Weg des Haupt-Allodialhofs: 1368 verkaufte <strong>Bohuněk von Kolšov</strong> an <strong>Vok [von Eulenburg / Sovinec] und dessen Brüder</strong> Hof, fünf Hufen, <strong>zwei Schenken</strong>, neun Gärtnerstellen (<em>curticulae</em>), eineinhalb Viertel, fünf Gärten, Mühle und Wald (<em>ZDO I, Nr. 1124</em>); über die Brüder <strong>Doman, Svatobor und Výšek von Závořice genannt Ganzar</strong> gelangte der Allodialhof <strong>1398</strong> (<em>ZDO VI, Nr. 879</em>) durch Verkauf <strong>Domans von Závořice</strong> an <strong>Proček von Busau (Wildenberg)</strong>. Im Jahr <strong>1385</strong> (<em>ZDO IV, Nr. 543</em>) verschrieb <strong>Nikolaus von Brünles genannt Morava</strong> seiner Gattin Margaretha 24 Schock Groschen Wittum auf <strong>Benke (<em>Benkow</em>) und Medelské / Dreihofen (<em>Medilsk</em>)</strong> (vgl. <button onclick=\"openHouseDetail('medelske_cp3')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">Hof Nr. 3 in Medelské</button>).",
-          "Die zersplitterten Anteile vereinigte Mitte des 15. Jahrhunderts das aufstrebende Geschlecht der <strong>Tunkl von Brünles und Drahanowitz</strong> in zwei belegten Schritten (<em>Sitta 2018</em>): <strong>1436</strong> erheiratete Jan Tunkl von Eichholz mit Eliška von Lesnice die erste Dorfhälfte (1437 intabuliert, <em>ZDO X, Nr. 311, 348</em>; <strong>1446</strong> von Jan d. Ä. Tunkl gekauft, <em>Nr. 449</em>); <strong>1447</strong> erwarb er die zweite Hälfte samt Freihof und Teichen nach Proček von Wildenberg (<em>Nr. 566</em>) sowie Burg Brünles samt <strong>Dreihofen (Medelské)</strong> (inkl. Wald <em>u Medelského</em>) und <strong>Benke</strong> nach Jan von Schönwald (<em>Nr. 560</em>). Prozesse um den Hof <em>dvuor Dluhomiluov</em> zogen sich <strong>1463–1466</strong> hin (<em>KP IV/2, Nr. 525, 543, 866</em>; in der Bruderteilung 1466 fiel das Tal an Jan d. J. Tunkl). <strong>1490</strong> nennt die Landtafel (<em>ZDO XIII, Nr. 84</em>) bereits alle Kauf-Erbgerichte (<em>se všemi rychtami zákupními</em>), während harte Robotpflichten <strong>1492</strong> zwei belegte Untertanenfluchten auslösten – Pferdeknecht <strong>Jan Števík</strong> (<em>KP VI, Nr. 1775</em>) und Büttel <strong>Duchek</strong> in die Mühle bei Schildberg (<em>Nr. 1962</em>). <strong>1510</strong> (die Originalhandschrift <em>MZA A 3 Kniha XVII, Scan 10/32</em> liest <em>„wes dluhomilow s kaplu ... trzy lany w olessnem, wes medelske, wes wenkow“</em>, wodurch ältere gedruckte Regesten berichtigt werden) und am <strong>24. Juni 1513</strong> (<em>Scan 22/32</em>) gingen Dorf und <em>abgebrochene Burg Brünles</em> über Nikolaus Trčka an <strong>Ladislaus von Boskowitz</strong> über und vererbten sich über <strong>Jan von Boskowitz († 1. 8. 1589)</strong> und dessen Schwester <strong>Kunhuta</strong> († 1590) an <strong>Ladislaus Velen von Žerotín</strong>. Dennoch hielten sich befreite Bauern (<em>dvořáci</em> / <em>Befreytte Bauern</em>) und stabile Hofstellen: Das <strong>Urbar der Herrschaft Hohenstadt von 1585</strong> (<em>URB00015585</em>) nennt alle <strong>22 Wirte</strong> in Lomigsdorf/Dlouhomilov (S. 82–84; u. a. <em>Vokšan, Vlček, Vachutka, Sládek, Pospíšil, Horný Němec</em>), <strong>8 Inhaber</strong> auf 5 Stellen samt Mitbesitz in Dreihofen/Medelské (S. 80–81; <em>Valauch, Vítek, Hrabovský &amp; Šumerda, Horníček &amp; Stejskal, Kouřil &amp; Vykoukal</em>) und <strong>10 Wirte</strong> in Benke/<em>Venkov</em> (S. 47) unter Erbrichter <em>Mikuláš</em> – ein Beleg für die bereits vor 1620 bestehende deutsch-tschechische Sprachgrenze. Es folgen die ältesten Grundbücher (Lomigsdorf &amp; Dreihofen ab <strong>1584</strong>, <em>Inv.-Nr. 164</em>; Benke ab <strong>1617</strong>), die ausdrückliche Nennung des <strong>Erbgerichts 1602</strong> unter Žerotín-Herrschaft (<button onclick=\"openHouseDetail('cp7')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">Nr. 7</button>, im Lahnregister 1657/1677 unter <em>Jíra Blahařek(?)</em> und <em>Ilia Zaoralný</em>) sowie Althöfe wie <button onclick=\"openHouseDetail('cp29')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">Nr. 29</button> und <button onclick=\"openHouseDetail('benkov_cp5')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">Benke Nr. 5</button>."
+          "Die zersplitterten Anteile vereinigte Mitte des 15. Jahrhunderts das aufstrebende Geschlecht der <strong>Tunkl von Brünles und Drahanowitz</strong> in zwei belegten Schritten (<em>Sitta 2018</em>): <strong>1436</strong> erheiratete Jan Tunkl von Eichholz mit Eliška von Lesnice die erste Dorfhälfte (1437 intabuliert, <em>ZDO X, Nr. 311, 348</em>; <strong>1446</strong> von Jan d. Ä. Tunkl gekauft, <em>Nr. 449</em>); <strong>1447</strong> erwarb er die zweite Hälfte samt Freihof und Teichen nach Proček von Wildenberg (<em>Nr. 566</em>) sowie Burg Brünles samt <strong>Dreihofen (Medelské)</strong> (inkl. Wald <em>u Medelského</em>) und <strong>Benke</strong> nach Jan von Schönwald (<em>Nr. 560</em>). Prozesse um den Hof <em>dvuor Dluhomiluov</em> zogen sich <strong>1463–1466</strong> hin (<em>KP IV/2, Nr. 525, 543, 866</em>; in der Bruderteilung 1466 fiel das Tal an Jan d. J. Tunkl). <strong>1490</strong> nennt die Landtafel (<em>ZDO XIII, Nr. 84</em>) bereits alle Kauf-Erbgerichte (<em>se všemi rychtami zákupními</em>), während harte Robotpflichten <strong>1492</strong> zwei belegte Untertanenfluchten auslösten – Pferdeknecht <strong>Jan Števík</strong> (<em>KP VI, Nr. 1775</em>) und Büttel <strong>Duchek</strong> in die Mühle bei Schildberg (<em>Nr. 1962</em>). <strong>1510</strong> (die Originalhandschrift <em>MZA A 3 Kniha XVII, Scan 10/32</em> liest <em>„wes dluhomilow s kaplu ... trzy lany w olessnem, wes medelske, wes wenkow“</em>, wodurch ältere gedruckte Regesten berichtigt werden) und am <strong>24. Juni 1513</strong> (<em>Scan 22/32</em>) gingen Dorf und <em>abgebrochene Burg Brünles</em> über Nikolaus Trčka an <strong>Ladislaus von Boskowitz</strong> über und vererbten sich über <strong>Jan von Boskowitz († 1. 8. 1589)</strong> und dessen Schwester <strong>Kunhuta</strong> († 1590) an <strong>Ladislaus Velen von Žerotín</strong>. Dennoch hielten sich befreite Bauern (<em>dvořáci</em> / <em>Befreytte Bauern</em>) und stabile Hofstellen: Das <strong>Urbar der Herrschaft Hohenstadt von 1585</strong> (<em>URB00015585</em>) nennt alle <strong>22 Wirte</strong> in Lomigsdorf/Dlouhomilov (S. 82–84; u. a. <em>Vokšan, Vlček, Vachutka, Sládek, Pospíšil, Horný Němec</em>), <strong>8 Inhaber</strong> auf 5 Stellen samt Mitbesitz in Dreihofen/Medelské (S. 80–81; <em>Valauch, Vítek, Hrabovský &amp; Šumerda, Horníček &amp; Stejskal, Kouřil &amp; Vykoukal</em>) und <strong>10 Wirte</strong> in Benke/<em>Venkov</em> (S. 47) unter Erbrichter <em>Mikuláš</em> – ein Beleg für die bereits vor 1620 bestehende deutsch-tschechische Sprachgrenze. Es folgen die ältesten Grundbücher (Lomigsdorf &amp; Dreihofen <strong>(1596) 1635–1767</strong>, <em>Inv.-Nr. 164</em> [[ref:ref_mza_pozemkove|ZAO Grundbücher|doc]]; Benke ab <strong>1617</strong>), die ausdrückliche Nennung des <strong>Erbgerichts 1602</strong> unter Žerotín-Herrschaft (<button onclick=\"openHouseDetail('cp7')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">Nr. 7</button>, im Lahnregister 1657/1677 unter <em>Jíra Blahařek(?)</em> und <em>Ilia Zaoralný</em>) sowie Althöfe wie <button onclick=\"openHouseDetail('cp29')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">Nr. 29</button> und <button onclick=\"openHouseDetail('benkov_cp5')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">Benke Nr. 5</button>."
         ],
         links: [
           "🧭 Illustrierte Kolonisationskarte",
@@ -725,7 +725,7 @@ i18nData.story = {
           "In den Matrikenbüchern der Pfarreien <strong>Rohle</strong> (Benke bis 1932) und <strong>Lomigsdorf / Dlouhomilov</strong> (<em>Zá II 1</em> bis <em>Zá II 10</em>, 1786–1949) sowie in den Volkszählungen verflechten sich ständig die Schicksale <strong>dreier unterschiedlicher Siedlungen</strong>, von denen jede ihre eigene Konskriptionsnummerierung sowie einen eigenen landschaftlichen und sprachlichen Charakter besaß:",
           "<strong>1. Lomigsdorf / Dlouhomilov (Nr. 1–133):</strong> Ein wohlhabendes tschechisches Bauern- und Handwerkerdorf im Tal mit einem hervorragend erhaltenen Ensemble nordmährischer gemauerter Volksarchitektur (heute dörfliche Denkmalzone ÚSKP 2350). Die unter Maria Theresia <strong>1770–1771</strong> eingeführte Hausnummerierung (Nr. 1–80) wurde hier nie umnummeriert – neue Häuslerstellen erhielten einfach Nummern am Ende der Reihe (1834: 80 Häuser, 1900: 106 Häuser, 1921: 118 Häuser).",
           "<strong>2. Weiler Dreihofen / Medelské (eigene Reihe Nr. 1–10):</strong> Eine Gruppe von Höfen und Häuseln am Südrand der Gemarkung Richtung Brünles (Brníčko), wo über Generationen die Familien <strong>Schafarz / Šafář</strong>, <strong>Minář</strong> (<button onclick=\"openHouseDetail('medelske_cp1')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">Dreihofen / Medelské Nr. 1</button>) und <strong>Nejedlý</strong> (<button onclick=\"openHouseDetail('medelske_cp2')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">Dreihofen / Medelské Nr. 2</button>) lebten. Da Dreihofen eine eigene Nummerierung ab Nr. 1 besaß, löste erst der Zählbogen von 1921 das Rätsel der Matrikeneinträge von 1938–1948, in denen „Nr. 2“ bei der Familie Nejedlý nicht den Pfarrhof, sondern Medelské Nr. 2 bedeutete!",
-          "<strong>3. Benke / Benkov (<em>Bentkow</em>, eigene Reihe Nr. 1–49):</strong> Ein Höhendorf auf dem Plateau südöstlich über Lomigsdorf rund um die <button onclick=\"openHouseDetail('kaple_benkov')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">Kapelle des hl. Antonius von Padua</button>. Auf <strong>Chytils Nationalitätenkarte Mährens von 1906</strong> verlief zwischen Tal und Anhöhe die Sprachgrenze: Lomigsdorf (Dlouhomilov) mit Dreihofen (Medelské) sind rot als tschechische Orte eingezeichnet, Benke (Benkov) grün als deutsche Gemeinde (Familien <em>Kauer, Heger, Rössner, Blaschke, Bischof, Weiser, Schmid, Körner, Mertlík</em>, neben denen hier auch tschechische Familien wie <em>Crhák, Halámek und Krobot</em> lebten)."
+          "<strong>3. Benke / Benkov (<em>Bentkow</em>, eigene Reihe Nr. 1–49):</strong> Ein Höhendorf auf dem Plateau südöstlich über Lomigsdorf rund um die <button onclick=\"openHouseDetail('kaple_benkov')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">Kapelle mit Glockenturm (ÚSKP 28584/8-871)</button> [[ref:ref_npu_uskp2350|Denkmalkatalog NPÚ|inv]]. Auf <strong>Chytils Nationalitätenkarte Mährens von 1906</strong> [[ref:ref_mapy_20stol|Chytil 1906|inv]] verlief zwischen Tal und Anhöhe die Sprachgrenze: Lomigsdorf (Dlouhomilov) mit Dreihofen (Medelské) sind rot als tschechische Orte eingezeichnet, Benke (Benkov) grün als deutsche Gemeinde (Familien <em>Kauer, Heger, Rössner, Blaschke, Bischof, Weiser, Schmid, Körner, Mertlík</em>, neben denen hier auch tschechische Familien wie <em>Crhák, Halámek und Krobot</em> lebten [[ref:ref_zao_scitani_benkov|Volkszählung Benke|doc]])."
         ],
         links: [
           "🏡 Dreihofen / Medelské Nr. 1 (Familie Minář)",
@@ -766,12 +766,12 @@ i18nData.story = {
       "kap-5": {
         badge: "Geschlecht Dvořák • Nr. 29",
         title: "Bauerngut Nr. 29 (Dvořák-Hof): Von 1679 über einen Prager Juristen bis zum Schlossbrand von Blauda",
-        imageCaption: "Illustration zu Kapitel VI (1679–1947): Bauer mit Grundbuch, der Prager Jurist JUDr. Jan Dvořák und Pfarrer P. Alois Dvořák vor dem Hof Nr. 29.",
-        summary: "Die ältesten Grundbucheinträge von 1679, der Prager Doktor der Rechte JUDr. Jan Dvořák (*1826), der Hohenstädter Pfarrer P. Alois Dvořák und der Heldentod des Wagners Antonín Motyka.",
+        imageCaption: "Illustration zu Kapitel VI (1679–1947): Bauer mit Grundbuch, der Prager Jurist Dr. Jan Dvořák und Pfarrer P. Alois Dvořák vor dem Hof Nr. 29.",
+        summary: "Die ältesten Grundbucheinträge von 1679, der Prager Doktor der Rechte Dr. Jan Dvořák (*1826), Pfarrer P. Alois Dvořák und die Familienüberlieferung zum Brand in Blauda [lit].",
         paragraphs: [
-          "Unter den sechs denkmalgeschützten Bauerngütern in Lomigsdorf (Dlouhomilov) nimmt das <button onclick=\"openHouseDetail('cp29')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">Anwesen Nr. 29 (Bauerngut Dvořák)</button> durch die Fülle überlieferter Quellen eine Ausnahmestellung ein. Einträge im <strong>Grundbuch der Herrschaft Hohenstadt / Zábřeh (Inv.-Nr. 164, Fol. 191)</strong> führen die Spur der Hofbesitzer aus dem Geschlecht <strong>Dvořák</strong> (<em>Dworzak</em>) bis ins Jahr <strong>1679</strong> zurück (Jan Dvořák, ab 1720 Pavel Dvořák).",
-          "Im ältesten Zählbogen von <strong>1857</strong> wirtschaftete auf Nr. 29 der Bauer <button onclick=\"openPersonModal('p_johann_dvorak_1795')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">Johann Dvořák (*1795)</button>. Sein älterer Sohn <button onclick=\"openPersonModal('p_dr_jan_dvorak_1826')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">Jan Dvořák (*1826)</button> studierte Rechtswissenschaften an der Karl-Ferdinands-Universität in Prag und ist im Bogen authentisch als <em>„Jurist in Prag II“</em> verzeichnet; später promovierte er zum Doktor der Rechte (1869 als <em>„Doktor“</em> geführt). Den Hof übernahm der jüngere Bruder <button onclick=\"openPersonModal('p_alois_dvorak_1830')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">Alois Dvořák (*1830)</button>, während aus einem verwandten Zweig der Hohenstädter Pfarrer <strong>P. Alois Dvořák</strong> hervorging, der am 15. Juli 1907 persönlich den neuen Hofbesitzer <button onclick=\"openPersonModal('p_josef_dvorak_1877')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">Josef Dvořák (*1879)</button> mit der 19-jährigen <strong>Amálie Motyková</strong> (*1888 aus Blauda / Bludov) traute.",
-          "Die Braut Amálie Motyková brachte eine bewegende Familiengeschichte auf Nr. 29 mit: Ihr Vater <strong>Antonín Motyka</strong>, Wagnermeister in Blauda (Bludov) Nr. 113, starb den Heldentod, als er beim großen Brand des Schlosses Blauda in die Flammen zurücklief, um das herrschaftliche Vieh zu retten. Die Witwe Františka Motyková (*1844 in Krumpisch / Chromeč) verbrachte ihren Lebensabend im Ausgedinge auf Nr. 29. Josef und Amálie Dvořák zogen hier den Sohn Josef (*1913) und die Tochter <strong>Marie Dvořáková (*15. 6. 1920)</strong> groß, die den Magister der Pharmazie <strong>PhMr. Jaroslav Berka</strong> heiratete – geboren exakt am selben Tag und im selben Jahr (15. 6. 1920)."
+          "Unter den sechs denkmalgeschützten Bauerngütern in Lomigsdorf (Dlouhomilov) nimmt das <button onclick=\"openHouseDetail('cp29')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">Anwesen Nr. 29 (Bauerngut Dvořák)</button> durch die Fülle überlieferter Quellen eine Ausnahmestellung ein. Einträge im <strong>Grundbuch der Herrschaft Hohenstadt / Zábřeh (Inv.-Nr. 164, Fol. 194 / Scan 191)</strong> [[ref:ref_mza_pozemkove|ZAO Grundbuch Inv. 164, Fol. 194|doc]] führen die direkte Reihe der Hofbesitzer aus dem Geschlecht <strong>Dvořák</strong> (<em>Dworzak</em>) bis ins Jahr <strong>1679</strong> zurück (nach dem verstorbenen Jan Dvořák übernahm Sohn Pavel Dvořák; Vorfahren sind im Lahnregister bereits 1654–1677 belegt [[ref:ref_mza_d1_d2_lanove_rektifikacni|MZA D 1|doc]]).",
+          "Im ältesten Zählbogen von <strong>1857</strong> wirtschaftete auf Nr. 29 der Bauer <button onclick=\"openPersonModal('p_johann_dvorak_1795')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">Johann Dvořák (*1795)</button>. Sein älterer Sohn <button onclick=\"openPersonModal('p_dr_jan_dvorak_1826')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">Jan Dvořák (*1826)</button> studierte Rechtswissenschaften an der Karl-Ferdinands-Universität in Prag und ist im Bogen authentisch als <em>„Jurist in Prag II“</em> verzeichnet; später promovierte er zum Doktor der Rechte (1869 als <em>„Doktor“</em> geführt) [[ref:ref_zao_scitani_dlouhomilov|Zählung 1857 & 1869|doc]]. Den Hof übernahm der jüngere Bruder <button onclick=\"openPersonModal('p_alois_dvorak_1830')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">Alois Dvořák (*1830)</button>, während aus einem verwandten Zweig der Hohenstädter Pfarrer <strong>P. Alois Dvořák</strong> hervorging, der am 15. Juli 1907 persönlich den neuen Hofbesitzer <button onclick=\"openPersonModal('p_josef_dvorak_1877')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">Josef Dvořák (*1879)</button> mit der 19-jährigen <strong>Amálie Motyková</strong> (*1888 aus Blauda / Bludov) traute [[ref:ref_zao_matriky|ZAO Zá II 7 (O)|doc]].",
+          "Die Braut Amálie Motyková brachte eine bewegende Familienüberlieferung auf Nr. 29 mit [lit]: Ihr Vater <strong>Antonín Motyka</strong>, Wagnermeister in Blauda (Bludov) Nr. 113, soll beim großen Brand des Blaudaer Gutshofs in die Flammen zurückgelaufen sein, um das Vieh zu retten. Die Witwe Františka Motyková (*1844 in Krumpisch / Chromeč) verbrachte ihren Lebensabend im Ausgedinge auf Nr. 29 [[ref:ref_zao_scitani_dlouhomilov|Zählung 1910 & 1921|doc]]. Josef und Amálie Dvořák zogen hier den Sohn Josef (*1913) und die Tochter <strong>Marie Dvořáková (*15. 6. 1920)</strong> groß, die den Magister der Pharmazie <strong>PhMr. Jaroslav Berka</strong> heiratete – geboren exakt am selben Tag und im selben Jahr (15. 6. 1920)."
         ],
         links: [
           "🏡 Bauerngut Nr. 29 (Hof Dvořák)",
@@ -822,29 +822,29 @@ i18nData.story = {
         paragraphs: [
           "Seit der zweiten Hälfte des 19. Jahrhunderts entstanden an den Hängen und Ortsrändern kleinere Häuslerstellen, deren Bewohner kleine Landwirtschaft mit einem Handwerk oder der Arbeit in den Textilfabriken von Mährisch Schönberg (<em>Šumperk</em>) verbanden.",
           "Im Haus <button onclick=\"openHouseDetail('cp110')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">Nr. 110</button> arbeitete bei der Volkszählung 1910 der Dorfschmied <strong>František Berka (*1866 aus Lesche / Leština)</strong> mit seiner Frau Marie (*1864 aus Raabe / Hrabová) und dem Sohn, Schmiedegehilfen <strong>Jan Berka (*1894)</strong>; 1921 lebten hier die 87-jährige Ausgedingerin <strong>Terezie Podhorná (*1834)</strong> und die Weberin Anna Podhorná (*1877). Im denkmalwürdigen Häusel <button onclick=\"openHouseDetail('cp46')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">Nr. 46</button> wirtschaftete der Häusler <button onclick=\"openPersonModal('p_alois_dvorak_1840')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">Alois Dvořák (*1840)</button> mit seinem Sohn, dem Maurer <button onclick=\"openPersonModal('p_jan_dvorak_1873')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">Jan Dvořák (*1873)</button>.",
-          "Die Zählbögen von 1921 zeigen, dass der größte industrielle Arbeitgeber der hiesigen Häusler die berühmte Firma <strong>„Eduard Oberleithner & Söhne, Weberei und Bleiche in Mährisch Schönberg (Šumperk)“</strong> war. Täglich pendelten dorthin etwa der Bleichereiarbeiter <button onclick=\"openPersonModal('p_jan_minar_1861')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">Jan Minář (*1861)</button>, der Garnbleicher Josef Minář (*1886) und die Weberin Pavlína Minářová (*1894) aus <button onclick=\"openHouseDetail('medelske_cp1')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">Dreihofen (Medelské) Nr. 1</button> sowie ihre Nachbarn Josef und Marie Nejedlý aus <button onclick=\"openHouseDetail('medelske_cp2')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">Dreihofen (Medelské) Nr. 2</button>."
+          "Die Zählbögen von 1921 zeigen [[ref:ref_prumysl_sumperk_postrelmov|Archivstudie Fabriken|inv]], dass der größte industrielle Arbeitgeber der hiesigen Häusler die Firma <strong>„Eduard Oberleithner & Söhne, Weberei und Bleiche in Mährisch Schönberg (Šumperk)“</strong> war. Täglich pendelten dorthin etwa der Bleichereiarbeiter <button onclick=\"openPersonModal('p_jan_minar_1861')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">Jan Minář (*1876)</button>, Bruder Josef Minář (*1884) und die Weberin Pavlína Minářová aus <button onclick=\"openHouseDetail('medelske_cp1')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">Dreihofen (Medelské) Nr. 1</button> sowie ihre Nachbarn Alois Nejedlý (*1869) und die Spinnerin Ludmila Minářová (*1895) aus <button onclick=\"openHouseDetail('medelske_cp2')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">Dreihofen (Medelské) Nr. 2</button>."
         ],
         links: [
           "🔨 Schmiede Nr. 110 (Berka & Podhorný)",
           "🏡 Häusel Nr. 46",
-          "👤 Jan Minář (*1861, Dreihofen / Medelské Nr. 1)"
+          "👤 Jan Minář (*1876, Dreihofen / Medelské Nr. 1)"
         ]
       },
       "kap-9": {
         badge: "Volkszählung 1921",
         title: "Februar 1921: Spiegelbild des Dorfes an der Schwelle der Tschechoslowakei",
-        imageCaption: "Illustration zu Kapitel X (15. 2. 1921): Der Zählungskommissär vor dem Gasthaus Langr mit Dechant P. Kožušníček, einem ČSD-Eisenbahner und einer Kriegswitwe.",
-        summary: "Eigenhändige Unterschriften auf den Zählbögen, Dechant P. František Kožušníček im Pfarrhof, Eisenbahner, Lehrlinge und die Wunden des Ersten Weltkriegs.",
+        imageCaption: "Illustration zu Kapitel X (15. 2. 1921): Der Zählungskommissär vor Höfen und Pfarrhof Nr. 47 mit Pfarrer P. Matěj Vaněk, einem ČSD-Eisenbahner und Nachkriegseinwohnern.",
+        summary: "Eigenhändige Unterschriften auf den Zählbögen, Pfarrer P. Matěj Vaněk im Pfarrhof Nr. 47, Eisenbahner, Realschüler, Lehrlinge und drei Haushalte auf Nr. 8.",
         paragraphs: [
-          "Die erste tschechoslowakische Volkszählung um Mitternacht vom <strong>15. auf den 16. Februar 1921</strong> erlaubt uns einen direkten Blick in die einzelnen Stuben. Im barocken Pfarrhof <button onclick=\"openHouseDetail('cp2')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">Nr. 2</button> wirkte damals Dechant <strong>P. František Kožušníček (*1860 aus Tobitschau / Tovačov)</strong>, während in <button onclick=\"openHouseDetail('cp4')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">Nr. 4</button> der Schlosser <strong>Josef Vénos (*1877)</strong> vom Heizhaus der Staatsbahn ČSD in Mährisch Schönberg sowie die Untermieterin <strong>Julie Janků (*1879)</strong> vom Postamt in Brünles (Brníčko) lebten.",
-          "Vom Hof <button onclick=\"openHouseDetail('cp5')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">Nr. 5</button> (bei der Familie Koš und der Ausgedingerin Marie Krobotová) pendelte der zehnjährige <strong>Josef Koš (*1911)</strong> als Realschüler nach Mährisch Schönberg, während sein Bruder František (*1904) in Nieder-Ullischen (Dolní Olešná) das Schlosserhandwerk erlernte.",
-          "In <button onclick=\"openHouseDetail('cp8')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">Nr. 8</button> sind die Wunden des Ersten Weltkriegs deutlich sichtbar: Neben dem Witwer Josef Hošek (*1856) mit seiner stummen Tochter Anna (*1900) lebten hier die Kriegerwitwe <strong>Amálie Šafářová (*1885)</strong> mit drei kleinen Töchtern sowie der ledige Landwirt und <strong>Kriegsinvalide František Drlík (*1876)</strong>."
+          "Die erste tschechoslowakische Volkszählung um Mitternacht vom <strong>15. auf den 16. Februar 1921</strong> erlaubt uns einen direkten Blick in die einzelnen Stuben [[ref:ref_zao_scitani_dlouhomilov|ZAO Zählung 1921|doc]]. Im Pfarrhof <button onclick=\"openHouseDetail('cp47')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">Nr. 47</button> lebte Pfarrer <strong>P. Matěj Vaněk (*1868 aus Určice)</strong> mit Haushälterin Božena Obrátilová (*1871), Neffe Ladislav (*1913) und dem 9-jährigen deutschen Ziehkind Erhard Fiedler (*1912 aus Sternberg), während in <button onclick=\"openHouseDetail('cp4')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">Nr. 4</button> der Heizhausarbeiter <strong>Josef Vénos (*1871)</strong> der ČSD in Šumperk mit seinem Sohn, Schlosserlehrling František Vénos (*1906, Lehre in Nieder-Ullischen), wohnte.",
+          "In einer anderen Wohnung von <button onclick=\"openHouseDetail('cp4')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">Nr. 4</button> lebte der Garnbleicher <strong>Antonín Koš (*1873)</strong>, dessen zehnjähriger Sohn <strong>Josef Koš (*1911)</strong> die tschechische Staatsrealschule in Mährisch Schönberg besuchte, während auf dem Nachbargut <button onclick=\"openHouseDetail('cp5')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">Nr. 5</button> der Kleinbauer <strong>Karel Lukas (*1860)</strong> mit seiner Gattin Filomena wirtschaftete.",
+          "Das dreiflügelige Denkmalgut <button onclick=\"openHouseDetail('cp8')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">Nr. 8</button> teilten sich 1921 drei Haushalte (14 Einträge) — Landwirt <strong>Isidor Braný (*1860)</strong>, Fabriksbleicher <strong>Petr Dvořák (*1886)</strong> und Landwirt <strong>Isidor Krestin (*1887)</strong> —, während auf Gut <button onclick=\"openHouseDetail('cp27')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">Nr. 27</button> die verwitwete Bäuerin <strong>Amalie Šafářová (*1864)</strong> mit vier Töchtern wirtschaftete."
         ],
         links: [
-          "🏛️ Pfarrhof Nr. 2 (Dechant P. Kožušníček)",
-          "🏡 Anwesen Nr. 4 (Familie Vénos)",
-          "🏡 Hof Nr. 5 (Familien Koš & Lukas)",
-          "🏡 Anwesen Nr. 8 (Familien Hošek & Šafář)"
+          "🏛️ Pfarrhof Nr. 47 (P. Matěj Vaněk)",
+          "🏡 Anwesen Nr. 4 (Familien Koš & Vénos)",
+          "🏡 Hof Nr. 8 (Braný, Dvořák, Krestin)",
+          "🏡 Hof Nr. 27 (Amalie Šafářová)"
         ]
       },
       "kap-10": {
@@ -854,10 +854,10 @@ i18nData.story = {
         summary: "Angliederung an das Sudetenland und Verlust des Sokol 1938, Befreiung am 7. 5. 1945, Neubesiedlung von Benke, Mut des Pfarrers Reichel in den 1950er Jahren, Dialektpunkt ČJA 647 & 650-Jahr-Feier.",
         paragraphs: [
           "Der Herbst <strong>1938</strong> und das Münchner Abkommen gliederten das gesamte Tal in den Reichsgau <em>Sudetenland</em> (Landkreis Hohenstadt unter Landrat Gerhard Hotop) ein, wie die <button onclick=\"openMapCompareModal('sudety1940')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">Karte der Kreise Hohenstadt (Zábřeh) und Mährisch Schönberg (Šumperk) von 1940</button> zeigt. Der Turnverein <strong>Sokol Dlouhomilov</strong> (gegr. 1907, Sokolhaus 1925) gehörte dabei zu den <strong>42 verlorenen Einheiten des Gaues Župa Severomoravská</strong> (<em>Uhlíř 2006</em>). Die Befreiung erreichte die Nachbardörfer Strupšín und Brníčko am <strong>7. Mai 1945</strong> (<em>Stejskal 2010</em>).",
-          "Nach <strong>1945</strong> erlebte das deutsche <strong>Benke (Benkov)</strong> mit der Aussiedlung (April–September 1946) und dem Zuzug neuer Familien (<em>Zbranek, Mičulka, Chrastina, Sitař, Rýznar, Krejčí</em> in <em>Zá II 10</em>) den tiefsten Umbruch, begleitet von Volksgerichten in Hohenstadt (<em>Lukáč 2017</em>) und der Kollektivierungskrise 1952–1953 (<em>Mrňka 2013</em>). Am <strong>11. September 1946</strong> übernahm Langzeitpfarrer <strong>P. František Reichel (1934–1964)</strong> auch die Nachbarpfarre Rohle und setzte im <strong>Pfarrhof Nr. 2</strong> gegen kommunistische Kirchensekretäre <strong>1959</strong> eine der beiden letzten öffentlichen Fronleichnamsprozessionen im Bezirk Šumperk durch (erneuert am <strong>16. 6. 1968</strong>; 1979–1980 wirkte hier der ehemalige PTP-Geistliche <strong>Mons. Antonín Pospíšil</strong>). <strong>1960</strong> vereint, wurde Dlouhomilov als fester Dialektpunkt Nr. <strong>647</strong> im <em>Tschechischen Sprachatlas</em> erfasst und feierte <strong>2006</strong> sein 650-jähriges Bestehen."
+          "Nach <strong>1945</strong> erlebte das deutsche <strong>Benke (Benkov)</strong> mit der Aussiedlung (April–September 1946) und dem Zuzug neuer Familien (<em>Zbranek, Mičulka, Chrastina, Sitař, Rýznar, Krejčí</em> in <em>Zá II 10</em>) [[ref:ref_zao_matriky|ZAO Zá II 10|doc]] den tiefsten Umbruch, begleitet von Volksgerichten in Hohenstadt (<em>Lukáč 2017</em>) und der Kollektivierungskrise 1952–1953 (<em>Mrňka 2013</em>) [[ref:ref_kvalifikacni_prace_upol_uk|Lukáč & Mrňka|lit]]. Am <strong>11. September 1946</strong> übernahm Langzeitpfarrer <strong>P. František Reichel (1934–1964)</strong> auch die Nachbarpfarre Rohle und setzte im <strong>Pfarrhof (Nr. 47 / Areal Nr. 2)</strong> gegen kommunistische Kirchensekretäre <strong>1959</strong> eine der beiden letzten öffentlichen Fronleichnamsprozessionen im Bezirk Šumperk durch (erneuert am <strong>16. 6. 1968</strong>; 1979–1980 wirkte hier der ehemalige PTP-Geistliche <strong>Mons. Antonín Pospíšil</strong>). <strong>1960</strong> vereint [[ref:ref_csu_lexikon|ČSÚ Historisches Lexikon|inv]], wurde Dlouhomilov als fester Dialektpunkt Nr. <strong>647</strong> im <em>Tschechischen Sprachatlas</em> erfasst und feierte <strong>2006</strong> sein 650-jähriges Bestehen."
         ],
         links: [
-          "🏛️ Pfarrhof Nr. 2 (P. Reichel 1934–1964)",
+          "🏛️ Pfarrhof Nr. 47 (und Areal Nr. 2)",
           "⛪ Allerheiligenkirche (Nr. 1)",
           "🗺️ Karte der Kreise Hohenstadt & Mährisch Schönberg (1940)",
           "🗺️ Topografische Karte der ČSR (1937)"
@@ -940,7 +940,7 @@ i18nData.story = {
       "fact-13": {
         tag: "Urbar 1585 & Grundbuch 1617–1946",
         title: "Die Sprachgrenze von 1585 und sieben Generationen Schön auf dem Hof Benke Nr. 5",
-        text: "Der Auszug aus dem Urbar der Herrschaft Hohenstadt von 1585 (URB00015585) belegt die deutsch-tschechische Sprachgrenze bereits vor dem Dreißigjährigen Krieg: In Lomigsdorf/Dlouhomilov (22 Wirte, S. 82–84; u. a. Vokšan, Vlček, Vachutka, Sládek, Pospíšil) und Dreihofen/Medelské (8 Inhaber auf 5 Stellen samt Mitbesitz, S. 80–81; u. a. Kouřil, Horníček, Šumerda) überwogen im Verhältnis 28 : 2 tschechische Namen, während in Benke (Venkov, S. 47, 10 Wirte unter Erbrichter Mikuláš) bereits Namen wie Knaur, Khaur/Kauer, Šmid und Hayndl standen. Über die Grundbücher (Lomigsdorf ab 1584, Inv.-Nr. 164; Benke 1617–1879), Kirchenbücher in Dubitzko (Zá IV 1 ab 1617) und Hohenstadt (Zá I 1: 1651 Pavel Dvořák in Lomigsdorf, 1658 Martin Schön in Benke) sowie das Lahnregister 1669–1671 (MZA D 1, Sign. 141, Fol. 79: Tobias Schön) lässt sich auf Benke Nr. 5 eine ununterbrochene Reihe von sieben Generationen Schön verfolgen – vom Kauf durch Georg Schön am 5. 2. 1696 um 175 Mark (Fol. 210) über Johann Schöns Hochzeit mit Eleonora Dvořáková aus Lomigsdorf (21. 8. 1837) bis zur Volkszählung 1921 und Aussiedlung am 11. 7. 1946.",
+        text: "Der Auszug aus dem Urbar der Herrschaft Hohenstadt von 1585 (URB00015585) [[ref:ref_urbar_zabreh_1585|Urbar 1585|doc]] belegt die deutsch-tschechische Sprachgrenze bereits vor dem Dreißigjährigen Krieg: In Lomigsdorf/Dlouhomilov (22 Wirte, S. 82–84; u. a. Vokšan, Vlček, Vachutka, Sládek, Pospíšil) und Dreihofen/Medelské (8 Inhaber auf 5 Stellen samt Mitbesitz, S. 80–81; u. a. Kouřil, Horníček, Šumerda) überwogen im Verhältnis 28 : 2 tschechische Namen, während in Benke (Venkov, S. 47, 10 Wirte unter Erbrichter Mikuláš) bereits Namen wie Knaur, Khaur/Kauer, Šmid und Hayndl standen. Über die Grundbücher (Lomigsdorf (1596) 1635–1767, Inv.-Nr. 164; Benke 1617–1879) [[ref:ref_mza_pozemkove|ZAO Grundbücher|doc]], Kirchenbücher in Dubitzko (Zá IV 1 ab 1617) und Hohenstadt (Zá I 1: 1651 Pavel Dvořák in Lomigsdorf, 1658 Martin Schön in Benke) [[ref:ref_zao_matriky_dubicko_rohle_1650_1785|Matriken Dubitzko & Hohenstadt|doc]] sowie das Lahnregister 1669–1671 (MZA D 1, Sign. 141, Fol. 79: Tobias Schön) lässt sich auf Benke Nr. 5 eine ununterbrochene Reihe von sieben Generationen Schön verfolgen – vom Kauf durch Georg Schön am 5. 2. 1696 um 175 Mark (Fol. 210) über Johann Schöns Hochzeit mit Eleonora Dvořáková aus Lomigsdorf (21. 8. 1837) bis zur Volkszählung 1921 und Aussiedlung am 11. 7. 1946.",
         actionLabel: "Hof Benke Nr. 5 öffnen"
       },
       "fact-14": {
@@ -962,15 +962,15 @@ i18nData.story = {
         actionLabel: "Profil Petr Dvořák (*1793) öffnen"
       },
       "fact-17": {
-        tag: "Pfarrhof Nr. 2 & Kirchengeschichte (1707–1968)",
+        tag: "Pfarrhof Nr. 47 / Nr. 2 & Kirchengeschichte (1707–1968)",
         title: "Ein Brief von Émile Zola ans Pfarrhaus, 64.800 Ziegel für die Kirche & die letzte Fronleichnamsprozession",
-        text: "Die Auswertung von 15 Hochschulschriften und kirchlichen Beständen enthüllte bewegende Details zu Kirche Nr. 1 und Pfarrhof Nr. 2: Für den Barockbau von 1707 wurden 64.800 Ziegel gebrannt; von vier Glocken (1910) überstand nur die Glocke von 1752 den Ersten Weltkrieg (am 28. 2. 1918 wurden zudem 21 Orgelpfeifen requiriert), und sieben gebürtige Priester stammten aus dem Dorf (inkl. P. Alois Dvořák 1830–1908). Von 1891–1907 lebte im kalten Pfarrhaus mit dem 24 m tiefen Felsbrunnen der Dichter-Pfarrer P. František Kužela (Adam Chlumecký): Er gründete 1897 den St.-Rochus-Verein und 1899 die tschechische Pfarrchronik (bis 1986), schlichtete deutsch-tschechische Kirchenbankstreite mit Olleschau und erhielt sogar einen persönlichen Glückwunschbrief von Émile Zola! Sein Nachfolger P. František Reichel (1934–1964) antwortete 1958 dem Bezirksvorsitzenden auf die Frage nach seiner Friedensarbeit knapp, er arbeite „auf dem Feld“, und hielt 1959 als eine der letzten beiden Pfarreien im ganzen Bezirk Šumperk eine öffentliche Fronleichnamsprozession ab.",
-        actionLabel: "Pfarrhof Nr. 2 öffnen"
+        text: "Die Auswertung von Hochschulschriften und kirchlichen Beständen [[ref:ref_kvalifikacni_prace_upol_uk|Studien KTF UK & UPOL|lit]] enthüllte bewegende Details zu Kirche Nr. 1 und Pfarrhof Nr. 47 (Areal Nr. 2): Für den Barockbau von 1707 wurden 64.800 Ziegel gebrannt; von vier Glocken (1910) überstand nur die Glocke von 1752 den Ersten Weltkrieg (am 28. 2. 1918 wurden zudem 21 Orgelpfeifen requiriert), und sieben gebürtige Priester stammten aus dem Dorf (inkl. P. Alois Dvořák 1830–1908) [[ref:ref_kohout_2009_kuzela|Kohout 2009|lit]]. Von 1891–1907 lebte im kalten Pfarrhaus mit dem 24 m tiefen Felsbrunnen der Dichter-Pfarrer P. František Kužela (Adam Chlumecký): Er gründete 1897 den St.-Rochus-Verein und 1899 die tschechische Pfarrchronik (bis 1986) [[ref:ref_zao_arcibiskupstvi_farni_kronika|Pfarrchronik|doc]], schlichtete deutsch-tschechische Kirchenbankstreite mit Olleschau und erhielt sogar einen persönlichen Glückwunschbrief von Émile Zola! Sein Nachfolger P. František Reichel (1934–1964) antwortete 1958 dem Bezirksvorsitzenden auf die Frage nach seiner Friedensarbeit knapp, er arbeite „auf dem Feld“, und hielt 1959 als eine der letzten beiden Pfarreien im ganzen Bezirk Šumperk eine öffentliche Fronleichnamsprozession ab.",
+        actionLabel: "Pfarrhof Nr. 47 (und Areal Nr. 2) öffnen"
       },
       "fact-18": {
-        tag: "Onomastik & Benedas Gefolge 1226–1398",
-        title: "Wer war Gründer Dlúhomil & wie prägte die Gefolgschaft Benedas von Dubitzko (Edelmann – Druho – Sluhoň) die Ortsnamen im Tal",
-        text: "Historische Lautlehre in Verbindung mit den mährischen Urkundenbüchern (CDM II–VII, XV; RBM II) und allen 32 Einträgen in ZDO I–X (1356–1447) engte die Gründung von Dlouhomilov auf das primäre Zeitfenster 1270–1277 ein (spätestens 1286–1295 nach dem Kriegsstillstand 1278–1285). Der alttschechische zweigliedrige Name Dlúhomil („lange/beständig lieb“) war ein exklusiver Standesname des heimischen Adels; die hannakische Lautreihe Dlúhomilov → Dlóhomilov → Dlómilov → Lomigsdorf beweist mittelmährische Siedler, und dvuor Dlúhomiluov bestätigt einen freien Edelhof. Zentrale Gestalt der Kolonisation aus der Hanna war der königliche Jägermeister Beneda von Dubitzko (1226–1269+, 1239 ausdrücklich als „perambulator terrarum et assignator simul et metarum distinctor“ tituliert, Herr der Feste Dubitzko, des Dorfes Krčmaň sowie eines Adelshauses auf der Olmützer Burg 1267). Sein Umfeld bildete eine klare vierstufige Hierarchie, die sich direkt in den Ortsnamen widerspiegelt: (1) Magnaten Beneda von Dubitzko, Hrabiše von Aussee (1269–1275) und Kojata von Drnovice → Benke/Benkov (Benkow < Benek/Beneda über den trockenen Kamm Rohle–U Cikánského buku), Hrabišín und Kolšov (Kojišov); (2) vollfreie Edelleute mit Landtafel-Allod (nobiles minores) → Gründer Dlúhomil (Dlouhomilov), dessen Nachfahren 1356–1397 dieselben fünf Rufnamen wie Benedas Sippe tragen (Ondřej, Pešek/Přešek, Wilhelm, Ctibor, Mikšík; vgl. Lubominus de Dubich im Velehrader Codex 1297, MZA Brünn E 7, G 191, Fol. 107v–108r); (3) persönlich freie Gefolgsleute namens druho (Statuten 1229/1237 „nobilis vir, et non druho“; Cunratecz, druho domini Benede 1263) → Nährboden für Knappen und Erbrichter; (4) unfreie herrschaftliche Dienstleute sluhones (Urkunden Bischof Brunos 1263–1272 „de zluhonibus“) → das benachbarte Sluhoňov (1349) ohne einen einzigen Freihof.",
+        tag: "Onomastik & Benedas Gefolge 1226–1398 [hyp]",
+        title: "Hypothetischer Ursprung des Gründers Dlúhomil & vier Schichten um Beneda von Dubitzko [hyp]",
+        text: "Historische Lautlehre [[ref:ref_hosak_sramek_1970_1980|Hosák–Šrámek|lit]] in Verbindung mit den mährischen Urkundenbüchern (CDM II–VII, XV; RBM II) und allen 32 Einträgen in ZDO I–X (1356–1447) [[ref:ref_mzd_1356_1447|ZDO & CDM|ed]] erlaubt es, die Gründung von Dlouhomilov wahrscheinlich auf das Zeitfenster 1270–1277 einzugrenzen (spätestens 1286–1295 nach dem Kriegsstillstand 1278–1285) [hyp]. Der alttschechische zweigliedrige Name Dlúhomil („lange/beständig lieb“) war ein exklusiver Standesname des heimischen Adels; die hannakische Lautreihe Dlúhomilov → Dlóhomilov → Dlómilov → Lomigsdorf weist auf mittelmährische Siedler hin, und dvuor Dlúhomiluov bestätigt einen freien Edelhof. Eine bedeutende Gestalt der Kolonisation aus der Hanna war der königliche Jägermeister Beneda von Dubitzko (1226–1269+, 1239 ausdrücklich als „perambulator terrarum et assignator simul et metarum distinctor“ tituliert, Herr der Feste Dubitzko, des Dorfes Krčmaň sowie eines Adelshauses auf der Olmützer Burg 1267). Das folgende vierstufige sozial-onomastische Modell [hyp] erklärt die Spiegelung dieses Kreises in den Ortsnamen: (1) Magnaten Beneda von Dubitzko, Hrabiše von Aussee (1269–1275) und Kojata von Drnovice → Benke/Benkov (Benkow < Benek/Beneda über Rohle–U Cikánského buku), Hrabišín und Kolšov (Kojišov); (2) vollfreie Edelleute mit Landtafel-Allod (nobiles minores) → Gründer Dlúhomil (Dlouhomilov), dessen Nachfahren 1356–1397 dieselben fünf Rufnamen wie Benedas Sippe tragen (Ondřej, Pešek/Přešek, Wilhelm, Ctibor, Mikšík; vgl. Lubominus de Dubich im Velehrader Codex 1297, MZA Brünn E 7, G 191, Fol. 107v–108r); (3) persönlich freie Gefolgsleute namens druho (Statuten 1229/1237 „nobilis vir, et non druho“; Cunratecz, druho domini Benede 1263) → Nährboden für Knappen und Erbrichter; (4) unfreie herrschaftliche Dienstleute sluhones (Urkunden Bischof Brunos 1263–1272 „de zluhonibus“) → das benachbarte Sluhoňov (1349) ohne Freihof.",
         actionLabel: "Stabilen Kataster der Waldhufen (1834) öffnen"
       }
     }
@@ -982,35 +982,35 @@ i18nData.story = {
 
 i18nData.comic = {
   en: {
-    title: "Chronicle of the Valley in Pictures: The Story of Dlouhomilov, Medelské & Benkov (1269–1949)",
-    subtitle: "Twenty-one illustrated scenes spanning seven centuries from the 1269 Olomouc charter and colonization map to 1949 — including 7 census livelihood views (1857–1921) • Click any panel to enlarge",
+    title: "Chronicle of the Valley in Pictures: The Story of Dlouhomilov, Medelské & Benkov (13th c.–1949)",
+    subtitle: "Twenty-four illustrated scenes spanning seven centuries from the Olomouc charter and colonization map [hyp] to 1949 — including 7 census livelihood views (1857–1921) and regional factories • Click any panel to enlarge",
     pages: {
       "page-0": {
-        title: "Sheet I: Dawn of Colonization — Olomouc Castle Charter & Foothill Settlement Map (1269–1300)",
-        subtitle: "From the granting of location charters at Olomouc Castle and departure through the Litovel Gate to clearing forest-hide villages from the Morava River and Dubicko to Dlouhomilov and Benkov",
+        title: "Sheet I: Dawn of Colonization — Olomouc Castle Charter & Foothill Settlement Map (ca. 1275 [hyp.]–1300)",
+        subtitle: "From location privileges at Olomouc Castle and departure through the Litovel Gate to the hypothetical layout of forest-hide villages from the Morava River and Dubicko to Dlouhomilov and Benkov",
         panels: {
           "panel-00a": {
             location: "Olomouc Castle • Přemyslid Palace & Litovel Gate",
-            title: "Granting the Location Charter & Expedition from Haná",
+            title: "Granting the Location Charter & Expedition from Haná [hyp]",
             realPhotoTitle: "Hereditary Magistrate's Estate No. 7 — Administrative Successor to the Locator's Court",
-            narrator: "Royal master huntsman and land-boundary commissioner Beneda of Dubicko (1226–1269+, styled perambulator terrarum in 1239, owner of a townhouse inside Olomouc Castle in 1267 and personal retainer Cunratecz, druho domini Benede in 1263) joins the lords of Švábenice/Úsov and Drnovice in the 1269 charter. From his circle set out noble squire (nobilis minor) Dlúhomil of Haná in 1270–1277 to lay out Dlouhomilov.",
+            narrator: "Royal master huntsman and land-boundary commissioner Beneda of Dubicko (1226–1269+, styled perambulator terrarum in 1239, owner of a townhouse inside Olomouc Castle in 1267 and personal retainer Cunratecz, druho domini Benede in 1263) joins the lords of Švábenice/Úsov and Drnovice in the 1269 charter. Under an onomastic and diplomatic hypothesis [hyp], noble squire Dlúhomil of Haná may have set out from his circle in 1270–1277 to lay out Dlouhomilov.",
             bubbles: [
               { speaker: "Master Huntsman & Boundary Commissioner Beneda of Dubicko (1269)", text: "Take this sealed location charter for your journey! March out through the Litovel Gate northward from the Morava River and lay out new villages in our forest!" },
-              { speaker: "Noble Squire Dlúhomil of Haná", text: "The settlers are ready with plows, axes, and spades — past Dubicko and Kolšov we will push into the valley and survey my free squire court!" }
+              { speaker: "Noble Squire Dlúhomil of Haná [hyp]", text: "The settlers are ready with plows, axes, and spades — past Dubicko and Kolšov we will push into the valley and survey my free squire court!" }
             ],
-            sourceNote: "CDM II, p. 361 (Beneda perambulator terrarum 1239) • CDM III, p. 353 (Cunratecz druho 1263) & p. 391 (Olomouc Castle house 1267) • CDM IV, p. 36 (1269) • Mírov 1266 (RBM II, No. 517).",
+            sourceNote: "[[ref:ref_mzd_1356_1447|CDM II–IV & RBM II|ed]]: Beneda perambulator terrarum 1239 (CDM II, p. 361), Cunratecz druho 1263 (CDM III, p. 353), 1269 charter (CDM IV, p. 36); [[ref:ref_hosak_sramek_1970_1980|Hosák–Šrámek|lit]]; the scene of founder Dlúhomil's departure is a historical reconstruction [hyp].",
             actions: ["📖 Chapter I (Dlúhomil of Haná)", "🏛️ Hereditary Rychta (No. 7)", "⚙️ Mill at the Millrace (No. 3)"]
           },
           "panel-00b": {
             location: "Morava & Loučka Basins • From Dubicko & Kolšov to Dlouhomilov, Benkov, Sluhoňov & Hrabišín",
-            title: "Map of Medieval Colonization, Beneda's Retinue & Marshes near Brníčko",
+            title: "Map of Medieval Colonization, Beneda's Retinue & Marshes near Brníčko [hyp]",
             realPhotoTitle: "1834 Stable Cadastre — Fan of Medieval Strip-Fields in Dlouhomilov Valley",
-            narrator: "The Loučka landscape mirrors all four tiers around Beneda of Dubicko decades before his great-grandson Ctibor Morava built Brníčko Castle (1330s–1340s) above the Brné forest marsh (Old Czech brnie): magnates named Benkov (Benek/Beneda via dry Rohle–U Cikánského buku ridge), Kolšov (Kojiš/Kojata), and Hrabišín; noble squire Dlúhomil founded Dlouhomilov (1270–1277); free druho retainers fed hereditary reeve seats; and manorial sluhones (1263–1272) settled Sluhoňov above the marsh.",
+            narrator: "A hypothetical four-tier model [hyp] connects local village names around the Loučka decades before Brníčko Castle was built (1335–1350) above the Brné marsh (Old Czech brnie): magnates correspond to Benkov (Benek/Beneda), Kolšov (Kojiš/Kojata), and Hrabišín; noble squire Dlúhomil to Dlouhomilov (1270–1277); free druho retainers to hereditary reeve seats; and manorial sluhones (1263–1272) to Sluhoňov above the marsh.",
             bubbles: [
-              { speaker: "Squires & Settlers via Kolšov & Sluhoňov", text: "We skirt the Brné marshes along dry ridges! Above service-hide Sluhoňov, squire Dlúhomil surveys a free court, watermill, and hides (1270–1277) before pushing toward Olešná!" },
-              { speaker: "Huntsmen & Settlers via Rohle & U Cikánského buku", text: "A second column climbs from Dubicko via Rohle and the beech ridge crossroads onto the sunny plateau of Beneda's Benkov, while Hrabiše of Úsov (1269–1275) settles Hrabišín!" }
+              { speaker: "Squires & Settlers via Kolšov & Sluhoňov [hyp]", text: "We skirt the Brné marshes along dry ridges! Above service-hide Sluhoňov, squire Dlúhomil surveys a free court, watermill, and hides (1270–1277) before pushing toward Olešná!" },
+              { speaker: "Huntsmen & Settlers via Rohle & U Cikánského buku [hyp]", text: "A second column climbs from Dubicko via Rohle and the beech ridge crossroads onto the sunny plateau of Benkov, while Hrabiše of Úsov (1269–1275) holds territory toward Hrabišín!" }
             ],
-            sourceNote: "CDM II–IV (1229/1237 druho, 1263–1272 zluhones, 1269/1279) • MZA Brno E 7 G 191 (1297 Lubominus de Dubich) • ZDO I–X (1356–1447) • Dubicko Parish (1297–1722).",
+            sourceNote: "[[ref:ref_mzd_1356_1447|CDM II–IV, MZA E 7 & ZDO I–X|ed]] (1229/1237 druho, 1263–1272 zluhones, 1269/1279); [[ref:ref_hosak_sramek_1970_1980|Hosák–Šrámek|lit]]; colonization routes and the four-tier correspondence are a research hypothesis [hyp].",
             actions: ["🗺️ 1834 Stable Cadastre", "🏘️ Medelské No. 3 (from 1385)", "⛪ Benkov Chapel"]
           }
         }
@@ -1032,27 +1032,27 @@ i18nData.comic = {
             actions: ["🗺️ Map of 1764", "📖 Chapter I of the Story", "⛪ Benkov Chapel"]
           },
           "panel-03": {
-            location: "Dlouhomilov No. 1 (Church) & No. 2 (Rectory)",
+            location: "Dlouhomilov No. 1 (Church) & Rectory No. 47 (Complex No. 2)",
             title: "Migration of the Parish & Birth of All Saints' Church",
-            realPhotoTitle: "Parish Church of All Saints (No. 1) & Baroque Rectory (No. 2)",
-            narrator: "For centuries, villagers walked to Dubicko for baptisms and weddings, and in 1763–1784 over the hill to Rohle. Between 1770 and 1784 they built the late Baroque Church of All Saints (No. 1) and the Catholic Rectory (No. 2), where parish registers Zá II 1–10 were kept.",
+            realPhotoTitle: "Parish Church of All Saints (No. 1) & Rectory Complex",
+            narrator: "Until 1720–1722 villagers walked to Dubicko for baptisms and weddings, and then until 1785/1786 over the hill to Rohle. Josephinian reforms in 1784–1786 established an independent local chaplaincy at the late Baroque Church of All Saints (No. 1) with its own parish registers, rectory, and (from 1793) school (No. 12).",
             bubbles: [
-              { speaker: "Catholic Priest (1784)", text: "Anno Domini 1784 I open the first register of births, marriages, and deaths directly at the new Rectory No. 2 in Dlouhomilov!" },
-              { speaker: "Residents of the Valley", text: "We no longer have to carry newborns through snowdrifts to Dubicko or Rohle—the bell of All Saints rings right over our village green." }
+              { speaker: "First Local Chaplain (1786)", text: "I open the first volume of our own parish register! No more trekking over the hills to Dubicko or Rohle—from today onward, baptisms, weddings, and burials of Dlouhomilov and Medelské are recorded right here." },
+              { speaker: "Residents of the Valley", text: "Thank God! The bell of All Saints rings right over our village green." }
             ],
-            sourceNote: "Registers of Dubicko (from 1617), Zábřeh (from 1649), Rohle (1763–1785) & Dlouhomilov Zá II 1 (from 1784) • NPÚ Monument No. 1 (ÚSKP 26886/8-865).",
-            actions: ["⛪ Church No. 1", "🏛️ Baroque Rectory No. 2", "📖 Chapter II of the Story"]
+            sourceNote: "[[ref:ref_zao_matriky|ZAO Olomouc, Dlouhomilov Parish, sign. Zá II 1 (B 1786–1855)|doc]]; [[ref:ref_zao_matriky_dubicko_rohle_1650_1785|Dubicko & Rohle Registers|doc]]; [[ref:ref_npu_uskp2350|ÚSKP 26886/8-865|inv]].",
+            actions: ["⛪ Church No. 1", "🏛️ Rectory No. 47", "📖 Chapter II of the Story"]
           },
           "panel-04": {
             location: "Farmstead No. 29 (Dvořák) & Prague",
-            title: "From the 1679 Land Register to a Lawyer in Prague",
+            title: "From the 1679 Land Register to a Doctor of Law in Prague",
             realPhotoTitle: "Protected Peasant Farmstead No. 29 (Dvořák Estate) & 1834 Cadastre",
-            narrator: "In the 1679 land register for Dlouhomilov and Medelské (Inv. No. 164, fol. 194 / scan 191, pre-1770 old No. 12), the section 'Farmstead of Pavel Dvořák' opens at House No. 29. Nearly two centuries later, in the 1857 census, farmer Johann Dvořák (*1795) proudly records that his older son Jan (*1826) is studying law in Prague ('Jurist in Prag II', later JUDr.).",
+            narrator: "In the 1679 land register for Dlouhomilov and Medelské (Inv. No. 164, fol. 194 / scan 191, pre-1770 old No. 12), the section 'Farmstead of Pavel Dvořák' opens at House No. 29 (with earlier ancestors in the 1654–1677 Lán Cadastres). Nearly two centuries later, in the 1857 census, farmer Johann Dvořák (*1795) records his older son Jan (*1826) studying law in Prague ('Jurist in Prag II', listed as 'Doktor' in 1869).",
             bubbles: [
               { speaker: "Johann Dvořák (*1795, Farmer at No. 29)", text: "Since 1679 our lineage has held this farmstead No. 29—my younger son Alois will take over the fields, and my older son Jan has gone to Prague to study law!" },
               { speaker: "Dr. Jan Dvořák (*1826)", text: "Even in Prague's lecture halls and courts of law, I remain a native of the Dlouhomilov farmstead No. 29." }
             ],
-            sourceNote: "Land Register Dlouhomilov Inv. No. 164, fol. 194 (scan 191, 1679) & Inv. No. 207, fol. 126–133 • 1857 & 1869 Census of No. 29 • NPÚ Monument No. 29.",
+            sourceNote: "[[ref:ref_mza_pozemkove|Land Register Dlouhomilov Inv. No. 164, fol. 194 (scan 191, 1679) & Inv. No. 207|doc]] • [[ref:ref_zao_scitani_dlouhomilov|1857 & 1869 Census of No. 29|doc]] • [[ref:ref_npu_uskp2350|NPÚ Monument ÚSKP 19977/8-869|inv]].",
             actions: ["🏡 Farmstead No. 29", "👤 Profile of Dr. Jan Dvořák (*1826)", "📜 1679 Land Register"]
           }
         }
@@ -1152,22 +1152,22 @@ i18nData.comic = {
             narrator: "Alongside the large farmers lived the craftsmen and factory workers: at Smithy No. 110 master blacksmith František Berka (*1866) shoed horses with his son Jan, at No. 46 bricklayer Jan Dvořák (*1873) lived with his parents, and from Medelské No. 1 the Minář family walked daily to the Oberleithner bleachery and weaving mills in Šumperk.",
             bubbles: [
               { speaker: "Master Blacksmith František Berka (*1866, No. 110)", text: "Keep the forge glowing, Jan! The farmers from Dlouhomilov and Medelské need their plows sharpened and horses shod before spring sowing." },
-              { speaker: "Yarn Bleacher Jan Minář (*1861, Medelské No. 1)", text: "And we from the hamlet of Medelské head out at dawn to the Eduard Oberleithner bleachery and weaving mill in Šumperk!" }
+              { speaker: "Yarn Bleacher Jan Minář (*1876, Medelské No. 1)", text: "And we from the hamlet of Medelské head out at dawn to the Eduard Oberleithner bleachery and weaving mill in Šumperk!" }
             ],
-            sourceNote: "1900, 1910 & 1921 Census of No. 110, No. 46 & Medelské No. 1–2 (ZAO Opava).",
+            sourceNote: "[[ref:ref_zao_scitani_dlouhomilov|1900, 1910 & 1921 Census of No. 110 & Medelské No. 1–2 (ZAO Opava)|doc]]; [[ref:ref_prumysl_sumperk_postrelmov|Eduard Oberleithner & Sons|inv]].",
             actions: ["🔨 Smithy No. 110 (Berka)", "🏡 Medelské No. 1 (Minář)", "👤 František Berka (*1866)"]
           },
           "panel-09": {
             location: "Upland Settlement of Benkov (Benke) & Language Border (1906)",
             title: "Czech Valley & German Ridge: Neighbors Across the Language Border",
             realPhotoTitle: "Chytil's 1906 Nationality Map – Red Czech Dlouhomilov & Green German Benkov",
-            narrator: "Chytil's 1906 nationality map clearly shows the historical language border: Dlouhomilov and Medelské in the valley are Czech (red), while upland Benkov (Benke) on the plateau is German (green). Yet both communities shared the same parish church of All Saints, exchanged children on custom ('handl') to learn both languages, and were united into one municipality in 1960.",
+            narrator: "Chytil's 1906 nationality map shows both a linguistic and an administrative border: Czech Dlouhomilov and Medelské (Zábřeh district, parish Zá II) lay beneath German-speaking upland Benkov (Šumperk district, affiliated to Rohle parish Zá VIII until 1932), yet neighborly trade and mixed family ties linked them closely.",
             bubbles: [
-              { speaker: "Neighbor from Benkov (Benke)", text: "Up on the ridge in Benke we speak German, and around St. Anthony's Chapel stand the farmsteads of the Kauer, Heger, Rössner, and Blaschke families." },
-              { speaker: "Neighbor from Dlouhomilov", text: "And on Sunday morning we all meet together at All Saints' Church in Dlouhomilov—good neighbors across the language border!" }
+              { speaker: "Neighbor from Benkov (Benke)", text: "Up on the ridge in Benke we speak German, belong to Šumperk district and Rohle parish, and gather around our village chapel with its octagonal bell tower." },
+              { speaker: "Neighbor from Dlouhomilov", text: "Yet across the ridge we stand as godparents, wedding witnesses, and coworkers—and one day the same parish will unite us!" }
             ],
-            sourceNote: "Chytil's Nationality Map of Moravia (1906) • 1834 Stable Cadastre • Registers for Benkov.",
-            actions: ["⛪ Chapel of St. Anthony in Benkov", "🗺️ 1906 Nationality Map", "📖 Chapter VIII of the Story"]
+            sourceNote: "[[ref:ref_mapy_20stol|Chytil's Nationality Map of Moravia (1906)|inv]]; [[ref:ref_npu_uskp2350|Benkov Chapel with Bell Tower (ÚSKP 28584/8-871)|inv]]; [[ref:ref_zao_matriky_dubicko_rohle_1650_1785|Rohle Parish Zá VIII until 1932|doc]] & [[ref:ref_zao_matriky|Dlouhomilov Zá II|doc]].",
+            actions: ["⛪ Chapel in Benkov", "🗺️ 1906 Nationality Map", "📖 Chapter III of the Story"]
           },
           "panel-12": {
             location: "Farmstead No. 22 & Valley of Dlouhomilov, Medelské & Benkov",
@@ -1189,16 +1189,16 @@ i18nData.comic = {
         subtitle: "Four illustrated views of how inhabitants of Dlouhomilov, Medelské & Benkov earned their living in the 1857, 1869, 1880 & 1890 censuses.",
         panels: {
           "panel-census-1857": {
-            year: "1857 Census",
-            location: "View SW→NE from Estate No. 29 through the valley past Church No. 1 toward Rychta No. 7 • 24 surviving records",
+            year: "1857 Census [fragment]",
+            location: "View SW→NE from Estate No. 29 through the valley past Church No. 1 toward Rychta No. 7 • 24 surviving records (only 4 sheets preserved)",
             title: "1857: Free Peasant Farmers After Serfdom, Farmhands & the First Law Student in Prague",
             realPhotoTitle: "Hereditary Magistrate's Estate No. 7 & neighboring peasant farmsteads in Dlouhomilov",
-            narrator: "Nine years after the abolition of corvée labor (1848), Dlouhomilov remains purely agrarian: peasant estate owners and the hereditary rychta (Grundbesitzer, 25% of recorded residents), family helpers (33.3%), and farmhands/maids (12.5%). Magistrate Johann Merta (*1825) farms with farmhand Anton Fučík (*1833), Josef Pilch/Jílek at No. 10 with servant Johann Hošek, while peasant son Johann Dvořák Jr. (*1826, No. 29) studies law in Prague ('Jurist in Prag').",
+            narrator: "Nine years after the abolition of corvée labor (1848), surviving sheets from the 1857 fragment (only 24 records across 4 houses; whole-village estimate ~1,000 residents [hyp]) show an overwhelmingly agrarian valley: peasant estate owners and the hereditary rychta (Grundbesitzer, 25% of recorded residents), family helpers (33.3%), and farmhands/maids (12.5%). Magistrate Johann Merta (*1825) farms with farmhand Anton Fučík (*1833), Josef Pilch/Jílek at No. 10 with servant Johann Hošek, while peasant son Johann Dvořák Jr. (*1826, No. 29) studies law in Prague ('Jurist in Prag'). [[ref:ref_zao_scitani_dlouhomilov|1857 Census Box 253|doc]]",
             bubbles: [
               { speaker: "Magistrate Johann Merta (*1825, No. 7) & Farmer Josef Pilch (No. 10)", text: "Serfdom is over! With our own horses, farmhands, and maids, we now plow and harvest free peasant hides from the stream up to the forest." },
               { speaker: "Johann Dvořák Jr. (*1826, No. 29 – Jurist in Prag)", text: "Farewell, father! My brothers will hold the plow on Estate No. 29 while I prove in Prague that a Dlouhomilov farmer's son can become a doctor of law." }
             ],
-            sourceNote: "SOkA Šumperk, 1857 Census (surviving sheets Nos. 7, 10, 22, 29): 25% estate holders, 33.3% family helpers, 12.5% farmhands, 4.2% retirees, 4.2% university students.",
+            sourceNote: "[[ref:ref_zao_scitani_dlouhomilov|SOkA Šumperk, 1857 Census (Box 253, surviving sheets Nos. 7, 10, 22, 29 – 24 records)|doc]]: 25% estate holders, 33.3% family helpers, 12.5% farmhands, 4.2% retirees, 4.2% university students; pre-1869 municipal population estimated around ~1,000 [hyp].",
             actions: ["📊 1857 Demography & Census", "👥 1857 Registry", "🏛️ Rychta No. 7", "🏡 Estate No. 29"]
           },
           "panel-census-1869": {
@@ -1211,7 +1211,7 @@ i18nData.comic = {
               { speaker: "Innkeeper Johanna Katzerová, Butcher Antonín & Merchant Josef Polách", text: "Fresh meat and tavern beer are ready on the table—and my wheelbarrow is packed with farmstead butter and eggs for the town market!" },
               { speaker: "Midwife Františka Kauerová (*1830) & Flax Spinners", text: "God bless the newborn child! And the two of us are already hurrying with flax hanks for our shift at the mechanical spinning mill." }
             ],
-            sourceNote: "SOkA Šumperk, 1869 Census (Box 300, Nos. 7, 10, 22, 29 — 56 transcribed residents; entire municipality 982 residents in 122 houses).",
+            sourceNote: "[[ref:ref_zao_scitani_dlouhomilov|SOkA Šumperk, 1869 Census (Box 300, Nos. 7, 10, 22, 29 – 56 transcribed residents)|doc]]; [[ref:ref_csu_lexikon|CZSO Historical Lexicon: 982 residents in 122 houses (663 Dlouhomilov + 319 Benkov)|doc]].",
             actions: ["📊 1869 Demography & Census", "👥 1869 Registry", "🏛️ Rychta No. 7 (23 res.)"]
           },
           "panel-census-1880": {
@@ -1224,20 +1224,20 @@ i18nData.comic = {
               { speaker: "Shoemaker Apprentice Alois Vitásek (*1864), Saddler Jan Horníček & Seamstress Sidonie", text: "Under the vaulted porch every trade thrives—forty-five artisans and apprentices cobble boots, stitch harnesses, and tailor new coats across the village!" },
               { speaker: "Flax-Mill Laborers (Antonín Dvořák No. 2 & Albert Pláček No. 54)", text: "Sixty-three of us already spin flax in mechanical mills by day and hoe our small cottage garden plots at dusk." }
             ],
-            sourceNote: "SOkA Šumperk / ZAO Opava, 1880 Census (NAD 1000, inv. No. 1476, Box 330 — all 96 houses / 735 recorded / 699 present): 28.7% farmers & family helpers, 16.2% farmhands & day laborers, 10.5% flax mills (63) & weavers (14), 10.3% crafts, post, school & trade (76).",
+            sourceNote: "[[ref:ref_zao_scitani_dlouhomilov|SOkA Šumperk / ZAO Opava, 1880 Census (NAD 1000, inv. No. 1476, Box 330 – all 96 houses / 735 recorded / 699 present)|doc]]: 28.7% farmers & family helpers, 16.2% farmhands & day laborers, 10.5% flax mills (63) & weavers (14), 10.3% crafts, post, school & trade (76).",
             actions: ["📊 1880 Demography & Census", "👥 1880 Registry", "🏡 Homestead No. 24", "🏡 Cottage No. 75 (Vitásek)"]
           },
           "panel-census-1890": {
             year: "1890 Census",
-            location: "View from W across street to eastern green row (No. 8 left/N, No. 5 right/S) • 1,095 residents in 143 houses",
+            location: "View from W across street to eastern green row (No. 8 left/N, No. 5 right/S) • 1,095 records (807 Dlouhomilov + 288 Benkov) across 143 houses",
             title: "1890: Home Linen Handweavers, Silk Weavers, Tailor Workshop, Blacksmith, Gamekeeper & Night Watchman",
             realPhotoTitle: "Neoclassical gable of Homestead No. 5 on Dlouhomilov village green",
-            narrator: "The complete 1890 census (1,095 residents!) reveals the zenith of domestic and factory weaving: 37 wage handweavers operate looms in village cottages (Johann Lorenz, Josef Hönig, Steffan Urban, Hynek Churaný at No. 29), 100 workers walk to mechanized linen mills, and 17 weave fine silk in Šumperk (Benjamin Podhorný No. 51, Braný siblings No. 6). At No. 6 master tailor Vincenc Braný works with three journeymen, farrier František Vlach shoes horses at No. 7, 24 traders sell groceries and butter (Antonín Vitásek No. 53, Františka Venusová No. 68), headteacher Josef Tiefenbach and needlework teacher Terezie Kolářová teach at School No. 56, gamekeeper Josef Körner (No. 39) patrols the woods, and night watchman Josef Krátký (No. 30) guards the sleeping valley.",
+            narrator: "The complete 1890 census (807 recorded / 772 present in Dlouhomilov & Medelské + 288 recorded / 273 present in Benkov = 1,095 recorded / 1,045 present residents!) reveals the zenith of domestic and factory weaving: 37 wage handweavers operate looms in village cottages (Johann Lorenz, Josef Hönig, Steffan Urban, Hynek Churaný at No. 29), 100 workers walk to mechanized linen mills, and 17 weave fine silk in Šumperk (Benjamin Podhorný No. 51, Braný siblings No. 6). At No. 6 master tailor Vincenc Braný works with three journeymen, farrier František Vlach shoes horses at No. 7, 24 traders sell groceries and butter (Antonín Vitásek No. 53, Františka Venusová No. 68), headteacher Josef Tiefenbach and needlework teacher Terezie Kolářová teach at School No. 56, gamekeeper Josef Körner (No. 39) patrols the woods, and night watchman Josef Krátký (No. 30) guards the sleeping valley.",
             bubbles: [
               { speaker: "Home Linen Weaver, Master Tailor Vincenc Braný (No. 6) & Farrier František Vlach", text: "From dawn shuttles and spinning wheels hum in the cottages, in our tailor shop we cut cloth with three journeymen, and horseshoes ring before the forge!" },
               { speaker: "Silk Weavers, Teacher Terezie Kolářová, Gamekeeper Körner & Watchman Krátký", text: "In Šumperk mills we weave fine silk, 317 children learn reading and needlework, and gamekeeper and night watchman guard the entire village." }
             ],
-            sourceNote: "SOkA Šumperk, 1890 Census (143 houses, 1,095 persons): 137 linen weavers, 17 silk weavers, 16 spinners, 111 landowners, 24 merchants, 13 smiths & locksmiths, 11 tailors.",
+            sourceNote: "[[ref:ref_zao_scitani_dlouhomilov|SOkA Šumperk, 1890 Census Dlouhomilov & Medelské (807 records / 772 present)|doc]] & [[ref:ref_zao_scitani_benkov|Benkov (288 records / 273 present)|doc]]: 1,095 records across 143 inhabited houses (137 linen weavers, 17 silk weavers, 16 spinners, 111 landowners, 24 merchants, 13 smiths & locksmiths, 11 tailors).",
             actions: ["📊 1890 Demography & Census", "👥 1890 Registry (1,095 res.)", "🏡 Homestead No. 5", "🏫 School No. 56"]
           }
         }
@@ -1245,32 +1245,32 @@ i18nData.comic = {
       "page-6": {
         era: "Census 1900–1921",
         title: "Livelihoods II: Turn of the Century, Linen Bleacheries & the First Republic",
-        subtitle: "Three illustrated views of the valley's peak era in 1900 (1,140 residents), 1910 (all-time high of 1,177 residents), and the first Czechoslovak census of 1921 (1,031 residents).",
+        subtitle: "Three illustrated views of the valley's peak era in 1900 (1,140 recorded / 1,090 present residents), 1910 (all-time high of 1,177 recorded / 1,136 present), and the first Czechoslovak census of 1921 (1,031 residents).",
         panels: {
           "panel-census-1900": {
             year: "1900 Census",
-            location: "View SW→NE from Estate No. 29 toward Homestead No. 5 & Church No. 1 • 1,140 residents in 149 houses",
+            location: "View SW→NE from Estate No. 29 toward Homestead No. 5 & Church No. 1 • 1,140 records (866 Dlouhomilov + 274 Benkov) in 149 houses",
             title: "1900: Master Joiners, Wheelwright, Mail Postilion With Bugle, Railwaymen & Weavers",
             realPhotoTitle: "Estate No. 29 — home of Mayor Alois Dvořák and mail postilion Josef Dvořák",
-            narrator: "At the turn of the century (1900, 1,140 residents), woodworking and transport trades flourish: at No. 58 master joiner František John planes oak with journeyman Bedřich Pech and apprentice Jarolím Sokl (No. 9), master wheelwright Hynek Chura builds wagons at No. 43, blacksmith Jan Kupka at No. 78, and locksmith František Sadil at No. 86. From Estate No. 29 Mayor Alois Dvořák administers the municipality while mail postilion Josef Dvořák rides out with his postal horn, parish priest Fr. František Kužela passes from No. 47, railway conductor Viktor Körner and trackman Richard Körner head from Benkov No. 31 to the railway, alongside 40 home linen weavers (Leinenweber).",
+            narrator: "At the turn of the century (1900: 866 recorded / 847 present in Dlouhomilov & Medelské + 274 recorded / 243 present in Benkov = 1,140 recorded / 1,090 present), woodworking and transport trades flourish: at No. 58 master joiner František John planes oak with journeyman Bedřich Pech and apprentice Jarolím Sokl (No. 9), master wheelwright Hynek Chura builds wagons at No. 43, blacksmith Jan Kupka at No. 78, and locksmith František Sadil at No. 86. From Estate No. 29 Mayor Alois Dvořák administers the municipality while mail postilion Josef Dvořák rides out with his postal horn, parish priest Fr. František Kužela passes from No. 47, railway conductor Viktor Körner and trackman Richard Körner head from Benkov No. 31 to the railway, alongside 40 home linen weavers (Leinenweber).",
             bubbles: [
               { speaker: "Master Joiner František John (No. 58) & Wheelwright Hynek Chura (No. 43)", text: "Fifteen joiners and carpenters together with eleven bricklayers build and furnish new homes across the valley—from oak windows and chairs to sturdy spoked wagon wheels!" },
               { speaker: "Mayor Alois Dvořák, Postilion Josef Dvořák (No. 29) & Conductor Viktor Körner", text: "The postal horn and the railway lantern now connect our valley and forty home linen weavers with the wider world!" }
             ],
-            sourceNote: "SOkA Šumperk, 1900 Census (149 houses, 1,140 persons): 138 farmers, 54 farmhands & maids, 40 home linen weavers, 49 mill textile workers, 15 joiners/carpenters, 11 bricklayers, 10 tailors.",
+            sourceNote: "[[ref:ref_zao_scitani_dlouhomilov|SOkA Šumperk, 1900 Census Dlouhomilov & Medelské (866 records / 847 present)|doc]] & [[ref:ref_zao_scitani_benkov|Benkov (274 records / 243 present)|doc]]: 1,140 records in 149 houses (138 farmers, 54 farmhands & maids, 40 home linen weavers, 49 mill textile workers, 15 joiners/carpenters, 11 bricklayers, 10 tailors).",
             actions: ["📊 1900 Demography & Census", "👥 1900 Registry (1,140 res.)", "🏡 Estate No. 29 (Mayor & Postilion)", "🪑 Joinery No. 58 (Fr. John)"]
           },
           "panel-census-1910": {
             year: "1910 Census",
-            location: "View WNW from eastern stream toward Church No. 1, Nos. 5 & 8 & Šebená Ridge • 1,177 residents (peak!)",
+            location: "View WNW from eastern stream toward Church No. 1, Nos. 5 & 8 & Šebená Ridge • 1,177 records (peak!)",
             title: "1910: All-Time Population Peak — 64 Linen & Yarn Bleachers, 75 Home Weavers & 15 Shops",
-            realPhotoTitle: "Dlouhomilov Valley beneath Šebená Hill — home to a record 1,177 inhabitants in 1910",
-            narrator: "In 1910 the valley reaches its all-time demographic peak (1,177 residents in 146 houses), and textile employment surpasses agriculture for the first time: 64 inhabitants work on linen and yarn bleacheries (Isidor & Božena Braný at No. 110, Jan Minář at Medelské No. 1), 75 weave at home on handlooms (Hausweber / Hausweberin), and 130 work in linen, silk, and spinning factories (Blažek family & Ludmila Ptáčková at No. 43). Fifteen shops operate in the village (Alois Rýznar's general store No. 85, Anna Podhorná's butter trade No. 110) while master carpenter Jan Podhorný (No. 110) raises new timber roofs.",
+            realPhotoTitle: "Dlouhomilov Valley beneath Šebená Hill — home to a record 1,177 recorded / 1,136 present inhabitants in 1910",
+            narrator: "In 1910 the valley reaches its all-time demographic peak (1,177 recorded / 1,136 present residents in 146 houses), and textile employment surpasses agriculture for the first time: 64 inhabitants work on linen and yarn bleacheries (Isidor & Božena Braný at No. 110, Jan Minář at Medelské No. 1), 75 weave at home on handlooms (Hausweber / Hausweberin), and 130 work in linen, silk, and spinning factories (Blažek family & Ludmila Ptáčková at No. 43). Fifteen shops operate in the village (Alois Rýznar's general store No. 85, Anna Podhorná's butter trade No. 110) while master carpenter Jan Podhorný (No. 110) raises new timber roofs.",
             bubbles: [
               { speaker: "Linen Bleachers (Isidor & Božena Braný No. 110, Jan Minář No. 1) & Home Weaver", text: "Sixty-four bleachers from our parish bleach and dry snow-white linen cloth and yarn, while seventy-five home weavers work at handlooms!" },
               { speaker: "Merchant Alois Rýznar (No. 85), Butter Trader Anna & Carpenter Jan Podhorný (No. 110)", text: "Nearly twelve hundred of us live in the valley now! Scales in fifteen shops never rest, and carpenters raise one new roof after another." }
             ],
-            sourceNote: "SOkA Šumperk, 1910 Census (146 houses, 1,177 persons): 130 factory weavers & spinners, 75 home weavers (Hausweber), 64 linen & yarn bleachers, 81 farmers, 66 farmhands, 15 merchants.",
+            sourceNote: "[[ref:ref_zao_scitani_dlouhomilov|SOkA Šumperk, 1910 Census Dlouhomilov & Medelské|doc]] & [[ref:ref_zao_scitani_benkov|Benkov (275 records / 250 present)|doc]]: 146 houses, 1,177 recorded persons (130 factory weavers & spinners, 75 home weavers, 64 linen & yarn bleachers, 81 farmers, 66 farmhands, 15 merchants).",
             actions: ["📊 1910 Demography & Census", "👥 1910 Registry (1,177 res.)", "🏡 Cottage No. 110 (Podhorný & Braný)", "🏪 Shop No. 85 (Rýznar)"]
           },
           "panel-census-1921": {
@@ -1283,43 +1283,89 @@ i18nData.comic = {
               { speaker: "Builders, Woodcutter Michal Kantor (No. 60) & Postmistress Emilie Pospíšilová (No. 56)", text: "In the young Republic Dlouhomilov has its own post office! Carpenters and masons carry blueprints to construction sites, woodcutters head to the Brníčko forest, and boys commute to Šumperk Realschule." },
               { speaker: "Oberleithner Bleachers & Weavers and Railwayman Josef Vénos (No. 4, Šumperk Shed)", text: "And we set out from the valley and Medelské for the morning shift—over a hundred at the Oberleithner and Primavesi mills and nineteen on the state railway and locomotive depot!" }
             ],
-            sourceNote: "SOkA Šumperk, Census of Feb 15, 1921 (155 houses, 1,031 persons): 117 factory textile workers & bleachers (Oberleithner, Primavesi, Reiter, Seidl), 30 home weavers, 90 farmers, 51 farmhands, 19 railway/road workers.",
+            sourceNote: "[[ref:ref_zao_scitani_dlouhomilov|SOkA Šumperk, Census of Feb 15, 1921 Dlouhomilov & Medelské (820 records)|doc]] & [[ref:ref_zao_scitani_benkov|Benkov (211 records)|doc]]: 155 houses, 1,031 persons (117 factory textile workers & bleachers, 30 home weavers, 90 farmers, 51 farmhands, 19 railway/road workers).",
             actions: ["📊 1921 Demography & Census", "👥 1921 Registry (1,031 res.)", "🏡 Homestead No. 8", "📮 School & Post Office No. 56"]
+          }
+        }
+      },
+      "page-7": {
+        era: "1864–Present",
+        title: "Factories of Our Region: Where Villagers Worked and What They Became",
+        subtitle: "Three widescreen comic scenes tracing the industrial plants that supported generations of families from Dlouhomilov, Medelské, and Benkov—and their later transformation into Moravolen, Hedva, and MEZ Postřelmov.",
+        panels: {
+          "panel-factory-oberleithner": {
+            year: "c. 1900 (→ present)",
+            location: "Šumperk (bleacheries in Temenice & on the Bratrušov Stream) • 8 km daily walk",
+            title: "Bleacheries & Weaving Mills of Eduard Oberleithner: From Manor Linen to MORAVOLEN",
+            realPhotoTitle: "Dlouhomilov Valley, starting point of workers' dawn walk to Šumperk",
+            narrator: "The single largest employer of residents from Dlouhomilov and Benkov was the Šumperk textile house of Eduard Oberleithner & Sons (Ed. Oberleithner's Söhne). Archival sheets document over 100 linen and yarn bleachers, spinners, and weavers. Nationalized after 1945, the works became the central Plant 01 and headquarters of the state enterprise MORAVOLEN—the largest linen combine in Czechoslovakia—later privatized as Moravolen a.s.",
+            bubbles: [
+              { speaker: "Bleachery Worker from Dlouhomilov", text: "We set out in the dark before sunrise rises over Šebená. At Oberleithner's Šumperk bleachery the air smells of lye and clean flax yarn—hard labor, yet it feeds our whole families." },
+              { speaker: "Master Bleacher (Šumperk)", text: "Spread the linen evenly across the bleaching meadows by the stream! Oberleithner's Šumperk linen and damask earned fame across the entire monarchy." }
+            ],
+            sourceNote: "[[ref:ref_zao_scitani_dlouhomilov|SOkA Šumperk, Censuses 1880–1921 (over 100 Oberleithner bleachery records)|doc]]; [[ref:ref_prumysl_sumperk_postrelmov|Regional industrial excerpts & Moravolen Šumperk n.p. records|inv]].",
+            actions: ["👥 Workers at Oberleithner", "📊 Bleachery Demography", "📖 Read Chapter XII in Story"]
+          },
+          "panel-factory-sudkov": {
+            year: "c. 1900 (→ present)",
+            location: "Sudkov near the pond below Brníčko Castle • 3 km walk over the ridge from Medelské",
+            title: "Mechanical Flax Spinning Mill of Ignaz Seidl in Sudkov: Moravolen Plant 04 & Modern SITEX",
+            realPhotoTitle: "Hamlet of Medelské and the ridge trail toward Sudkov",
+            narrator: "For Medelské and lower Dlouhomilov, the closest factory was the flax and cotton spinning mill in Sudkov, founded in 1860–1864 by Ignaz Seidl and family along the Morava millrace. Census sheets record dozens of spinners and workers from the valley. After 1945 the plant became Moravolen Plant 04 Sudkov and after 1990 operated as Sudkovská textilní a.s. and SITEX s.r.o. producing technical fabrics.",
+            bubbles: [
+              { speaker: "Spinner from Medelské", text: "Crossing the ridge from Medelské down to Seidl's spinning mill beneath Brníčko takes barely half an hour. The clatter of hundreds of spindles and fine flax dust—that is our daily bread." },
+              { speaker: "Foreman at Seidl's Mill (Sudkov)", text: "The millrace drives the turbine at full speed and railway wagons are waiting for Sudkov yarn and heavy canvas—the shift at the mechanical frames starts now!" }
+            ],
+            sourceNote: "[[ref:ref_zao_scitani_dlouhomilov|SOkA Šumperk, Censuses 1890–1921 (Ignaz & Norbert Seidl mill in Sudkov)|doc]]; [[ref:ref_prumysl_sumperk_postrelmov|Industrial excerpts & Moravolen Plant 04 Sudkov|inv]].",
+            actions: ["👥 Workers in Sudkov", "🗺️ Map: Medelské & Sudkov", "📖 Read in Story"]
+          },
+          "panel-factory-postrelmov": {
+            year: "c. 1910–1921 (→ present)",
+            location: "Postřelmov (by the railway) & Šumperk • rise of metalworking and electrical engineering",
+            title: "J. Vítek Engineering Works & V. Jossa Foundry: Birth of MEZ Postřelmov (MEP) & HEDVA",
+            realPhotoTitle: "Dlouhomilov peasant hinterland contrasted with modern industry",
+            narrator: "At the dawn of the 20th century, mechanical engineering grew alongside textiles near Postřelmov railway station: in 1901 Josef Vítek founded a factory for seed drills, farm machinery, and silk looms, and Viktor Jossa ran a metal foundry. Dlouhomilov apprentices learned metalworking at Vítek's (Josef Kožoušek of No. 97, Antonín Katcer of No. 79) and foundryman Karel Matějček lived at Medelské No. 4. After 1948 the merged works formed state enterprise MEZ Postřelmov (today MEP Postřelmov and MEP Slévárna a.s.), while Šumperk silk mills (Vinciguerra, Frybyc) formed HEDVA.",
+            bubbles: [
+              { speaker: "Foundryman Karel Matějček (Medelské No. 4)", text: "From flax and linen to iron and steel! At Mr. Vítek's works and Mr. Jossa's foundry in Postřelmov we cast iron frames and gearwheels for modern farm machines and power looms." },
+              { speaker: "Locksmith Apprentice from Dlouhomilov (No. 97)", text: "Whoever learns his trade at the lathe and foundry furnace here by the Postřelmov railway has a secure modern craft for the future!" }
+            ],
+            sourceNote: "[[ref:ref_zao_scitani_dlouhomilov|SOkA Šumperk, 1921 Census (Nos. 79, 97, Medelské No. 4)|doc]]; [[ref:ref_prumysl_sumperk_postrelmov|Industrial excerpts: J. Vítek, V. Jossa, MEZ/MEP Postřelmov|inv]].",
+            actions: ["🏡 Medelské No. 4 (Foundryman)", "🏡 Dlouhomilov No. 97 (Locksmith)", "👥 Workers in Postřelmov"]
           }
         }
       }
     }
   },
   de: {
-    title: "Talchronik in Bildern: Die Geschichte von Lomigsdorf (Dlouhomilov), Dreihofen (Medelské) & Benke (Benkov) (1269–1949)",
-    subtitle: "Einundzwanzig illustrierte Szenen aus sieben Jahrhunderten von der Olmützer Urkunde 1269 bis 1949 – samt 7 Erwerbsbildern zu den Volkszählungen (1857–1921) • Klick zum Vergrößern",
+    title: "Talchronik in Bildern: Die Geschichte von Lomigsdorf (Dlouhomilov), Dreihofen (Medelské) & Benke (Benkov) (13. Jh.–1949)",
+    subtitle: "Vierundzwanzig illustrierte Szenen aus sieben Jahrhunderten von der Olmützer Urkunde und Kolonisationskarte [hyp] bis 1949 – samt 7 Erwerbsbildern (1857–1921) & regionalen Fabriken • Klick zum Vergrößern",
     pages: {
       "page-0": {
-        title: "Bogen I: Beginn der Besiedlung — Olmützer Burgurkunde & Kolonisationskarte (1269–1300)",
-        subtitle: "Von der Verleihung der Lokationsurkunden auf der Olmützer Burg und dem Aufbruch durch das Littauer Tor bis zur Gründung der Waldhufendörfer zwischen March, Dubitzko, Aussee und Lomigsdorf",
+        title: "Bogen I: Beginn der Besiedlung — Olmützer Burgurkunde & Kolonisationskarte (um 1275 [hyp.]–1300)",
+        subtitle: "Von der Verleihung der Lokationsprivilegien auf der Olmützer Burg und dem Aufbruch durch das Littauer Tor bis zur hypothetischen Anlage der Waldhufendörfer zwischen March, Dubitzko, Aussee und Lomigsdorf",
         panels: {
           "panel-00a": {
             location: "Olmützer Burg • Přemyslidenpalast & Littauer Tor",
-            title: "Verleihung der Lokationsurkunde & Aufbruch aus der Hanna",
+            title: "Verleihung der Lokationsurkunde & Aufbruch aus der Hanna [hyp]",
             realPhotoTitle: "Erbgericht Nr. 7 — Nachfolger des mittelalterlichen Lokatorenhofes",
-            narrator: "Der königliche Oberjägermeister und Landesgrenzvermesser Beneda von Dubitzko (1226–1269+, 1239 perambulator terrarum, Besitzer eines Adelshauses auf der Olmützer Burg 1267 sowie des persönlichen Gefolgsmanns Kunrátek – druho domini Benede 1263) steht 1269 Seite an Seite mit den Herren von Švábenice/Aussee und Drnovice. Aus seinem Kreis brach der Edelmann (nobilis minor) Dlúhomil aus der Hanna 1270–1277 zur Gründung von Lomigsdorf/Dlouhomilov auf.",
+            narrator: "Der königliche Oberjägermeister und Landesgrenzvermesser Beneda von Dubitzko (1226–1269+, 1239 perambulator terrarum, Besitzer eines Adelshauses auf der Olmützer Burg 1267 sowie des persönlichen Gefolgsmanns Kunrátek – druho domini Benede 1263) steht 1269 Seite an Seite mit den Herren von Švábenice/Aussee und Drnovice. Nach einer onomastisch-diplomatischen Hypothese [hyp] könnte aus seinem Kreis der Edelmann Dlúhomil 1270–1277 zur Gründung von Lomigsdorf aufgebrochen sein.",
             bubbles: [
               { speaker: "Oberjägermeister & Grenzvermesser Beneda von Dubitzko (1269)", text: "Nehmt diese gesiegelte Lokationsurkunde mit auf den Weg! Zieht durch das Littauer Tor von der March nach Norden und legt neue Dörfer in unserem Urwald an!" },
-              { speaker: "Edelmann Dlúhomil aus der Hanna", text: "Die Siedler stehen mit Pflügen, Äxten und Spaten bereit – über Dubitzko und Kolšov dringen wir ins Tal vor und vermessen meinen freien Edelhof!" }
+              { speaker: "Edelmann Dlúhomil aus der Hanna [hyp]", text: "Die Siedler stehen mit Pflügen, Äxten und Spaten bereit – über Dubitzko und Kolšov dringen wir ins Tal vor und vermessen meinen freien Edelhof!" }
             ],
-            sourceNote: "CDM II, S. 361 (Beneda perambulator terrarum 1239) • CDM III, S. 353 (Kunrátek druho 1263) & S. 391 (Haus auf der Olmützer Burg 1267) • CDM IV, S. 36 (1269) • Mürau 1266 (RBM II, Nr. 517).",
+            sourceNote: "[[ref:ref_mzd_1356_1447|CDM II–IV & RBM II|ed]]: Beneda perambulator terrarum 1239 (CDM II, S. 361), Kunrátek druho 1263 (CDM III, S. 353), Urkunde 1269 (CDM IV, S. 36); [[ref:ref_hosak_sramek_1970_1980|Hosák–Šrámek|lit]]; die Aufbruchsszene des Gründers Dlúhomil ist eine Rekonstruktion [hyp].",
             actions: ["📖 Kapitel I (Dlúhomil aus der Hanna)", "🏛️ Erbgericht (Nr. 7)", "⚙️ Mühle am Mühlgraben (Nr. 3)"]
           },
           "panel-00b": {
             location: "Einzugsgebiet von March & Loučka • Von Dubitzko & Kolšov bis Lomigsdorf, Benke, Sluhoňov & Hrabišín",
-            title: "Karte der mittelalterlichen Kolonisation, Benedas Gefolgschaft & Sümpfe bei Brünles",
+            title: "Karte der mittelalterlichen Kolonisation, Benedas Gefolgschaft & Sümpfe bei Brünles [hyp]",
             realPhotoTitle: "Stabiler Kataster 1834 — Fächer der mittelalterlichen Hufen im Tal von Lomigsdorf",
-            narrator: "Die Landschaft um die Loučka spiegelt alle vier Schichten um Beneda von Dubitzko wider, Jahrzehnte bevor Urenkel Ctibor Morava Burg Brünles (1335–1350) über dem Waldsumpf Brné (alttschech. brnie) erbaute: Magnaten benannten Benke/Benkov (Benek/Beneda über den trockenen Kamm Rohle–U Cikánského buku), Kolšov (Kojiš/Kojata) und Hrabišín; Edelmann Dlúhomil gründete Dlouhomilov (1270–1277); freie Druho-Gefolgsleute nährten Erbgerichte; Dienstleute sluhones (1263–1272) besiedelten Sluhoňov über dem Sumpf.",
+            narrator: "Ein hypothetisches Vierschichtenmodell [hyp] verknüpft die Ortsnamen rund um die Loučka lange vor dem Bau der Burg Brünles (1335–1350) über dem Waldsumpf Brné (alttschech. brnie): Magnaten entsprechen Benke/Benkov (Benek/Beneda), Kolšov (Kojiš/Kojata) und Hrabišín; Edelmann Dlúhomil steht für Dlouhomilov (1270–1277); freie Druho-Gefolgsleute für Erbgerichte; Dienstleute sluhones (1263–1272) für Sluhoňov über dem Sumpf.",
             bubbles: [
-              { speaker: "Edelleute & Siedler über Kolšov & Sluhoňov", text: "Die Sümpfe bei Brně umgehen wir über die trockenen Kämme! Oberhalb des Dienstorts Sluhoňov vermisst Dlúhomil Freihof, Mühle und Hufen (1270–1277) vor dem Zug Richtung Olešná!" },
-              { speaker: "Jäger & Siedler über Rohle & U Cikánského buku", text: "Ein zweiter Zug steigt von Dubitzko über Rohle und die Kammkreuzung auf die sonnige Hochfläche von Benedas Benke/Benkov, während Hrabiše von Aussee (1269–1275) Hrabišín besiedelt!" }
+              { speaker: "Edelleute & Siedler über Kolšov & Sluhoňov [hyp]", text: "Die Sümpfe bei Brně umgehen wir über die trockenen Kämme! Oberhalb des Dienstorts Sluhoňov vermisst Dlúhomil Freihof, Mühle und Hufen (1270–1277) vor dem Zug Richtung Olešná!" },
+              { speaker: "Jäger & Siedler über Rohle & U Cikánského buku [hyp]", text: "Ein zweiter Zug steigt von Dubitzko über Rohle und die Kammkreuzung auf die sonnige Hochfläche von Benke/Benkov, während Hrabiše von Aussee (1269–1275) Richtung Hrabišín hält!" }
             ],
-            sourceNote: "CDM II–IV (1229/1237 druho, 1263–1272 zluhones, 1269/1279) • MZA Brünn E 7 G 191 (1297 Lubominus de Dubich) • ZDO I–X (1356–1447) • Pfarre Dubitzko (1297–1722).",
+            sourceNote: "[[ref:ref_mzd_1356_1447|CDM II–IV, MZA E 7 & ZDO I–X|ed]] (1229/1237 druho, 1263–1272 zluhones, 1269/1279); [[ref:ref_hosak_sramek_1970_1980|Hosák–Šrámek|lit]]; Kolonisationswege und Schichtenmodell sind Forschungshypothese [hyp].",
             actions: ["🗺️ Stabiler Kataster (1834)", "🏘️ Dreihofen / Medelské Nr. 3 (ab 1385)", "⛪ Kapelle in Benke"]
           }
         }
@@ -1341,27 +1387,27 @@ i18nData.comic = {
             actions: ["🗺️ Karte von 1764", "📖 Kapitel I der Chronik", "⛪ Kapelle in Benke (Benkov)"]
           },
           "panel-03": {
-            location: "Lomigsdorf Nr. 1 (Kirche) & Nr. 2 (Pfarrhof)",
-            title: "Die Wanderung der Pfarre & Der Bau der Allerheiligenkirche",
-            realPhotoTitle: "Pfarrkirche Allerheiligen (Nr. 1) & Barocker Pfarrhof (Nr. 2)",
-            narrator: "Jahrhundertelang gingen die Talbewohner zu Taufen und Trauungen nach Dubitzko (Dubicko) und 1763–1784 über den Berg nach Rohle. Zwischen 1770 und 1784 errichteten sie die spätbarocke Allerheiligenkirche (Nr. 1) und den Pfarrhof (Nr. 2), wo fortan die Matriken Zá II 1–10 geführt wurden.",
+            location: "Lomigsdorf – Allerheiligenkirche Nr. 1 & Pfarrhof Nr. 47 (sowie ehem. Nr. 2)",
+            title: "Die Wanderung der Pfarre & Die Geburt der Allerheiligenkirche",
+            realPhotoTitle: "Pfarrkirche Allerheiligen (Nr. 1) & Pfarrhauskomplex",
+            narrator: "Jahrhundertelang gingen die Talbewohner bis 1720–1722 nach Dubitzko (Dubicko) und dann bis 1785/1786 über den Berg nach Rohle [[ref:ref_zao_matriky_dubicko_rohle_1650_1785|Matriken Dubitzko & Rohle|doc]]. Nach dem Bau der spätbarocken Allerheiligenkirche in den Jahren 1767–1770 [[ref:ref_npu_uskp2350|ÚSKP 26886/8-865|doc]] brachten die josephinischen Reformen 1784–1786 die selbständige Lokalie mit eigenen Matriken Zá II 1–10 [[ref:ref_zao_matriky|ZAO Zá II|doc]], dem Pfarrhaus Nr. 47 (traditionell mit Komplex Nr. 2 verknüpft) und der Schule (Nr. 12).",
             bubbles: [
-              { speaker: "Katholischer Geistlicher (1784)", text: "Anno Domini 1784 eröffne ich die erste Geburts-, Trauungs- und Sterbematrik direkt im neuen Pfarrhof Nr. 2 in Lomigsdorf!" },
-              { speaker: "Bewohner des Tals", text: "Endlich müssen wir die Neugeborenen im Winter nicht mehr durch Schneewehen nach Dubitzko oder Rohle tragen – die Glocke von Allerheiligen läutet über unserem Dorfplatz." }
+              { speaker: "Erster Lokalkaplan (1786)", text: "Anno Domini 1786 eröffne ich den ersten Band unserer eigenen Geburts-, Trauungs- und Sterbematrik Zá II 1 direkt hier in der neuen Seelsorgestation in Lomigsdorf!" },
+              { speaker: "Bewohner des Tals", text: "Endlich müssen wir die Neugeborenen im Winter nicht mehr über die Berge nach Dubitzko oder Rohle tragen – die Glocke von Allerheiligen läutet über unserem Dorfplatz." }
             ],
-            sourceNote: "Matriken Dubitzko (ab 1617), Hohenstadt (ab 1649), Rohle (1763–1785) & Lomigsdorf Zá II 1 (ab 1784) • Kulturdenkmal Nr. 1 (ÚSKP 26886/8-865).",
-            actions: ["⛪ Kirche Nr. 1", "🏛️ Barocker Pfarrhof Nr. 2", "📖 Kapitel II der Chronik"]
+            sourceNote: "[[ref:ref_zao_matriky|ZAO Olmütz, Pfarre Dlouhomilov, Sign. Zá II 1 (G 1786–1855)|doc]] • [[ref:ref_zao_matriky_dubicko_rohle_1650_1785|Matriken Dubitzko & Rohle|doc]] • Volkszählung Nr. 47 (Pfarramt) • [[ref:ref_npu_uskp2350|Kulturdenkmal ÚSKP 26886/8-865|inv]].",
+            actions: ["⛪ Kirche Nr. 1", "🏛️ Pfarrei Nr. 47", "📖 Kapitel II der Chronik"]
           },
           "panel-04": {
             location: "Bauerngut Nr. 29 (Dvořák) & Prag",
             title: "Vom Grundbuch 1679 zum Doktor der Rechte in Prag",
-            realPhotoTitle: "Denkmalgeschütztes Bauerngut Nr. 29 (Hof Dvořák) & Kataster 1834",
-            narrator: "Im Grundbuch von 1679 für Lomigsdorf und Dreihofen (Inv.-Nr. 164, Fol. 194 / Scan 191, vorjosephinische Nr. 12) beginnt auf Haus Nr. 29 der Abschnitt „Grunt Pawla Dworzaka“. Fast zwei Jahrhunderte später, bei der Volkszählung 1857, lässt Bauer Johann Dvořák (*1795) stolz eintragen, dass sein älterer Sohn Jan (*1826) in Prag Jus studiert („Jurist in Prag II“, später JUDr.).",
+            realPhotoTitle: "Denkmalgeschütztes Bauerngut Nr. 29 (Hof Dvořák) & Kataster 1834 (st. 63 & st. 62)",
+            narrator: "Im Grundbuch von 1679 für Lomigsdorf und Dreihofen (Inv.-Nr. 164, Fol. 194 / Scan 191, vorjosephinische Nr. 12) beginnt auf dem späteren Haus Nr. 29 der Abschnitt „Grunt Pawla Dworzaka“ (ältere Vorfahren bereits im Lahnenregister 1654–1677) [[ref:ref_mza_pozemkove|Grundbuch 1679|doc]]. Fast zwei Jahrhunderte später, bei der Volkszählung 1857, lässt Bauer Johann Dvořák (*1795) eintragen, dass sein älterer Sohn Jan (*1826) in Prag Jus studiert („Jurist in Prag II“, 1869 als „Doktor“ geführt) [[ref:ref_zao_scitani_dlouhomilov|VZ 1857|doc]].",
             bubbles: [
-              { speaker: "Johann Dvořák (*1795, Bauer auf Nr. 29)", text: "Seit 1679 hält unser Geschlecht diesen Hof Nr. 29 – der jüngere Sohn Alois übernimmt die Wirtschaft, und der ältere Jan studiert die Rechte in Prag!" },
+              { speaker: "Johann Dvořák (*1795, Bauer auf Nr. 29)", text: "Seit 1679 hält unser Geschlecht diesen Hof Nr. 29 (Kataster st. 63 & Scheune st. 62) – der jüngere Sohn Alois übernimmt die Wirtschaft, und der ältere Jan studiert die Rechte in Prag!" },
               { speaker: "Dr. Jan Dvořák (*1826)", text: "Auch in den Prager Hörsälen und Gerichtsstuben bleibe ich ein Bauernsohn vom Stammhof Nr. 29 in Lomigsdorf." }
             ],
-            sourceNote: "Grundbuch Lomigsdorf Inv.-Nr. 164, Fol. 194 (Scan 191, 1679) & Inv.-Nr. 207, Fol. 126–133 • Volkszählung 1857 & 1869 Nr. 29 • Kulturdenkmal Nr. 29.",
+            sourceNote: "[[ref:ref_mza_pozemkove|Grundbuch Lomigsdorf Inv.-Nr. 164, Fol. 194 (Scan 191, 1679) & Inv.-Nr. 207|doc]] • [[ref:ref_cuzk_stabilni_katastr|Stabiler Kataster 1834 (st. 63 & 62)|doc]] • [[ref:ref_zao_scitani_dlouhomilov|Volkszählung 1857 & 1869 Nr. 29|doc]] • [[ref:ref_npu_uskp2350|Kulturdenkmal ÚSKP 19977/8-869|inv]].",
             actions: ["🏡 Bauerngut Nr. 29", "👤 Profil Dr. Jan Dvořák (*1826)", "📜 Grundbuch 1679"]
           }
         }
@@ -1461,22 +1507,22 @@ i18nData.comic = {
             narrator: "Neben den großen Bauern lebten im Tal geschickte Handwerker und Textilarbeiter: In der Schmiede Nr. 110 beschlug Schmiedemeister František Berka (*1866) mit seinem Sohn Jan die Pferde, in Nr. 46 lebte der Maurer Jan Dvořák (*1873) bei seinen Eltern, und aus Dreihofen (Medelské) Nr. 1 pendelte die Familie Minář täglich in die Oberleithner-Bleiche und Weberei nach Mährisch Schönberg (Šumperk).",
             bubbles: [
               { speaker: "Schmiedemeister František Berka (*1866, Nr. 110)", text: "Halt das Schmiedefeuer heiß, Jan! Die Bauern aus Lomigsdorf und Dreihofen brauchen vor der Frühjahrssaat scharfe Pflugscharen und feste Hufeisen." },
-              { speaker: "Garnbleicher Jan Minář (*1861, Dreihofen Nr. 1)", text: "Und wir aus dem Weiler Dreihofen brechen im Morgengrauen zur Bleiche und Weberei von Eduard Oberleithner nach Mährisch Schönberg auf!" }
+              { speaker: "Garnbleicher Jan Minář (*1876, Dreihofen Nr. 1)", text: "Und wir aus dem Weiler Dreihofen brechen im Morgengrauen zur Bleiche und Weberei von Eduard Oberleithner nach Mährisch Schönberg auf!" }
             ],
-            sourceNote: "Volkszählung 1900, 1910 & 1921 von Nr. 110, Nr. 46 & Dreihofen Nr. 1–2 (ZAO Opava).",
+            sourceNote: "[[ref:ref_zao_scitani_dlouhomilov|Volkszählungen 1900, 1910 & 1921 (Nr. 110, Nr. 46 & Dreihofen / Medelské Nr. 1–2, SOkA Šumperk / ZAO)|doc]].",
             actions: ["🔨 Schmiede Nr. 110 (Berka)", "🏡 Dreihofen / Medelské Nr. 1 (Minář)", "👤 František Berka (*1866)"]
           },
           "panel-09": {
             location: "Höhendorf Benke (Benkov) & Sprachgrenze (1906)",
             title: "Tschechisches Tal & Deutscher Kamm: Nachbarn an der Sprachgrenze",
             realPhotoTitle: "Chytils Nationalitätenkarte von 1906 – Rotes Lomigsdorf & Grünes Benke",
-            narrator: "Chytils Nationalitätenkarte von 1906 zeigt deutlich die historische Sprachgrenze: Lomigsdorf (Dlouhomilov) und Dreihofen (Medelské) im Tal sind tschechisch (rot), während das Höhendorf Benke (Benkov) auf dem Kamm rein deutschsprachig (grün) ist. Dennoch teilten beide Gemeinden dieselbe Pfarrkirche Allerheiligen, schickten Kinder auf „Handl“ zum Spracherwerb und wurden 1960 zu einer Gemeinde vereint.",
+            narrator: "Chytils Nationalitätenkarte von 1906 zeigt deutlich die historische Sprachgrenze [[ref:ref_mapy_20stol|Chytil-Karte 1906|doc]]: Lomigsdorf (Dlouhomilov) und Dreihofen (Medelské) im Tal sind überwiegend tschechisch (rot), während das Höhendorf Benke (Benkov) auf dem Kamm deutschsprachig (grün) ist [[ref:ref_csu_lexikon|Gemeindelexikon|doc]]. Kirchlich gehörte Benke bis 1932 nach Rohle und erst ab 1932 zur Allerheiligenkirche in Lomigsdorf [[ref:ref_zao_matriky|ZAO Zá II|doc]]; 1960 wurden beide Gemeinden vereinigt.",
             bubbles: [
-              { speaker: "Nachbar aus Benke (Benkov)", text: "Oben auf dem Kamm in Benke sprechen wir Deutsch, und rund um die Antoniuskapelle stehen die Höfe der Familien Kauer, Heger, Rössner und Blaschke." },
-              { speaker: "Nachbar aus Lomigsdorf (Dlouhomilov)", text: "Und am Sonntagmorgen treffen wir uns alle gemeinsam in der Allerheiligenkirche in Lomigsdorf – gute Nachbarn über die Sprachgrenze hinweg!" }
+              { speaker: "Nachbar aus Benke (Benkov)", text: "Oben auf dem Kamm in Benke sprechen wir Deutsch, und rund um die Kapelle mit Glockenturm stehen die Höfe der Familien Kauer, Heger, Rössner und Blaschke." },
+              { speaker: "Nachbar aus Lomigsdorf (Dlouhomilov)", text: "Und über den Feldweg besuchen wir uns über die Sprachgrenze hinweg – gute Nachbarn zwischen Tal und Kamm!" }
             ],
-            sourceNote: "Chytils Nationalitätenkarte von Mähren (1906) • Stabiler Kataster 1834 • Matriken für Benke (Benkov).",
-            actions: ["⛪ Kapelle hl. Antonius in Benke", "🗺️ Nationalitätenkarte 1906", "📖 Kapitel VIII der Chronik"]
+            sourceNote: "[[ref:ref_mapy_20stol|Chytils Nationalitätenkarte von Mähren (1906)|doc]] • [[ref:ref_zao_matriky|Matriken Rohle Zá VIII (bis 1932) & Dlouhomilov Zá II (ab 1932)|doc]] • [[ref:ref_npu_uskp2350|Kapelle ÚSKP 28584/8-871|inv]] • [[ref:ref_knobl_1931_benke|Knöbl 1931|lit]].",
+            actions: ["⛪ Kapelle mit Glockenturm in Benke", "🗺️ Nationalitätenkarte 1906", "📖 Kapitel VIII der Chronik"]
           },
           "panel-12": {
             location: "Bauerngut Nr. 22 & Tal von Lomigsdorf, Dreihofen & Benke",
@@ -1498,16 +1544,16 @@ i18nData.comic = {
         subtitle: "Vier Comic-Ansichten über den Wandel der Berufe in Lomigsdorf (Dlouhomilov), Dreihofen (Medelské) und Benke (Benkov) nach den Zählungen 1857, 1869, 1880 und 1890.",
         panels: {
           "panel-census-1857": {
-            year: "Zählung 1857",
-            location: "Blick SW→NO von Gut Nr. 29 durch das Tal über Kirche Nr. 1 zum Erbgericht Nr. 7 • 24 erhaltene Einträge",
+            year: "Zählung 1857 [Fragment]",
+            location: "Blick SW→NO von Gut Nr. 29 durch das Tal über Kirche Nr. 1 zum Erbgericht Nr. 7 • 24 erhaltene Einträge (nur 4 Bögen)",
             title: "1857: Freie Bauern nach Aufhebung der Robot, Gesinde & erster Jurastudent in Prag",
             realPhotoTitle: "Erbgericht Nr. 7 und benachbarte Bauerngüter in Lomigsdorf / Dlouhomilov",
-            narrator: "Neun Jahre nach Aufhebung der Robot (1848) ist Lomigsdorf noch rein agrarisch geprägt: Das Rückgrat bilden Grundbesitzer und das Erbgericht (25 % der Erfassten), mithelfende Familienangehörige (33,3 %) sowie Knechte und Mägde (12,5 %). Erbrichter Johann Merta (*1825) wirtschaftet mit Knecht Anton Fučík (*1833), Josef Pilch/Jílek auf Nr. 10 mit Knecht Johann Hošek, und vom Gut Nr. 29 geht Bauernsohn Johann Dvořák d. J. (*1826) als erster Hochschulstudent des Tals nach Prag („Jurist in Prag“).",
+            narrator: "Neun Jahre nach Aufhebung der Robot (1848) zeigen die 4 erhaltenen Bögen des Zählfragments 1857 (24 Einträge; Schätzung für das gesamte Tal ca. 1.000 Ew. [hyp]) ein rein agrarisches Tal: Das Rückgrat bilden Grundbesitzer und das Erbgericht (25 % der Erfassten), mithelfende Familienangehörige (33,3 %) sowie Knechte und Mägde (12,5 %). Erbrichter Johann Merta (*1825) wirtschaftet mit Knecht Anton Fučík (*1833), Josef Pilch/Jílek auf Nr. 10 mit Knecht Johann Hošek, und vom Gut Nr. 29 geht Bauernsohn Johann Dvořák d. J. (*1826) als erster Hochschulstudent des Tals nach Prag („Jurist in Prag“). [[ref:ref_zao_scitani_dlouhomilov|Zählung 1857 Karton 253|doc]]",
             bubbles: [
               { speaker: "Erbrichter Johann Merta (*1825, Nr. 7) & Bauer Josef Pilch (Nr. 10)", text: "Die Robot gehört der Vergangenheit an! Mit eigenen Pferden, Knechten und Mägden pflügen und ernten wir nun auf freien Bauernhufen vom Bach bis zum Wald." },
               { speaker: "Johann Dvořák d. J. (*1826, Nr. 29 – Jurist in Prag)", text: "Lebt wohl, Vater! Meine Brüder halten den Pflug auf Gut Nr. 29, und ich beweise in Prag, dass auch ein Lomigsdorfer Bauernsohn Doktor der Rechte werden kann." }
             ],
-            sourceNote: "SOkA Šumperk, Volkszählung 1857 (erhaltene Bögen Nr. 7, 10, 22, 29): 25 % Grundbesitzer, 33,3 % Familienhelfer, 12,5 % Gesinde, 4,2 % Ausgedinger, 4,2 % Hochschüler.",
+            sourceNote: "[[ref:ref_zao_scitani_dlouhomilov|SOkA Šumperk, Volkszählung 1857 (Karton 253, erhaltene Bögen Nr. 7, 10, 22, 29 – 24 Einträge)|doc]]: 25 % Grundbesitzer, 33,3 % Familienhelfer, 12,5 % Gesinde, 4,2 % Ausgedinger, 4,2 % Hochschüler; Schätzung vor 1869 ca. 1.000 Ew. [hyp].",
             actions: ["📊 Demografie & Zählung 1857", "👥 Register 1857", "🏛️ Erbgericht Nr. 7", "🏡 Bauerngut Nr. 29"]
           },
           "panel-census-1869": {
@@ -1520,7 +1566,7 @@ i18nData.comic = {
               { speaker: "Schankwirtin Johanna Katzerová, Fleischer Antonín & Händler Josef Polách", text: "Bier vom Fass und frisches Fleisch stehen bereit – und auf meinem Schubkarren liegen Körbe voller Bauernbutter und Eier für den Stadtmarkt!" },
               { speaker: "Hebamme Františka Kauerová (*1830) & Flachsspinnerinnen", text: "Gott segne das neugeborene Kind! Und wir beide eilen schon mit den Flachsgarnen zur Schicht in die mechanische Spinnerei." }
             ],
-            sourceNote: "SOkA Šumperk, Volkszählung 1869 (Karton 300, Nr. 7, 10, 22, 29 – 56 erfasste Personen; Gesamtgemeinde 982 Ew. in 122 Häusern).",
+            sourceNote: "[[ref:ref_zao_scitani_dlouhomilov|SOkA Šumperk, Volkszählung 1869 (Karton 300, Nr. 7, 10, 22, 29 – 56 erfasste Personen)|doc]]; [[ref:ref_csu_lexikon|ČSÚ Historisches Lexikon: Gesamtgemeinde 982 Ew. in 122 Häusern (663 Lomigsdorf + 319 Benke)|doc]].",
             actions: ["📊 Demografie & Zählung 1869", "👥 Register 1869", "🏛️ Erbgericht Nr. 7 (23 Ew.)"]
           },
           "panel-census-1880": {
@@ -1533,20 +1579,20 @@ i18nData.comic = {
               { speaker: "Schusterlehrling Alois Vitásek (*1864), Sattler Jan Horníček & Näherin Sidonie", text: "Unter dem Gewölbe blüht das Handwerk – fünfundvierzig Handwerker und Lehrlinge besohlen Schuhe, nähen Geschirre und schneidern neue Röcke für das Dorf!" },
               { speaker: "Spinnereitagelöhner (Antonín Dvořák Nr. 2 & Albert Pláček Nr. 54)", text: "Dreiundsechzig von uns spinnen bereits Flachs in den mechanischen Fabriken und bestellen am Abend das kleine Feld am Häusel." }
             ],
-            sourceNote: "SOkA Šumperk / ZAO Troppau, Volkszählung 1880 (NAD 1000, Inv.-Nr. 1476, Karton 330 – alle 96 Häuser / 735 erfasste / 699 anw. Ew.): 28,7 % Bauern & Familienhelfer, 16,2 % Gesinde & Tagelöhner, 10,5 % Flachsspinnerei (63) & Weberei (14), 10,3 % Handwerk, Post, Schule & Handel (76).",
+            sourceNote: "[[ref:ref_zao_scitani_dlouhomilov|SOkA Šumperk / ZAO Troppau, Volkszählung 1880 (NAD 1000, Inv.-Nr. 1476, Karton 330 – alle 96 Häuser / 735 erfasste / 699 anw. Ew.)|doc]]: 28,7 % Bauern & Familienhelfer, 16,2 % Gesinde & Tagelöhner, 10,5 % Flachsspinnerei (63) & Weberei (14), 10,3 % Handwerk, Post, Schule & Handel (76).",
             actions: ["📊 Demografie & Zählung 1880", "👥 Register 1880", "🏡 Anwesen Nr. 24", "🏡 Häusel Nr. 75 (Vitásek)"]
           },
           "panel-census-1890": {
             year: "Zählung 1890",
-            location: "Blick von W über die Straße zur östlichen Angerzeile (Nr. 8 links/N, Nr. 5 rechts/S) • 1.095 Ew. in 143 Häusern",
+            location: "Blick von W über die Straße zur östlichen Angerzeile (Nr. 8 links/N, Nr. 5 rechts/S) • 1.095 Einträge (807 Lomigsdorf + 288 Benke) in 143 Häusern",
             title: "1890: Haus-Leinenweber, Seidenweberinnen, Schneiderwerkstatt, Schmied, Heger & Nachtwächter",
             realPhotoTitle: "Klassizistischer Giebel des Anwesens Nr. 5 am Dorfanger von Lomigsdorf",
-            narrator: "Die vollständige Zählung 1890 (1.095 Einwohner!) zeigt den Höhepunkt von Haus- und Fabrikweberei: In den Stuben klappern die Webstühle von 37 Haus-Leinenwebern (Johann Lorenz, Josef Hönig, Steffan Urban, Hynek Churaný Nr. 29), 100 arbeiten in mechanischen Webereien und 17 weben in Mährisch Schönberg feine Seide (Benjamin Podhorný Nr. 51, Geschwister Braný Nr. 6). In Nr. 6 schneidert Meister Vincenc Braný mit drei Gesellen, vor Nr. 7 beschlägt Hufschmied František Vlach Pferde, 24 Händler verkaufen Waren und Butter, an der Schule Nr. 56 lehren Oberlehrer Josef Tiefenbach und Industrielehrerin Terezie Kolářová, Heger Josef Körner (Nr. 39) hütet den Wald und Nachtwächter Josef Krátký (Nr. 30) wacht über das Tal.",
+            narrator: "Die vollständige Zählung 1890 (807 erfasste / 772 anwesende in Dlouhomilov & Medelské + 288 erfasste / 273 anwesende in Benkov = 1.095 erfasste / 1.045 anwesende Ew.!) zeigt den Höhepunkt von Haus- und Fabrikweberei: In den Stuben klappern die Webstühle von 37 Haus-Leinenwebern (Johann Lorenz, Josef Hönig, Steffan Urban, Hynek Churaný Nr. 29), 100 arbeiten in mechanischen Webereien und 17 weben in Mährisch Schönberg feine Seide (Benjamin Podhorný Nr. 51, Geschwister Braný Nr. 6). In Nr. 6 schneidert Meister Vincenc Braný mit drei Gesellen, vor Nr. 7 beschlägt Hufschmied František Vlach Pferde, 24 Händler verkaufen Waren und Butter, an der Schule Nr. 56 lehren Oberlehrer Josef Tiefenbach und Industrielehrerin Terezie Kolářová, Heger Josef Körner (Nr. 39) hütet den Wald und Nachtwächter Josef Krátký (Nr. 30) wacht über das Tal.",
             bubbles: [
               { speaker: "Hausweber, Schneidermeister Vincenc Braný (Nr. 6) & Schmied František Vlach", text: "Seit Tagesanbruch surren Schiffchen und Spinnräder in den Stuben, in der Schneiderwerkstatt schneiden wir Tuch mit drei Gesellen und vor der Schmiede klingen die Hufeisen!" },
               { speaker: "Seidenweberinnen, Lehrerin Terezie Kolářová, Heger Körner & Nachtwächter Krátký", text: "In den Schönberger Fabriken weben wir feine Seide, 317 Kinder lernen Lesen und Nähen, und Heger samt Nachtwächter wachen über das ganze Dorf." }
             ],
-            sourceNote: "SOkA Šumperk, Volkszählung 1890 (143 Häuser, 1.095 Ew.): 137 Leinenweber, 17 Seidenweber, 16 Spinnerinnen, 111 Grundbesitzer, 24 Händler, 13 Schmiede & Schlosser, 11 Schneider.",
+            sourceNote: "[[ref:ref_zao_scitani_dlouhomilov|SOkA Šumperk, Volkszählung 1890 Dlouhomilov & Medelské (807 erfasste / 772 anw.)|doc]] & [[ref:ref_zao_scitani_benkov|Benkov (288 erfasste / 273 anw.)|doc]]: 1.095 erfasste Personen in 143 bewohnten Häusern (137 Leinenweber, 17 Seidenweber, 16 Spinnerinnen, 111 Grundbesitzer, 24 Händler, 13 Schmiede & Schlosser, 11 Schneider).",
             actions: ["📊 Demografie & Zählung 1890", "👥 Register 1890 (1.095 Ew.)", "🏡 Anwesen Nr. 5", "🏫 Schule Nr. 56"]
           }
         }
@@ -1554,32 +1600,32 @@ i18nData.comic = {
       "page-6": {
         era: "Zählung 1900–1921",
         title: "Erwerbsleben II: Jahrhundertwende, Garn- & Leinwandbleichen und Erste Republik",
-        subtitle: "Drei Comic-Ansichten aus der Blütezeit des Tals 1900 (1.140 Ew.), 1910 (historisches Maximum 1.177 Ew.) und der ersten tschechoslowakischen Zählung 1921 (1.031 Ew.).",
+        subtitle: "Drei Comic-Ansichten aus der Blütezeit des Tals 1900 (1.140 erfasste / 1.090 anwesende Ew.), 1910 (historisches Maximum 1.177 erfasste / 1.136 anwesende Ew.) und der ersten tschechoslowakischen Zählung 1921 (1.031 Ew.).",
         panels: {
           "panel-census-1900": {
             year: "Zählung 1900",
-            location: "Blick SW→NO von Gut Nr. 29 zum Hof Nr. 5 & Kirche Nr. 1 • 1.140 Ew. in 149 Häusern",
+            location: "Blick SW→NO von Gut Nr. 29 zum Hof Nr. 5 & Kirche Nr. 1 • 1.140 Einträge (866 Dlouhomilov + 274 Benkov) in 149 Häusern",
             title: "1900: Tischlermeister, Wagner, Postillon mit Horn, Eisenbahner & Hausweber",
             realPhotoTitle: "Bauerngut Nr. 29 – Heimat von Bürgermeister Alois Dvořák und Postillon Josef Dvořák",
-            narrator: "Um die Jahrhundertwende (1900, 1.140 Einwohner) blühen Holz- und Verkehrsberufe auf: In der Werkstatt Nr. 58 hobelt Tischlermeister František John mit Geselle Bedřich Pech und Lehrling Jarolím Sokl (Nr. 9), in Nr. 43 baut Wagnermeister Hynek Chura Wagen, in Nr. 78 schmiedet Jan Kupka und in Nr. 86 arbeitet Schlosser František Sadil. Von Gut Nr. 29 lenkt Bürgermeister Alois Dvořák die Gemeinde, Postillon Josef Dvořák bläst zur Abfahrt, Pfarrer P. František Kužela schreitet von Nr. 47 vorbei, und aus Benke Nr. 31 treten Eisenbahnschaffner Viktor Körner und Streckenarbeiter Richard Körner neben 40 Haus-Leinenwebern ihren Dienst an.",
+            narrator: "Um die Jahrhundertwende (1900: 866 erfasste / 847 anw. in Lomigsdorf & Dreihofen + 274 erfasste / 243 anw. in Benke = 1.140 erfasste / 1.090 anw. Ew.) blühen Holz- und Verkehrsberufe auf: In der Werkstatt Nr. 58 hobelt Tischlermeister František John mit Geselle Bedřich Pech und Lehrling Jarolím Sokl (Nr. 9), in Nr. 43 baut Wagnermeister Hynek Chura Wagen, in Nr. 78 schmiedet Jan Kupka und in Nr. 86 arbeitet Schlosser František Sadil. Von Gut Nr. 29 lenkt Bürgermeister Alois Dvořák die Gemeinde, Postillon Josef Dvořák bläst zur Abfahrt, Pfarrer P. František Kužela schreitet von Nr. 47 vorbei, und aus Benke Nr. 31 treten Eisenbahnschaffner Viktor Körner und Streckenarbeiter Richard Körner neben 40 Haus-Leinenwebern ihren Dienst an.",
             bubbles: [
               { speaker: "Tischlermeister František John (Nr. 58) & Wagnermeister Hynek Chura (Nr. 43)", text: "Fünfzehn Tischler und Zimmerleute zusammen mit elf Maurern bauen und möblieren neue Häuser im Tal – von Eichenfenstern und Stühlen bis zu stabilen Speichenrädern!" },
               { speaker: "Bürgermeister Alois Dvořák, Postillon Josef Dvořák (Nr. 29) & Schaffner Viktor Körner", text: "Posthorn und Eisenbahnlaterne verbinden nun unser Tal und vierzig Haus-Leinenweber mit der ganzen Welt!" }
             ],
-            sourceNote: "SOkA Šumperk, Volkszählung 1900 (149 Häuser, 1.140 Ew.): 138 Bauern, 54 Knechte & Mägde, 40 Haus-Leinenweber, 49 Fabriktextiler, 15 Tischler & Zimmerleute, 11 Maurer, 10 Schneider.",
+            sourceNote: "[[ref:ref_zao_scitani_dlouhomilov|SOkA Šumperk, Volkszählung 1900 Dlouhomilov & Medelské (866 erfasste / 847 anw.)|doc]] & [[ref:ref_zao_scitani_benkov|Benkov (274 erfasste / 243 anw.)|doc]]: 149 Häuser, 1.140 Einträge (138 Bauern, 54 Knechte & Mägde, 40 Haus-Leinenweber, 49 Fabriktextiler, 15 Tischler & Zimmerleute, 11 Maurer, 10 Schneider).",
             actions: ["📊 Demografie & Zählung 1900", "👥 Register 1900 (1.140 Ew.)", "🏡 Gut Nr. 29 (Bürgermeister & Postillon)", "🪑 Tischlerei Nr. 58 (Fr. John)"]
           },
           "panel-census-1910": {
             year: "Zählung 1910",
-            location: "Blick WNW vom östlichen Bach auf Kirche Nr. 1, Nr. 5, Nr. 8 & Kamm der Šebená • 1.177 Ew. (Höchststand!)",
+            location: "Blick WNW vom östlichen Bach auf Kirche Nr. 1, Nr. 5, Nr. 8 & Kamm der Šebená • 1.177 Einträge (Höchststand!)",
             title: "1910: Historischer Höchststand – 64 Garn- & Leinwandbleicher, 75 Hausweber & 15 Läden",
-            realPhotoTitle: "Tal von Lomigsdorf unter der Šebená – 1910 Heimat von rekordhaften 1.177 Einwohnern",
-            narrator: "Im Jahr 1910 erreicht das Tal sein absolutes Bevölkerungsmaximum (1.177 Personen in 146 Häusern), und die Textilerwerbsarbeit übertrifft erstmals die Landwirtschaft: 64 Einwohner arbeiten auf Garn- und Leinwandbleichen (Isidor & Božena Braný Nr. 110, Jan Minář Dreihofen Nr. 1), 75 weben daheim als Hausweber/Hausweberin und 130 arbeiten in Leinen-, Seiden- und Spinnfabriken (Familie Blažek & Ludmila Ptáčková Nr. 43). Fünfzehn Geschäfte versorgen das Dorf (Gemischtwaren Alois Rýznar Nr. 85, Butterhandel Anna Podhorná Nr. 110) und Zimmermeister Jan Podhorný (Nr. 110) richtet neue Dachstühle auf.",
+            realPhotoTitle: "Tal von Lomigsdorf unter der Šebená – 1910 Heimat von rekordhaften 1.177 erfassten / 1.136 anwesenden Einwohnern",
+            narrator: "Im Jahr 1910 erreicht das Tal sein absolutes Bevölkerungsmaximum (1.177 erfasste / 1.136 anwesende Personen in 146 Häusern), und die Textilerwerbsarbeit übertrifft erstmals die Landwirtschaft: 64 Einwohner arbeiten auf Garn- und Leinwandbleichen (Isidor & Božena Braný Nr. 110, Jan Minář Dreihofen Nr. 1), 75 weben daheim als Hausweber/Hausweberin und 130 arbeiten in Leinen-, Seiden- und Spinnfabriken (Familie Blažek & Ludmila Ptáčková Nr. 43). Fünfzehn Geschäfte versorgen das Dorf (Gemischtwaren Alois Rýznar Nr. 85, Butterhandel Anna Podhorná Nr. 110) und Zimmermeister Jan Podhorný (Nr. 110) richtet neue Dachstühle auf.",
             bubbles: [
               { speaker: "Leinwand- & Garnbleicher (Isidor & Božena Braný Nr. 110, Jan Minář Nr. 1) & Hausweberin", text: "Vierundsechzig Bleicher aus unserer Gemeinde bleichen und trocknen schneeweiße Leinwand und Garn, während fünfundsiebzig Hausweber an Handwebstühlen arbeiten!" },
               { speaker: "Kaufmann Alois Rýznar (Nr. 85), Butterhändlerin Anna & Zimmermann Jan Podhorný (Nr. 110)", text: "Fast zwölfhundert Menschen leben nun im Tal! Die Waagen in fünfzehn Läden stehen nicht still, und Zimmerleute errichten ein neues Dach nach dem anderen." }
             ],
-            sourceNote: "SOkA Šumperk, Volkszählung 1910 (146 Häuser, 1.177 Ew.): 130 Fabrikweber & Spinner, 75 Hausweber, 64 Garn- & Leinwandbleicher, 81 Bauern, 66 Gesinde, 15 Kaufleute.",
+            sourceNote: "[[ref:ref_zao_scitani_dlouhomilov|SOkA Šumperk, Volkszählung 1910 Dlouhomilov & Medelské|doc]] & [[ref:ref_zao_scitani_benkov|Benkov (275 erfasste / 250 anw.)|doc]]: 146 Häuser, 1.177 erfasste Personen (130 Fabrikweber & Spinner, 75 Hausweber, 64 Garn- & Leinwandbleicher, 81 Bauern, 66 Gesinde, 15 Kaufleute).",
             actions: ["📊 Demografie & Zählung 1910", "👥 Register 1910 (1.177 Ew.)", "🏡 Häusel Nr. 110 (Podhorný & Braný)", "🏪 Laden Nr. 85 (Rýznar)"]
           },
           "panel-census-1921": {
@@ -1587,13 +1633,59 @@ i18nData.comic = {
             location: "Blick NNW von SW entlang Nr. 8 (rechts/O) zu Kirche Nr. 1 (links/W) & Erbgericht Nr. 7 • 1.031 Ew. in 155 Häusern",
             title: "1921: Erste Republik – Oberleithner & Primavesi, Heizhaus ČSD, Bauarbeiter, Postmeisterin & Realschule",
             realPhotoTitle: "Denkmalgeschütztes Anwesen Nr. 8 – 1921 Wohnsitz von Bauer Isidor Braný & Bleicher Petr Dvořák",
-            narrator: "Die erste tschechoslowakische Zählung (15. 2. 1921, 1.031 Einwohner) nennt auch die Arbeitgeber namentlich: 117 Textilarbeiter pendeln zu Eduard Oberleithner & Söhne in Mährisch Schönberg (Bleicher Jan Minář Dreihofen Nr. 1, Alois Nejedlý Nr. 2, Antonín Koš Nr. 4, Petr Dvořák Nr. 8; Weberinnen Marie Vénosová Nr. 4, Františka Minářová Nr. 12), Primavesi (Marie Sadilová Nr. 9), die Seidenwebereien Fel. Reiter und Frybyc oder Seidls Spinnerei in Sudkov (Anna Jílková Nr. 43). Neunzehn Männer arbeiten bei den Staatsbahnen ČSD (Josef Vénos Nr. 4 im Heizhaus Šumperk, František Gecl Nr. 44) und im Straßenbau (Adolf Minář), Bauhandwerker bei den Baumeistern Gässinger, Strohal und Kučera, Holzhauer Michal Kantor (Nr. 60) und Jan Pospíšil (Nr. 100) im Forst, in Nr. 56 amtiert Oberpostmeisterin Emilie Pospíšilová neben Schulleiter Engelbert Pospíšil, und die Schüler Josef Koš (Nr. 4), Antonín Vitásek (Nr. 57) und Karel Šafář (Nr. 88) besuchen die Schönberger Realschule.",
+            narrator: "Die erste tschechoslowakische Zählung (15. 2. 1921, 1.031 Einwohner) nennt auch die Arbeitgeber namentlich: 117 Textilarbeiter pendeln zu Eduard Oberleithner & Söhne in Mährisch Schönberg (Bleicher Jan Minář Dreihofen Nr. 1, Alois Nejedlý Nr. 2, Antonín Koš Nr. 4, Petr Dvořák Nr. 8; Weberinnen Marie Vénosová Nr. 4, Františka Minářová Nr. 12), Primavesi (Marie Sadilová No. 9), die Seidenwebereien Fel. Reiter und Frybyc oder Seidls Spinnerei in Sudkov (Anna Jílková Nr. 43). Neunzehn Männer arbeiten bei den Staatsbahnen ČSD (Josef Vénos Nr. 4 im Heizhaus Šumperk, František Gecl Nr. 44) und im Straßenbau (Adolf Minář), Bauhandwerker bei den Baumeistern Gässinger, Strohal und Kučera, Holzhauer Michal Kantor (Nr. 60) und Jan Pospíšil (Nr. 100) im Forst, in Nr. 56 amtiert Oberpostmeisterin Emilie Pospíšilová neben Schulleiter Engelbert Pospíšil, und die Schüler Josef Koš (Nr. 4), Antonín Vitásek (Nr. 57) und Karel Šafář (Nr. 88) besuchen die Schönberger Realschule.",
             bubbles: [
               { speaker: "Bauarbeiter, Holzhauer Michal Kantor (Nr. 60) & Postmeisterin Emilie Pospíšilová (Nr. 56)", text: "In der jungen Republik haben wir in Dlouhomilov unser eigenes Postamt! Zimmerleute und Maurer gehen mit Bauplänen auf Baustellen, Holzhauer ins Brünleser Revier und die Buben in die Schönberger Realschule." },
               { speaker: "Bleicher & Weberinnen bei Oberleithner und Eisenbahner Josef Vénos (Nr. 4, Heizhaus)", text: "Und wir brechen aus dem Tal und Dreihofen zur Frühschicht auf – über hundert bei Oberleithner und Primavesi und neunzehn bei der Staatsbahn und im Heizhaus!" }
             ],
-            sourceNote: "SOkA Šumperk, Volkszählung 15. 2. 1921 (155 Häuser, 1.031 Ew.): 117 Fabriktextilarbeiter & Bleicher (Oberleithner, Primavesi, Reiter, Seidl), 30 Hausweber, 90 Bauern, 51 Gesinde, 19 Bahn-/Straßenarbeiter.",
+            sourceNote: "[[ref:ref_zao_scitani_dlouhomilov|SOkA Šumperk, Volkszählung 15. 2. 1921 Dlouhomilov & Medelské (820 Ew.)|doc]] & [[ref:ref_zao_scitani_benkov|Benkov (211 Ew.)|doc]]: 155 Häuser, 1.031 Ew. (117 Fabriktextilarbeiter & Bleicher, 30 Hausweber, 90 Bauern, 51 Gesinde, 19 Bahn-/Straßenarbeiter).",
             actions: ["📊 Demografie & Zählung 1921", "👥 Register 1921 (1.031 Ew.)", "🏡 Anwesen Nr. 8", "📮 Schule & Postamt Nr. 56"]
+          }
+        }
+      },
+      "page-7": {
+        era: "1864–heute",
+        title: "Fabriken unserer Region: In welchen Betrieben man arbeitete und was daraus wurde",
+        subtitle: "Drei großformatige Szenen über die Industriebetriebe, die Generationen von Familien aus Lomigsdorf, Dreihofen und Benke ernährten – und über ihren Wandel zu Moravolen, Hedva und MEZ Postřelmov.",
+        panels: {
+          "panel-factory-oberleithner": {
+            year: "um 1900 (→ heute)",
+            location: "Mährisch Schönberg (Bleichen in Temenitz & am Brattersdorfer Bach) • 8 km Fußweg",
+            title: "Bleichen & Webereien von Eduard Oberleithner: Vom Leinenbetrieb zu MORAVOLEN",
+            realPhotoTitle: "Tal von Dlouhomilov, Ausgangspunkt des frühmorgendlichen Arbeiterwegs nach Šumperk",
+            narrator: "Der mit Abstand größte Arbeitgeber der Bewohner von Dlouhomilov und Benkov war das Schönberger Textilhaus Eduard Oberleithner & Söhne. Über 100 Leinwand- und Garnbleicher, Spinnerinnen und Weberinnen sind in den Zählbögen belegt. Nach 1945 verstaatlicht, bildeten die Werke das Stammwerk 01 und die Direktion des Nationalunternehmens MORAVOLEN, nach 1990 privatisiert als Moravolen a.s.",
+            bubbles: [
+              { speaker: "Bleichereiarbeiterin aus Dlouhomilov", text: "Wir brechen noch im Dunkeln auf, bevor über der Šebená die Sonne aufgeht. In der Schönberger Bleiche der Oberleithners duftet es nach Lauge und reinem Leinengarn – harte Arbeit, aber sie ernährt unsere ganzen Familien." },
+              { speaker: "Bleichmeister (Mährisch Schönberg)", text: "Breitet die Leinwand gleichmäßig auf den Bleichwiesen am Bach aus! Schönberger Leinwand und Damast von Oberleithner sind in der ganzen Monarchie berühmt." }
+            ],
+            sourceNote: "[[ref:ref_zao_scitani_dlouhomilov|SOkA Šumperk, Zählungen 1880–1921 (über 100 Einträge für Oberleithners Bleichen)|doc]]; [[ref:ref_prumysl_sumperk_postrelmov|Regionale Industrie-Exzerpte & Bestand Moravolen Šumperk n.p.|inv]].",
+            actions: ["👥 Arbeiter bei Oberleithner", "📊 Demografie der Bleichen", "📖 Kapitel XII in der Chronik"]
+          },
+          "panel-factory-sudkov": {
+            year: "um 1900 (→ heute)",
+            location: "Zautke (Sudkov) am Teich unterhalb von Burg Brünles • 3 km über den Kamm von Dreihofen",
+            title: "Mechanische Flachsspinnerei Ignaz Seidl in Sudkov: Moravolen Werk 04 & heutige SITEX",
+            realPhotoTitle: "Weiler Medelské (Dreihofen) und der Kammweg Richtung Sudkov",
+            narrator: "Für Dreihofen (Medelské) und Unter-Lomigsdorf war die 1860–1864 von Ignaz Seidl am Mühlgraben der March gegründete Flachs- und Baumwollspinnerei in Sudkov (Zautke) die nächste Fabrik. Dutzende Spinnerinnen aus dem Tal sind in den Zählbögen verzeichnet. Nach 1945 wurde sie Werk 04 Sudkov von Moravolen und arbeitete nach 1990 als Sudkovská textilní a.s. bzw. SITEX s.r.o. weiter.",
+            bubbles: [
+              { speaker: "Spinnerin aus Dreihofen (Medelské)", text: "Über den Hügel von Dreihofen hinab zu Seidls Spinnerei unterhalb von Brünles dauert der Weg kaum eine halbe Stunde. Das Rattern hunderter Spindeln und feiner Flachsstaub – das ist unser tägliches Brot." },
+              { speaker: "Vorarbeiter in Seidls Spinnerei (Sudkov)", text: "Der Werkgraben treibt die Turbine auf Hochtouren und Güterwagen warten schon auf Sudkover Garn und Segeltuch – die Schicht an den mechanischen Stühlen beginnt!" }
+            ],
+            sourceNote: "[[ref:ref_zao_scitani_dlouhomilov|SOkA Šumperk, Zählungen 1890–1921 (Spinnerei Ignaz & Norbert Seidl in Sudkov)|doc]]; [[ref:ref_prumysl_sumperk_postrelmov|Industrie-Exzerpte & Moravolen Werk 04 Sudkov|inv]].",
+            actions: ["👥 Arbeiter in Sudkov", "🗺️ Karte: Medelské & Sudkov", "📖 In der Chronik lesen"]
+          },
+          "panel-factory-postrelmov": {
+            year: "um 1910–1921 (→ heute)",
+            location: "Groß Heilendorf (Postřelmov, am Bahnhof) & Mährisch Schönberg • Maschinenbau & Elektrotechnik",
+            title: "Maschinenfabrik J. Vítek & Gießerei V. Jossa: Entstehung von MEZ Postřelmov (MEP) & HEDVA",
+            realPhotoTitle: "Bäuerliches Hinterland von Dlouhomilov im Kontrast zur modernen Industrie",
+            narrator: "Zu Beginn des 20. Jahrhunderts entstand am Bahnhof von Postřelmov neben der Textilindustrie auch der Maschinenbau: 1901 gründete Josef Vítek eine Fabrik für Sämaschinen, Landmaschinen und Seidenwebstühle, Viktor Jossa betrieb eine Metallgießerei. Bei Vítek lernten Schlosser aus Dlouhomilov (Josef Kožoušek Nr. 97, Antonín Katcer Nr. 79), und Gießer Karel Matějček wohnte in Medelské Nr. 4. Nach 1948 ging daraus das Nationalunternehmen MEZ Postřelmov (heute MEP Postřelmov & MEP Slévárna a.s.) sowie aus den Schönberger Seidenwebereien (Vinciguerra, Frybyc) das Unternehmen HEDVA hervor.",
+            bubbles: [
+              { speaker: "Gießer Karel Matějček (Medelské Nr. 4)", text: "Vom Flachs und Leinen zu Eisen und Stahl! In Postřelmov bei Herrn Vítek und in der Gießerei von Herrn Jossa gießen wir Gussrahmen und Zahnräder für neue Landmaschinen und mechanische Webstühle." },
+              { speaker: "Schlosserlehrling aus Dlouhomilov (Nr. 97)", text: "Wer heute an der Drehbank und am Gießereiofen hier an der Bahn in Postřelmov lernt, hat ein modernes Handwerk für die Zukunft sicher!" }
+            ],
+            sourceNote: "[[ref:ref_zao_scitani_dlouhomilov|SOkA Šumperk, Zählung 1921 (Nr. 79, 97, Medelské Nr. 4)|doc]]; [[ref:ref_prumysl_sumperk_postrelmov|Industrie-Exzerpte: J. Vítek, V. Jossa, MEZ/MEP Postřelmov|inv]].",
+            actions: ["🏡 Medelské Nr. 4 (Gießer)", "🏡 Dlouhomilov Nr. 97 (Schlosser)", "👥 Arbeiter in Postřelmov"]
           }
         }
       }
@@ -1606,58 +1698,59 @@ i18nData.people = {
     "p_alois_dvorak_1830": {
       categoryLabel: "Estate Holder / Farmer",
       role: "Farmer on Own Estate & Linen Weaver",
-      father: "Johann Dvořák (*1795)",
+      father: "Johann Dvořák (*ca. 1795)",
       mother: "Elisabeth Frank (*ca. 1800)",
       spouse: "Magdalena Dvořáková (*1830)",
       children: ["Jan Dvořák (*1866)", "Emílie Dvořáková (*1870)", "Josef Dvořák (*1874)"],
-      biography: "Prominent farmer at Peasant Farmstead No. 29 in the second half of the 19th century. Alongside farming, he also practiced linen weaving. He lived to the age of 78 and died in Dlouhomilov in 1908.",
+      biography: "Prominent farmer at Peasant Farmstead No. 29 in the second half of the 19th century. Alongside farming, he also practiced linen weaving [[ref:ref_zao_scitani_dlouhomilov|1890 Census|doc]]. His exact death date between two homonymous Alois Dvořák entries at No. 29 in Index Zá II 7 (Oct 14, 1905 vs. Dec 1, 1908) remains provisional [hyp] pending inspection of the death register folios [[ref:ref_zao_matriky|ZAO Zá II 7|doc]].",
       events: [
-        { type: "Birth", date: "Sep 2, 1830", place: "Dlouhomilov No. 29", description: "Birth and baptism at All Saints' Church in Dlouhomilov. Father Johann Dvořák (peasant farmer), mother Elisabeth née Frank.", translation: "Born and baptized on Sep 2, 1830: Alois. Catholic, male, legitimate. Father: Johann Dvořák, local farmer. Mother: Elisabeth, daughter of Georg Frank, smallholder of Dlouhomilov.", scanTitle: "Birth Register (1830) – Baptism of Alois Dvořák" },
+        { type: "Birth", date: "Sep 2, 1830", place: "Dlouhomilov No. 29", description: "Birth and baptism at All Saints' Church in Dlouhomilov [[ref:ref_zao_matriky|ZAO Zá II 1|doc]]. Father Johann Dvořák (peasant farmer), mother Elisabeth née Frank.", translation: "Born and baptized on Sep 2, 1830: Alois. Catholic, male, legitimate. Father: Johann Dvořák, local farmer. Mother: Elisabeth, daughter of Georg Frank, smallholder of Dlouhomilov.", scanTitle: "Birth Register (1830) – Baptism of Alois Dvořák" },
         { type: "Marriage", date: "ca. 1858", place: "Dlouhomilov", description: "Marriage to Magdalena (*1830)." },
-        { type: "Population Census", date: "Dec 31, 1890", place: "Dlouhomilov No. 29", description: "Recorded as head of household and farmer/weaver with wife Magdalena and children Jan, Josef, and Emílie.", scanTitle: "1890 Census – Household of Alois Dvořák" },
-        { type: "Death", date: "Oct 14, 1908", place: "Dlouhomilov No. 29", description: "Died at age 78 of old age. Buried at the local cemetery by All Saints' Church.", translation: "Died Oct 14, 1908, buried Oct 16. Alois Dvořák, retiree and former farmer at Dlouhomilov No. 29, legitimate son of Johann Dvořák, farmer in Dlouhomilov. Cause of death: old age.", scanTitle: "Death Register (1908) – Death Entry of Alois Dvořák" }
+        { type: "Population Census", date: "Dec 31, 1890", place: "Dlouhomilov No. 29", description: "Recorded as head of household and farmer/weaver with wife Magdalena and children Jan, Josef, and Emílie [[ref:ref_zao_scitani_dlouhomilov|1890 Census|doc]].", scanTitle: "1890 Census – Household of Alois Dvořák" },
+        { type: "Death", date: "Oct 14, 1905 / Dec 1, 1908", place: "Dlouhomilov No. 29", description: "In the Dlouhomilov Death Index (Zá II 7, scan 342), two homonymous Alois Dvořák entries appear under No. 29: Oct 14, 1905 (p. 63) and Dec 1, 1908 (p. 74; Alois *Feb 4, 1839, brother of Karel of No. 77). Exact disambiguation requires checking death register pp. 63 & 74 [hyp] [[ref:ref_zao_matriky|ZAO Zá II 7 Index|doc]].", scanTitle: "Death Index Zá II 7 (Letter D) – Alois Dvořák No. 29 (1905 / 1908)" }
       ]
     },
     "p_johann_dvorak_1795": {
-      lifeSpan: "1795 – ca. 1865",
+      lifeSpan: "ca. 1795 – Apr 4, 1868",
       categoryLabel: "Estate Holder / Farmer",
       role: "Master of Farmstead No. 29 (Grundbesitzer / Hausbesitzer)",
-      father: "Pavel Dvořák (18th-century estate holder)",
-      mother: "Unknown",
-      spouse: "Elisabeth Frank (*ca. 1800)",
+      father: "Jan Dvořák (farmer at No. 29 from 1777, son of magistrate Pavel Dvořák)",
+      mother: "Marianna Dvořáková",
+      spouse: "Elisabeth Frank (*ca. 1800, marriage contract 1819/1820)",
       children: ["Dr. Jan Dvořák (*1826)", "Alois Dvořák (*1830)", "Karel Dvořák (*1839)"],
-      biography: "Master of Farmstead No. 29 in the first half of the 19th century at the time of the 1834 Stable Cadastre. His eldest son Jan studied law in Prague and earned a doctorate of laws (JUDr.).",
+      biography: "Master of Farmstead No. 29 in the first half of the 19th century; took over the farmstead after his late father Jan in 1819 for 2,000 fl. W.W. (ZAO Land Book Inv. 207) [[ref:ref_mza_pozemkove|Land Book Inv. 207|doc]], farmed at the 1834 Stable Cadastre (parcels st. 63 & st. 62) [[ref:ref_cuzk_stabilni_katastr|1834 Cadastre|doc]], and in 1857 recorded his eldest son Jan (*1826) as 'Jurist in Prag II' [[ref:ref_zao_scitani_dlouhomilov|1857 Census|doc]].",
       events: [
-        { type: "Birth", date: "Aug 2, 1795", place: "Dlouhomilov No. 29", description: "Birth record at the ancestral farmstead in the Dlouhomilov parish birth register.", translation: "Born and baptized Aug 2, 1795: Johann. Catholic, legitimate. Father: Georg Dvořák, smallholder. Mother: Elisabeth née Frank. Godparents: Johann Wölfl, hereditary magistrate; Anna, wife of Joseph Schaniel.", scanTitle: "Birth Register (1795) – Dvořák Family" },
-        { type: "Land Register / Cadastre", date: "1834", place: "Dlouhomilov No. 29", description: "Recorded in the 1834 Stable Cadastre (Imperial Imprint) for building parcel st. 38 as Rustikal-Besitzer (peasant estate holder).", translation: "Building parcel No. 38, courtyard and house No. 29. Rustical holder: Johann Dvořák, farmer in Lomigsdorf.", scanTitle: "1834 Imperial Imprint – Building Parcel st. 38 (No. 29)" },
-        { type: "Population Census", date: "Oct 31, 1857", place: "Dlouhomilov No. 29", description: "Recorded as Hausbesitzer / Grundbesitzer. The sheet lists his sons Johann (*1826, Jurist in Prag) and Karl (*1839).", scanTitle: "1857 Census Sheet – Johann Dvořák" }
+        { type: "Birth", date: "ca. 1795", place: "Dlouhomilov No. 29", description: "Son of farmer Jan Dvořák and Marianna at No. 29 (baptismal entry in Zá II 1). Note: the Aug 2, 1795 entry on scan 62 (Zá II 1) belongs to homonymous smallholder Georg Dvořák and Elisabeth Frank rather than Jan & Marianna at No. 29 [[ref:ref_zao_matriky|ZAO Zá II 1|doc]].", scanTitle: "Birth Register Zá II 1 (ca. 1795) – Dvořák Family" },
+        { type: "Land Register", date: "1819 / 1820", place: "Dlouhomilov No. 29", description: "Took over peasant Farmstead No. 29 after † father Jan Dvořák for 2,000 fl. W.W. (shares to brother Petr 1,500 fl. & mother Marianna 500 fl.) and concluded marriage contract with Elisabeth Frank (Jan 8, 1819 / Apr 4, 1820, 2,200 fl.) [[ref:ref_mza_pozemkove|Land Book Inv. 207|doc]]. Died Apr 4, 1868.", scanTitle: "Dlouhomilov Land Book (Inv. 207, scan 62) – Johann Dvořák 1819/1820" },
+        { type: "Land Register / Cadastre", date: "1834", place: "Dlouhomilov No. 29", description: "Recorded in the 1834 Stable Cadastre (Imperial Imprint) for building parcels st. 63 (house & courtyard) and st. 62 (barn) as Rustikal-Besitzer [[ref:ref_cuzk_stabilni_katastr|1834 Stable Cadastre|doc]].", translation: "Building parcels st. 63 (dwelling & yard) and st. 62 (barn), Farmstead No. 29. Rustical holder: Johann Dvořák, farmer in Lomigsdorf.", scanTitle: "1834 Imperial Imprint – Parcels st. 63 & st. 62 (No. 29)" },
+        { type: "Population Census", date: "Oct 31, 1857", place: "Dlouhomilov No. 29", description: "Recorded as Hausbesitzer / Grundbesitzer. The sheet lists his sons Johann (*1826, Jurist in Prag II) and Karl (*1839) [[ref:ref_zao_scitani_dlouhomilov|1857 Census|doc]].", scanTitle: "1857 Census Sheet – Johann Dvořák" }
       ]
     },
     "p_dr_jan_dvorak_1826": {
       categoryLabel: "Scholar / Administration / Clergy",
-      role: "Doctor of Laws & Attorney in Prague (Jurist in Prag)",
-      father: "Johann Dvořák (*1795)",
+      role: "Doctor of Laws (Jurist in Prag II / JUDr.)",
+      father: "Johann Dvořák (*ca. 1795)",
       mother: "Elisabeth Frank",
       spouse: "Not listed",
-      biography: "Eldest son of farmer Johann Dvořák of No. 29. He completed a university law degree in Prague. In the 1857 census he is recorded as 'Jurist in Prag', and in the 1869 census he is listed as the farmer's brother holding the title of Doctor of Laws.",
+      biography: "Eldest son of farmer Johann Dvořák of No. 29. He studied law in Prague: in the 1857 census he is recorded as 'Jurist in Prag II' (student/jurist in Prague) and in the 1869 census in his brother's household as 'Doktor' [[ref:ref_zao_scitani_dlouhomilov|1857 & 1869 Censuses|doc]]. Note: specific legal practice outside this census evidence is not further documented [inv].",
       events: [
         { type: "Birth", date: "Mar 29, 1826", place: "Dlouhomilov No. 29", description: "Born at Farmstead No. 29.", scanTitle: "Baptismal Record of Jan Dvořák" },
-        { type: "Population Census", date: "Oct 31, 1857", place: "Dlouhomilov No. 29 / Prague", description: "Note in the census sheet: 'Jurist in Prag' (law student/lawyer in Prague).", scanTitle: "1857 Census Sheet – Note 'Jurist in Prag'" },
-        { type: "Population Census", date: "Dec 31, 1869", place: "Dlouhomilov No. 29", description: "Listed in his brother Karel Dvořák's household as 'Jan Dvořák, brother, Doctor'.", scanTitle: "1869 Census Sheet – Dr. Jan Dvořák" }
+        { type: "Population Census", date: "Oct 31, 1857", place: "Dlouhomilov No. 29 / Prague", description: "Note in the 1857 census sheet: 'Jurist in Prag II' (student/graduate of law in Prague) [[ref:ref_zao_scitani_dlouhomilov|1857 Census|doc]].", scanTitle: "1857 Census Sheet – Note 'Jurist in Prag'" },
+        { type: "Population Census", date: "Dec 31, 1869", place: "Dlouhomilov No. 29", description: "Listed in his brother Karel Dvořák's household as 'Jan Dvořák, brother, Doktor' [[ref:ref_zao_scitani_dlouhomilov|1869 Census|doc]].", scanTitle: "1869 Census Sheet – Dr. Jan Dvořák" }
       ]
     },
     "p_karel_dvorak_1839": {
       lifeSpan: "*1839 – after 1890",
       categoryLabel: "Estate Holder / Farmer",
       role: "Farmer at Estate No. 29 (Bauer / Peasant)",
-      father: "Johann Dvořák (*1795)",
+      father: "Johann Dvořák (*ca. 1795)",
       mother: "Elisabeth Frank",
       spouse: "Karolína Dvořáková (*1840, native of Poděbrady)",
       children: ["Oswald Dvořák (*1866)", "Emilie Dvořáková (*1868)", "Paulina Dvořáková (*1869)"],
-      biography: "Farmer at Estate No. 29 during the 1860s. Under his management, the farmstead kept a large flock of 49 sheep alongside draft horses and cattle. He later also farmed in Hrotovice.",
+      biography: "Farmer at Estate No. 29 during the 1860s [[ref:ref_mza_pozemkove|Land Book Inv. 207|doc]]. In the 1869 census of No. 29, the farmstead kept 2 horses, 9 cattle, and a large flock of 49 sheep [[ref:ref_zao_scitani_dlouhomilov|1869 Census|doc]]. Note: lease of the Hrotovice manor court belonged to hereditary magistrate Jan Merta of No. 7, not to Karel Dvořák of No. 29 [inv].",
       events: [
         { type: "Birth", date: "Jul 3, 1839", place: "Dlouhomilov No. 29", description: "Born at Farmstead No. 29. Baptismal certificate attached to the 1857 census file.", scanTitle: "Baptismal Record of Karel Dvořák" },
-        { type: "Population Census", date: "Dec 31, 1869", place: "Dlouhomilov No. 29", description: "Head of household at Estate No. 29. The census sheet includes a detailed inventory of livestock (2 horses, 9 cattle, 49 sheep).", scanTitle: "1869 Census Sheet – Karel Dvořák" }
+        { type: "Population Census", date: "Dec 31, 1869", place: "Dlouhomilov No. 29", description: "Head of household at Estate No. 29. The census sheet includes a detailed inventory of livestock (2 horses, 9 cattle, 49 sheep) [[ref:ref_zao_scitani_dlouhomilov|1869 Census|doc]].", scanTitle: "1869 Census Sheet – Karel Dvořák" }
       ]
     },
     "p_josef_dvorak_1877": {
@@ -1700,10 +1793,10 @@ i18nData.people = {
       mother: "Unknown",
       spouse: "Unknown",
       children: ["Jan (Hanß) Dvořák (documented on Sept 27, 1654 alongside his father Pavel in Dubicko register Zá IV 1, p. 313; 60-Metzen farmer in the 1677 Lán Cadastre)"],
-      biography: "Oldest personally documented ancestor of the Dvořák lineage at No. 29 in Dlouhomilov: after an entry in the Zábřeh register in 1651 (Zá I 1, p. 263), on September 27, 1654 he appears jointly with his son Hanß in the Dubicko marriage register (Zá IV 1, scan 160, p. 313) as witnesses ('Pawel Dworžák z Dlauhomilowa a Hanß geho Syn') at the wedding of Jiřík from Medelské and Anežka from Benkov. In the first Lán visitation (1656–1657) he held a full 60-Metzen farmstead succeeded by his son Hanß by 1677 (MZA Brno D 1, sign. 141, fol. 76v). In the oldest land book (inv. No. 164, fol. 194 / scan 191, pre-1770 old No. 12), Pavel Dvořák bought the estate in 1679 'po Neb: Janowi Dworžakowi' for 800 fl., followed by Jakub Dvořák on May 13, 1684. Distinct from Pavel Dvořák (*Sep 9, 1763), father of Petr Dvořák of No. 22.",
+      biography: "Oldest personally documented ancestor of the Dvořák lineage at No. 29 in Dlouhomilov: after an entry in the Zábřeh register in 1651 (Zá I 1, p. 263), on September 27, 1654 he appears jointly with his son Hanß in the Dubicko marriage register (Zá IV 1, scan 160, p. 313) [[ref:ref_zao_matriky_dubicko_rohle_1650_1785|Dubicko Zá IV 1|doc]] as witnesses ('Pawel Dworžák z Dlauhomilowa a Hanß geho Syn') at the wedding of Jiřík from Medelské and Anežka from Benkov. In the first Lán visitation (1656–1657) he held a full 60-Metzen farmstead succeeded by his son Hanß by 1677 (MZA Brno D 1, sign. 141, fol. 76v) [[ref:ref_mza_d1_d2_lanove_rektifikacni|MZA Lán Cadastre D 1|doc]]. In the oldest land book (inv. No. 164, fol. 194 / scan 191, pre-1770 old No. 12), grandson Pavel Dvořák Jr. bought the estate in 1679 'po Neb: Janowi Dworžakowi' for 800 fl., followed by Jakub Dvořák on May 13, 1684 [[ref:ref_mza_pozemkove|Land Book Inv. 164|doc]]. Distinct from Pavel Dvořák (*Sep 9, 1763), father of Petr Dvořák of No. 22.",
       events: [
-        { type: "Marriage Witness", date: "Sept 27, 1654", place: "Dubicko / Dlouhomilov & Medelské", description: "Dubicko marriage register (scan 160, p. 313): Jiřík, son of late Jakub from Medelské ('z Medelskýho'), marries Anežka from Benkov; Pavel Dvořák of Dlouhomilov and his son Hanß appear together as witnesses—directly verifying the father-to-son succession recorded in the 1657/1677 Lán Cadastre for No. 29.", translation: "Sept 27, 1654: Groom Jiřík, son of late Jakub from Medelské, and bride Anežka, daughter of late Jan from Benkov. Married in Dubicko. Witnesses: Pavel Dvořák of Dlouhomilov and Hanß his son of the same place.", scanTitle: "Dubicko Zá IV 1 (p. 313, Sept 27, 1654) – Witnesses Pavel Dvořák & Son Hanß; 'z Medelskýho'" },
-        { type: "Land Register", date: "1679 & May 13, 1684", place: "Dlouhomilov No. 29 (old No. 12)", description: "Land book section 'Grunt Pawla Dworžaka' (inv. No. 164, fol. 194 / scan 191, pre-1770 old No. 12), 1679 sale after † Jan Dvořák to son Pavel for 800 fl.; followed by purchase of Jakub Dvořák on May 13, 1684.", translation: "Farmstead of Pavel Dvořák. Anno 1679: at the court, the farmstead after † Jan Dvořák was sold to Pavel his son for 800 fl. [...] Purchase of Jakub Dvořák, May 13, 1684 [...]", scanTitle: "Dlouhomilov Land Book (inv. 164, fol. 194 / scan 191) – Farmstead of Pavel Dvořák" }
+        { type: "Marriage Witness", date: "Sept 27, 1654", place: "Dubicko / Dlouhomilov & Medelské", description: "Dubicko marriage register (scan 160, p. 313): Jiřík, son of late Jakub from Medelské ('z Medelskýho'), marries Anežka from Benkov; Pavel Dvořák of Dlouhomilov and his son Hanß appear together as witnesses—directly verifying the father-to-son succession recorded in the 1657/1677 Lán Cadastre for No. 29 [[ref:ref_zao_matriky_dubicko_rohle_1650_1785|Dubicko Zá IV 1|doc]].", translation: "Sept 27, 1654: Groom Jiřík, son of late Jakub from Medelské, and bride Anežka, daughter of late Jan from Benkov. Married in Dubicko. Witnesses: Pavel Dvořák of Dlouhomilov and Hanß his son of the same place.", scanTitle: "Dubicko Zá IV 1 (p. 313, Sept 27, 1654) – Witnesses Pavel Dvořák & Son Hanß; 'z Medelskýho'" },
+        { type: "Land Register", date: "1679 & May 13, 1684", place: "Dlouhomilov No. 29 (old No. 12)", description: "Land book section 'Grunt Pawla Dworžaka' (inv. No. 164, fol. 194 / scan 191, pre-1770 old No. 12), 1679 sale after † Jan Dvořák to grandson Pavel for 800 fl.; followed by purchase of Jakub Dvořák on May 13, 1684 [[ref:ref_mza_pozemkove|Land Book Inv. 164|doc]].", translation: "Farmstead of Pavel Dvořák. Anno 1679: at the court, the farmstead after † Jan Dvořák was sold to Pavel his son for 800 fl. [...] Purchase of Jakub Dvořák, May 13, 1684 [...]", scanTitle: "Dlouhomilov Land Book (inv. 164, fol. 194 / scan 191) – Farmstead of Pavel Dvořák" }
       ]
     },
     "p_petr_dvorak_1793": {
@@ -1765,12 +1858,12 @@ i18nData.people = {
       role: "Independent Farmer at Estate No. 22 (1919–1942)",
       father: "Josef Dvořák Sr. (1857–1940), farmer at No. 22",
       mother: "Anna Dvořáková née Kouřilová (1857–1949) from No. 24",
-      spouse: "Anna / Ludmila née Maulerová (married Sep 13, 1919)",
-      children: ["Ludmila Dvořáková (*Mar 24, 1916, married Karel Šafář of No. 10 in 1936)", "Karel Dvořák Jr. (*1918)", "Drahomíra Dvořáková (*1921)"],
-      biography: "Second-born son of Josef Dvořák (*1857) and Anna née Kouřilová (*1857) at No. 22, younger brother of Josef Dvořák (*1879) of No. 29. While his older brother Josef moved by marriage in 1907 to No. 29, Karel remained on ancestral Estate No. 22, taking over after WWI and farming it until his death on May 5, 1942. His daughter Ludmila (*1916) married neighbor Karel Šafář of Estate No. 10 in 1936.",
+      spouse: "1st Ludmila née Maulerová (†Nov 23, 1918); 2nd Anna (*Jul 25, 1890, married Sep 13, 1919)",
+      children: ["Ludmila Dvořáková (*Jun 25, 1916, married Karel Šafář of No. 10 in 1936)", "Karel Dvořák Jr. (*Jun 14, 1917)", "Drahomíra Dvořáková (*Aug 2, 1919)"],
+      biography: "Second-born son of Josef Dvořák (*1857) and Anna née Kouřilová (*1857) at No. 22, younger brother of Josef Dvořák (*1879) of No. 29. After the death of his first wife Ludmila née Maulerová (Nov 23, 1918), he married Anna (*Jul 25, 1890) on Sep 13, 1919 and farmed ancestral Estate No. 22 until his death on May 5, 1942 [[ref:ref_zao_scitani_dlouhomilov|1921 Census No. 22|doc]]. His daughter Ludmila (*Jun 25, 1916) married neighbor Karel Šafář of Estate No. 10 in 1936.",
       events: [
         { type: "Birth", date: "Nov 7, 1880", place: "Dlouhomilov No. 22", description: "Born at No. 22 as son of farmer Josef Dvořák and Anna née Kouřilová; recorded as a two-month-old infant in the Dec 31, 1880 census.", scanTitle: "1880 Census Sheet – Infant Karel Dvořák (*Nov 7, 1880)" },
-        { type: "Population Census", date: "Feb 15, 1921", place: "Dlouhomilov No. 22", description: "Independent farmer and owner of Estate No. 22 with his family and 4 farm servants.", scanTitle: "1921 Census Sheet – Farmer Karel Dvořák at No. 22" },
+        { type: "Population Census", date: "Feb 15, 1921", place: "Dlouhomilov No. 22", description: "Independent farmer and owner of Estate No. 22 with his 2nd wife Anna (*1890), children Ludmila (*Jun 25, 1916), Karel (*Jun 14, 1917), and Drahomíra (*Aug 2, 1919), and 4 farm servants [[ref:ref_zao_scitani_dlouhomilov|1921 Census No. 22|doc]].", scanTitle: "1921 Census Sheet – Farmer Karel Dvořák at No. 22" },
         { type: "Death", date: "May 5, 1942", place: "Dlouhomilov No. 22", description: "Died at No. 22 as farmer aged 61 years, 5 months, and 28 days." }
       ]
     }
@@ -1779,58 +1872,59 @@ i18nData.people = {
     "p_alois_dvorak_1830": {
       categoryLabel: "Hofbesitzer / Bauer",
       role: "Bauer auf eigenem Hof & Leinweber",
-      father: "Johann Dvořák (*1795)",
+      father: "Johann Dvořák (*um 1795)",
       mother: "Elisabeth Frank (*um 1800)",
       spouse: "Magdalena Dvořáková (*1830)",
       children: ["Jan Dvořák (*1866)", "Emílie Dvořáková (*1870)", "Josef Dvořák (*1874)"],
-      biography: "Bedeutender Bauer auf dem Stammhof Nr. 29 in der zweiten Hälfte des 19. Jahrhunderts. Neben der Landwirtschaft betrieb er auch die Weberei. Er erreichte ein Alter von 78 Jahren und starb 1908 in Lomigsdorf (Dlouhomilov).",
+      biography: "Bedeutender Bauer auf dem Stammhof Nr. 29 in der zweiten Hälfte des 19. Jahrhunderts. Neben der Landwirtschaft betrieb er auch die Leinweberei [[ref:ref_zao_scitani_dlouhomilov|Zählung 1890|doc]]. Das genaue Sterbedatum zwischen zwei gleichnamigen Einträgen für Nr. 29 im Sterbeindex Zá II 7 (14. 10. 1905 vs. 1. 12. 1908) bedarf noch der Überprüfung in der Sterbematrik [hyp] [[ref:ref_zao_matriky|ZAO Zá II 7|doc]].",
       events: [
-        { type: "Geburt", date: "2. Sept. 1830", place: "Lomigsdorf (Dlouhomilov) Nr. 29", description: "Geburt und Taufe in der Allerheiligenkirche in Lomigsdorf. Vater Johann Dvořák (Bauer), Mutter Elisabeth geb. Frank.", translation: "Am 2. September 1830 geboren und getauft: Aloisius. Katholisch, männlich, ehelich. Vater: Johann Dworzak, Bauer allda. Mutter: Elisabeth, Tochter des Georg Frank, Gärtlers von Lomigsdorf.", scanTitle: "Geburtsmatrik (1830) – Taufe von Alois Dvořák" },
+        { type: "Geburt", date: "2. Sept. 1830", place: "Lomigsdorf (Dlouhomilov) Nr. 29", description: "Geburt und Taufe in der Allerheiligenkirche in Lomigsdorf [[ref:ref_zao_matriky|ZAO Zá II 1|doc]]. Vater Johann Dvořák (Bauer), Mutter Elisabeth geb. Frank.", translation: "Am 2. September 1830 geboren und getauft: Aloisius. Katholisch, männlich, ehelich. Vater: Johann Dworzak, Bauer allda. Mutter: Elisabeth, Tochter des Georg Frank, Gärtlers von Lomigsdorf.", scanTitle: "Geburtsmatrik (1830) – Taufe von Alois Dvořák" },
         { type: "Trauung", date: "um 1858", place: "Lomigsdorf (Dlouhomilov)", description: "Heirat mit Magdalena (*1830)." },
-        { type: "Volkszählung", date: "31. Dez. 1890", place: "Lomigsdorf (Dlouhomilov) Nr. 29", description: "Eingetragen als Haushaltsvorstand, Bauer und Weber mit Ehefrau Magdalena sowie den Kindern Jan, Josef und Emílie.", scanTitle: "Volkszählung 1890 – Haushalt Alois Dvořák" },
-        { type: "Sterbefall", date: "14. Okt. 1908", place: "Lomigsdorf (Dlouhomilov) Nr. 29", description: "Verstorben im Alter von 78 Jahren an Altersschwäche. Beigesetzt auf dem Ortsfriedhof bei der Allerheiligenkirche.", translation: "Gestorben am 14. Oktober 1908, begraben am 16. Oktober. Alois Dvořák, Auszügler und gewesener Bauer in Lomigsdorf Nr. 29, ehelicher Sohn des Johann Dvořák. Todesursache: Altersschwäche.", scanTitle: "Sterbematrik (1908) – Sterbeeintrag Alois Dvořák" }
+        { type: "Volkszählung", date: "31. Dez. 1890", place: "Lomigsdorf (Dlouhomilov) Nr. 29", description: "Eingetragen als Haushaltsvorstand, Bauer und Weber mit Ehefrau Magdalena sowie den Kindern Jan, Josef und Emílie [[ref:ref_zao_scitani_dlouhomilov|Zählung 1890|doc]].", scanTitle: "Volkszählung 1890 – Haushalt Alois Dvořák" },
+        { type: "Sterbefall", date: "14. Okt. 1905 / 1. Dez. 1908", place: "Lomigsdorf (Dlouhomilov) Nr. 29", description: "Im Sterbeindex der Pfarre Lomigsdorf (Zá II 7, Scan 342) erscheinen unter Nr. 29 zwei gleichnamige Alois Dvořák: 14. 10. 1905 (S. 63) und 1. 12. 1908 (S. 74; Alois *4. 2. 1839, Bruder von Karel aus Nr. 77). Die genaue Unterscheidung erfordert Einsicht in S. 63 & 74 [hyp] [[ref:ref_zao_matriky|ZAO Zá II 7 Index|doc]].", scanTitle: "Sterbeindex Zá II 7 (Buchstabe D) – Alois Dvořák Nr. 29 (1905 / 1908)" }
       ]
     },
     "p_johann_dvorak_1795": {
-      lifeSpan: "1795 – um 1865",
+      lifeSpan: "um 1795 – 4. April 1868",
       categoryLabel: "Hofbesitzer / Bauer",
       role: "Hofbesitzer auf Nr. 29 (Grundbesitzer / Hausbesitzer)",
-      father: "Pavel Dvořák (Hofbesitzer im 18. Jh.)",
-      mother: "Unbekannt",
-      spouse: "Elisabeth Frank (*um 1800)",
+      father: "Jan Dvořák (Hofbesitzer auf Nr. 29 ab 1777, Sohn des Richters Pavel Dvořák)",
+      mother: "Marianna Dvořáková",
+      spouse: "Elisabeth Frank (*um 1800, Ehevertrag 1819/1820)",
       children: ["Dr. Jan Dvořák (*1826)", "Alois Dvořák (*1830)", "Karel Dvořák (*1839)"],
-      biography: "Bauer auf dem Stammhof Nr. 29 in der ersten Hälfte des 19. Jahrhunderts zur Zeit der Anlage des Stabilen Katasters (1834). Sein ältester Sohn Jan studierte Rechtswissenschaften in Prag und wurde Doktor der Rechte (JUDr.).",
+      biography: "Bauer auf dem Stammhof Nr. 29 in der ersten Hälfte des 19. Jahrhunderts; übernahm den Hof 1819 nach dem † Vater Jan für 2.000 fl. W.W. [[ref:ref_mza_pozemkove|Grundbuch Inv. 207|doc]], wirtschaftete zur Zeit des Stabilen Katasters 1834 (Parzellen Bp. 63 & Bp. 62) [[ref:ref_cuzk_stabilni_katastr|Kataster 1834|doc]] und vermerkte 1857 seinen ältesten Sohn Jan (*1826) als „Jurist in Prag II“ [[ref:ref_zao_scitani_dlouhomilov|Zählung 1857|doc]].",
       events: [
-        { type: "Geburt", date: "2. Aug. 1795", place: "Lomigsdorf (Dlouhomilov) Nr. 29", description: "Geburtseintrag auf dem Stammhof in der Geburtsmatrik der Pfarre Lomigsdorf.", translation: "Am 2. August 1795 geboren und getauft: Johann. Katholisch, ehelich. Vater: Georg Dworzak, Gärtler. Mutter: Elisabeth geb. Frank. Paten: Johann Wölfl, Erbrichter; Anna, Eheweib des Joseph Schaniel.", scanTitle: "Geburtsmatrik (1795) – Geschlecht Dvořák" },
-        { type: "Grundbuch / Kataster", date: "1834", place: "Lomigsdorf (Dlouhomilov) Nr. 29", description: "Eintrag im Stabilen Kataster (Kaiserlicher Pflichtabdruck) für die Bauparzelle Bp. 38 als Rustikal-Besitzer.", translation: "Bauparzelle Nr. 38, Hofraum und Wohnhaus Nr. 29. Rustikal-Besitzer: Johann Dworžak, Bauer in Lomigsdorf.", scanTitle: "Kaiserlicher Pflichtabdruck 1834 – Bauparzelle Bp. 38 (Nr. 29)" },
-        { type: "Volkszählung", date: "31. Okt. 1857", place: "Lomigsdorf (Dlouhomilov) Nr. 29", description: "Eingetragen als Hausbesitzer / Grundbesitzer mit den Söhnen Johann (*1826, Jurist in Prag) und Karl (*1839).", scanTitle: "Zählbogen 1857 – Johann Dvořák" }
+        { type: "Geburt", date: "um 1795", place: "Lomigsdorf (Dlouhomilov) Nr. 29", description: "Sohn des Bauern Jan Dvořák und der Marianna auf Nr. 29 (Taufbuch Zá II 1). Hinweis: Der Eintrag vom 2. 8. 1795 auf Scan 62 (Zá II 1) betrifft ein gleichnamiges Paar – den Gärtler Georg Dvořák und Elisabeth Frank –, nicht Jan & Marianna auf Nr. 29 [[ref:ref_zao_matriky|ZAO Zá II 1|doc]].", scanTitle: "Geburtsmatrik Zá II 1 (um 1795) – Geschlecht Dvořák" },
+        { type: "Grundbuch", date: "1819 / 1820", place: "Lomigsdorf (Dlouhomilov) Nr. 29", description: "Hofübernahme auf Nr. 29 nach † Vater Jan Dvořák für 2.000 fl. W.W. (Erbteile an Bruder Petr 1.500 fl. & Mutter Marianna 500 fl.) sowie Ehevertrag mit Elisabeth Frank (8. 1. 1819 / 4. 4. 1820, 2.200 fl.) [[ref:ref_mza_pozemkove|Grundbuch Inv. 207|doc]]. Gestorben am 4. 4. 1868.", scanTitle: "Grundbuch Lomigsdorf (Inv. 207, Scan 62) – Johann Dvořák 1819/1820" },
+        { type: "Grundbuch / Kataster", date: "1834", place: "Lomigsdorf (Dlouhomilov) Nr. 29", description: "Eintrag im Stabilen Kataster (Kaiserlicher Pflichtabdruck) für die Bauparzellen Bp. 63 (Haus & Hof) und Bp. 62 (Scheune) als Rustikal-Besitzer [[ref:ref_cuzk_stabilni_katastr|Stabiler Kataster 1834|doc]].", translation: "Bauparzellen Bp. 63 (Wohnhaus & Hofraum) und Bp. 62 (Scheune), Hof Nr. 29. Rustikal-Besitzer: Johann Dworžak, Bauer in Lomigsdorf.", scanTitle: "Kaiserlicher Pflichtabdruck 1834 – Bauparzellen Bp. 63 & Bp. 62 (Nr. 29)" },
+        { type: "Volkszählung", date: "31. Okt. 1857", place: "Lomigsdorf (Dlouhomilov) Nr. 29", description: "Eingetragen als Hausbesitzer / Grundbesitzer mit den Söhnen Johann (*1826, Jurist in Prag II) und Karl (*1839) [[ref:ref_zao_scitani_dlouhomilov|Zählung 1857|doc]].", scanTitle: "Zählbogen 1857 – Johann Dvořák" }
       ]
     },
     "p_dr_jan_dvorak_1826": {
       categoryLabel: "Gelehrter / Verwaltung / Geistlicher",
-      role: "Doktor der Rechte & Rechtsanwalt in Prag (Jurist in Prag)",
-      father: "Johann Dvořák (*1795)",
+      role: "Doktor der Rechte (Jurist in Prag II / JUDr.)",
+      father: "Johann Dvořák (*um 1795)",
       mother: "Elisabeth Frank",
       spouse: "Nicht angegeben",
-      biography: "Ältester Sohn des Bauern Johann Dvořák aus Nr. 29. Er absolvierte das rechtswissenschaftliche Studium an der Universität in Prag. Bei der Volkszählung 1857 ist er als „Jurist in Prag“ vermerkt, 1869 als Bruder des Hofbesitzers mit Doktortitel.",
+      biography: "Ältester Sohn des Bauern Johann Dvořák aus Nr. 29. Er studierte Rechtswissenschaften in Prag: Bei der Volkszählung 1857 ist er als „Jurist in Prag II“ vermerkt, 1869 im Haushalt seines Bruders als „Doktor“ [[ref:ref_zao_scitani_dlouhomilov|Zählungen 1857 & 1869|doc]]. Hinweis: Über diese Zählungseinträge hinaus ist eine konkrete Berufspraxis bisher nicht dokumentiert [inv].",
       events: [
         { type: "Geburt", date: "29. März 1826", place: "Lomigsdorf (Dlouhomilov) Nr. 29", description: "Geboren auf dem Hof Nr. 29.", scanTitle: "Taufeintrag von Jan Dvořák" },
-        { type: "Volkszählung", date: "31. Okt. 1857", place: "Lomigsdorf Nr. 29 / Prag", description: "Vermerk im Zählbogen: „Jurist in Prag“.", scanTitle: "Zählbogen 1857 – Vermerk „Jurist in Prag“" },
-        { type: "Volkszählung", date: "31. Dez. 1869", place: "Lomigsdorf (Dlouhomilov) Nr. 29", description: "Eingetragen beim Bruder Karel Dvořák als „Jan Dvořák, Bruder, Doktor“.", scanTitle: "Zählbogen 1869 – Dr. Jan Dvořák" }
+        { type: "Volkszählung", date: "31. Okt. 1857", place: "Lomigsdorf Nr. 29 / Prag", description: "Vermerk im Zählbogen: „Jurist in Prag II“ [[ref:ref_zao_scitani_dlouhomilov|Zählung 1857|doc]].", scanTitle: "Zählbogen 1857 – Vermerk „Jurist in Prag“" },
+        { type: "Volkszählung", date: "31. Dez. 1869", place: "Lomigsdorf (Dlouhomilov) Nr. 29", description: "Eingetragen beim Bruder Karel Dvořák als „Jan Dvořák, Bruder, Doktor“ [[ref:ref_zao_scitani_dlouhomilov|Zählung 1869|doc]].", scanTitle: "Zählbogen 1869 – Dr. Jan Dvořák" }
       ]
     },
     "p_karel_dvorak_1839": {
       lifeSpan: "*1839 – nach 1890",
       categoryLabel: "Hofbesitzer / Bauer",
       role: "Bauer auf dem Hof Nr. 29 (Bauer / Grundbesitzer)",
-      father: "Johann Dvořák (*1795)",
+      father: "Johann Dvořák (*um 1795)",
       mother: "Elisabeth Frank",
       spouse: "Karolína Dvořáková (*1840, geb. aus Podiebrad / Poděbrady)",
       children: ["Oswald Dvořák (*1866)", "Emilie Dvořáková (*1868)", "Paulina Dvořáková (*1869)"],
-      biography: "Bauer auf dem Hof Nr. 29 in den 1860er Jahren. Unter seiner Wirtschaftsführung wurden auf dem Gut neben Zugpferden und Rindern auch 49 Schafe gehalten. Später wirkte er auch in Hrottowitz (Hrotovice).",
+      biography: "Bauer auf dem Hof Nr. 29 in den 1860er Jahren [[ref:ref_mza_pozemkove|Grundbuch Inv. 207|doc]]. Bei der Volkszählung 1869 wurden auf dem Gut neben 2 Zugpferden und 9 Rindern auch 49 Schafe gehalten [[ref:ref_zao_scitani_dlouhomilov|Zählung 1869|doc]]. Hinweis: Die Pacht des Herrschaftshofs in Hrottowitz (Hrotovice) gehörte Erbrichter Jan Merta aus Nr. 7, nicht Karel Dvořák von Nr. 29 [inv].",
       events: [
         { type: "Geburt", date: "3. Juli 1839", place: "Lomigsdorf (Dlouhomilov) Nr. 29", description: "Geboren auf dem Hof Nr. 29. Taufschein den Akten vom 6. 10. 1857 beigelegt.", scanTitle: "Taufeintrag von Karel Dvořák" },
-        { type: "Volkszählung", date: "31. Dez. 1869", place: "Lomigsdorf (Dlouhomilov) Nr. 29", description: "Haushaltsvorstand auf Nr. 29 mit detailliertem Viehverzeichnis (2 Pferde, 9 Rinder, 49 Schafe).", scanTitle: "Zählbogen 1869 – Karel Dvořák" }
+        { type: "Volkszählung", date: "31. Dez. 1869", place: "Lomigsdorf (Dlouhomilov) Nr. 29", description: "Haushaltsvorstand auf Nr. 29 mit detailliertem Viehverzeichnis (2 Pferde, 9 Rinder, 49 Schafe) [[ref:ref_zao_scitani_dlouhomilov|Zählung 1869|doc]].", scanTitle: "Zählbogen 1869 – Karel Dvořák" }
       ]
     },
     "p_josef_dvorak_1877": {
@@ -1874,10 +1968,10 @@ i18nData.people = {
       mother: "Unbekannt",
       spouse: "Unbekannt",
       children: ["Jan (Hanß) Dvořák (belegt am 27. 9. 1654 mit seinem Vater Pavel in Dubitzko Zá IV 1, S. 313; 60-Metzen-Bauer im Lahnenregister 1677)"],
-      biography: "Ältester namentlich belegter Vorfahr des Geschlechts Dvořák auf Nr. 29 in Lomigsdorf (Dlouhomilov): Nach einer Nennung in der Hohenstädter Matrik 1651 (Zá I 1, S. 263) erscheint er am 27. September 1654 gemeinsam mit seinem Sohn Hanß in der Traumatrik von Dubitzko (Zá IV 1, Scan 160, S. 313) als Trauzeuge („Pawel Dworžák z Dlauhomilowa a Hanß geho Syn“) bei der Hochzeit des Jiřík aus Dreihofen (Medelské) und der Anežka aus Benke. In der ersten Lahnvisitation 1656–1657 bewirtschaftete er einen ganzen 60-Metzen-Hof, den bis 1677 sein Sohn Hanß übernahm (MZA Brünn D 1, Sign. 141, Fol. 76v). Im ältesten Grundbuch (Inv.-Nr. 164, Fol. 194 / Scan 191, vorjosephinische Nr. 12) übernimmt 1679 sein Sohn Pavel den Hof „po Neb: Janowi Dworžakowi“ für 800 fl., gefolgt von Jakub Dvořák am 13. 5. 1684. Nicht zu verwechseln mit Pavel Dvořák (*9. 9. 1763), dem Vater von Petr Dvořák aus Nr. 22.",
+      biography: "Ältester namentlich belegter Vorfahr des Geschlechts Dvořák auf Nr. 29 in Lomigsdorf (Dlouhomilov): Nach einer Nennung in der Hohenstädter Matrik 1651 (Zá I 1, S. 263) erscheint er am 27. September 1654 gemeinsam mit seinem Sohn Hanß in der Traumatrik von Dubitzko (Zá IV 1, Scan 160, S. 313) [[ref:ref_zao_matriky_dubicko_rohle_1650_1785|Dubitzko Zá IV 1|doc]] als Trauzeuge („Pawel Dworžák z Dlauhomilowa a Hanß geho Syn“) bei der Hochzeit des Jiřík aus Dreihofen (Medelské) und der Anežka aus Benke. In der ersten Lahnvisitation 1656–1657 bewirtschaftete er einen ganzen 60-Metzen-Hof, den bis 1677 sein Sohn Hanß übernahm (MZA Brünn D 1, Sign. 141, Fol. 76v) [[ref:ref_mza_d1_d2_lanove_rektifikacni|MZA Lahnregister D 1|doc]]. Im ältesten Grundbuch (Inv.-Nr. 164, Fol. 194 / Scan 191, vorjosephinische Nr. 12) übernimmt 1679 Enkel Pavel Dvořák d. J. den Hof „po Neb: Janowi Dworžakowi“ für 800 fl., gefolgt von Jakub Dvořák am 13. 5. 1684 [[ref:ref_mza_pozemkove|Grundbuch Inv. 164|doc]]. Nicht zu verwechseln mit Pavel Dvořák (*9. 9. 1763), dem Vater von Petr Dvořák aus Nr. 22.",
       events: [
-        { type: "Trauzeuge", date: "27. Sept. 1654", place: "Dubitzko / Lomigsdorf & Dreihofen", description: "Traumatrik der Pfarre Dubitzko (Scan 160, S. 313): Jiřík, Sohn des verst. Jakub aus Dreihofen („z Medelskýho“), heiratet Anežka aus Benke; als Zeugen stehen Pavel Dvořák aus Dlouhomilov und sein Sohn Hanß – direkter Matrikenbeleg für die Vater-Sohn-Folge des Lahnregisters 1657/1677 auf Nr. 29.", translation: "27. Sept. 1654: Bräutigam Jiřík, Sohn des verst. Jakub aus Dreihofen, und Braut Anežka, Tochter des verst. Jan aus Benke. Getraut in Dubitzko. Zeugen: Pavel Dvořák aus Dlouhomilov und Hanß sein Sohn ebendaher.", scanTitle: "Dubitzko Zá IV 1 (S. 313, 27. 9. 1654) – Zeugen Pavel Dvořák & Sohn Hanß; „z Medelskýho“" },
-        { type: "Grundbuch", date: "1679 & 13. Mai 1684", place: "Lomigsdorf (Dlouhomilov) Nr. 29 (alte Nr. 12)", description: "Grundbuchabschnitt „Grunt Pawla Dworžaka“ (Inv.-Nr. 164, Fol. 194 / Scan 191, alte Nr. 12), Verkauf nach † Jan Dvořák an Sohn Pavel für 800 fl. (1679); anschließend Kauf des Jakub Dvořák am 13. 5. 1684.", translation: "Grund des Pavel Dvořák. Anno 1679: vor Gericht nach † Jan Dvořák dessen Sohn Pavel für 800 fl. verkauft […] Kauf des Jakub Dvořák, 13. Mai 1684 […]", scanTitle: "Grundbuch Lomigsdorf (Inv.-Nr. 164, Fol. 194 / Scan 191) – Hof des Pavel Dvořák" }
+        { type: "Trauzeuge", date: "27. Sept. 1654", place: "Dubitzko / Lomigsdorf & Dreihofen", description: "Traumatrik der Pfarre Dubitzko (Scan 160, S. 313): Jiřík, Sohn des verst. Jakub aus Dreihofen („z Medelskýho“), heiratet Anežka aus Benke; als Zeugen stehen Pavel Dvořák aus Dlouhomilov und sein Sohn Hanß – direkter Matrikenbeleg für die Vater-Sohn-Folge des Lahnregisters 1657/1677 auf Nr. 29 [[ref:ref_zao_matriky_dubicko_rohle_1650_1785|Dubitzko Zá IV 1|doc]].", translation: "27. Sept. 1654: Bräutigam Jiřík, Sohn des verst. Jakub aus Dreihofen, und Braut Anežka, Tochter des verst. Jan aus Benke. Getraut in Dubitzko. Zeugen: Pavel Dvořák aus Dlouhomilov und Hanß sein Sohn ebendaher.", scanTitle: "Dubitzko Zá IV 1 (S. 313, 27. 9. 1654) – Zeugen Pavel Dvořák & Sohn Hanß; „z Medelskýho“" },
+        { type: "Grundbuch", date: "1679 & 13. Mai 1684", place: "Lomigsdorf (Dlouhomilov) Nr. 29 (alte Nr. 12)", description: "Grundbuchabschnitt „Grunt Pawla Dworžaka“ (Inv.-Nr. 164, Fol. 194 / Scan 191, alte Nr. 12), Verkauf nach † Jan Dvořák an Enkel Pavel d. J. für 800 fl. (1679); anschließend Kauf des Jakub Dvořák am 13. 5. 1684 [[ref:ref_mza_pozemkove|Grundbuch Inv. 164|doc]].", translation: "Grund des Pavel Dvořák. Anno 1679: vor Gericht nach † Jan Dvořák dessen Sohn Pavel für 800 fl. verkauft […] Kauf des Jakub Dvořák, 13. Mai 1684 […]", scanTitle: "Grundbuch Lomigsdorf (Inv.-Nr. 164, Fol. 194 / Scan 191) – Hof des Pavel Dvořák" }
       ]
     },
     "p_petr_dvorak_1793": {
@@ -1939,12 +2033,12 @@ i18nData.people = {
       role: "Selbständiger Landwirt und Hofwirt auf Nr. 22 (1919–1942)",
       father: "Josef Dvořák d. Ä. (1857–1940), Bauer auf Nr. 22",
       mother: "Anna Dvořáková geb. Kouřilová (1857–1949) aus Nr. 24",
-      spouse: "Anna / Ludmila geb. Maulerová (Heirat 13. 9. 1919)",
-      children: ["Ludmila Dvořáková (*24. 3. 1916, verh. 1936 mit Karel Šafář auf Nr. 10)", "Karel Dvořák d. J. (*1918)", "Drahomíra Dvořáková (*1921)"],
-      biography: "Zweitgeborener Sohn von Josef Dvořák (*1857) und Anna geb. Kouřilová (*1857) auf Nr. 22, jüngerer Bruder von Josef Dvořák (*1879) auf Nr. 29. Während der ältere Bruder Josef 1907 durch Heirat auf Nr. 29 wechselte, blieb Karel auf dem Stammhof Nr. 22, den er nach dem Ersten Weltkrieg übernahm und bis zu seinem Tod am 5. Mai 1942 bewirtschaftete. Seine Tochter Ludmila (*1916) heiratete 1936 den Nachbarn Karel Šafář vom Hof Nr. 10.",
+      spouse: "1. Ludmila geb. Maulerová (†23. 11. 1918); 2. Anna (*25. 7. 1890, Heirat 13. 9. 1919)",
+      children: ["Ludmila Dvořáková (*25. 6. 1916, verh. 1936 mit Karel Šafář auf Nr. 10)", "Karel Dvořák d. J. (*14. 6. 1917)", "Drahomíra Dvořáková (*2. 8. 1919)"],
+      biography: "Zweitgeborener Sohn von Josef Dvořák (*1857) und Anna geb. Kouřilová (*1857) auf Nr. 22, jüngerer Bruder von Josef Dvořák (*1879) auf Nr. 29. Nach dem Tod seiner ersten Ehefrau Ludmila geb. Maulerová (†23. 11. 1918) heiratete er am 13. 9. 1919 Anna (*25. 7. 1890) und bewirtschaftete den Stammhof Nr. 22 bis zu seinem Tod am 5. Mai 1942 [[ref:ref_zao_scitani_dlouhomilov|Zählung 1921 Nr. 22|doc]]. Seine Tochter Ludmila (*25. 6. 1916) heiratete 1936 den Nachbarn Karel Šafář vom Hof Nr. 10.",
       events: [
         { type: "Geburt", date: "7. Nov. 1880", place: "Lomigsdorf (Dlouhomilov) Nr. 22", description: "Geboren auf Nr. 22 als Sohn des Bauern Josef Dvořák und der Anna geb. Kouřilová; bei der Zählung vom 31. 12. 1880 als zweimonatiger Säugling verzeichnet.", scanTitle: "Zählbogen 1880 – Säugling Karel Dvořák (*7. 11. 1880)" },
-        { type: "Volkszählung", date: "15. Feb. 1921", place: "Lomigsdorf (Dlouhomilov) Nr. 22", description: "Selbständiger Landwirt und Hofbesitzer auf Nr. 22 mit Familie und 4 Dienstboten.", scanTitle: "Zählbogen 1921 – Bauer Karel Dvořák auf Nr. 22" },
+        { type: "Volkszählung", date: "15. Feb. 1921", place: "Lomigsdorf (Dlouhomilov) Nr. 22", description: "Selbständiger Landwirt und Hofbesitzer auf Nr. 22 mit seiner 2. Ehefrau Anna (*1890), den Kindern Ludmila (*25. 6. 1916), Karel (*14. 6. 1917) und Drahomíra (*2. 8. 1919) sowie 4 Dienstboten [[ref:ref_zao_scitani_dlouhomilov|Zählung 1921 Nr. 22|doc]].", scanTitle: "Zählbogen 1921 – Bauer Karel Dvořák auf Nr. 22" },
         { type: "Sterbefall", date: "5. Mai 1942", place: "Lomigsdorf (Dlouhomilov) Nr. 22", description: "Verstorben auf Nr. 22 als Landwirt im Alter von 61 Jahren, 5 Monaten und 28 Tagen." }
       ]
     }
@@ -2029,20 +2123,20 @@ i18nData.maps = {
       title: "Tabula Generalis Marchionatus Moraviae In Sex Circulos Divisae",
       subTitle: "Müller's Map of Moravia – Olomouc Circle (Homann Edition)",
       period: "Baroque (Reign of Charles VI)",
-      description: "The oldest detailed map of Moravia by Jan Kryštof Müller (1673–1721), surveyed in 1708–1712 and engraved by Johann Baptist Homann in Nuremberg. Clearly depicts Dlouhomilov (Lomigsdorf) with church symbol, upland Benkov (Benke), and neighboring Brníčko (Brünles) with castle ruins.",
+      description: "The oldest detailed printed map of Moravia by Jan Kryštof Müller (1673–1721), surveyed in 1708–1712 and engraved by Johann Baptist Homann in Nuremberg [[ref:ref_chartae_antiquae|Chartae Antiquae|doc]]. Depicts Dlouhomilov (Lomigsdorf) and Benkov (Bentke) with plain village circles (o, without a church or stronghold symbol) and neighboring Brníčko (Brünles) with castle ruins.",
       keyFeatures: [
-        "Oldest printed cartographic depiction of Lomigsdorf and Benke",
-        "Symbol of the filial church in Dlouhomilov and castle ruin in Brníčko",
-        "Baroque shaded relief of the Jeseníky foothills"
+        "Oldest detailed printed depiction of Lomigsdorf and Bentke",
+        "Plain village circle symbol (o) for Lomigsdorf without a church icon; Brünles marked with castle ruin",
+        "Baroque shaded relief of the Jeseníky foothills (no local medieval trail drawn)"
       ]
     },
     "wieland1726": {
       title: "Map of Bohemia & Borderland by J. W. Wieland (Sheet 4)",
       subTitle: "Baroque borderland map of Eastern Bohemia and North-West Moravia",
       period: "Early 18th Century",
-      description: "Baroque regional map by military engineer Johann Wolfgang Wieland capturing the Bohemian-Moravian borderland and the Zábřeh (Hohenstadt) domain.",
+      description: "Baroque regional map by military engineer Johann Wolfgang Wieland capturing the Bohemian-Moravian borderland and Zábřeh domain [[ref:ref_chartae_antiquae|Wieland 1726|doc]]. Notable for the engraving misspelling 'Bomigsdorf / B. Dlohomilow' (B. = Böhmisch, indicating a Czech-speaking village alongside German-speaking neighbors).",
       keyFeatures: [
-        "Depiction of the Zábřeh (Hohenstadt) and Šumperk (Mährisch Schönberg) area",
+        "Engraver's typo 'Bomigsdorf' (L→B) paired with 'B. Dlohomilow' (B. = Böhmisch)",
         "Hydrographic network of the Morava, Desná, and Loučka streams",
         "Historical road network of North-West Moravia"
       ]
@@ -2062,18 +2156,18 @@ i18nData.maps = {
       title: "Map of the Diocese of Olomouc by J. V. X. Frey von Freyenfels",
       subTitle: "Ecclesiastical map of the Olomouc Diocese before the Josephinian reforms",
       period: "Theresian Era (1762)",
-      description: "Rare ecclesiastical map showing the parish network of the Diocese of Olomouc in 1762—right at the moment when Dlouhomilov and Benkov were transitioning from the parish of Dubicko to the closer parish of Rohle (1763–1784).",
+      description: "Rare ecclesiastical map of the Diocese of Olomouc [[ref:ref_chartae_antiquae|Freyenfels 1762|doc]] depicting both Lomigsdorf and Bentke (Benkov) with plain filial circles (◎) rather than parish crosses (†)—prior to the Josephinian parish reorganization (1785/1786) [[ref:ref_zao_matriky_dubicko_rohle_1650_1785|Registers Dubicko & Rohle|doc]]. Note: Medelské is not marked as a separate named settlement.",
       keyFeatures: [
         "Ecclesiastical boundaries of deaneries and parishes in 1762",
-        "Shows Dlouhomilov as a filial church before establishing its own parish in 1784",
-        "Baroque copperplate engraving dedicated to Bishop Hamilton"
+        "Both Lomigsdorf and Bentke marked with filial circles (◎) without parish crosses (†) before 1785/1786",
+        "Baroque copperplate engraving dedicated to Bishop Hamilton (Medelské not named separately)"
       ]
     },
     "vojenske1_1764": {
       title: "I. Military Survey (Josephinian Survey)",
       subTitle: "Hand-drawn color military topography at 1 : 28,800 scale",
       period: "Reign of Maria Theresa & Joseph II",
-      description: "First large-scale topographic survey of the Habsburg monarchy (1 : 28,800, 1764–1768). Captures every farmstead along the valley stream in Lomigsdorf, the wooden precursor / construction of All Saints' Church, the southern hamlet of Dreihofen (Medelské), and upland Benke (Benkov).",
+      description: "First large-scale topographic survey of the Habsburg monarchy (1 : 28,800, 1764–1768) [[ref:ref_vojenske_mapovani|I. Military Survey|doc]]. Captures every farmstead along the valley stream in Lomigsdorf, the wooden precursor / construction of All Saints' Church, the southern hamlet of Dreihofen (Medelské), and upland Benke (Benkov).",
       keyFeatures: [
         "Individual farmsteads, mills, and gardens rendered in color",
         "Historical road network, streams, and wet meadows",
@@ -2084,10 +2178,10 @@ i18nData.maps = {
       title: "Mähren Und Oesterreichisch Schlesien",
       subTitle: "Overview map of Moravia and Austrian Silesia from the Napoleonic Wars",
       period: "Napoleonic Era (1810)",
-      description: "Early 19th-century administrative and postal map of the Margraviate of Moravia and Duchy of Silesia showing circle boundaries and post roads.",
+      description: "Early 19th-century administrative and postal map of the Margraviate of Moravia and Duchy of Silesia showing circle boundaries and post roads, explicitly labeling 'Lomigsdorf' and 'Bentka' (Benkov) [[ref:ref_chartae_antiquae|Moravia 1810|doc]].",
       keyFeatures: [
         "Administrative division into Moravian circles (Olomouc Circle)",
-        "Main imperial post roads and towns (Hohenstadt, Mährisch Schönberg)",
+        "Explicitly labels 'Lomigsdorf' and 'Bentka' (Benkov)",
         "Copperplate print from 1810"
       ]
     },
@@ -2191,14 +2285,14 @@ i18nData.maps = {
       ]
     },
     "en1960": {
-      title: "Real Estate Registration Map (EN 1960)",
-      subTitle: "Cadastral economic map from the year of unification of Dlouhomilov & Benkov",
-      period: "Socialist Era (1960)",
-      description: "Cadastral map from the period of agricultural collectivization (JZD) and the administrative unification of Dlouhomilov, Medelské, and Benkov in 1960.",
+      title: "State Map / Real Estate Registration (1960–1964)",
+      subTitle: "Unified Land Register / Economic map era of the 1960 merger of Dlouhomilov & Benkov",
+      period: "Socialist Era (1960–1964)",
+      description: "Map sheet from the 1960 period (Jednotná evidence půdy / Land Cadastre transition to Real Estate Registration – Evidence nemovitostí under Act No. 22/1964 Coll.) reflecting JZD agricultural collectivization and the 1960 administrative merger of Dlouhomilov, Medelské, and Benkov [[ref:ref_mapy_20stol|20th-Century Maps & Cadastre|doc]].",
       keyFeatures: [
+        "Transition from JEP/Land Cadastre (1960) to Real Estate Registration (EN, Act No. 22/1964 Coll.)",
         "Consolidation of private strips into cooperative fields",
-        "Building parcels and new agricultural cooperative buildings",
-        "State of the village in the unification year 1960"
+        "Administrative state around the 1960 municipal merger"
       ]
     },
     "orto1953": {
@@ -2335,20 +2429,20 @@ i18nData.maps = {
       title: "Tabula Generalis Marchionatus Moraviae In Sex Circulos Divisae",
       subTitle: "Müllers Karte von Mähren – Olmützer Kreis (Homann-Ausgabe)",
       period: "Barock (Regierungszeit Karls VI.)",
-      description: "Die älteste detaillierte Karte Mährens von Johann Christoph Müller (1673–1721), aufgenommen 1708–1712 und gestochen von Johann Baptist Homann in Nürnberg. Zeigt deutlich Lomigsdorf (Dlouhomilov) mit Kirchensymbol, das Höhendorf Benke (Benkov) sowie Brünles (Brníčko) mit der Burgruine.",
+      description: "Die älteste detaillierte gedruckte Karte Mährens von Johann Christoph Müller (1673–1721), aufgenommen 1708–1712 und gestochen von Johann Baptist Homann in Nürnberg [[ref:ref_chartae_antiquae|Chartae Antiquae|doc]]. Sie zeigt Lomigsdorf (Dlouhomilov) und Bentke (Benkov) mit einem einfachen Kreissymbol (o, ohne Kirchen- oder Festezeichen) sowie Brünles (Brníčko) mit der Burgruine.",
       keyFeatures: [
-        "Älteste gedruckte kartographische Darstellung von Lomigsdorf und Benke",
-        "Symbol der Filialkirche in Lomigsdorf und der Burgruine in Brünles",
-        "Barocke Geländeschraffur des Altvater-Vorlandes"
+        "Älteste detaillierte gedruckte Darstellung von Lomigsdorf und Bentke",
+        "Einfaches Ortssymbol (Kreis o) ohne Kirchensymbol für Lomigsdorf; Brünles mit Burgruine",
+        "Barocke Geländeschraffur des Altvater-Vorlandes (ohne lokalen mittelalterlichen Weg)"
       ]
     },
     "wieland1726": {
       title: "Karte von Böhmen & Grenzgebiet von J. W. Wieland (Blatt 4)",
       subTitle: "Barocke Grenzkarte Ostböhmens und Nordwestmährens",
       period: "Frühes 18. Jahrhundert (1726)",
-      description: "Barocke Regionalkarte des Militäringenieurs Johann Wolfgang Wieland mit Darstellung des böhmisch-mährischen Grenzraumes und der Herrschaft Hohenstadt (Zábřeh).",
+      description: "Barocke Regionalkarte des Militäringenieurs Johann Wolfgang Wieland über das böhmisch-mährische Grenzgebiet und die Herrschaft Hohenstadt (Zábřeh) [[ref:ref_chartae_antiquae|Wieland 1726|doc]]. Bemerkenswert ist der Stichfehler „Bomigsdorf / B. Dlohomilow“ (B. = Böhmisch für ein tschechischsprachiges Dorf).",
       keyFeatures: [
-        "Darstellung des Raumes Hohenstadt (Zábřeh) und Mährisch Schönberg (Šumperk)",
+        "Stichfehler „Bomigsdorf“ (L→B) neben „B. Dlohomilow“ (B. = Böhmisch)",
         "Gewässernetz von March, Tess und Loučka-Bach",
         "Historisches Wegenetz Nordwestmährens"
       ]
@@ -2368,18 +2462,18 @@ i18nData.maps = {
       title: "Karte des Bistums Olmütz von J. V. X. Frey von Freyenfels",
       subTitle: "Kirchenkarte der Olmützer Diözese vor den Josephinischen Reformen",
       period: "Theresianische Zeit (1762)",
-      description: "Seltene Diözesankarte des Bistums Olmütz aus dem Jahr 1762 – genau aus jener Zeit, als Lomigsdorf (Dlouhomilov) und Benke (Benkov) von der Pfarre Dubitzko (Dubicko) zur näheren Pfarre Rohle (1763–1784) wechselten.",
+      description: "Seltene Diözesankarte des Bistums Olmütz von 1762 [[ref:ref_chartae_antiquae|Freyenfels 1762|doc]], auf der Lomigsdorf (Dlouhomilov) und Bentke (Benkov) noch mit einfachen Filialkreisen (◎) ohne Pfarrkreuz (†) verzeichnet sind – vor Errichtung der josephinischen Lokalie 1785/1786 [[ref:ref_zao_matriky_dubicko_rohle_1650_1785|Matriken Dubitzko & Rohle|doc]]. Medelské ist namentlich nicht gesondert eingezeichnet.",
       keyFeatures: [
         "Kirchliche Grenzen der Dekanate und Pfarreien im Jahr 1762",
-        "Zeigt Lomigsdorf als Filialkirche vor Errichtung der eigenen Lokalie 1784",
-        "Barocker Kupferstich, gewidmet Fürstbischof Hamilton"
+        "Zeigt Lomigsdorf und Bentke als Filialkreise (◎) ohne Pfarrkreuz (†) vor 1785/1786",
+        "Barocker Kupferstich, gewidmet Fürstbischof Hamilton (ohne gesonderten Eintrag Medelské)"
       ]
     },
     "vojenske1_1764": {
       title: "I. Militärische Landesaufnahme (Josephinische Aufnahme)",
       subTitle: "Handgezeichnete farbige Militärtopographie im Maßstab 1 : 28 800",
       period: "Regierungszeit Maria Theresias & Josephs II.",
-      description: "Erste großmaßstäbige topographische Landesaufnahme der Habsburgermonarchie (1 : 28 800, 1764–1768). Erfasst jedes einzelne Gehöft längs des Talbaches in Lomigsdorf (Dlouhomilov), die Kirche Allerheiligen, den südlichen Weiler Dreihofen (Medelské) und das Höhendorf Benke (Benkov).",
+      description: "Erste großmaßstäbige topographische Landesaufnahme der Habsburgermonarchie (1 : 28 800, 1764–1768) [[ref:ref_vojenske_mapovani|I. Militärische Aufnahme|doc]]. Erfasst jedes einzelne Gehöft längs des Talbaches in Lomigsdorf (Dlouhomilov), die Kirche Allerheiligen, den südlichen Weiler Dreihofen (Medelské) und das Höhendorf Benke (Benkov).",
       keyFeatures: [
         "Einzelne Bauernhöfe, Mühlen und Gärten farbig eingezeichnet",
         "Historisches Wegenetz, Bäche und Feuchtwiesen",
@@ -2390,10 +2484,10 @@ i18nData.maps = {
       title: "Mähren Und Oesterreichisch Schlesien",
       subTitle: "Übersichtskarte von Mähren und Österreichisch-Schlesien aus den Napoleonischen Kriegen",
       period: "Napoleonische Ära (1810)",
-      description: "Verwaltungs- und Postkarte der Markgrafschaft Mähren und des Herzogtums Schlesien aus dem Jahr 1810 mit Kreisgrenzen und Poststraßen.",
+      description: "Verwaltungs- und Postkarte der Markgrafschaft Mähren und des Herzogtums Schlesien aus dem Jahr 1810 mit Kreisgrenzen und Poststraßen, die ausdrücklich „Lomigsdorf“ und „Bentka“ (Benkov) verzeichnet [[ref:ref_chartae_antiquae|Mähren 1810|doc]].",
       keyFeatures: [
         "Verwaltungsgliederung in mährische Kreise (Olmützer Kreis)",
-        "Kaiserliche Poststraßen und Städte (Hohenstadt, Mährisch Schönberg)",
+        "Verzeichnet ausdrücklich „Lomigsdorf“ und „Bentka“ (Benkov)",
         "Kupferstich aus dem Jahr 1810"
       ]
     },
@@ -2497,14 +2591,14 @@ i18nData.maps = {
       ]
     },
     "en1960": {
-      title: "Karte der Liegenschaftsevidenz (EN 1960)",
-      subTitle: "Katastrale Wirtschaftskarte aus dem Jahr der Gemeindezusammenlegung 1960",
-      period: "Sozialistische Ära (1960)",
-      description: "Katasterkarte aus der Zeit der Gründung der landwirtschaftlichen Produktionsgenossenschaft (JZD) und der administrativen Vereinigung von Dlouhomilov, Medelské und Benkov im Jahr 1960.",
+      title: "Staatliche Karte / Liegenschaftsevidenz (1960–1964)",
+      subTitle: "Übergang zur Liegenschaftsevidenz (EN) im Vereinigungsjahr 1960",
+      period: "Sozialistische Ära (1960–1964)",
+      description: "Kartenstand aus der Zeit um 1960 (Einheitliche Bodenevidenz JEP / Grundkataster vor Einführung der Liegenschaftsevidenz EN durch Gesetz Nr. 22/1964 Slg.) im Zeichen der JZD-Kollektivierung und Gemeindevereinigung von Dlouhomilov, Medelské und Benkov [[ref:ref_mapy_20stol|Karten 20. Jh. & Kataster|doc]].",
       keyFeatures: [
+        "Übergang von JEP/Grundkataster (1960) zur Liegenschaftsevidenz (EN, Ges. Nr. 22/1964 Slg.)",
         "Zusammenlegung der Bauernfelder zu Genossenschaftsschlägen",
-        "Bauparzellen und neue Wirtschaftsgebäude",
-        "Ortszustand im Vereinigungsjahr 1960"
+        "Ortszustand zur Zeit der Vereinigung 1960"
       ]
     },
     "orto1953": {
@@ -2594,12 +2688,12 @@ i18nData.guide = {
         {
           locality: "1. Dlouhomilov (Main Village)",
           range: "Nos. 1 – 141+",
-          cadastralNote: "Continuous numbering from the Baroque core (No. 1 Church, No. 2 Rectory, No. 7 Rychta, No. 10, No. 22, No. 24, No. 29). Newer cottages built in the 19th and 20th centuries received higher numbers at the end of the series (e.g. Smithy No. 110)."
+          cadastralNote: "Continuous numbering from the historic core (No. 1 Church, No. 47 Rectory [historically linked to No. 2], No. 7 Rychta, No. 10, No. 22, No. 24, No. 29) [[ref:ref_cuzk_stabilni_katastr|1834 Cadastre|doc]]. Newer cottages built in the 19th and 20th centuries received higher numbers at the end of the series (e.g. Smithy No. 110)."
         },
         {
           locality: "2. Hamlet of Medelské (Dreihofen)",
           range: "Medelské Nos. 1 – 10",
-          cadastralNote: "Independent numbering series inside the Dlouhomilov cadastre! In parish registers and censuses it is distinguished by the prefix 'Medelské No. 1' (Šafář/Minář) or 'Medelské No. 2' (Nejedlý—solved the mystery of why 'No. 2' was not the rectory!)."
+          cadastralNote: "Independent numbering series inside the Dlouhomilov cadastre! In parish registers and censuses it is distinguished by the prefix 'Medelské No. 1' (Šafář/Minář) or 'Medelské No. 2' (Nejedlý—solved why 'No. 2' also denoted Medelské alongside the parish rectory at No. 47)."
         },
         {
           locality: "3. Settlement of Benkov (Benke)",
@@ -2620,12 +2714,12 @@ i18nData.guide = {
         { houseId: "cp4", label: "No. 4 (Koš & Vénos House)", parcel1834: "st. 6", parcel1910: "st. 6", continuity: "Continuous (1834–1921+)", families: "Antonín Koš (*1873) • Františka Vénosová (*1853) • Josef Vénos (*1871)", parishRecords: "1921 Census (3 apartments, 8 residents)" },
         { houseId: "cp5", label: "No. 5 (Lukas Farmstead – Protected Monument)", parcel1834: "st. 7", parcel1910: "st. 7", continuity: "Continuous (1834–1949)", families: "Merta / Pavlík → Karel (*1860) & Filomena (*1864) Lukas", parishRecords: "7 entries (1889–1949) + 1921 Census" },
         { houseId: "cp6", label: "No. 6 (Jílek Farmstead)", parcel1834: "st. 9", parcel1910: "st. 9", continuity: "Continuous (1834–1921+)", families: "Marie Jílková (*1849) • family of Jan Šindler (*1855)", parishRecords: "1921 Census (2 apartments, 8 residents)" },
-        { houseId: "cp7", label: "No. 7 (Hereditary Rychta – Protected Monument)", parcel1834: "st. 10", parcel1910: "st. 10", continuity: "Continuous (1623–1949)", families: "Jan Berka († before 1623) → Blaháček → Jílek → Závodní → Merta (from 1706) → Koryčán → Hvížď", parishRecords: "8 entries (1889–1949) + 100 census records" },
-        { houseId: "cp8", label: "No. 8 (Braný Homestead)", parcel1834: "st. 11", parcel1910: "st. 11", continuity: "Continuous (1834–1921+)", families: "Isidor Braný (*1860) with wife Sidonie (*1862)", parishRecords: "1921 Census (4 residents)" },
-        { houseId: "cp10", label: "No. 10 (Jílek & Šafář Full-Hide Estate)", parcel1834: "st. 14", parcel1910: "st. 14", continuity: "Continuous (1815–1949)", families: "Gilek (Jílek) → Šafář (from Medelské No. 1)", parishRecords: "6 entries (1889–1949) + 71 census records" },
-        { houseId: "cp22", label: "No. 22 (Dvořák Farmstead, formerly Bokšan)", parcel1834: "st. 30", parcel1910: "st. 30", continuity: "Continuous (1623–1949)", families: "Bokšan (before 1623–1741) → Petr Dvořák (1741) → Pavel (*1763) → Petr (*1793) → Josef (*1816) → Josef (*1857) → Karel (*1880)", parishRecords: "7 entries (1889–1949) + 71 census records" },
+        { houseId: "cp7", label: "No. 7 (Hereditary Rychta – Protected Monument)", parcel1834: "st. 10", parcel1910: "st. 10", continuity: "Continuous (1623–1949)", families: "Jan Berka († before 1623) → Blaháček → Jílek → Závodní → Merta (from 1706) → Koryčán → Hvížď", parishRecords: "8 entries (1889–1949) + 112 census records" },
+        { houseId: "cp8", label: "No. 8 (Braný, Dvořák & Krestin Homestead)", parcel1834: "st. 11", parcel1910: "st. 11", continuity: "Continuous (1834–1921+)", families: "Isidor Braný (*1860) • Petr Dvořák (*1886) • Isidor Krestin (*1887)", parishRecords: "1921 Census (3 households, 14 residents)" },
+        { houseId: "cp10", label: "No. 10 (Jílek & Šafář Full-Hide Estate)", parcel1834: "st. 14", parcel1910: "st. 14", continuity: "Continuous (1815–1949)", families: "Gilek (Jílek) → Šafář (from Medelské No. 1)", parishRecords: "6 entries (1889–1949) + 73 census records" },
+        { houseId: "cp22", label: "No. 22 (Dvořák Farmstead, formerly Bokšan)", parcel1834: "st. 30", parcel1910: "st. 30", continuity: "Continuous (1623–1949)", families: "Bokšan (before 1623–1741) → Petr Dvořák (1741) → Pavel (*1763) → Petr (*1793) → Josef (*1816) → Josef (*1857) → Karel (*1880)", parishRecords: "7 entries (1889–1949) + 70 census records" },
         { houseId: "cp24", label: "No. 24 (Gated Peasant Farmstead)", parcel1834: "st. 32", parcel1910: "st. 32", continuity: "Continuous (1757–1949)", families: "Vlček (before 1757–1842) → František Kouřil (1842) → Karel Dvořák (*1850 & *1888)", parishRecords: "10 entries (1889–1949) + 1890–1921 censuses" },
-        { houseId: "cp29", label: "No. 29 (Dvořák Ancestral Estate – Protected Monument)", parcel1834: "st. 63", parcel1910: "st. 62", continuity: "Continuous (1654/1679–1949)", families: "Pavel & Hanß Dvořák (1654/1677) → Pavel (1679) → Šauštal → Jan (1777) → Johann (*1795) → Karel (*1839) → Alois (*1830) → Josef (*1879)", parishRecords: "12 entries (1889–1949) + 86 census records" },
+        { houseId: "cp29", label: "No. 29 (Dvořák Ancestral Estate – Protected Monument)", parcel1834: "st. 63 & st. 62", parcel1910: "st. 63 & st. 62", continuity: "Continuous (1654/1679–1949)", families: "Pavel & Hanß Dvořák (1654/1677) → Pavel (1679) → Šauštal → Jan (1777) → Johann (*1795) → Karel (*1839) → Alois (*1830) → Josef (*1879)", parishRecords: "12 entries (1889–1949) + 52 census records" },
         { houseId: "cp46", label: "No. 46 (Dvořák & Berka Cottage, formerly Göllner)", parcel1834: "st. 60", parcel1910: "st. 60", continuity: "Continuous (1817–1949)", families: "Göllner (1817) → Karel Dvořák (1841–1863) → Alois Dvořák (*1840) → Jan (*1873) • Berka", parishRecords: "9 entries (1889–1949) + 19 census records" },
         { houseId: "cp110", label: "No. 110 (Berka Smithy & Cottage)", parcel1834: "— (built before 1910)", parcel1910: "st. 120", continuity: "From turn of 19th/20th cent.", families: "František Berka (*1866, blacksmith) → Jan Berka (*1894)", parishRecords: "1 entry (death 1945) + 16 census records" },
         { houseId: "medelske_cp1", label: "Medelské No. 1 (Šafář & Minář Homestead)", parcel1834: "st. 1 (Medelské)", parcel1910: "st. 1 (Medelské)", continuity: "Continuous (1815–1921+)", families: "Schafarz (Šafář) → Jan Minář Sr. (*1847) & Jan Minář Jr. (*1876)", parishRecords: "1921 Census (2 apartments, 13 residents)" },
@@ -2636,11 +2730,11 @@ i18nData.guide = {
       {
         name: "Provincial Archive in Opava – Olomouc Branch (ZAO)",
         badge: "Parish Registers B/M/D (1617–1949)",
-        description: "Primary archive for vital records of Dlouhomilov and affiliated villages. Fonds: Collection of Vital Registers of North Moravia – Roman Catholic Parish Offices of Dlouhomilov (from 1786 for Dlouhomilov incl. Medelské & both Olešnás), Rohle (1720–1786; Benkov remained with Rohle until 1932!), and Dubicko (1617–1722).",
-        signatures: "Dlouhomilov: sign. Zá II 1–10 (Inv. Nos. 8359–8364, 11248; 1786–1949). Pre-1786 registers: Dubicko (Zá IV 1, 1617–1694; Zá IV 2, inv. No. 8377 baptisms 1695–1722 on pp. 948–1095), Zábřeh (Zá I 1, inv. No. 8332, 1649–1692), Brníčko (from 1653, Zá VI 5), Lesnice (inv. No. 8399, from 1676) & Rohle (Zá VIII 1, 6, 10, 14, 15, already 1720–1786; Benkov until 1932).",
+        description: "Primary archive for vital records of Dlouhomilov and affiliated villages [[ref:ref_zao_matriky|ZAO Parish Registers|doc]]. Fonds: Collection of Vital Registers of North Moravia – Roman Catholic Parish Offices of Dlouhomilov (from 1786 for Dlouhomilov incl. Medelské & both Olešnás; living register Zá II 9 [inv. No. 14834] kept at OÚ Brníčko), Rohle (1720–1786; Benkov remained with Rohle until 1932!), and Dubicko (1617–1722).",
+        signatures: "Dlouhomilov: sign. Zá II 1–10 (Inv. Nos. 8359–8364, 11248, 14834; 1786–1949). Pre-1786 registers: Dubicko (Zá IV 1, 1617–1694; Zá IV 2, inv. No. 8377 baptisms 1695–1722 on pp. 948–1095), Zábřeh (Zá I 1, inv. No. 8332, 1649–1692), Brníčko (from 1653, Zá VI 5), Lesnice (inv. No. 8399, from 1676) & Rohle (Zá VIII 1, 6, 10, 14, 15, already 1720–1786; Benkov until 1932) [[ref:ref_zao_matriky_dubicko_rohle_1650_1785|Pre-1786 Registers|doc]].",
         steps: [
           "Open digi.archives.cz and select 'Vital Registers' (Matriky).",
-          "From 1786 search 'Dlouhomilov' ('Za II') for Dlouhomilov, Medelské & both Olešnás; for Benkov (1720–1932) and the 1720–1786 period search 'Rohle' ('Zá VIII'), and up to 1722 search 'Dubicko' ('Zá IV 1–2').",
+          "From 1786 search 'Dlouhomilov' ('Zá II') for Dlouhomilov, Medelské & both Olešnás (note: living birth register Zá II 9, 1914–1949, inv. No. 14834, is at OÚ Brníčko); for Benkov (1720–1932) and 1720–1786 search 'Rohle' ('Zá VIII'), and up to 1722 search 'Dubicko' ('Zá IV 1–2').",
           "Always start with alphabetical indexes (Index N, Index O, Index Z — e.g. Rohle Zá VIII 14 & 15), and check the bride's parish (e.g. Brníčko Zá VI 5) for weddings.",
           "Detailed signatures, permalinks & transcripts (1650–1787): <a href=\"docs/matriky_dubicko_a_rohle_1650_1785.md\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline font-bold text-amber-900\">matriky_dubicko_a_rohle_1650_1785.md ↗</a>."
         ]
@@ -2673,7 +2767,7 @@ i18nData.guide = {
         url: "https://ags.cuzk.gov.cz/archiv/",
         badge: "Stable Cadastre & Aerial Surveys (LMS)",
         description: "Comprehensive cartographic and aerial sources for settlement and landscape transformation: 1834 Imperial Mandatory Imprints of the Stable Cadastre (1 : 2,880), ČÚZK Aerial Survey Archive (LMS 1937–2026, 24 digitized years across Dlouhomilov, Medelské, and Benkov), live Archival Orthophoto (WMS-ORTOARCHIV 2000–2022), and the 1950s Historical Orthophoto (1953–1954, CENIA / VGHMÚř Dobruška / Ministry of Defense CR, CC-BY 4.0).",
-        signatures: "1834 Cadastre: Dlouhomilov (code 626643), sign. MOR102618340. ČÚZK LMS (1937–2026): 22 yrs Dlouhomilov (113 frames, from WMSA08.1937.ZABR52.08020), 21 yrs Medelské, 23 yrs Benkov (incl. 1969 & 1978 RGB); SM5 sheets ZABR31–ZABR53. Live WMS: ČÚZK WMS-ORTOARCHIV (2000–2022) & CENIA ortofotomapa_historicka (CC-BY 4.0).",
+        signatures: "1834 Cadastre: Dlouhomilov (code 626643), sign. MOR102618340. ČÚZK LMS (1937–2026): 22 yrs Dlouhomilov (117 frames, from WMSA08.1937.ZABR52.08020), 21 yrs Medelské, 23 yrs Benkov (incl. 1969 & 1978 RGB); SM5 sheets ZABR31–ZABR53. Live WMS: ČÚZK WMS-ORTOARCHIV (2000–2022) & CENIA ortofotomapa_historicka (CC-BY 4.0) [[ref:ref_lms_cuzk_archiv|ČÚZK LMS & Orthophotos|doc]].",
         steps: [
           "Open <a href=\"https://ags.cuzk.gov.cz/archiv/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline font-bold text-amber-900\">ags.cuzk.gov.cz/archiv/ ↗</a> and search cadastral territory 'Dlouhomilov' (MOR102618340) or browse Aerial Survey Frames (LMS).",
           "Access the 1953–1954 mosaic via <a href=\"https://gis.cenia.cz/mapcache/ortofotomapa_historicka/wms?SERVICE=WMS&amp;REQUEST=GetCapabilities\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline font-bold text-amber-900\">CENIA WMS (CC-BY 4.0) ↗</a> and 2000–2022 layers via <a href=\"https://geoportal.cuzk.gov.cz/geoserver/wms_ortofoto_archiv/wms?SERVICE=WMS&amp;REQUEST=GetCapabilities\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline font-bold text-amber-900\">ČÚZK WMS-ORTOARCHIV ↗</a>.",
@@ -2717,9 +2811,9 @@ i18nData.guide = {
       { term: "Žudr (Sloupové podstřeší / Nájezd)", cz: "Characteristic North Moravian projecting pillared porch or arcade on the front facade of a brick farmstead (preserved e.g. at Dlouhomilov No. 5 and No. 29)." },
       { term: "Srubový špýchar s hliněnou omazávkou", cz: "Fireproof two-story timbered granary daubed externally with a thick layer of clay to protect stored grain and family valuables against fire (preserved at No. 43 from 1836)." },
       { term: "Kurent (Německé novogotické kurzívní písmo)", cz: "German neo-Gothic cursive script (Kurrentschrift) used in almost all Austrian parish registers, land books, and census sheets until the early 20th century." },
-      { term: "Vladyka / Zeman (Nobilis minor / Curia allodialis)", cz: "Fully noble lesser squire holding a free Land-Table allodial court (Curia allodialis) and a prestigious compound Slavic name — the rank of founder Dlúhomil and the squires of Dlouhomilov (1356–1397)." },
-      { term: "Druho (druhones)", cz: "Old Czech personally free armed retainer and client of a magnate on the threshold of nobility (Moravian statutes 1229/1237; attested in 1263 as Cunratecz, druho domini Benede of Dubicko) — recruiting pool for lesser squires, vassals, and hereditary reeves." },
-      { term: "Sluhoň (sluhones / zluhones)", cz: "Non-noble manorial servant (huntsman, kennelman, forester) settled on a tithe-exempt service hide without an allodial court (Bishop Bruno's charters 1263–1272) — the origin of neighboring Sluhoňov." }
+      { term: "Vladyka / Zeman (Nobilis minor / Curia allodialis)", cz: "Fully noble lesser squire holding a free Land-Table allodial court (Curia allodialis) and a prestigious compound Slavic name — the rank attested for the 14th-century squires of Dlouhomilov (1356–1397) and hypothesized [hyp] for an eponymous founder Dlúhomil [[ref:ref_mzd_1356_1447|ZDO 1356–1447|ed]]." },
+      { term: "Druho (druhones)", cz: "Old Czech personally free armed retainer and client of a magnate on the threshold of nobility (Moravian statutes 1229/1237; attested in 1263 as Cunratecz, druho domini Benede of Dubicko) — contextual model [hyp] for regional recruitment of lesser squires, vassals, and hereditary reeves [[ref:ref_mzd_1356_1447|CDM / ZDO|ed]]." },
+      { term: "Sluhoň (sluhones / zluhones)", cz: "Non-noble manorial servant (huntsman, kennelman, forester) settled on a tithe-exempt service hide without an allodial court (Bishop Bruno's charters 1263–1272) — hypothesized [hyp] social context of neighboring Sluhoňov [[ref:ref_mzd_1356_1447|CDM 1263–1272|ed]]." }
     ]
   },
   de: {
@@ -2749,12 +2843,12 @@ i18nData.guide = {
         {
           locality: "1. Lomigsdorf / Dlouhomilov (Hauptort)",
           range: "Nr. 1 – 141+",
-          cadastralNote: "Durchgehende Nummerierung ab dem barocken Ortskern (Nr. 1 Kirche, Nr. 2 Pfarrhof, Nr. 7 Erbgericht, Nr. 10, Nr. 22, Nr. 24, Nr. 29). Neuere Häuslerbauten des 19. und 20. Jahrhunderts erhielten fortlaufend höhere Nummern (z. B. Schmiede Nr. 110)."
+          cadastralNote: "Durchgehende Nummerierung ab dem historischen Ortskern (Nr. 1 Kirche, Nr. 47 Pfarrhof [historisch verknüpft mit Nr. 2], Nr. 7 Erbgericht, Nr. 10, Nr. 22, Nr. 24, Nr. 29) [[ref:ref_cuzk_stabilni_katastr|Kataster 1834|doc]]. Neuere Häuslerbauten des 19. und 20. Jahrhunderts erhielten fortlaufend höhere Nummern (z. B. Schmiede Nr. 110)."
         },
         {
           locality: "2. Weiler Dreihofen / Medelské",
           range: "Dreihofen Nr. 1 – 10",
-          cadastralNote: "Eigene Konskriptionsnummernreihe innerhalb der Katastralgemeinde Lomigsdorf! In Matriken und Zählbögen durch den Zusatz „Dreihofen / Medelské Nr. 1“ (Šafář/Minář) bzw. „Dreihofen Nr. 2“ (Nejedlý – löste das Rätsel, warum „Nr. 2“ nicht der Pfarrhof war!) gekennzeichnet."
+          cadastralNote: "Eigene Konskriptionsnummernreihe innerhalb der Katastralgemeinde Lomigsdorf! In Matriken und Zählbögen durch den Zusatz „Dreihofen / Medelské Nr. 1“ (Šafář/Minář) bzw. „Dreihofen Nr. 2“ (Nejedlý – erklärte neben dem Pfarrhof Nr. 47 den Doppelbezug zu Nr. 2) gekennzeichnet."
         },
         {
           locality: "3. Höhendorf Benke / Benkov",
@@ -2775,12 +2869,12 @@ i18nData.guide = {
         { houseId: "cp4", label: "Nr. 4 (Haus Koš & Vénos)", parcel1834: "Bp. 6", parcel1910: "Bp. 6", continuity: "Durchgehend (1834–1921+)", families: "Antonín Koš (*1873) • Františka Vénosová (*1853) • Josef Vénos (*1871)", parishRecords: "Zählung 1921 (3 Wohnungen, 8 Bewohner)" },
         { houseId: "cp5", label: "Nr. 5 (Denkmalhof Lukas)", parcel1834: "Bp. 7", parcel1910: "Bp. 7", continuity: "Durchgehend (1834–1949)", families: "Merta / Pavlík → Karel (*1860) & Filomena (*1864) Lukas", parishRecords: "7 Matrikeneinträge (1889–1949) + Zählung 1921" },
         { houseId: "cp6", label: "Nr. 6 (Bauerngut Jílek)", parcel1834: "Bp. 9", parcel1910: "Bp. 9", continuity: "Durchgehend (1834–1921+)", families: "Marie Jílková (*1849) • Familie Jan Šindler (*1855)", parishRecords: "Zählung 1921 (2 Wohnungen, 8 Bewohner)" },
-        { houseId: "cp7", label: "Nr. 7 (Erbgericht – Kulturdenkmal)", parcel1834: "Bp. 10", parcel1910: "Bp. 10", continuity: "Durchgehend (1623–1949)", families: "Jan Berka († vor 1623) → Blaháček → Jílek → Závodní → Merta (ab 1706) → Koryčán → Hvížď", parishRecords: "8 Matrikeneinträge (1889–1949) + 100 Zählungseinträge" },
-        { houseId: "cp8", label: "Nr. 8 (Anwesen Braný)", parcel1834: "Bp. 11", parcel1910: "Bp. 11", continuity: "Durchgehend (1834–1921+)", families: "Isidor Braný (*1860) mit Ehefrau Sidonie (*1862)", parishRecords: "Zählung 1921 (4 Bewohner)" },
-        { houseId: "cp10", label: "Nr. 10 (Ganzlahnerhof Jílek & Šafář)", parcel1834: "Bp. 14", parcel1910: "Bp. 14", continuity: "Durchgehend (1815–1949)", families: "Gilek (Jílek) → Šafář (aus Dreihofen Nr. 1)", parishRecords: "6 Matrikeneinträge (1889–1949) + 71 Zählungseinträge" },
-        { houseId: "cp22", label: "Nr. 22 (Denkmalhof Dvořák, früher Bokšan)", parcel1834: "Bp. 30", parcel1910: "Bp. 30", continuity: "Durchgehend (1623–1949)", families: "Bokšan (vor 1623–1741) → Petr Dvořák (1741) → Pavel (*1763) → Petr (*1793) → Josef (*1816) → Josef (*1857) → Karel (*1880)", parishRecords: "7 Matrikeneinträge (1889–1949) + 71 Zählungseinträge" },
+        { houseId: "cp7", label: "Nr. 7 (Erbgericht – Kulturdenkmal)", parcel1834: "Bp. 10", parcel1910: "Bp. 10", continuity: "Durchgehend (1623–1949)", families: "Jan Berka († vor 1623) → Blaháček → Jílek → Závodní → Merta (ab 1706) → Koryčán → Hvížď", parishRecords: "8 Matrikeneinträge (1889–1949) + 112 Zählungseinträge" },
+        { houseId: "cp8", label: "Nr. 8 (Anwesen Braný, Dvořák & Krestin)", parcel1834: "Bp. 11", parcel1910: "Bp. 11", continuity: "Durchgehend (1834–1921+)", families: "Isidor Braný (*1860) • Petr Dvořák (*1886) • Isidor Krestin (*1887)", parishRecords: "Zählung 1921 (3 Haushalte, 14 Bewohner)" },
+        { houseId: "cp10", label: "Nr. 10 (Ganzlahnerhof Jílek & Šafář)", parcel1834: "Bp. 14", parcel1910: "Bp. 14", continuity: "Durchgehend (1815–1949)", families: "Gilek (Jílek) → Šafář (aus Dreihofen Nr. 1)", parishRecords: "6 Matrikeneinträge (1889–1949) + 73 Zählungseinträge" },
+        { houseId: "cp22", label: "Nr. 22 (Denkmalhof Dvořák, früher Bokšan)", parcel1834: "Bp. 30", parcel1910: "Bp. 30", continuity: "Durchgehend (1623–1949)", families: "Bokšan (vor 1623–1741) → Petr Dvořák (1741) → Pavel (*1763) → Petr (*1793) → Josef (*1816) → Josef (*1857) → Karel (*1880)", parishRecords: "7 Matrikeneinträge (1889–1949) + 70 Zählungseinträge" },
         { houseId: "cp24", label: "Nr. 24 (Denkmalhof mit Toreinfahrt)", parcel1834: "Bp. 32", parcel1910: "Bp. 32", continuity: "Durchgehend (1757–1949)", families: "Vlček (vor 1757–1842) → František Kouřil (1842) → Karel Dvořák (*1850 & *1888)", parishRecords: "10 Matrikeneinträge (1889–1949) + Zählungen 1890–1921" },
-        { houseId: "cp29", label: "Nr. 29 (Stammhof Dvořák – Kulturdenkmal)", parcel1834: "Bp. 63", parcel1910: "Bp. 62", continuity: "Durchgehend (1654/1679–1949)", families: "Pavel & Hanß Dvořák (1654/1677) → Pavel (1679) → Šauštal → Jan (1777) → Johann (*1795) → Karel (*1839) → Alois (*1830) → Josef (*1879)", parishRecords: "12 Matrikeneinträge (1889–1949) + 86 Zählungseinträge" },
+        { houseId: "cp29", label: "Nr. 29 (Stammhof Dvořák – Kulturdenkmal)", parcel1834: "Bp. 63 & Bp. 62", parcel1910: "Bp. 63 & Bp. 62", continuity: "Durchgehend (1654/1679–1949)", families: "Pavel & Hanß Dvořák (1654/1677) → Pavel (1679) → Šauštal → Jan (1777) → Johann (*1795) → Karel (*1839) → Alois (*1830) → Josef (*1879)", parishRecords: "12 Matrikeneinträge (1889–1949) + 52 Zählungseinträge" },
         { houseId: "cp46", label: "Nr. 46 (Häusel Dvořák & Berka, früher Göllner)", parcel1834: "Bp. 60", parcel1910: "Bp. 60", continuity: "Durchgehend (1817–1949)", families: "Göllner (1817) → Karel Dvořák (1841–1863) → Alois Dvořák (*1840) → Jan (*1873) • Berka", parishRecords: "9 Matrikeneinträge (1889–1949) + 19 Zählungseinträge" },
         { houseId: "cp110", label: "Nr. 110 (Dorfschmiede & Häusel Berka)", parcel1834: "— (erbaut vor 1910)", parcel1910: "Bp. 120", continuity: "Seit der Wende 19./20. Jh.", families: "František Berka (*1866, Schmied) → Jan Berka (*1894)", parishRecords: "1 Matrikeneintrag (Tod 1945) + 16 Zählungseinträge" },
         { houseId: "medelske_cp1", label: "Dreihofen (Medelské) Nr. 1 (Hof Šafář & Minář)", parcel1834: "Bp. 1 (Dreihofen)", parcel1910: "Bp. 1 (Dreihofen)", continuity: "Durchgehend (1815–1921+)", families: "Schafarz (Šafář) → Jan Minář d. Ä. (*1847) & Jan Minář d. J. (*1876)", parishRecords: "Zählung 1921 (2 Wohnungen, 13 Bewohner)" },
@@ -2791,11 +2885,11 @@ i18nData.guide = {
       {
         name: "Landesarchiv Troppau – Zweigstelle Olmütz (ZAO Opava)",
         badge: "Pfarrmatriken G/T/S (1617–1949)",
-        description: "Hauptquelle für die Matrikenforschung in Lomigsdorf (Dlouhomilov), Dreihofen (Medelské) und Benke (Benkov). Bestände: Matrikensammlung Nordmährens – Pfarre Lomigsdorf (ab 1786 für Lomigsdorf, Dreihofen und beide Olleschau), Rohle (1720–1786; Benke verblieb hier bis 1932!) und Dubitzko (1617–1722).",
-        signatures: "Lomigsdorf: Sign. Zá II 1–10 (Inv.-Nr. 8359–8364, 11248; 1786–1949). Ältere Matriken: Dubitzko (Zá IV 1, 1617–1694; Zá IV 2, Inv.-Nr. 8377 Taufen 1695–1722 auf S. 948–1095), Hohenstadt (Zá I 1, Inv.-Nr. 8332, 1649–1692), Brünles (ab 1653, Zá VI 5), Lesnice (Inv.-Nr. 8399, ab 1676) & Rohle (Zá VIII 1, 6, 10, 14, 15, bereits 1720–1786; Benke bis 1932).",
+        description: "Hauptquelle für die Matrikenforschung in Lomigsdorf (Dlouhomilov), Dreihofen (Medelské) und Benke (Benkov) [[ref:ref_zao_matriky|ZAO Pfarrmatriken|doc]]. Bestände: Matrikensammlung Nordmährens – Pfarre Lomigsdorf (ab 1786 für Lomigsdorf, Dreihofen und beide Olleschau; lebendes Geburtsbuch Zá II 9 [Inv.-Nr. 14834] beim Standesamt Brníčko), Rohle (1720–1786; Benke verblieb hier bis 1932!) und Dubitzko (1617–1722).",
+        signatures: "Lomigsdorf: Sign. Zá II 1–10 (Inv.-Nr. 8359–8364, 11248, 14834; 1786–1949). Ältere Matriken: Dubitzko (Zá IV 1, 1617–1694; Zá IV 2, Inv.-Nr. 8377 Taufen 1695–1722 auf S. 948–1095), Hohenstadt (Zá I 1, Inv.-Nr. 8332, 1649–1692), Brünles (ab 1653, Zá VI 5), Lesnice (Inv.-Nr. 8399, ab 1676) & Rohle (Zá VIII 1, 6, 10, 14, 15, bereits 1720–1786; Benke bis 1932) [[ref:ref_zao_matriky_dubicko_rohle_1650_1785|Matriken vor 1786|doc]].",
         steps: [
           "Öffnen Sie digi.archives.cz und wählen Sie die Sektion „Matriky“ (Kirchenbücher).",
-          "Ab 1786 „Dlouhomilov“ („Za II“) für Lomigsdorf, Dreihofen und Olleschau suchen; für Benke (1720–1932) sowie die Jahre 1720–1786 unter „Rohle“ („Zá VIII“) und bis 1722 unter „Dubicko“ („Zá IV 1–2“).",
+          "Ab 1786 „Dlouhomilov“ („Zá II“) für Lomigsdorf, Dreihofen und Olleschau suchen (Hinweis: das lebende Geburtsbuch Zá II 9, 1914–1949, Inv.-Nr. 14834, liegt beim Standesamt Brníčko); für Benke (1720–1932) sowie die Jahre 1720–1786 unter „Rohle“ („Zá VIII“) und bis 1722 unter „Dubicko“ („Zá IV 1–2“).",
           "Beginnen Sie stets mit den alphabetischen Registern (z. B. Rohle Zá VIII 14 & 15) und prüfen Sie bei Trauungen primär die Heimatpfarre der Braut (z. B. Brünles Zá VI 5).",
           "Signaturen, Permalinks & Transkriptionen (1650–1787): <a href=\"docs/matriky_dubicko_a_rohle_1650_1785.md\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline font-bold text-amber-900\">matriky_dubicko_a_rohle_1650_1785.md ↗</a>."
         ]
@@ -2828,7 +2922,7 @@ i18nData.guide = {
         url: "https://ags.cuzk.gov.cz/archiv/",
         badge: "Stabiler Kataster & Luftbilder (LMS)",
         description: "Die wichtigsten Karten- und Luftbildquellen für Siedlungs- und Landschaftswandel: Kaiserliche Pflichtabdrucke des Stabilen Katasters (1834, 1 : 2 880), das ČÚZK-Luftbildarchiv (LMS 1937–2026, 24 digitalisierte Jahrgänge für Dlouhomilov, Medelské und Benkov), das Archiv-Orthofoto (WMS-ORTOARCHIV 2000–2022) sowie das historische Orthofoto der 1950er Jahre (1953–1954, CENIA / VGHMÚř Dobruška / MO ČR, CC-BY 4.0).",
-        signatures: "Kataster 1834: KG Lomigsdorf/Dlouhomilov (626643), Sign. MOR102618340. ČÚZK LMS (1937–2026): 22 Jg. Dlouhomilov (113 Aufn., ab WMSA08.1937.ZABR52.08020), 21 Jg. Medelské, 23 Jg. Benkov (inkl. 1969 & 1978 RGB); SM5-Blätter ZABR31–ZABR53. Live-WMS: ČÚZK WMS-ORTOARCHIV & CENIA ortofotomapa_historicka (CC-BY 4.0).",
+        signatures: "Kataster 1834: KG Lomigsdorf/Dlouhomilov (626643), Sign. MOR102618340. ČÚZK LMS (1937–2026): 22 Jg. Dlouhomilov (117 Aufn., ab WMSA08.1937.ZABR52.08020), 21 Jg. Medelské, 23 Jg. Benkov (inkl. 1969 & 1978 RGB); SM5-Blätter ZABR31–ZABR53. Live-WMS: ČÚZK WMS-ORTOARCHIV & CENIA ortofotomapa_historicka (CC-BY 4.0) [[ref:ref_lms_cuzk_archiv|ČÚZK LMS & Orthofotos|doc]].",
         steps: [
           "Öffnen Sie <a href=\"https://ags.cuzk.gov.cz/archiv/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline font-bold text-amber-900\">ags.cuzk.gov.cz/archiv/ ↗</a> und suchen Sie nach Dlouhomilov (MOR102618340) oder den Luftbild-Messaufnahmen (LMS).",
           "Das historische Mosaik 1953–1954 stellt der Dienst <a href=\"https://gis.cenia.cz/mapcache/ortofotomapa_historicka/wms?SERVICE=WMS&amp;REQUEST=GetCapabilities\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline font-bold text-amber-900\">CENIA WMS (CC-BY 4.0) ↗</a> und die Jahre 2000–2022 der Dienst <a href=\"https://geoportal.cuzk.gov.cz/geoserver/wms_ortofoto_archiv/wms?SERVICE=WMS&amp;REQUEST=GetCapabilities\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline font-bold text-amber-900\">ČÚZK WMS-ORTOARCHIV ↗</a> bereit.",
@@ -2872,9 +2966,9 @@ i18nData.guide = {
       { term: "Žudr (Pfeilerlaubengang / Vorlaube)", cz: "Charakteristischer nordmährischer gemauerter Pfeilerlaubengang an der Hofseite eines Bauerngutes (erhalten z. B. bei Nr. 5 und Nr. 29 in Lomigsdorf)." },
       { term: "Srubový špýchar s hliněnou omazávkou", cz: "Feuersicherer zweigeschossiger gezimmertem Getreidespeicher mit äußerem Lehmbewurf zum Schutz von Saatgut und Vorräten vor Bränden (erhalten bei Nr. 43 aus dem Jahr 1836)." },
       { term: "Kurent (Deutsche Kurrentschrift)", cz: "Deutsche neugotische Schreibschrift (Kurrent), in der bis zum Beginn des 20. Jahrhunderts fast alle österreichischen Matriken, Grundbücher und Zählbögen verfasst wurden." },
-      { term: "Vladyka / Zeman (Nobilis minor / Curia allodialis)", cz: "Vollfreier Kleinadeliger (Edelmann) mit einem freien Landtafel-Allodialhof (Curia allodialis) und zweigliedrigem Standesnamen – Schicht des Gründers Dlúhomil und des Ortsadels von Dlouhomilov (1356–1397)." },
-      { term: "Druho (druhones)", cz: "Alttschechischer persönlich freier berittener Gefolgsmann und Klient eines Magnaten an der Schwelle zum niederen Adel (mährische Statuten 1229/1237; 1263 bezeugt als Cunratecz, druho domini Benede von Dubitzko) – Nährboden für Knappen, Lehensleute und Erbrichter." },
-      { term: "Sluhoň (sluhones / zluhones)", cz: "Unfreier herrschaftlicher Dienstmann (Jäger, Hundewärter, Waldhüter) auf zehentfreien Diensthufen ohne Allodialhof (Urkunden Bischof Brunos 1263–1272) – Ursprung des Nachbardorfes Sluhoňov." }
+      { term: "Vladyka / Zeman (Nobilis minor / Curia allodialis)", cz: "Vollfreier Kleinadeliger (Edelmann) mit einem freien Landtafel-Allodialhof (Curia allodialis) und zweigliedrigem Standesnamen – Stand des für das 14. Jh. belegten Ortsadels von Dlouhomilov (1356–1397) und als soziales Modell für einen Gründer Dlúhomil vermutet [hyp] [[ref:ref_mzd_1356_1447|ZDO 1356–1447|ed]]." },
+      { term: "Druho (druhones)", cz: "Alttschechischer persönlich freier berittener Gefolgsmann und Klient eines Magnaten an der Schwelle zum niederen Adel (mährische Statuten 1229/1237; 1263 bezeugt als Cunratecz, druho domini Benede von Dubitzko) – kontextuelles Vergleichsmodell [hyp] für die Herkunft von Knappen und Erbrichtern [[ref:ref_mzd_1356_1447|CDM / ZDO|ed]]." },
+      { term: "Sluhoň (sluhones / zluhones)", cz: "Unfreier herrschaftlicher Dienstmann (Jäger, Hundewärter, Waldhüter) auf zehentfreien Diensthufen ohne Allodialhof (Urkunden Bischof Brunos 1263–1272) – vermuteter Entstehungskontext [hyp] des Nachbardorfes Sluhoňov [[ref:ref_mzd_1356_1447|CDM 1263–1272|ed]]." }
     ]
   }
 };
@@ -2891,10 +2985,10 @@ i18nData.houses = {
       description: "Landmark of the Dlouhomilov Village Monument Zone (ÚSKP 26886/8-865). A chapel is first recorded here in 1510 ('wes dluhomilow s kaplu'). Following a Baroque predecessor begun in June 1707 (64,800 bricks fired per account books), the present late-Baroque church was built in 1767–1770 and extended with a presbytery in 1864 (altarpiece by J. Stautejský 1885; main altar by F. Celler & Heinz tower clock 1900). Of four 1910 bells, only the 1752 bell survived WWI requisitions (alongside 21 organ pipes seized on Feb 28, 1918); 7 native priests originated from the parish."
     },
     cp2: {
-      name: "House No. 2 (Baroque Rectory)",
-      localName: "Catholic Rectory & Parish Office (No. 2, 1785–1986)",
+      name: "House No. 2 (Traditional Rectory Link • Parish Office at No. 47)",
+      localName: "Catholic Rectory & Parish Office (No. 47 / No. 2 Complex, 1785–1986)",
       type: "Heritage Building / Parish Office",
-      description: "Seat of the Dlouhomilov parish pastors next to All Saints' Church (26 administrators from 1785/1786 to 1986; registers Zá II 1–10 and the Czech parish chronicle 1899 [1356]–1986). Rebuilt to two stories in 1843 yet plagued by a deep 24m rock well, it housed priest-writer Fr. František Kužela (Adam Chlumecký, 1891–1907—founder of St. Roch Society 1897 & recipient of Émile Zola's congratulatory letter), Dean Fr. Kožušníček (1921), courageous Fr. František Reichel (1934–1964—who kept the 1959 Corpus Christi procession), Fr. Karel Goldmann (1964–1979), and former PTP priest Mons. Antonín Pospíšil (1979–1980)."
+      description: "Parish seat of Dlouhomilov near All Saints' Church (in the 1880–1921 censuses the rectory & parish office are recorded directly at No. 47, while House No. 2 next to the church was later inhabited by weavers and workers including Alois Nejedlý; 26 parish administrators served from 1785/1786 to 1986 keeping registers Zá II 1–10 and the Czech parish chronicle 1899 [1356]–1986). Rebuilt to two stories in 1843 yet plagued by a deep 24m rock well, the parish hosted priest-writer Fr. František Kužela (Adam Chlumecký, 1891–1907—founder of St. Roch Society 1897), Fr. Matěj Vaněk (*1868, parish priest at No. 47 in 1910–1921), courageous Fr. František Reichel (1934–1964—who kept the 1959 Corpus Christi procession), Fr. Karel Goldmann (1964–1979), and former PTP priest Mons. Antonín Pospíšil (1979–1980)."
     },
     cp3: {
       name: "House No. 3 (Homestead at the Dvořáks')",
@@ -2930,7 +3024,7 @@ i18nData.houses = {
       name: "House No. 8",
       localName: "Braný, Dvořák & Krestin Homestead",
       type: "Country Homestead",
-      description: "Homestead near the village green. In February 1921, three households lived under its roof: 75-year-old retired farmer Antonín Braný (*1845) with his housekeeper, widowed agricultural worker Jan Dvořák (*1865) with his daughters, and field watchman František Krestin (*1894)."
+      description: "Homestead near the village green (cultural monument ÚSKP 35007/8-867). In February 1921, three households lived under its roof (14 residents): farmer Isidor Braný (*1860) with wife Sidonie (*1862) and family, linen bleacher Petr Dvořák (*1886) with family, and agricultural worker Isidor Krestin (*1887) with family."
     },
     cp10: {
       name: "House No. 10",
@@ -2984,7 +3078,7 @@ i18nData.houses = {
       name: "Medelské No. 1",
       localName: "Šafář (Schafarz) & Minář Homestead in Medelské",
       type: "Homestead in Hamlet of Medelské",
-      description: "First house of the southern hamlet of Medelské (German Dreihofen), which had its own house numbering series (Nos. 1–10). Ancestral seat of the Šafář (Schafarz) family in 1857–1890 before they moved to Dlouhomilov No. 10. In 1921 it housed the 7-member family of Jan Minář (*1861), yarn bleachers and weavers at Eduard Oberleithner & Sons in Šumperk."
+      description: "First house of the southern hamlet of Medelské (German Dreihofen), which had its own house numbering series (Nos. 1–10). Ancestral seat of the Šafář (Schafarz) family in 1857–1890 before they moved to Dlouhomilov No. 10. In 1921 it housed 13 verified residents across 2 apartments: yarn bleacher Jan Minář Jr. (*1876) at Eduard Oberleithner & Sons in Šumperk with wife Anežka (*1884) and children, and smallholder Jan Minář Sr. (*1847)."
     },
     medelske_cp2: {
       name: "Medelské No. 2",
@@ -2993,16 +3087,16 @@ i18nData.houses = {
       description: "Second house in the hamlet of Medelské (German Dreihofen). The 1921 census sheet for the Nejedlý family (Josef Nejedlý *1855, bleachery worker at Oberleithner in Šumperk) solved the parish register mystery of 1938–1948: entries listing 'No. 2' for the Nejedlý family referred not to the Baroque rectory in Dlouhomilov, but to Medelské No. 2!"
     },
     kaple_benkov: {
-      name: "Chapel of St. Anthony of Padua (Benkov)",
+      name: "Chapel with Bell Tower (Benkov)",
       localName: "Heart of the Upland Settlement of Benkov (Benke)",
       type: "Chapel / Landmark of Benkov",
-      description: "Chapel of St. Anthony of Padua in the center of the upland village of Benkov (German Benke, 1385 Bentkow) on the plateau southeast of Dlouhomilov. Until 1945 Benkov was a predominantly German farming village (Kauer, Heger, Rössner, Blaschke, Bischof, Weiser families) belonging to the Dlouhomilov parish; in 1960 both municipalities were united."
+      description: "Listed chapel with bell tower (ÚSKP 28584/8-871) in the center of upland Benkov (German Benke, 1385 Bentkow) on the plateau southeast of Dlouhomilov. Until 1945 Benkov was a predominantly German farming village (Kauer, Heger, Rössner, Blaschke, Bischof, Weiser families), belonging ecclesiastically to Rohle parish until 1932 and to Dlouhomilov parish from 1932; in 1960 both municipalities were united."
     },
     benkov_kaple: {
-      name: "Chapel of St. Anthony of Padua (Benkov)",
+      name: "Chapel with Bell Tower (Benkov)",
       localName: "Heart of the Upland Settlement of Benkov (Benke)",
       type: "Chapel / Landmark of Benkov",
-      description: "Chapel of St. Anthony of Padua in the center of the upland village of Benkov (German Benke, 1385 Bentkow) on the plateau southeast of Dlouhomilov. Until 1945 Benkov was a predominantly German farming village (Kauer, Heger, Rössner, Blaschke, Bischof, Weiser families) belonging to the Dlouhomilov parish; in 1960 both municipalities were united."
+      description: "Listed chapel with bell tower (ÚSKP 28584/8-871) in the center of upland Benkov (German Benke, 1385 Bentkow) on the plateau southeast of Dlouhomilov. Until 1945 Benkov was a predominantly German farming village (Kauer, Heger, Rössner, Blaschke, Bischof, Weiser families), belonging ecclesiastically to Rohle parish until 1932 and to Dlouhomilov parish from 1932; in 1960 both municipalities were united."
     }
   },
   de: {
@@ -3013,10 +3107,10 @@ i18nData.houses = {
       description: "Wahrzeichen der Dorfschutz-Denkmalzone Dlouhomilov (ÚSKP 26886/8-865). Eine Kapelle ist erstmals 1510 belegt („wes dluhomilow s kaplu“). Nach einem ab Juni 1707 errichteten Vorgängerbau (64.800 gebrannte Ziegel laut Rechnungsbuch) entstand 1767–1770 die heutige spätbarocke Kirche (1864 um das Presbyterium erweitert; Altarbild von J. Stautejský 1885; Hauptaltar von F. Celler & Turmuhr Heinz 1900). Von vier Glocken (1910) überlebte nur die barocke Glocke von 1752 den Ersten Weltkrieg (am 28. 2. 1918 zudem 21 Orgelpfeifen requiriert); 7 gebürtige Priester gingen aus der Gemeinde hervor."
     },
     cp2: {
-      name: "Nr. 2 (Barocker Pfarrhof)",
-      localName: "Katholischer Pfarrhof & Pfarramt (Nr. 2, 1785–1986)",
+      name: "Nr. 2 (Trad. Pfarrhofbezug • Pfarramt in Nr. 47)",
+      localName: "Katholischer Pfarrhof & Pfarramt (Nr. 47 / Komplex Nr. 2, 1785–1986)",
       type: "Denkmalwürdiges Gebäude / Pfarramt",
-      description: "Sitz der Lomigsdorfer Pfarrer neben der Allerheiligenkirche (26 Seelsorger von 1785/1786 bis 1986; Führung der Matriken Zá II 1–10 und der tschechischen Pfarrchronik 1899 [1356]–1986). 1843 zweigeschossig ausgebaut (mit einem 24 m tiefen Felsbrunnen), beherbergte er den Dichter-Pfarrer P. František Kužela (Adam Chlumecký, 1891–1907 – Gründer des St.-Rochus-Vereins 1897 & Empfänger eines Glückwunschbriefs von Émile Zola), Dechant Kožušníček (1921), den unerschrockenen P. František Reichel (1934–1964 – Fronleichnamsprozession 1959), P. Karel Goldmann (1964–1979) und den ehemaligen PTP-Priester Mons. Antonín Pospíšil (1979–1980)."
+      description: "Sitz der Lomigsdorfer Pfarrei neben der Allerheiligenkirche (in den Zählungen 1880–1921 sind Pfarrei und Pfarrer direkt unter Nr. 47 verzeichnet, während in Nr. 2 u. a. Textilarbeiter und Weber wie Alois Nejedlý wohnten; 26 Seelsorger von 1785/1786 bis 1986 mit Führung der Matriken Zá II 1–10 und der tschechischen Pfarrchronik 1899 [1356]–1986). 1843 zweigeschossig ausgebaut (mit einem 24 m tiefen Felsbrunnen), wirkten hier der Dichter-Pfarrer P. František Kužela (Adam Chlumecký, 1891–1907 – Gründer des St.-Rochus-Vereins 1897), P. Matěj Vaněk (*1868, Pfarrer in Nr. 47 in den Zählungen 1910–1921), der unerschrockene P. František Reichel (1934–1964 – Fronleichnamsprozession 1959), P. Karel Goldmann (1964–1979) und der ehemalige PTP-Priester Mons. Antonín Pospíšil (1979–1980)."
     },
     cp3: {
       name: "Nr. 3 (Anwesen bei Dvořák)",
@@ -3052,7 +3146,7 @@ i18nData.houses = {
       name: "Nr. 8",
       localName: "Anwesen Braný, Dvořák & Krestin",
       type: "Landwirtschaftliches Anwesen",
-      description: "Anwesen nahe dem Dorfplatz. Im Februar 1921 lebten unter seinem Dach drei Haushalte: der 75-jährige pensionierte Landwirt Antonín Braný (*1845) mit seiner Wirtschafterin, der verwitwete Landarbeiter Jan Dvořák (*1865) mit seinen Töchtern sowie der Feldhüter František Krestin (*1894)."
+      description: "Anwesen nahe dem Dorfplatz (Kulturdenkmal ÚSKP 35007/8-867). Im Februar 1921 lebten unter seinem Dach drei Haushalte (14 Bewohner): Landwirt Isidor Braný (*1860) mit Ehefrau Sidonie (*1862) und Familie, Bleicher Petr Dvořák (*1886) mit Familie sowie Landarbeiter Isidor Krestin (*1887) mit Familie."
     },
     cp10: {
       name: "Nr. 10",
@@ -3106,7 +3200,7 @@ i18nData.houses = {
       name: "Dreihofen (Medelské) Nr. 1",
       localName: "Hof Šafář (Schafarz) & Minář in Dreihofen",
       type: "Anwesen im Weiler Dreihofen (Medelské)",
-      description: "Erstes Haus des südlichen Weilers Dreihofen / Medelské mit eigener Konskriptionsnummerierung (Nr. 1–10). In den Jahren 1857–1890 Stammsitz des Geschlechts Šafář (Schafarz) vor dem Umzug nach Lomigsdorf Nr. 10. 1921 lebte hier die 7-köpfige Familie von Jan Minář (*1861), Garnbleicher und Weberinnen bei Eduard Oberleithner & Söhne in Mährisch Schönberg."
+      description: "Erstes Haus des südlichen Weilers Dreihofen / Medelské mit eigener Konskriptionsnummerierung (Nr. 1–10). In den Jahren 1857–1890 Stammsitz des Geschlechts Šafář (Schafarz) vor dem Umzug nach Lomigsdorf Nr. 10. 1921 lebten hier 13 belegte Einwohner in zwei Wohnungen: Garnbleicher Jan Minář d. J. (*1876) bei Eduard Oberleithner & Söhne in Mährisch Schönberg mit Frau Anežka (*1884) und Kindern sowie Kleinbauer Jan Minář d. Ä. (*1847)."
     },
     medelske_cp2: {
       name: "Dreihofen (Medelské) Nr. 2",
@@ -3115,16 +3209,16 @@ i18nData.houses = {
       description: "Zweites Haus im Weiler Dreihofen / Medelské. Der Zählbogen von 1921 für die Familie Nejedlý (Josef Nejedlý *1855, Bleichereiarbeiter bei Oberleithner in Mährisch Schönberg) löste das Matrikenrätsel von 1938–1948: Die Angabe „Nr. 2“ bei der Familie Nejedlý bedeutete nicht den barocken Pfarrhof in Lomigsdorf, sondern Dreihofen (Medelské) Nr. 2!"
     },
     kaple_benkov: {
-      name: "Kapelle des hl. Antonius von Padua (Benke / Benkov)",
+      name: "Kapelle mit Glockenturm (Benke / Benkov)",
       localName: "Zentrum des deutschen Höhendorfes Benke (Benkov)",
       type: "Kapelle / Wahrzeichen von Benke (Benkov)",
-      description: "Kapelle des hl. Antonius von Padua in der Ortsmitte des Höhendorfes Benke / Benkov (1385 Bentkow) auf dem Plateau südöstlich über Lomigsdorf. Bis 1945 war Benke eine überwiegend deutsche Bauerngemeinde (Familien Kauer, Heger, Rössner, Blaschke, Bischof, Weiser), eingepfarrt nach Lomigsdorf; 1960 wurden beide Gemeinden zusammengeschlossen."
+      description: "Denkmalgeschützte Kapelle mit Glockenturm (ÚSKP 28584/8-871) in der Ortsmitte des Höhendorfes Benke / Benkov (1385 Bentkow) auf dem Plateau südöstlich über Lomigsdorf. Bis 1945 war Benke eine überwiegend deutsche Bauerngemeinde (Familien Kauer, Heger, Rössner, Blaschke, Bischof, Weiser), kirchlich bis 1932 nach Rohle und ab 1932 nach Lomigsdorf eingepfarrt; 1960 wurden beide Gemeinden zusammengeschlossen."
     },
     benkov_kaple: {
-      name: "Kapelle des hl. Antonius von Padua (Benke / Benkov)",
+      name: "Kapelle mit Glockenturm (Benke / Benkov)",
       localName: "Zentrum des deutschen Höhendorfes Benke (Benkov)",
       type: "Kapelle / Wahrzeichen von Benke (Benkov)",
-      description: "Kapelle des hl. Antonius von Padua in der Ortsmitte des Höhendorfes Benke / Benkov (1385 Bentkow) auf dem Plateau südöstlich über Lomigsdorf. Bis 1945 war Benke eine überwiegend deutsche Bauerngemeinde (Familien Kauer, Heger, Rössner, Blaschke, Bischof, Weiser), eingepfarrt nach Lomigsdorf; 1960 wurden beide Gemeinden zusammengeschlossen."
+      description: "Denkmalgeschützte Kapelle mit Glockenturm (ÚSKP 28584/8-871) in der Ortsmitte des Höhendorfes Benke / Benkov (1385 Bentkow) auf dem Plateau südöstlich über Lomigsdorf. Bis 1945 war Benke eine überwiegend deutsche Bauerngemeinde (Familien Kauer, Heger, Rössner, Blaschke, Bischof, Weiser), kirchlich bis 1932 nach Rohle und ab 1932 nach Lomigsdorf eingepfarrt; 1960 wurden beide Gemeinden zusammengeschlossen."
     }
   }
 };
@@ -3769,6 +3863,28 @@ i18nData.exactUiMap = {
     "Přehled všech 220+ obcí původu v sčítacích operátech": "Overview of all 220+ origin municipalities in census sheets",
     "Zobrazeno: 220+ obcí": "Showing: 220+ municipalities",
     "Zobrazeno: 158 stavení": "Showing: 158 homesteads",
+    "Zobrazeno: 170 stavení": "Showing: 170 homesteads",
+    "13. stol.–1949": "13th c.–1949",
+    "1. Pilíř • Kronika údolí (13. stol.–1949)": "Pillar 1 • Valley Chronicle (13th c.–1949)",
+    "Kronika údolí v obrazech: Komiks o historii Dlouhomilova, Medelského a Benkova (13. stol.–1949)": "Chronicle of the Valley in Pictures: The Story of Dlouhomilov, Medelské & Benkov (13th c.–1949)",
+    "Devatenáct mikrohistorických příběhů a badatelských objevů z rukopisných pramenů, zemských desek a literatury (13. stol.–2006)": "Nineteen micro-historical stories and archival discoveries from manuscript sources, land tables, and literature (13th c.–2006)",
+    "Hledat mezi 5 258 sčítacími záznamy": "Search 5,258 Census Records",
+    "Stránkovaný rejstřík 5 258 sčítacích záznamů (1857–1921), sjednocené osoby a 11 biografií": "Paginated registry of 5,258 census records (1857–1921), unified persons & 11 biographies",
+    "1275 [odhad]–2026 • ČSÚ": "1275 [est.]–2026 • CZSO",
+    "Historická křivka domů a obyvatel (odhad 1275 / 1356–2026), statistiky ČSÚ, věkové pyramidy a migrace": "Historical curve of houses & population (est. 1275 / 1356–2026), CZSO statistics, age pyramids & migration",
+    "Leaflet + 27 map & LMS": "Leaflet + 27 Maps & LMS",
+    "Demografie (odhad 1275 / 1356–2026: Archiv & ČSÚ) & Majetková struktura – Dlouhomilov & Benkov": "Demography (est. 1275 / 1356–2026: Archive & CZSO) & Social Stratification – Dlouhomilov & Benkov",
+    "Demografie (odhad 1275 / 1356–2026: Domy, katastry & ČSÚ) & Majetkové vrstvy": "Demography (est. 1275 / 1356–2026: Houses, Cadastres & CZSO) & Social Stratification",
+    "Demografická a majetková analýza obce (1275 [odhad]–2026)": "Demographic & Household Wealth Analysis (1275 [est.]–2026)",
+    "Vývoj & ČSÚ (odhad 1275–2026)": "Trends & CZSO (est. 1275–2026)",
+    "Odhad 1275 / 1356–2026 • Dlouhomilov, Medelské & Benkov • Archiv & ČSÚ": "Est. 1275 / 1356–2026 • Dlouhomilov, Medelské & Benkov • Archive & CZSO",
+    "5 258 historických zápisů": "5,258 historical records",
+    "Záznamy (5 258)": "Records (5,258)",
+    "Všichni (5 258)": "All (5,258)",
+    "Všechna stavení (5 258 záznamů)": "All homesteads (5,258 records)",
+    "Zobrazeno: 5 258 záznamů": "Showing: 5,258 records",
+    "Interaktivní mapa a 170 stavení": "Interactive map & 170 homesteads",
+    "Rejstřík 5 258 sčítacích záznamů": "Registry of 5,258 census records",
     "📈 Časová osa stěhování": "📈 Migration Timeline",
     "5. Podpora vědeckého výzkumu (Research Acknowledgment)": "5. Research Support (Official Program Acknowledgment)",
     "Výzkumné workflow, paleografické zpracování pramenů a propojování dat byly podpořeny zapojením do vědeckého programu Google:": "Research workflows, archival paleography, and data linkage were supported through participation in Google's scientific program:"
@@ -4412,6 +4528,28 @@ i18nData.exactUiMap = {
     "Přehled všech 220+ obcí původu v sčítacích operátech": "Übersicht aller 220+ Herkunftsorte in den Zählbögen",
     "Zobrazeno: 220+ obcí": "Angezeigt: 220+ Orte",
     "Zobrazeno: 158 stavení": "Angezeigt: 158 Anwesen",
+    "Zobrazeno: 170 stavení": "Angezeigt: 170 Anwesen",
+    "13. stol.–1949": "13. Jh.–1949",
+    "1. Pilíř • Kronika údolí (13. stol.–1949)": "1. Säule • Talchronik (13. Jh.–1949)",
+    "Kronika údolí v obrazech: Komiks o historii Dlouhomilova, Medelského a Benkova (13. stol.–1949)": "Talchronik in Bildern: Die Geschichte von Lomigsdorf (Dlouhomilov), Dreihofen (Medelské) & Benke (Benkov) (13. Jh.–1949)",
+    "Devatenáct mikrohistorických příběhů a badatelských objevů z rukopisných pramenů, zemských desek a literatury (13. stol.–2006)": "Neunzehn mikrohistorische Geschichten und Forschungsfunde aus Handschriftenquellen, Landtafel und Literatur (13. Jh.–2006)",
+    "Hledat mezi 5 258 sčítacími záznamy": "Unter 5.258 Zählungseinträgen suchen",
+    "Stránkovaný rejstřík 5 258 sčítacích záznamů (1857–1921), sjednocené osoby a 11 biografií": "Seitenweises Register von 5.258 Zählungseinträgen (1857–1921), verknüpfte Personen & 11 Biografien",
+    "1275 [odhad]–2026 • ČSÚ": "1275 [Schätzung]–2026 • ČSÚ",
+    "Historická křivka domů a obyvatel (odhad 1275 / 1356–2026), statistiky ČSÚ, věkové pyramidy a migrace": "Historische Häuser- und Bevölkerungskurve (Schätzung 1275 / 1356–2026), ČSÚ-Statistiken, Alterspyramiden & Migration",
+    "Leaflet + 27 map & LMS": "Leaflet + 27 Karten & LMS",
+    "Demografie (odhad 1275 / 1356–2026: Archiv & ČSÚ) & Majetková struktura – Dlouhomilov & Benkov": "Demografie (Schätzung 1275 / 1356–2026: Archiv & ČSÚ) & Sozialstruktur – Lomigsdorf & Benke",
+    "Demografie (odhad 1275 / 1356–2026: Domy, katastry & ČSÚ) & Majetkové vrstvy": "Demografie (Schätzung 1275 / 1356–2026: Häuser, Kataster & ČSÚ) & Sozialstruktur",
+    "Demografická a majetková analýza obce (1275 [odhad]–2026)": "Demografische und Besitzstandsanalyse der Gemeinde (1275 [Schätzung]–2026)",
+    "Vývoj & ČSÚ (odhad 1275–2026)": "Entwicklung & ČSÚ (Schätzung 1275–2026)",
+    "Odhad 1275 / 1356–2026 • Dlouhomilov, Medelské & Benkov • Archiv & ČSÚ": "Schätzung 1275 / 1356–2026 • Lomigsdorf, Dreihofen & Benke • Archiv & ČSÚ",
+    "5 258 historických zápisů": "5.258 historische Einträge",
+    "Záznamy (5 258)": "Einträge (5.258)",
+    "Všichni (5 258)": "Alle (5.258)",
+    "Všechna stavení (5 258 záznamů)": "Alle Anwesen (5.258 Einträge)",
+    "Zobrazeno: 5 258 záznamů": "Angezeigt: 5.258 Einträge",
+    "Interaktivní mapa a 170 stavení": "Interaktive Karte & 170 Anwesen",
+    "Rejstřík 5 258 sčítacích záznamů": "Register der 5.258 Zählungseinträge",
     "📈 Časová osa stěhování": "📈 Umzugs-Zeitleiste",
     "5. Podpora vědeckého výzkumu (Research Acknowledgment)": "5. Wissenschaftliche Forschungsförderung (Research Acknowledgment)",
     "Výzkumné workflow, paleografické zpracování pramenů a propojování dat byly podpořeny zapojením do vědeckého programu Google:": "Forschungs-Workflows, Quellenpaläografie und Datenverknüpfung wurden durch die Teilnahme am wissenschaftlichen Programm von Google unterstützt:"
@@ -5954,6 +6092,7 @@ window.switchLanguage = function(lang) {
   if (typeof georefState !== "undefined" && georefState.isSideBySide && typeof updateHistoricalSideMapOverlay === "function") updateHistoricalSideMapOverlay();
   if (typeof renderGuideSection === "function" && typeof guideData !== "undefined") renderGuideSection();
   if (typeof renderDictionary === "function" && typeof guideData !== "undefined") renderDictionary();
+  if (typeof renderEpistemicLegendBar === "function") renderEpistemicLegendBar();
 
   applyDomTranslations(lang);
 };

@@ -233,9 +233,9 @@ const housesData = [
         "owner": "Josef Dvořák (*1879) × Amálie Motyková (*1888)",
         "event": "Matriční zápis sňatku: Dne 15. 7. 1907 se oženil Josef Dvořák (* 3. 6. 1879 z čp. 22, syn Josefa Dvořáka a Anny roz. Kouřilové) s Amálií Motykovou (* 18. 7. 1888 Bludov), bytem na čp. 29. Oddával P. Alois Dvořák, farář na odpočinku.",
         "sourceType": "verified",
-        "source": "ZAO Opava, Sbírka matrik, farnost Dlouhomilov, sign. Zá II 7 (O 1889–1929), snímek 38 (rejstřík sn. 342).",
-        "scanFile": "assets/archives/matriky/O-_I-O-_Z-_I-Z_inv_c_11248_sig_Za_II_7_1889_-_1929_Dlouhomilov-_Horni_Olesna-_Dolni_Olesna_0342.jpg",
-        "scanTitle": "Rejstřík matriky Zá II 7 – sňatek Josefa Dvořáka a Amálie Motykové (1907)"
+        "source": "ZAO Opava, Sbírka matrik, farnost Dlouhomilov, sign. Zá II 7 (O 1889–1929), snímek 38.",
+        "scanFile": null,
+        "scanTitle": "Kniha oddaných Zá II 7 (sn. 38) – sňatek Josefa Dvořáka a Amálie Motykové (1907)"
       },
       {
         "year": "1910",
@@ -975,11 +975,11 @@ const housesData = [
         "type": "Katastrální vceňovací elaborát",
         "isSample": false,
         "year": "1834",
-        "source": "Ústřední archiv zeměměřictví a katastru (ÚAZK), Stabilní katastr 1834, k.ú. Lomigsdorf, stavební parcela č. 38.",
+        "source": "Ústřední archiv zeměměřictví a katastru (ÚAZK), Stabilní katastr 1834, k.ú. Lomigsdorf, stavební parcely st. 63 (obytné stavení a dvůr) a st. 62 (stodola).",
         "scanFile": "assets/archives/cp29/katastr_1834_autenticky.jpg",
-        "scanTitle": "Císařský povinný otisk stabilního katastru 1834 – parcela st. 38",
-        "description": "Oficiální parcelní protokol obce Lomigsdorf (Dlouhomilov).",
-        "transcription": "Bauparzelle Nr. 38, Haus Nr. 29. Franz Dworzak, Rustikal-Besitzer. Wohngebäude aus festem und hölzernem Material, Stallungen und Scheune."
+        "scanTitle": "Císařský povinný otisk stabilního katastru 1834 – parcely st. 63 a st. 62 (čp. 29)",
+        "description": "Oficiální mapa Císařského povinného otisku stabilního katastru obce Lomigsdorf (Dlouhomilov), k.ú. 626643.",
+        "transcription": "Usedlost čp. 29 leží na stavební parcele st. 63 (zděné obytné stavení se dvorem) s přilehlou stodolou na st. 62 (v indikační skici jako držitel uveden Franz Dworzak, ve vceňování Johann Dvořák)."
       },
       {
         "title": "Sčítací operát ČSR 1921 (Fascikl 3, arch čp. 29)",
@@ -4923,7 +4923,7 @@ const housesData = [
     },
     "statusStableCadastre": "Zděná patrová budova fary.",
     "cadastreSource": "ÚAZK ČÚZK, Stabilní katastr 1834.",
-    "description": "Sídlo dlouhomilovských lokálních kaplanů a farářů u kostela Všech svatých (st. 2, VPZ 2350), kde od vzniku samostatné lokálie roku 1785/1786 působilo do r. 1986 celkem 26 duchovních správců a kde byly vedeny matriky Zá II 1–10 i česky psaná „Pamětní kniha farnosti dlouhoveské“ (1899 [1356]–1986, dnes v SOkA Šumperk). Budova byla roku 1843 přestavěna na patrovou faru, avšak ještě na sklonku 19. století se potýkala se zimou, vlhkem a nezvykle hlubokou 24metrovou studnou vylámanou ve skále. V letech 1891–1907 zde žil a tvořil významný básník a prozaik Katolické moderny P. František Saleský Kužela (Adam Chlumecký), jemuž přímo na dlouhomilovskou faru přišel blahopřejný list od Émila Zoly; za 1. republiky zde působil děkan P. František Kožušníček (sčítání 1921) a v pohnutých letech 1934–1964 statečný farář P. František Reichel (Reichl), následovaný P. Karlem Goldmannem (1964–1979) a bývalým příslušníkem PTP Mons. Antonínem Pospíšilem (1979–1980).",
+    "description": "Historické jádro farního areálu u kostela Všech svatých (st. 2, VPZ 2350), spojené s tradicí dlouhomilovských duchovních správců (od vzniku samostatné lokálie roku 1785/1786 do r. 1986 zde působilo 26 kněží; samostatná budova fary je ve Stabilním katastru 1834 a sčítacích operátech 1880–1921 vedena pod čp. 47). V letech 1891–1907 v obci působil básník a prozaik Katolické moderny P. František Saleský Kužela (Adam Chlumecký), poté mecenáš umění P. Matěj Vaněk (1907–1926, sčítání 1910 a 1921 na čp. 47) a v letech 1934–1964 P. František Reichel (Reichl), následovaný P. Karlem Goldmannem (1964–1979) a bývalým příslušníkem PTP Mons. Antonínem Pospíšilem (1979–1980).",
     "timeline": [
       {
         "year": "1785–1786",
@@ -4947,11 +4947,11 @@ const housesData = [
         "source": "Š. Kohout (2009); ZAO Olomouc AO inv. č. 2740 kt. 1219; J. Mrňa (KTF UK 2017)."
       },
       {
-        "year": "1907–1934",
-        "owner": "P. M. Vaněk (1907–1926) & P. F. Kožušníček",
-        "event": "Po mecenáši umění P. Matěji Vaňkovi nastupuje děkan P. František Kožušníček (*1860 Tovačov), zachycený na čp. 2 při sčítání lidu v únoru 1921 spolu se správcovnou matrik a potvrzováním křestních listů.",
+        "year": "1907–1926",
+        "owner": "Farář P. Matěj Vaněk (fara čp. 47)",
+        "event": "Dlouholetá duchovní správa P. Matěje Vaňka (*1868 v Určicích, mecenáš grafika Arnošta Hrabala), doloženého společně s hospodyní Boženou Obrátilovou ve sčítáních lidu z let 1910 a 1921 přímo na budově římskokatolické fary čp. 47.",
         "sourceType": "verified",
-        "source": "ZAO Opava, Sčítání lidu 1910 a 1921 (Dlouhomilov čp. 2)."
+        "source": "ZAO Opava, Sčítání lidu 1910 a 1921 (Dlouhomilov čp. 47); docs/kvalifikacni_prace_a_literatura.md."
       },
       {
         "year": "1934–1964",

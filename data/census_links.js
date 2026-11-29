@@ -727,7 +727,7 @@ const censusLinksData = {
       "categoryLabel": "Vzdělanec / Správa / Duchovní",
       "categoryIcon": "🎓",
       "categoryBadgeClass": "bg-indigo-100 text-indigo-950 border-indigo-300",
-      "role": "Doktor práv (Jurist in Prag / Advokát)",
+      "role": "Doktor práv (Jurist in Prag II / JUDr.)",
       "certainty": "doc",
       "matchReasons": [
         "Ověřený biografický a matriční profil (people.js)"
@@ -1056,7 +1056,7 @@ const censusLinksData = {
           "year": 1795,
           "date": "1795",
           "place": "Dlouhomilov čp. 29",
-          "description": "Zápis o narození na rodném gruntě v matrice narozených farnosti Dlouhomilov. | Překlad: Dne 2. srpna 1795 narozen a pokřtěn: Johann (Jan). Náboženství: katolické, manželské. Otec: Jiří (Georg) Dvořák, zahradník (domkář). Matka: Alžběta (Elisabeth) rozená Franková. Kmotři: Johann Wölfl, dědičný rychtář; Anna, manželka Josefa Šaněla.",
+          "description": "Křestní zápis Johannese Dvořáka (syn hospodáře Jana Dvořáka a Marianny na čp. 29) z konce 18. století v matrice Zá II 1 (farnost Dlouhomilov). Pozn.: Zápis z 2. 8. 1795 na sn. 62 (Zá II 1, N 1786–1855) náleží jinému páru jmenovců — Jiřímu (Georgovi) Dvořákovi, zahradníku z čp. 11/domkáři, a Alžbětě roz. Frankové; přesná identifikace křtu našeho Johanna (*1795, syna Jana a Marianny) vyžaduje přímou kontrolu příslušných listů Zá II 1.",
           "source": "Matriky / Archivy (ZAO Opava)",
           "archiveUrl": null,
           "scanFile": "assets/archives/matriky/N_inv_c_8359_sig_Za_II_1_1786_-_1855_Dlouhomilov-_Horni_Olesna-_Dolni_Olesna_0062.jpg",
@@ -1082,11 +1082,11 @@ const censusLinksData = {
           "year": 1834,
           "date": "1795",
           "place": "Dlouhomilov čp. 29",
-          "description": "Zápis ve Stabilním katastru (Císařský povinný otisk) pro stavební parcelu st. 38 jako Rustikal-Besitzer (držitel gruntu). | Překlad: Stavební parcela č. 38, hospodářský dvůr a obytný dům čp. 29. Rustikální držitel: Jan (Johann) Dvořák, sedlák v Dlouhomilově.",
+          "description": "Zápis ve Stabilním katastru (Císařský povinný otisk) pro stavební parcely st. 63 (dům a dvůr) a st. 62 (stodola) jako Rustikal-Besitzer (držitel gruntu čp. 29). | Překlad: Stavební parcely st. 63 (obytný dům a dvůr) a st. 62 (stodola), usedlost čp. 29. Rustikální držitel: Jan (Johann) Dvořák, sedlák v Dlouhomilově.",
           "source": "Matriky / Archivy (ZAO Opava)",
           "archiveUrl": null,
           "scanFile": "assets/archives/cp29/katastr_1834_autenticky.jpg",
-          "scanTitle": "Císařský povinný otisk 1834 – stavební parcela st. 38 (čp. 29)"
+          "scanTitle": "Císařský povinný otisk 1834 – stavební parcely st. 63 a st. 62 (čp. 29)"
         }
       ]
     },

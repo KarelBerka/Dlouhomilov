@@ -7,26 +7,26 @@
 
 const comicData = {
   title: "Kronika údolí v obrazech: Příběh Dlouhomilova, Medelského a Benkova",
-  subtitle: "Čtyřiadvacet komiksových obrazů ze sedmi staletí dějin od olomoucké listiny a kolonizace hvozdu až po poválečnou proměnu (1269–1949) a industriální dědictví regionu – včetně mapy středověkého osídlování, všech památkově chráněných objektů (ÚSKP), sedmi komiksových pohledů na obživu a řemesla (1857–1921) a velké rekonstrukce továren a fabrik našeho kraje (Oberleithner, Seidl, hedvábnictví, MEZ Postřelmov).",
+  subtitle: "Čtyřiadvacet komiksových obrazů ze sedmi staletí dějin od olomoucké listiny a kolonizace hvozdu [hyp] až po poválečnou proměnu (13. stol.–1949) a industriální dědictví regionu – včetně mapy středověkého osídlování, památkově chráněných objektů (ÚSKP), sedmi komiksových pohledů na obživu a řemesla (1857–1921) a rekonstrukce továren a fabrik našeho kraje (Oberleithner, Seidl, hedvábnictví, MEZ Postřelmov).",
   pages: [
     {
       id: "page-0",
       pageNumber: 1,
       roman: "I.",
-      era: "1269–1300",
-      title: "Zrod kolonizace: Olomoucký hrad a mapa osídlování podhůří",
-      subtitle: "Od udělení lokačních výsad na Olomouckém hradě a odchodu kolonistů Litovelskou branou po vytyčení lesních lánových vsí mezi řekou Moravou, Dubickem, Úsovem a Dlouhomilovem.",
+      era: "kol. 1275 [hyp.]–1300",
+      title: "Zrod kolonizace: Olomoucký hrad a mapa osídlování podhůří [hyp]",
+      subtitle: "Od udělení lokačních výsad na Olomouckém hradě a odchodu kolonistů Litovelskou branou po hypotetické vytyčení lesních lánových vsí mezi řekou Moravou, Dubickem, Úsovem a Dlouhomilovem.",
       panels: [
         {
           id: "panel-00a",
           number: 1,
-          year: "1269",
+          year: "1269 [lit/hyp]",
           location: "Olomoucký hrad • přemyslovský palác a Litovelská brána",
-          title: "Udělení lokační listiny a výprava kolonistů z Hané",
-          image: "assets/comic/story_kap_00.jpg?v=20261117",
+          title: "Udělení lokační listiny a výprava kolonistů z Hané [hyp]",
+          image: "assets/comic/story_kap_00.jpg?v=20261129",
           realPhoto: "assets/photos/cp7_real.jpg",
           realPhotoTitle: "Dědičná rychta čp. 7 – správní nástupce středověkého lokátorského dvora",
-          narrator: "Královský vrchní lovčí a vytyčovatel zemských hranic Beneda z Dubicka (1226–1269+, perambulator terrarum 1239, majitel domu na Olomouckém hradě 1267 i osobního družiníka Kunrátka – druho domini Benede 1263) spojuje v listině z r. 1269 pány ze Švábenic/Úsova a Drnovic. Právě z okruhu jeho družiny vyrazil urozený zeman (nobilis minor) Dlúhomil z Hané, aby v letech 1270–1277 založil lesní lánovou ves.",
+          narrator: "Královský vrchní lovčí a vytyčovatel zemských hranic Beneda z Dubicka (1226–1269+, perambulator terrarum 1239, majitel domu na Olomouckém hradě 1267 i osobního družiníka Kunrátka – druho domini Benede 1263) spojuje v olomoucké listině z r. 1269 pány ze Švábenic/Úsova a Drnovic. Podle onomastické a diplomatické hypotézy [hyp] mohl z okruhu jeho družiny vyrazit urozený zeman Dlúhomil z Hané a v letech 1270–1277 založit lesní lánovou ves.",
           bubbles: [
             {
               speaker: "Vrchní lovčí a vytyčovatel hranic Beneda z Dubicka (1269)",
@@ -35,13 +35,13 @@ const comicData = {
               text: "Tuto lokační listinu s pečetí berte na cestu! Vyražte Litovelskou branou od řeky Moravy na sever a vytyčte nové vsi v našem hvozdu!"
             },
             {
-              speaker: "Urozený zeman Dlúhomil z Hané",
+              speaker: "Urozený zeman Dlúhomil z Hané [hyp]",
               position: "bottom-right",
               tail: "top-right",
               text: "Osadníci jsou připraveni s pluhy, sekerami a rýči – přes Dubicko a Kolšov pronikneme do údolí a vyměříme můj svobodný zemanský dvůr!"
             }
           ],
-          sourceNote: "CDM II, s. 361 (Beneda perambulator terrarum 1239); CDM III, s. 353 (Kunrátek, druho pana Benedy 1263) & s. 391 (dům na Olomouckém hradě 1267); CDM IV, s. 36 (1269); mírovská listina 1266 (RBM II, č. 517).",
+          sourceNote: "[[ref:ref_mzd_1356_1447|CDM II–IV & RBM II|ed]]: Beneda perambulator terrarum 1239 (CDM II, s. 361), Kunrátek druho domini Benede 1263 (CDM III, s. 353), listina 1269 (CDM IV, s. 36); [[ref:ref_hosak_sramek_1970_1980|Hosák–Šrámek|lit]]; scéna přípravy zakladatele Dlúhomila je historickou rekonstrukcí [hyp].",
           actions: [
             { label: "📖 Kapitola I (Dlúhomil z Hané)", onclick: "switchStoryTab('chapters'); selectStoryChapter(0, true)" },
             { label: "🏛️ Dědičná rychta (čp. 7)", onclick: "openHouseDetail('cp7')" },
@@ -51,28 +51,28 @@ const comicData = {
         {
           id: "panel-00b",
           number: 2,
-          year: "1269–1300",
+          year: "kol. 1269–1300 [hyp]",
           location: "Povodí Moravy a Loučky • od Dubicka a Kolšova po Dlouhomilov, Benkov, Sluhoňov a Hrabišín",
-          title: "Mapa středověkého osídlování podhůří, družiny Benedy a bažin u Brníčka",
-          image: "assets/comic/story_kolonizace_mapa.jpg?v=20261117",
+          title: "Mapa středověkého osídlování podhůří, družiny Benedy a bažin u Brníčka [hyp]",
+          image: "assets/comic/story_kolonizace_mapa.jpg?v=20261129",
           realPhoto: "assets/maps/dlouhomilov_cadastre_1834_web.jpg",
           realPhotoTitle: "Stabilní katastr 1834 – vějíř středověkých lánů v údolí Dlouhomilova",
-          narrator: "Krajina kolem Loučky přesně otiskla čtyři vrstvy kolem Benedy z Dubicka dávno před tím, než pravnuk Ctibor Morava postavil hrad Brníčko (1335–1350) nad bažinou Brné (stč. brnie): velmoži dali jméno Benkovu (Benek/Beneda po suchém hřebeni přes Rohli a křižovatku U Cikánského buku), Kolšovu (Kojiš/Kojata) a Hrabišínu; urozený zeman Dlúhomil v letech 1270–1277 Dlouhomilovu; svobodní druhové rychtám a vrchnostenští služebníci sluhoni (1263–1272) Sluhoňovu nad mokřadem.",
+          narrator: "Hypotetický čtyřstupňový model [hyp] vysvětluje jména sídel kolem Loučky dávno před vznikem hradu Brníčka (1335–1350) nad bažinou Brné (stč. brnie): velmoži se zrcadlí v Benkovu (Benek/Beneda), Kolšovu (Kojiš/Kojata) a Hrabišínu; urozený zeman Dlúhomil dal jméno Dlouhomilovu; svobodní druhové rychtám a vrchnostenští služebníci sluhoni (1263–1272) Sluhoňovu nad mokřadem.",
           bubbles: [
             {
-              speaker: "Zemané a osadníci přes Kolšov & Sluhoňov",
+              speaker: "Zemané a osadníci přes Kolšov & Sluhoňov [hyp]",
               position: "bottom-left",
               tail: "top-left",
               text: "Bažiny u Brně obejdeme po suchých hřbetech! Nad služebním Sluhoňovem vyměří zeman Dlúhomil svobodný dvůr s mlýnem a lány (1270–1277) a postoupí k Olešné!"
             },
             {
-              speaker: "Lovci a osadníci přes Rohli & U Cikánského buku",
+              speaker: "Lovci a osadníci přes Rohli & U Cikánského buku [hyp]",
               position: "bottom-right",
               tail: "top-right",
-              text: "Druhá větev stoupá z Dubicka přes Rohli a bukovou křižovatku na slunnou plošinu do Benedova Benkova, zatímco Hrabiše z Úsova (1269–1275) osídluje Hrabišín!"
+              text: "Druhá větev stoupá z Dubicka přes Rohli a bukovou křižovatku na slunnou plošinu do Benkova, zatímco Hrabiše z Úsova (1269–1275) drží oblast k Hrabišínu!"
             }
           ],
-          sourceNote: "CDM II–IV (1229/1237 druho, 1263–1272 zluhones, 1269/1279); MZA E 7 sign. G 191 (1297 Lubominus de Dubich); ZDO I–X (1356–1447); farní správa Dubicko (1297–1722).",
+          sourceNote: "[[ref:ref_mzd_1356_1447|CDM II–IV, MZA E 7 & ZDO I–X|ed]]: 1229/1237 druho, 1263–1272 zluhones, 1269/1279; [[ref:ref_hosak_sramek_1970_1980|Hosák–Šrámek|lit]]; trasy kolonizace a vazba na čtyři patra představují badatelskou hypotézu [hyp].",
           actions: [
             { label: "🗺️ Stabilní katastr (1834)", onclick: "activateMapOverlayFromAtlas('cadastre1834')" },
             { label: "🏘️ Medelské čp. 3 (od 1385)", onclick: "openHouseDetail('medelske_cp3')" },
@@ -113,7 +113,7 @@ const comicData = {
               text: "Za hřebenem Šebené nám drží stráž hrad Brníčko a voda z rybníků požene mlýnské kolo po celé věky."
             }
           ],
-          sourceNote: "První písemná zmínka r. 1356 (panství Brníčko / Zábřeh); pečetní symbolika rýčů a zlatého krojidla (REKOS č. 37/2004).",
+          sourceNote: "[[ref:ref_mzd_1356_1447|První písemná zmínka r. 1356 (ZDO I, č. 482, panství Brníčko / Zábřeh)|ed]]; [[ref:ref_rekos_4261|pečetní symbolika rýčů a zlatého krojidla (REKOS č. 37/2004)|inv]].",
           actions: [
             { label: "📷 Reálné foto: Hrad Brníčko", onclick: "openArchiveViewer('assets/photos/brnicko_real.jpg', 'Hrad Brníčko na ostrohu kopce Šebená', 'Skutečná podoba dvou věží a paláce hradu Brníčka na konci ostrohu kopce Šebená.')" },
             { label: "🏡 Usedlost u náhonu (čp. 3)", onclick: "openHouseDetail('cp3')" },
@@ -124,18 +124,18 @@ const comicData = {
           id: "panel-03",
           number: 4,
           year: "1784–1786",
-          location: "Kostel Všech svatých čp. 1 (ÚSKP 26886/8-865) & Fara čp. 2",
+          location: "Kostel Všech svatých čp. 1 (ÚSKP 26886/8-865) & Fara čp. 47 (areál čp. 2)",
           title: "Josefínská reforma: vlastní kostel, fara a škola",
           image: "assets/comic/panel_03.jpg",
           realPhoto: "assets/photos/cp1_real.jpg",
           realPhotoTitle: "Kostel Všech svatých v Dlouhomilově (ÚSKP 26886/8-865)",
-          narrator: "Do roku 1762 museli osadníci putovat ke křtům a svatbám do Dubicka a poté do Rohle. Až reformy císaře Josefa II. v letech 1784–1786 zřizují u bílého kostela Všech svatých (čp. 1) vlastní farnost s farou (čp. 2) a školou (čp. 12).",
+          narrator: "Do let 1720–1722 putovali osadníci ke křtům a svatbám do Dubicka a poté do Rohle. Až josefínská reforma v letech 1784–1786 zřídila u bílého kostela Všech svatých (čp. 1) samostatnou lokální kuracii s vlastními matrikami (pro Dlouhomilov s Medelským a obě Olešné), farou (čp. 47, areál u čp. 2) a roku 1793 školou (čp. 12).",
           bubbles: [
             {
-              speaker: "První lokalista (fara čp. 2)",
+              speaker: "První lokalista (fara čp. 47)",
               position: "bottom-left",
               tail: "top-left",
-              text: "Otevírám první knihu farní matriky Zá II 1! Už žádné putování přes kopce do Dubicka a Rohle – křty i svatby zapisujeme přímo zde."
+              text: "Otevírám první knihu vlastní farní matriky! Už žádné putování přes kopce do Dubicka a Rohle – křty, sňatky i pohřby Dlouhomilova a Medelského ode dneška zapisujeme přímo zde."
             },
             {
               speaker: "Sousedé z údolí",
@@ -144,11 +144,11 @@ const comicData = {
               text: "Zaplať Pánbůh! Bílý kostel Všech svatých na návrší bude navždy bít v srdci Dlouhomilova."
             }
           ],
-          sourceNote: "ZAO Olomouc, Sbírka matrik, farní úřad Dlouhomilov, sign. Zá II 1 (N 1784–1855); kulturní památka ÚSKP 26886/8-865.",
+          sourceNote: "[[ref:ref_zao_matriky|ZAO Olomouc, farní úřad Dlouhomilov, sign. Zá II 1 (N 1786–1855)|doc]]; [[ref:ref_zao_matriky_dubicko_rohle_1650_1785|Matriky Dubicko & Rohle|doc]]; kulturní památka [[ref:ref_npu_uskp2350|ÚSKP 26886/8-865|inv]].",
           actions: [
             { label: "📷 Reálné foto: Kostel čp. 1", onclick: "openArchiveViewer('assets/photos/cp1_real.jpg', 'Kostel Všech svatých (čp. 1) – Kulturní památka ČR', 'Skutečná podoba pozdně barokního kostela Všech svatých v Dlouhomilově (ÚSKP 26886/8-865) s hodinovou věží, cibulovou bání a sanktusníkem.')" },
             { label: "⛪ Detail kostela (čp. 1)", onclick: "openHouseDetail('cp1')" },
-            { label: "🏛️ Barokní fara (čp. 2)", onclick: "openHouseDetail('cp2')" }
+            { label: "🏛️ Fara čp. 47 (a areál čp. 2)", onclick: "openHouseDetail('cp47')" }
           ]
         },
         {
@@ -157,10 +157,10 @@ const comicData = {
           year: "1679–1857",
           location: "Památkový statek čp. 29 • Grunt u Dvořáků (ÚSKP 19977/8-869)",
           title: "Dva bratři ze statku čp. 29: hospodář a pražský právník",
-          image: "assets/comic/panel_04.jpg",
+          image: "assets/comic/panel_04.jpg?v=20261129",
           realPhoto: "assets/photos/cp29_real.jpg",
           realPhotoTitle: "Venkovská usedlost čp. 29 – Grunt u Dvořáků (ÚSKP 19977/8-869)",
-          narrator: "Na památkově chráněném statku čp. 29 (s polovalbovým štítem, freskou Panny Marie v nice a zděnou bránou s brankou) hospodaří rod Dvořáků od roku 1679. V archu z roku 1857 zde vedle sedláka Johanna Dvořáka (*1795) nacházíme jeho syna Jana Dvořáka (*1826) se zápisem „Jurist in Prag II“.",
+          narrator: "Na památkově chráněném statku čp. 29 (s polovalbovým štítem, freskou Panny Marie v nice a zděnou bránou s brankou) hospodaří rod Dvořáků v přímé linii gruntovnice od roku 1679 (v lánových rejstřících již 1654–1677). V archu z roku 1857 zde vedle sedláka Johanna Dvořáka (*1795) nacházíme jeho syna Jana Dvořáka (*1826) se zápisem „Jurist in Prag II“.",
           bubbles: [
             {
               speaker: "Hospodář Johann Dvořák (*1795)",
@@ -169,13 +169,13 @@ const comicData = {
               text: "Náš rod drží grunt čp. 29 už od roku 1679! Ty, Aloisi, převezmeš pluh a polnosti pod ochranou Panny Marie v našem štítě..."
             },
             {
-              speaker: "JUDr. Jan Dvořák (*1826)",
+              speaker: "Dr. Jan Dvořák (*1826)",
               position: "bottom-right",
               tail: "top-right",
               text: "...a já budu našemu jménu dělat čest v Praze na univerzitních studiích práv a jako doktor práv!"
             }
           ],
-          sourceNote: "Gruntovní kniha velkostatku Zábřeh (inv. č. 164, fol. 191, od r. 1679); Sčítání 1857 čp. 29; kulturní památka ÚSKP 19977/8-869.",
+          sourceNote: "[[ref:ref_mza_pozemkove|Gruntovní kniha velkostatku Zábřeh (inv. č. 164, fol. 194 / sn. 191, od r. 1679)|doc]]; [[ref:ref_zao_scitani_dlouhomilov|Sčítání 1857 & 1869 čp. 29|doc]]; kulturní památka [[ref:ref_npu_uskp2350|ÚSKP 19977/8-869|inv]].",
           actions: [
             { label: "📷 Reálné foto: Statek čp. 29", onclick: "openArchiveViewer('assets/photos/cp29_real.jpg', 'Venkovská usedlost čp. 29 (Grunt u Dvořáků) – ÚSKP 19977/8-869', 'Skutečná podoba památkově chráněného statku čp. 29 s polovalbovým štítem, malbou Panny Marie v nice a pilířovou bránou s klenutou brankou.')" },
             { label: "🏡 Detail statku čp. 29", onclick: "openHouseDetail('cp29')" },
@@ -198,7 +198,7 @@ const comicData = {
           year: "1869",
           location: "Bývalá dědičná rychta čp. 7 (ÚSKP 51795/9-103) & Grunt čp. 10",
           title: "Správní srdce obce na rychtě a odvod k vojsku",
-          image: "assets/comic/panel_05.jpg",
+          image: "assets/comic/panel_05.jpg?v=20261129",
           realPhoto: "assets/photos/cp7_real.jpg",
           realPhotoTitle: "Bývalá dědičná rychta čp. 7 (ÚSKP 51795/9-103)",
           narrator: "Mohutná patrová budova dědičné rychty čp. 7 se slepými arkádami v přízemí a valbovou střechou byla správním srdcem vsi – roku 1869 zde žilo 23 osob! Ze sousedního gruntu čp. 10 odchází téhož roku k armádě devatenáctiletý Vincenc Jílek (*1850).",
@@ -216,7 +216,7 @@ const comicData = {
               text: "Drž se u pluku, brachu Vincenci! V archu ti píší „Beim Militär“, já zatím s Františkou povedu náš grunt čp. 10."
             }
           ],
-          sourceNote: "SOkA Šumperk, Sčítání lidu 1869 (karton 300): Dědičná rychta čp. 7 (ÚSKP 51795/9-103) a grunt čp. 10 (rod Jílků).",
+          sourceNote: "[[ref:ref_zao_scitani_dlouhomilov|SOkA Šumperk, Sčítání lidu 1869 (karton 300)|doc]]: Dědičná rychta čp. 7 ([[ref:ref_npu_uskp2350|ÚSKP 51795/9-103|inv]]) a grunt čp. 10 (rod Jílků).",
           actions: [
             { label: "📷 Reálné foto: Rychta čp. 7", onclick: "openArchiveViewer('assets/photos/cp7_real.jpg', 'Bývalá dědičná rychta čp. 7 – ÚSKP 51795/9-103', 'Skutečná podoba patrové empírově-klasicistní dědičné rychty čp. 7 se čtyřosým průčelím a slepými arkádami v přízemí.')" },
             { label: "🏛️ Detail rychty (čp. 7)", onclick: "openHouseDetail('cp7')" },
@@ -247,7 +247,7 @@ const comicData = {
               text: "Slibujeme vám, tatínku, že grunt čp. 22 udržíme v úctě po celý život!"
             }
           ],
-          sourceNote: "Matrika oddaných a zemřelých farnosti Dlouhomilov (29. 7. 1878 dvojitý sňatek Dvořák–Kouřilová; 11. 8. 1878 úmrtí Františka Kouřila na čp. 24); ÚSKP 22688/8-868.",
+          sourceNote: "[[ref:ref_zao_matriky|Matrika oddaných a zemřelých farnosti Dlouhomilov Zá II 5 (29. 7. 1878 dvojitý sňatek Dvořák–Kouřilová; 11. 8. 1878 úmrtí Františka Kouřila na čp. 24)|doc]]; [[ref:ref_npu_uskp2350|ÚSKP 22688/8-868|inv]].",
           actions: [
             { label: "📷 Reálné foto: Statek čp. 24", onclick: "openArchiveViewer('assets/photos/cp24_real.jpg', 'Venkovská usedlost čp. 24 (Grunt u Kouřilů) – ÚSKP 22688/8-868', 'Skutečná podoba památkově chráněného gruntu čp. 24 s trojúhelným štítem a bílými obloukovými arkádami do dvora.')" },
             { label: "🏡 Grunt čp. 24 (u Kouřilů)", onclick: "openHouseDetail('cp24')" },
@@ -263,13 +263,13 @@ const comicData = {
           image: "assets/comic/panel_07.jpg",
           realPhoto: "assets/photos/cp29_real.jpg",
           realPhotoTitle: "Venkovská usedlost čp. 29 – štít s freskou Panny Marie a bránou",
-          narrator: "Nevěsta Amálie Motyková (*1888) přinesla roku 1907 na statek čp. 29 silný příběh: její otec, bludovský kolář Antonín Motyka, zahynul v plamenech při záchraně panského dobytka z hořícího bludovského zámku. Sňatek s Josefem Dvořákem (*1879) před štítem čp. 29 požehnal farář P. Alois Dvořák.",
+          narrator: "Nevěsta Amálie Motyková (*1888) přinesla roku 1907 na statek čp. 29 silnou rodinnou tradici [lit]: její otec, bludovský kolář Antonín Motyka, měl zahynout v plamenech při záchraně dobytka z hořícího bludovského panského dvora. Sňatek s Josefem Dvořákem (*1879) před štítem čp. 29 požehnal farář P. Alois Dvořák.",
           bubbles: [
             {
-              speaker: "Kolář Antonín Motyka (v plamenech)",
+              speaker: "Kolář Antonín Motyka (rodinná paměť [lit])",
               position: "top-left",
               tail: "bottom-left",
-              text: "Nenechám ta němá zvířata uhořet v panských chlévech, musím je vyvést ven!"
+              text: "Nenechám ta němá zvířata uhořet v chlévech, musím je vyvést ven!"
             },
             {
               speaker: "Farář P. Alois Dvořák (15. 7. 1907)",
@@ -278,11 +278,11 @@ const comicData = {
               text: "Žehnám vašemu sňatku, Josefe a Amálie – ať statek čp. 29 poskytne láskyplný výměnek i ovdovělé mamince Františce."
             }
           ],
-          sourceNote: "Matrika oddaných Zá II 7 (sňatek 15. 7. 1907 Josef Dvořák a Amálie Motyková); sčítání 1910 a 1921 čp. 29 (výměnkářka Františka Motyková *1844).",
+          sourceNote: "[[ref:ref_zao_matriky|Matrika oddaných Zá II 7 (sňatek 15. 7. 1907 Josef Dvořák a Amálie Motyková)|doc]]; [[ref:ref_zao_scitani_dlouhomilov|sčítání 1910 a 1921 čp. 29 (výměnkářka Františka Motyková *1844)|doc]]; okolnosti úmrtí A. Motyky dle ústní tradice [lit].",
           actions: [
             { label: "📷 Reálné foto: Statek čp. 29", onclick: "openArchiveViewer('assets/photos/cp29_real.jpg', 'Venkovská usedlost čp. 29 (Grunt u Dvořáků)', 'Skutečná podoba štítu čp. 29 s obrazem Panny Marie a bránou s klenutou brankou.')" },
             { label: "🏡 Statek čp. 29", onclick: "openHouseDetail('cp29')" },
-            { label: "👤 Josef Dvořák (*1879, †1938)", onclick: "openPersonModal('p_josef_dvorak_1879')" }
+            { label: "👤 Josef Dvořák (*1879, †1938)", onclick: "openPersonModal('p_josef_dvorak_1877')" }
           ]
         }
       ]
@@ -319,7 +319,7 @@ const comicData = {
               text: "Zatímco vy, sousede, zapřaháte k oru, já mířím do bělidla v Šumperku a babička Františka dohlédne na vnoučata u výměnku."
             }
           ],
-          sourceNote: "NPÚ Památkový katalog, ÚSKP 35007/8-867 (kat. č. 1000146753, datováno ANNO 1845); Sčítání lidu 1921 čp. 8 (byty č. 1–3: Braný, Dvořák, Krestin).",
+          sourceNote: "[[ref:ref_npu_uskp2350|NPÚ Památkový katalog, ÚSKP 35007/8-867 (datováno ANNO 1845)|inv]]; [[ref:ref_zao_scitani_dlouhomilov|Sčítání lidu 1921 čp. 8 (byty č. 1–3: Braný, Dvořák, Krestin – 14 záznamů)|doc]].",
           actions: [
             { label: "📷 Reálné foto: Usedlost čp. 8", onclick: "openArchiveViewer('assets/photos/cp8_real.jpg', 'Venkovská usedlost čp. 8 (ANNO 1845) – ÚSKP 35007/8-867', 'Skutečná podoba památkově chráněné usedlosti čp. 8 s klasicistním mansardovým štítem, klenutou vjezdovou bránou a vysunutým výměnkem na kamenné podezdívce.')" },
             { label: "🏡 Detail usedlosti čp. 8", onclick: "openHouseDetail('cp8')" },
@@ -350,7 +350,7 @@ const comicData = {
               text: "Sbohem strýčku Karle a teto Filomeno! Utíkám s brašnou do Šumperka na reálku, ať vám ve škole udělám radost."
             }
           ],
-          sourceNote: "NPÚ Památkový katalog, ÚSKP 27339/8-866 (kat. č. 1000138575, z r. 1834); Sčítání 1921 čp. 5 (Františka Košová *1849, Karel a Filomena Lukasovi, kolář Bohumil Vainlich *1904, student Josef Koš *1911).",
+          sourceNote: "[[ref:ref_npu_uskp2350|NPÚ Památkový katalog, ÚSKP 27339/8-866 (z r. 1834)|inv]]; [[ref:ref_zao_scitani_dlouhomilov|Sčítání 1910–1921 čp. 5 (Karel a Filomena Lukasovi, Antonín a Josef Košovi)|doc]].",
           actions: [
             { label: "📷 Reálné foto: Usedlost čp. 5", onclick: "openArchiveViewer('assets/photos/cp5_real.jpg', 'Venkovská usedlost čp. 5 – ÚSKP 27339/8-866', 'Skutečná podoba klasicistního průčelí a mansardového štítu usedlosti čp. 5 s toskánskými polosloupy, oválnými větracími otvory a loukoťovým kolem na fasádě.')" },
             { label: "🏡 Detail usedlosti čp. 5", onclick: "openHouseDetail('cp5')" }
@@ -380,7 +380,7 @@ const comicData = {
               text: "Načerpám si u naší studny čerstvou vodu před cestou do šumperské přádelny – příze už je přichystaná."
             }
           ],
-          sourceNote: "NPÚ Památkový katalog, ÚSKP 33784/8-870 (kat. č. 1000145448, foto NPÚ MIS id=16042); Sčítání 1921 čp. 43 (malorolník František Ptáček *1891 a přadlena Anna Jílková *1873).",
+          sourceNote: "[[ref:ref_npu_uskp2350|NPÚ Památkový katalog, ÚSKP 33784/8-870 (foto NPÚ MIS id=16042)|inv]]; [[ref:ref_zao_scitani_dlouhomilov|Sčítání 1921 čp. 43 (malorolník František Ptáček *1891 a přadlena Anna Jílková *1873)|doc]].",
           actions: [
             { label: "📷 Reálné foto NPÚ: Usedlost čp. 43", onclick: "openArchiveViewer('assets/photos/cp43_real.jpg', 'Venkovská usedlost čp. 43 ve svahu – ÚSKP 33784/8-870 (foto NPÚ)', 'Autentická fotografie Národního památkového ústavu: usedlost ve svahu čp. 43 se symetrickým dvouramenným schodištěm, valeně klenutým závětřím do suterénu a kamennou studnou s litinovou pumpou.')" },
             { label: "🏡 Detail usedlosti čp. 43", onclick: "openHouseDetail('cp43')" }
@@ -402,7 +402,7 @@ const comicData = {
           year: "1910–1921",
           location: "Kovárna čp. 110 & Osada Medelské čp. 1 a 2",
           title: "Venkovská kovárna u Berkových a tkalci u Oberleithnerů",
-          image: "assets/comic/panel_08.jpg",
+          image: "assets/comic/panel_08.jpg?v=20261129",
           realPhoto: "assets/photos/medelske_real.jpg",
           realPhotoTitle: "Osada Medelské (Dreihofen / Tři Dvory) na jižním okraji Dlouhomilova",
           narrator: "Zatímco v čp. 110 zvonila kovadlina kováře Františka Berky (*1866) a jeho syna Jana (*1894), obyvatelé chalup v osadě Medelské čp. 1 a čp. 2 (rody Minářů a Nejedlých) denně docházeli přes kopec do šumperských textilek a bělidel Eduarda Oberleithnera.",
@@ -420,7 +420,7 @@ const comicData = {
               text: "Každé ráno, mistře! Já s Josefem do bělidla příze a dcery ke tkalcovským stavům."
             }
           ],
-          sourceNote: "SOkA Šumperk, Sčítání 1910 čp. 110 (kovář František Berka *1866) a Sčítání 1921 Medelské čp. 1 a čp. 2 (Eduard Oberleithner a synové, Šumperk).",
+          sourceNote: "[[ref:ref_zao_scitani_dlouhomilov|SOkA Šumperk, Sčítání 1910 čp. 110 a 1921 Medelské čp. 1 a čp. 2|doc]]; [[ref:ref_prumysl_sumperk_postrelmov|Eduard Oberleithner a synové|inv]].",
           actions: [
             { label: "📷 Reálné foto: Osada Medelské", onclick: "openArchiveViewer('assets/photos/medelske_real.jpg', 'Osada Medelské (Dreihofen)', 'Skutečná podoba zástavby v osadě Medelské podél cesty směrem k Brníčku.')" },
             { label: "🔨 Kovárna čp. 110", onclick: "openHouseDetail('cp110')" },
@@ -436,24 +436,24 @@ const comicData = {
           image: "assets/comic/panel_09.jpg",
           realPhoto: "assets/photos/benkov_kaple_real.jpg",
           realPhotoTitle: "Památkově chráněná kaple v Benkově (ÚSKP 28584/8-871)",
-          narrator: "Na Chytilově národnostní mapě Moravy (1906) procházela mezi údolím a kopcem jazyková hranice: český Dlouhomilov a osada Medelské ležely pod horským německým Benkovem s bílou kapličkou s osmibokou zvoničkou, avšak všichni patřili k téže farnosti.",
+          narrator: "Na Chytilově národnostní mapě Moravy (1906) procházela mezi údolím a kopcem jazyková i správní hranice: český Dlouhomilov a osada Medelské (okres Zábřeh, vlastní farnost Zá II) ležely pod horským německým Benkovem s bílou kapličkou s osmibokou zvoničkou (okres Šumperk, farnost Rohle Zá VIII až do r. 1932), přesto je pojilo sousedství i smíšené rodiny.",
           bubbles: [
             {
               speaker: "Hospodář z Dlouhomilova",
               position: "bottom-left",
               tail: "top-left",
-              text: "Dole v údolí a na Třech Dvorech v Medelském se mluví česky, nahoře u kaple v Benkově zase německy..."
+              text: "Dole v údolí a na Třech Dvorech v Medelském se mluví česky a patříme pod zábřežský okres i naši farnost, nahoře u kaple v Benkově zase německy pod Rohle a Šumperk..."
             },
             {
               speaker: "Soused z Benkova",
               position: "bottom-right",
               tail: "top-right",
-              text: "...ale v kostele Všech svatých sedíme v jedné lavici a chodíme si navzájem za kmotry i svědky!"
+              text: "...ale přes hřeben si navzájem chodíme za kmotry, svědky i do práce – a jednoho dne nás stejně spojí stejná farnost!"
             }
           ],
-          sourceNote: "Chytilova národnostní mapa Moravy (1906); kaple v Benkově (ÚSKP 28584/8-871); matriky farnosti Dlouhomilov (109 zápisů pro Benkov).",
+          sourceNote: "[[ref:ref_mapy_20stol|Chytilova národnostní mapa Moravy (1906)|inv]]; [[ref:ref_npu_uskp2350|Kaple se zvonicí v Benkově (ÚSKP 28584/8-871)|inv]]; [[ref:ref_zao_matriky_dubicko_rohle_1650_1785|Farnost Rohle Zá VIII do r. 1932|doc]] a [[ref:ref_zao_matriky|matriky Dlouhomilov Zá II (109 zápisů pro Benkov)|doc]].",
           actions: [
-            { label: "📷 Reálné foto: Kaple v Benkově", onclick: "openArchiveViewer('assets/photos/benkov_kaple_real.jpg', 'Kaplička v Benkově – ÚSKP 28584/8-871', 'Skutečná podoba památkově chráněné kaple v Benkově se stanovou břidlicovou střechou a osmibokou lucernovou zvoničkou.')" },
+            { label: "📷 Reálné foto: Kaple v Benkově", onclick: "openArchiveViewer('assets/photos/benkov_kaple_real.jpg', 'Kaple se zvonicí v Benkově – ÚSKP 28584/8-871', 'Skutečná podoba památkově chráněné kaple v Benkově se stanovou břidlicovou střechou a osmibokou lucernovou zvoničkou.')" },
             { label: "⛪ Detail kaple v Benkově", onclick: "openHouseDetail('kaple_benkov')" },
             { label: "🗺️ Národnostní mapa (1906)", onclick: "openMapCompareModal('narodnostni1906')" }
           ]
@@ -464,7 +464,7 @@ const comicData = {
           year: "1786–1949",
           location: "Vesnická památková zóna Dlouhomilov (ÚSKP 2350) • grunt čp. 22 & jabloňové sady",
           title: "163 let věrnosti jednomu číslu a dva jabloňové květy",
-          image: "assets/comic/panel_12.jpg",
+          image: "assets/comic/panel_12.jpg?v=20261129",
           realPhoto: "assets/photos/dlouhomilov_udoli_real.jpg",
           realPhotoTitle: "Pohled do údolí Vesnické památkové zóny Dlouhomilov (ÚSKP 2350)",
           narrator: "Přes bouře let 1938–1945 přetrvala v údolí (dnes chráněném jako Vesnická památková zóna Dlouhomilov, ÚSKP 2350) obdivuhodná kontinuita zděných severomoravských statků se štukovými štíty: když 29. května 1949 umírá na čp. 22 ve věku 91 let Anna Dvořáková roz. Kouřilová, uzavírá se 163 let doložené držby jediného rodu na témže čísle popisném.",
@@ -482,7 +482,7 @@ const comicData = {
               text: "A dva jabloňové květy ve znaku obce dnes navždy spojují paměť Dlouhomilova, Medelského a Benkova!"
             }
           ],
-          sourceNote: "Matrika oddaných Brníčko 1786 (Pavel Dvořák z čp. 22) až Matrika zemřelých Dlouhomilov Zá II 10 (29. 5. 1949 Anna Dvořáková roz. Kouřilová, 91 let a 5 měsíců); Vesnická památková zóna Dlouhomilov (ÚSKP 2350).",
+          sourceNote: "[[ref:ref_zao_matriky_dubicko_rohle_1650_1785|Matrika oddaných Brníčko 1786 (Pavel Dvořák z čp. 22)|doc]] až [[ref:ref_zao_matriky|Matrika zemřelých Dlouhomilov Zá II 10 (29. 5. 1949 Anna Dvořáková roz. Kouřilová, 91 let a 5 měsíců)|doc]]; [[ref:ref_npu_uskp2350|Vesnická památková zóna Dlouhomilov (ÚSKP 2350)|inv]].",
           actions: [
             { label: "📷 Reálné foto: Údolí Dlouhomilova", onclick: "openArchiveViewer('assets/photos/dlouhomilov_udoli_real.jpg', 'Vesnická památková zóna Dlouhomilov (ÚSKP 2350)', 'Pohled na historické jádro obce Dlouhomilov v údolí pod kopcem Šebená a hradem Brníčkem.')" },
             { label: "🏡 Grunt u Dvořáků (čp. 22)", onclick: "openHouseDetail('cp22')" },
@@ -525,7 +525,7 @@ const comicData = {
               text: "Sbohem, tatínku! Bratři podrží pluh na gruntě čp. 29 a já v Praze dokážu, že i syn dlouhomilovského sedláka může být doktorem práv."
             }
           ],
-          sourceNote: "SOkA Šumperk, Sčítání lidu 1857 (dochované archy čp. 7, 10, 22, 29): 25 % držitelé gruntů, 33,3 % rodinní pomocníci, 12,5 % čeleď, 4,2 % výměnek, 4,2 % vysokoškoláci.",
+          sourceNote: "[[ref:ref_zao_scitani_dlouhomilov|SOkA Šumperk, Sčítání lidu 1857 (dochované archy čp. 7, 10, 22, 29)|doc]]: 25 % držitelé gruntů, 33,3 % rodinní pomocníci, 12,5 % čeleď, 4,2 % výměnek, 4,2 % vysokoškoláci.",
           actions: [
             { label: "📊 Demografie & sčítání 1857", onclick: "window.location.href='demografie.html?year=1857#histogram'" },
             { label: "👥 Rejstřík 1857", onclick: "window.location.href='obyvatele.html?year=1857'" },
@@ -558,7 +558,7 @@ const comicData = {
               text: "Pánbůh požehnej novorozenému děťátku! A my dvě už spěcháme s přadýnky lnu na směnu do mechanické přádelny."
             }
           ],
-          sourceNote: "SOkA Šumperk, Sčítání lidu 1869 (karton 300, čp. 7, 10, 22, 29 – 56 přepsaných osob; celá obec 982 obyv. ve 122 domech).",
+          sourceNote: "[[ref:ref_zao_scitani_dlouhomilov|SOkA Šumperk, Sčítání lidu 1869 (karton 300, čp. 7, 10, 22, 29 – 56 přepsaných osob)|doc]]; [[ref:ref_csu_lexikon|celá obec 982 obyv. ve 122 domech (ČSÚ)|inv]].",
           actions: [
             { label: "📊 Demografie & sčítání 1869", onclick: "window.location.href='demografie.html?year=1869#histogram'" },
             { label: "👥 Rejstřík 1869", onclick: "window.location.href='obyvatele.html?year=1869'" },
@@ -590,7 +590,7 @@ const comicData = {
               text: "Šedesát tři nás už spřádá len v mechanických přádelnách a navečer okopáváme záhumenky u svých chalup."
             }
           ],
-          sourceNote: "SOkA Šumperk / ZAO Opava, Sčítání lidu 1880 (NAD 1000, inv. č. 1476, karton 330 – kompletních 96 domů / 735 zaps. / 699 přít. osob): 28,7 % rolníci a rodina v hospodářství, 16,2 % čeleď a polní nádeníci, 10,5 % přádelny lnu (63) & tkalci (14), 10,3 % řemesla, pošta, škola & obchod (76).",
+          sourceNote: "[[ref:ref_zao_scitani_dlouhomilov|SOkA Šumperk / ZAO Opava, Sčítání lidu 1880 (NAD 1000, inv. č. 1476, karton 330 – kompletních 96 domů / 735 zaps. / 699 přít. osob)|doc]]: 28,7 % rolníci a rodina v hospodářství, 16,2 % čeleď a polní nádeníci, 10,5 % přádelny lnu (63) & tkalci (14), 10,3 % řemesla, pošta, škola & obchod (76).",
           actions: [
             { label: "📊 Demografie & sčítání 1880", onclick: "window.location.href='demografie.html?year=1880#histogram'" },
             { label: "👥 Rejstřík 1880", onclick: "window.location.href='obyvatele.html?year=1880'" },
@@ -614,7 +614,7 @@ const comicData = {
               speaker: "Domácký tkadlec lnu, krejčovský mistr Vincenc Braný (čp. 6) a kovář František Vlach",
               position: "bottom-left",
               tail: "top-left",
-              text: "Od svítání bzučí v chalupách tkalcovské člunky i kolovrátky, v krejčovské dílně stříháme sukno so třemi tovaryši a před kovárnou zvoní podkovy!"
+              text: "Od svítání bzučí v chalupách tkalcovské člunky i kolovrátky, v krejčovské dílně stříháme sukno se třemi tovaryši a před kovárnou zvoní podkovy!"
             },
             {
               speaker: "Tkadleny hedvábí, učitelka Terezie Kolářová, hajný Körner a ponocný Krátký",
@@ -623,7 +623,7 @@ const comicData = {
               text: "V šumperských továrnách tkáme jemné hedvábí, děti (317 školáků a dětí!) se učí číst i šít a hajný s ponocným bdí nad klidem celé vsi."
             }
           ],
-          sourceNote: "SOkA Šumperk, Sčítání lidu 1890 (143 domů, 1 095 osob): 137 tkalců lnu a plátna, 17 tkalců hedvábí, 16 přadlen, 111 držitelů gruntů, 24 obchodníků, 13 kovářů a zámečníků, 11 krejčích.",
+          sourceNote: "[[ref:ref_zao_scitani_dlouhomilov|SOkA Šumperk, Sčítání lidu 1890 (Dlouhomilov & Medelské 807 zaps.)|doc]] + [[ref:ref_zao_scitani_benkov|Benkov 288 zaps.|doc]] = 143 domů, 1 095 zapsaných osob.",
           actions: [
             { label: "📊 Demografie & sčítání 1890", onclick: "window.location.href='demografie.html?year=1890#histogram'" },
             { label: "👥 Rejstřík 1890 (1 095 os.)", onclick: "window.location.href='obyvatele.html?year=1890'" },
@@ -667,7 +667,7 @@ const comicData = {
               text: "Poštovní trubka i železniční lucerna už spojují naše údolí a čtyřicet domáckých tkalců lnu s celým světem!"
             }
           ],
-          sourceNote: "SOkA Šumperk, Sčítání lidu 1900 (149 domů, 1 140 osob): 138 rolníků, 54 čeledínů a děveček, 40 domáckých tkalců lnu, 49 továrních textiláků, 15 stolařů a tesařů, 11 zedníků, 10 krejčích.",
+          sourceNote: "[[ref:ref_zao_scitani_dlouhomilov|SOkA Šumperk, Sčítání lidu 1900 (Dlouhomilov & Medelské 866 zaps.)|doc]] + [[ref:ref_zao_scitani_benkov|Benkov 274 zaps.|doc]] = 149 domů, 1 140 zapsaných osob.",
           actions: [
             { label: "📊 Demografie & sčítání 1900", onclick: "window.location.href='demografie.html?year=1900#histogram'" },
             { label: "👥 Rejstřík 1900 (1 140 os.)", onclick: "window.location.href='obyvatele.html?year=1900'" },
@@ -700,7 +700,7 @@ const comicData = {
               text: "V údolí nás žije už bezmála dvanáct set! Váhy v patnácti obchodech se nezastaví a tesaři se zedníky staví jeden nový krov za druhým."
             }
           ],
-          sourceNote: "SOkA Šumperk, Sčítání lidu 1910 (146 domů, 1 177 osob): 130 továrních tkalců a přadlen, 75 domáckých tkalců (Hausweber), 64 běličů plátna a příze, 81 rolníků, 66 čeledínů, 15 obchodníků.",
+          sourceNote: "[[ref:ref_zao_scitani_dlouhomilov|SOkA Šumperk, Sčítání lidu 1910 (Dlouhomilov & Medelské 902 zaps.)|doc]] + [[ref:ref_zao_scitani_benkov|Benkov 275 zaps.|doc]] (146 domů, 1 177 osob): 130 továrních tkalců a přadlen, 75 domáckých tkalců, 64 běličů.",
           actions: [
             { label: "📊 Demografie & sčítání 1910", onclick: "window.location.href='demografie.html?year=1910#histogram'" },
             { label: "👥 Rejstřík 1910 (1 177 os.)", onclick: "window.location.href='obyvatele.html?year=1910'" },
@@ -715,7 +715,7 @@ const comicData = {
           year: "Sčítání 1921",
           location: "Pohled od JZ podél čp. 8 (vpravo/V) k SSZ na kostel čp. 1 (vlevo/Z) a rychtu čp. 7 • 1 031 obyv. ve 155 domech",
           title: "1921: První republika – Oberleithner a Primavesi, železniční topírna, stavitelé, poštmistrová a reálka",
-          image: "assets/comic/panel_census_1921.jpg",
+          image: "assets/comic/panel_census_1921.jpg?v=20261129",
           realPhoto: "assets/photos/cp8_real.jpg",
           realPhotoTitle: "Památková usedlost čp. 8 – v roce 1921 domov rolníka Isidora Braného i běliče Petra Dvořáka",
           narrator: "První československé sčítání (15. 2. 1921, 1 031 obyvatel) jmenovitě uvádí i zaměstnavatele: 117 textiláků dochází do šumperských závodů Eduard Oberleithner a synové (běliči Jan Minář Medelské čp. 1, Alois Nejedlý čp. 2, Antonín Koš čp. 4, Petr Dvořák čp. 8; tkadleny Marie Vénosová čp. 4, Františka Minářová čp. 12), Primavesi (Marie Sadilová čp. 9), hedvábek Fel. Reiter a Frybyc či přádelny p. Seidla v Sudkově (Anna Jílková čp. 43). Devatenáct mužů pracuje u ČSD (Josef Vénos z čp. 4 v železniční topírně v Šumperku, František Gecl z čp. 44) a na silnicích (Adolf Minář), zedníci a tesaři u stavitelů Gässingera, Strohala a Kučery, drvoštěpové Michal Kantor (čp. 60) a Jan Pospíšil (čp. 100) v lesích, na čp. 56 úřaduje vrchní poštmistrová Emilie Pospíšilová s řídícím učitelem Engelbertem Pospíšilem a studenti Josef Koš (čp. 4), Antonín Vitásek (čp. 57) a Karel Šafář (čp. 88) míří na šumperskou reálku.",
@@ -733,7 +733,7 @@ const comicData = {
               text: "A my vyrážíme z údolí a z Medelského na ranní směnu – přes stovku nás dělá v bělidlech a tkalcovnách u Oberleithnerů a Primavesi a devatenáct u státní dráhy a v topírně!"
             }
           ],
-          sourceNote: "SOkA Šumperk, Sčítání lidu 15. 2. 1921 (155 domů, 1 031 osob): 117 továrních textiláků a běličů (Oberleithner, Primavesi, Reiter, Seidl), 30 domáckých tkalců, 90 rolníků, 51 čeledínů, 19 železničářů a silničářů.",
+          sourceNote: "[[ref:ref_zao_scitani_dlouhomilov|SOkA Šumperk, Sčítání lidu 15. 2. 1921 (Dlouhomilov & Medelské 820 os.)|doc]] + [[ref:ref_zao_scitani_benkov|Benkov 211 os.|doc]] (155 domů, 1 031 zapsaných osob).",
           actions: [
             { label: "📊 Demografie & sčítání 1921", onclick: "window.location.href='demografie.html?year=1921#histogram'" },
             { label: "👥 Rejstřík 1921 (1 031 os.)", onclick: "window.location.href='obyvatele.html?year=1921'" },
@@ -756,10 +756,10 @@ const comicData = {
           id: "panel-factory-oberleithner",
           censusYear: "1880–1945",
           number: 22,
-          year: "1880–dnes",
+          year: "kol. 1900 (→ dnes)",
           location: "Šumperk (bělidla v Temenici a na Bratrušovském potoce) • každodenní docházka 8 km",
           title: "Bělidla a tkalcovny Eduarda Oberleithnera: Od panského plátna k národnímu podniku MORAVOLEN",
-          image: "assets/comic/story_kap_08.jpg",
+          image: "assets/comic/panel_factory_oberleithner.jpg?v=20261129",
           realPhoto: "assets/photos/dlouhomilov_udoli_real.jpg",
           realPhotoTitle: "Údolí Dlouhomilova, odkud vedla pěší ranní stezka dělníků do Šumperka",
           narrator: "Vůbec největším zaměstnavatelem obyvatel Dlouhomilova i Benkova byla šumperská textilní dynastie Eduard Oberleithner a synové (Ed. Oberleithner's Söhne). V archivech je doloženo přes 100 běličů plátna a příze, přadlen a tkadlen. Po roce 1945 byly tyto závody znárodněny a staly se ústředním závodem 01 a ředitelstvím národního podniku MORAVOLEN – největšího lnářského kombinátu v ČSR. V 90. letech byl privatizován na Moravolen a.s. a po zániku zpracování lnu dnes areál slouží komerčním a průmyslovým účelům.",
@@ -768,16 +768,16 @@ const comicData = {
               speaker: "Dělnice z bělidla (Dlouhomilov)",
               position: "bottom-left",
               tail: "top-left",
-              text: "Vyrážíme za tmy, než vyjde slunce nad Šebenou. V šumperském bělidle Oberleithnerů voní louh a čistá lněná příze. Celé generace našich rodin tu nacházejí chléb."
+              text: "Vyrážíme za tmy, než vyjde slunce nad Šebenou. V šumperském bělidle Oberleithnerů voní louh a čistá lněná příze – práce je tu tvrdá, ale živí celé naše rodiny."
             },
             {
-              speaker: "Běličský mistr (Šumperk / Moravolen)",
+              speaker: "Běličský mistr (Šumperk)",
               position: "bottom-right",
               tail: "top-right",
-              text: "Z tohoto šumperského bělidla jednou vyroste hrdý MORAVOLEN – poctivé moravské plátno a damašek pro celou republiku i do celého světa!"
+              text: "Rozkládejte plátno rovnoměrně na bělidlové louky u potoka! Šumperské plátno a damašek od Oberleithnerů si získaly jméno po celé monarchii."
             }
           ],
-          sourceNote: "SOkA Šumperk, Sčítací operáty 1880–1921 (přes 100 zápisů bělidel Oberleithner); fond Moravolen Šumperk n. p.",
+          sourceNote: "[[ref:ref_zao_scitani_dlouhomilov|SOkA Šumperk, Sčítací operáty 1880–1921 (přes 100 zápisů bělidel Oberleithner)|doc]]; [[ref:ref_prumysl_sumperk_postrelmov|Archivní excerpce průmyslu & fond Moravolen Šumperk n. p.|inv]].",
           actions: [
             {
               label: "👥 Dělníci u Oberleithnera",
@@ -797,10 +797,10 @@ const comicData = {
           id: "panel-factory-sudkov",
           censusYear: "1864–dnes",
           number: 23,
-          year: "1864–dnes",
+          year: "kol. 1900 (→ dnes)",
           location: "Sudkov u rybníka pod hradem Brníčkem • 3 km pěšky přes kopec z Medelského",
           title: "Mechanická přádelna lnu Ignáce Seidla v Sudkově: Závod 04 Moravolenu a dnešní SITEX",
-          image: "assets/photos/brnicko_real.jpg",
+          image: "assets/comic/panel_factory_sudkov.jpg?v=20261129",
           realPhoto: "assets/photos/medelske_real.jpg",
           realPhotoTitle: "Osada Medelské a hřeben směrem k Sudkovu",
           narrator: "Pro osadu Medelské i dolní konec Dlouhomilova byla nejbližší továrnou přádelna lnu a bavlny v Sudkově, kterou v letech 1860–1864 založil Ignaz Seidl s rodinou u vodního náhonu Moravy. V operátech nacházíme desítky dlouhomilovských přadlen a dělníků. Seidlové v Sudkově vystavěli průmyslové centrum s elektrárnou i dělnickými domy. Po roce 1945 byla továrna začleněna do Moravolenu jako závod 04 Sudkov a po roce 1990 fungovala jako Sudkovská textilní a.s. a SITEX s.r.o. vyrábějící technické tkaniny.",
@@ -809,16 +809,16 @@ const comicData = {
               speaker: "Přadlena z Medelského",
               position: "bottom-left",
               tail: "top-left",
-              text: "Seběhnout z Medelského přes kopec k Seidlově přádelně trvá jen půl hodiny. Rachot stovek vřeten a jemný lněný prach – to je náš každodenní chléb."
+              text: "Seběhnout z Medelského přes kopec k Seidlově přádelně pod Brníčkem trvá jen půl hodiny. Rachot stovek vřeten a jemný lněný prach – to je náš každodenní chléb."
             },
             {
-              speaker: "Sudkovský textilák / technolog",
+              speaker: "Předák v Seidlově přádelně (Sudkov)",
               position: "bottom-right",
               tail: "top-right",
-              text: "Sudkovská přádelna a těžká technická plachtovina přežijí i zánik monarchie – jako závod Moravolenu a později Sitex poneseme textilní štafetu až do 21. století!"
+              text: "Náhon žene turbínu naplno a vagóny už čekají na sudkovskou přízi i hrubou plachtovinu – směna u nových mechanických stavů právě začíná!"
             }
           ],
-          sourceNote: "SOkA Šumperk, Sčítání 1890–1921 (přádelna Ignáce a Norberta Seidla v Sudkově); archiv závodu Moravolen 04 Sudkov.",
+          sourceNote: "[[ref:ref_zao_scitani_dlouhomilov|SOkA Šumperk, Sčítání 1890–1921 (přádelna Ignáce a Norberta Seidla v Sudkově)|doc]]; [[ref:ref_prumysl_sumperk_postrelmov|Archivní excerpce průmyslu & závod Moravolen 04 Sudkov|inv]].",
           actions: [
             {
               label: "👥 Dělníci v Sudkově",
@@ -838,28 +838,28 @@ const comicData = {
           id: "panel-factory-postrelmov",
           censusYear: "1901–dnes",
           number: 24,
-          year: "1901–dnes",
+          year: "kol. 1910–1921 (→ dnes)",
           location: "Postřelmov (u železniční trati) a Šumperk • nástup kovoprůmyslu a elektrotechniky",
           title: "Strojírna J. Vítka a slévárna V. Jossy: Zrod gigantu MEZ Postřelmov (dnes MEP Slévárna) & HEDVA",
-          image: "assets/comic/panel_census_1921.jpg",
+          image: "assets/comic/panel_factory_postrelmov.jpg?v=20261129",
           realPhoto: "assets/photos/cp29_real.jpg",
           realPhotoTitle: "Dlouhomilovské selské zázemí v kontrastu s moderním průmyslem",
-          narrator: "Na počátku 20. století se vedle textilu zrodilo u nádraží v Postřelmově strojírenství: Josef Vítek založil roku 1901 továrnu na secí a hospodářské stroje a stavy na hedvábí, Viktor Jossa slévárnu kovů. U Vítka se učili zámečníci z Dlouhomilova (Josef Kožoušek z čp. 97, Antonín Katcer z čp. 79) a slévač Karel Matějček žil na Medelském čp. 4. Po roce 1948 vznikl spojením provozů národní podnik MEZ Postřelmov – přední výrobce spínacích přístrojů v zemi. Dnes tradice žije v podniku MEP Postřelmov a MEP Slévárna a.s. Současně šumperské tkalcovny hedvábí (Vinciguerra, Frybyc) vytvořily legendární národní podnik HEDVA.",
+          narrator: "Na počátku 20. století se vedle textilu zrodilo u nádraží v Postřelmově strojírenství: Josef Vítek založil roku 1901 továrnu na secí a hospodářské stroje a stavy na hedvábí, Viktor Jossa slévárnu kovů. U Vítka se učili zámečníci z Dlouhomilova (Josef Kožoušek z čp. 97, Antonín Katcer z čp. 79) a slévač Karel Matějček žil na Medelském čp. 4. Po roce 1948 vznikl spojením provozů národní podnik MEZ Postřelmov – přední výrobce spínacích přístrojů v zemi (dnes MEP Postřelmov a MEP Slévárna a.s.). Současně šumperské tkalcovny hedvábí (Vinciguerra, Frybyc) vytvořily po r. 1948 národní podnik HEDVA.",
           bubbles: [
             {
-              speaker: "Slévač Karel Matějček (Medelské čp. 4) & zámečníci u Vítka",
+              speaker: "Slévač Karel Matějček (Medelské čp. 4)",
               position: "bottom-left",
               tail: "top-left",
-              text: "Od lnu a plátna ke kovu a elektřině! V Postřelmově u pana Vítka a v naší slévárně stavíme mechanické stavy i stroje pro celý kraj."
+              text: "Od lnu a plátna ke kovu a železu! V Postřelmově u pana Vítka a v slévárně pana Jossy lijeme litinové rámy i ozubená kola pro nové hospodářské stroje a mechanické stavy."
             },
             {
-              speaker: "Konstruktér / slévač (MEZ & MEP Postřelmov)",
+              speaker: "Zámečnický učeň z Dlouhomilova (čp. 97)",
               position: "bottom-right",
               tail: "top-right",
-              text: "Z postřelmovských dílen a sléváren vyroste slavný MEZ a MEP! Rychlovypínače pro elektrické lokomotivy a odlitky slévárny budou brázdit koleje i v 21. století."
+              text: "Kdo se dnes vyučí u soustruhu a slévárenské pece tady u dráhy v Postřelmově, má moderní řemeslo do budoucna jisté!"
             }
           ],
-          sourceNote: "SOkA Šumperk, Sčítání 1921 (čp. 79, 97, Medelské čp. 4); fond MEZ Postřelmov a Slovácké strojírny a.s. závod MEP.",
+          sourceNote: "[[ref:ref_zao_scitani_dlouhomilov|SOkA Šumperk, Sčítání 1921 (čp. 79, 97, Medelské čp. 4)|doc]]; [[ref:ref_prumysl_sumperk_postrelmov|Archivní excerpce průmyslu: J. Vítek, V. Jossa, MEZ/MEP Postřelmov|inv]].",
           actions: [
             {
               label: "🏡 Medelské čp. 4 (slévač)",
@@ -893,7 +893,7 @@ const censusLivelihoodAtlas = {
     headline: "Svobodné selské grunty, čeledíni, děvečky a první pražský právník ze statku čp. 29",
     totalRecords: 24,
     housesCount: 4,
-    estVillagePop: "~1 000 obyv. (dochovány 4 archy: čp. 7, 10, 22, 29)",
+    estVillagePop: "~1 000 obyv. [hyp] (dochovány 4 archy: čp. 7, 10, 22, 29 [[ref:ref_zao_scitani_dlouhomilov|ZAO 1857|doc]])",
     summary: "První sčítání po zrušení roboty (1848) zachycuje ještě tradiční agrární svět velkých selských gruntů a dědičné rychty. Každá usedlost funguje jako soběstačná hospodářská jednotka s vlastními koňmi, dobytkem, neprovdanými sourozenci a najatou čeledí (Dienstboten), ale z bohatého gruntu čp. 29 už odchází první syn studovat práva na pražskou univerzitu.",
     sectors: [
       { label: "Držitelé gruntů a rodinní pomocníci", count: 14, pct: 58.3, icon: "🌾", color: "bg-emerald-600", examples: "Johann Merta (*1825, rychtář čp. 7), Josef Pilch/Jílek (čp. 10), Josef Dvořák (*1813, čp. 22), Johann Dvořák st. (*1795, čp. 29)" },
@@ -946,8 +946,8 @@ const censusLivelihoodAtlas = {
     headline: "Rozmach domáckých tkalců lnu, továrních tkalců plátna i hedvábí, 24 obchodníků a venkovská řemesla",
     totalRecords: 1095,
     housesCount: 143,
-    estVillagePop: "1 095 přepsaných osob (772 Dlouhomilov s Medelským + 273 Benkov)",
-    summary: "První kompletně dochované sčítání celé obce (143 domů, 1 095 osob) odhaluje fascinující průmyslově-agrární symbiózu: 179 obyvatel pracuje v textilním odvětví (100 továrních tkalců, 37 domáckých tkalců lnu, 17 tkalců hedvábí, 16 přadlen a 9 běličů) a 84 v tradičních řemeslech, obchodu a veřejné službě!",
+    estVillagePop: "1 095 přepsaných osob (807 Dlouhomilov s Medelským [[ref:ref_zao_scitani_dlouhomilov|ZAO 1890|doc]] + 288 Benkov [[ref:ref_zao_scitani_benkov|Benkov 1890|doc]])",
+    summary: "První kompletně dochované sčítání celé obce (143 domů, 1 095 zapsaných osob: 807 Dlouhomilov s Medelským + 288 Benkov) odhaluje průmyslově-agrární symbiózu: 179 obyvatel pracuje v textilním odvětví (100 továrních tkalců, 37 domáckých tkalců lnu, 17 tkalců hedvábí, 16 přadlen a 9 běličů) a 84 v tradičních řemeslech, obchodu a veřejné službě!",
     sectors: [
       { label: "Textilní výroba (tkalci lnu, plátna, hedvábí, přadleny a bělidla)", count: 179, pct: 16.3, icon: "🧵", color: "bg-rose-600", examples: "37 domáckých tkalců lnu (Johann Lorenz, Josef Hönig, Steffan Urban), 100 továrních tkalců (Petr Dvořák čp. 2, Anna Jílková čp. 43), 17 tkalců hedvábí (Benjamin Podhorný čp. 51, bratři Ptáčkovi čp. 54, sourozenci Braní čp. 6), 16 přadlen, 9 běličů" },
       { label: "Sedláci, rolníci, čeleď a polní nádeníci", count: 170, pct: 15.5, icon: "🌾", color: "bg-emerald-600", examples: "111 držitelů pozemků a pachtýřů (Arnošt Merta čp. 7, Karel Jílek čp. 10, Alois Dvořák čp. 29), 37 čeledínů (Ignác Němec, Jan Starý) a 22 polních nádeníků" },
@@ -964,8 +964,8 @@ const censusLivelihoodAtlas = {
     headline: "Stolařští a kolářští mistři, železniční průvodčí, poštovní postilion a 40 domáckých tkalců lnu",
     totalRecords: 1140,
     housesCount: 149,
-    estVillagePop: "1 140 přepsaných osob (847 Dlouhomilov s Medelským + 243 Benkov)",
-    summary: "Na přelomu 19. a 20. století roste počet obyvatel Dlouhomilova na 847 (spolu s Benkovem 1 140 zapsaných osob). Vedle selských gruntů a 91 textilních pracovníků zažívají rozkvět stavební a dřevozpracující řemesla (15 stolařů a tesařů, 11 zedníků, kolář) a moderní doprava s poštou a železnicí.",
+    estVillagePop: "1 140 přepsaných osob (866 Dlouhomilov s Medelským [[ref:ref_zao_scitani_dlouhomilov|ZAO 1900|doc]] + 274 Benkov [[ref:ref_zao_scitani_benkov|Benkov 1900|doc]])",
+    summary: "Na přelomu 19. a 20. století dosahuje počet zapsaných osob v Dlouhomilově s Medelským 866 (spolu s 274 v Benkově 1 140 zapsaných osob). Vedle selských gruntů a 91 textilních pracovníků zažívají rozkvět stavební a dřevozpracující řemesla (15 stolařů a tesařů, 11 zedníků, kolář) a moderní doprava s poštou a železnicí.",
     sectors: [
       { label: "Sedláci, rolníci, čeleď (pacholci a děvečky) a nádeníci", count: 220, pct: 19.3, icon: "🌾", color: "bg-emerald-600", examples: "138 držitelů gruntů a rolníků (Arnošt Merta čp. 7, Karel Jílek čp. 10, Josef Dvořák čp. 22), 54 pacholků a děveček (Richard Doležel, Gustav Šindler, Ignác Kamler) a 28 polních nádeníků" },
       { label: "Domáčtí tkalci lnu (Leinenweber), tovární tkalci, hedvábníci a přadleny", count: 91, pct: 8.0, icon: "🧵", color: "bg-rose-600", examples: "40 domáckých tkalců lnu (Anton Schinzel, Anton Urban, Johann Schmid), 20 továrních tkalců, 20 dělnic v přádelnách lnu (Anna a Ludmila Dvořákovy), 9 tkaček hedvábí (Anežka Soklová čp. 9, Anna Dvořáková čp. 11) a 2 běliči" },
@@ -995,7 +995,7 @@ const censusLivelihoodAtlas = {
   1921: {
     year: 1921,
     panelId: "panel-census-1921",
-    image: "assets/comic/panel_census_1921.jpg",
+    image: "assets/comic/panel_census_1921.jpg?v=20261129",
     badge: "Sčítání 15. 2. 1921 • 1. sčítání ČSR (1 031 obyvatel ve 155 domech)",
     headline: "Textilky Oberleithner a Primavesi, železniční topírna ČSD, stavitelé, poštmistrová a studenti reálky",
     totalRecords: 1031,

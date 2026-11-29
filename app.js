@@ -94,6 +94,7 @@ document.addEventListener("DOMContentLoaded", () => {
   renderNewsSection();
   renderReferencesSection();
   renderStorySection();
+  renderEpistemicLegendBar();
 
   if (document.getElementById("map")) {
     try { initMap(); } catch (err) { console.error("Map init warning:", err); }
@@ -535,6 +536,8 @@ function handleUrlHash() {
       switchReferenceTab("all");
     } else if (rawHash === "catalog") {
       switchReferenceTab("catalog");
+    } else if (rawHash.startsWith("ref-") || rawHash.startsWith("dw_")) {
+      scrollToReferenceHash(rawHash);
     }
   }
 
@@ -956,7 +959,7 @@ function initMap() {
   // 2a. Stabilní katastr 1834 (6 listů I–VI k.ú. Dlouhomilov + detail středu)
   overlayLayers.cadastre1834 = createWarpedOverlayLayer("cadastre1834", {
     opacity: 0,
-    attribution: 'Stabilní katastr 1834 (Listy I–VI k.ú. Dlouhomilov) &copy; <a href="https://ags.cuzk.gov.cz/archiv/openmap.html?typ=skicm&idrastru=MOR102618340" target="_blank" rel="noopener noreferrer">ÚAZK ČÚZK (MOR102618340)</a>'
+    attribution: 'Stabilní katastr 1834 (Listy I–VI k.ú. Dlouhomilov) &copy; <a href="https://ags.cuzk.gov.cz/archiv/openmap.html?typ=skic&idrastru=MOR102618340" target="_blank" rel="noopener noreferrer">ÚAZK ČÚZK (MOR102618340)</a>'
   }).addTo(map);
 
   // 2b. I. vojenské mapování (1764–1783 Josefské – 011_M + 007_M TPS)
@@ -1789,7 +1792,7 @@ function openArchiveViewer(scanUrl, title, sourceInfo, localPath, directArchiveU
       portalUrl = "https://ags.cuzk.gov.cz/archiv/";
       portalName = "🏛️ Archiv ČÚZK (LMS)";
     } else if (lowerSrc.includes("čúzk") || lowerSrc.includes("úazk") || lowerSrc.includes("cuzk") || lowerSrc.includes("katastr") || lowerSrc.includes("smo")) {
-      portalUrl = "https://ags.cuzk.cz/archiv/openmap.html?typ=skicm&idrastru=MOR102618340";
+      portalUrl = "https://ags.cuzk.gov.cz/archiv/openmap.html?typ=skic&idrastru=MOR102618340";
       portalName = "🏛️ Geoportál ÚAZK ČÚZK";
     } else if (lowerSrc.includes("chartae") || lowerSrc.includes("sbírka") || lowerSrc.includes("müller") || lowerSrc.includes("vojensk")) {
       portalUrl = "https://chartae-antiquae.cz/";
@@ -3507,7 +3510,7 @@ function openPersonModal(personId, updateHash = true) {
         ? `Propojení napříč sčítacími archy (${person.yearsObserved ? person.yearsObserved.join('–') : ''}): ${person.matchReasons.slice(0, 3).join('; ')}.`
         : ''
     );
-    bioEl.innerHTML = `${baseBio} <a href="cluster.html#cluster=${encodeURIComponent(person.id)}" class="inline-flex items-center gap-1 ml-1 font-bold text-emerald-800 hover:underline not-italic">🕸️ Zobrazit ego-graf v Clusterech ↗</a>`;
+    bioEl.innerHTML = `${formatInlineCitations(baseBio)} <a href="cluster.html#cluster=${encodeURIComponent(person.id)}" class="inline-flex items-center gap-1 ml-1 font-bold text-emerald-800 hover:underline not-italic">🕸️ Zobrazit ego-graf v Clusterech ↗</a>`;
   }
 
   const houseBtn = document.getElementById("modal-person-house-btn");
@@ -3562,7 +3565,7 @@ function openPersonModal(personId, updateHash = true) {
               <span class="text-xs font-extrabold text-amber-900 bg-amber-100 px-2 py-0.5 rounded">${ev.year || ev.date}</span>
               <span class="text-xs font-bold text-slate-800">${getEventTypeName(ev.type)} ${ev.place ? '(' + ev.place + ')' : ''}</span>
             </div>
-            <p class="text-xs text-slate-700 leading-relaxed">${ev.description}</p>
+            <p class="text-xs text-slate-700 leading-relaxed">${formatInlineCitations(ev.description)}</p>
             
             ${ev.transcription ? `
               <div class="mt-2 p-2.5 bg-amber-50/90 rounded-lg border border-amber-200 text-xs">
@@ -3573,17 +3576,17 @@ function openPersonModal(personId, updateHash = true) {
                 ${ev.translation ? `
                   <div class="mt-2 pt-1.5 border-t border-amber-200/70">
                     <div class="font-bold text-amber-950 text-[11px] mb-0.5">🇨🇿 Český překlad / výklad:</div>
-                    <p class="text-[11px] text-slate-700 leading-relaxed">${ev.translation}</p>
+                    <p class="text-[11px] text-slate-700 leading-relaxed">${formatInlineCitations(ev.translation)}</p>
                   </div>
                 ` : ''}
               </div>
             ` : ''}
 
-            <p class="text-[10px] text-slate-400 font-mono mt-1">🏛️ <em>${ev.source}</em></p>
+            <p class="text-[10px] text-slate-400 font-mono mt-1">🏛️ <em>${formatInlineCitations(ev.source)}</em></p>
           </div>
 
           ${ev.scanFile ? `
-            <button onclick="openArchiveViewer('${ev.scanFile}', '${(ev.scanTitle || person.name + ' – ' + getEventTypeName(ev.type)).replace(/'/g, "\\'")}', '${(ev.source || 'Archiv').replace(/'/g, "\\'")}', '${ev.scanFile}', '${(ev.archiveUrl || '').replace(/'/g, "\\'")}')"
+            <button onclick="openArchiveViewer('${ev.scanFile}', '${escapeHtmlAttr(stripCitationMarkup(ev.scanTitle || person.name + ' – ' + getEventTypeName(ev.type)))}', '${escapeHtmlAttr(stripCitationMarkup(ev.source || 'Archiv'))}', '${ev.scanFile}', '${(ev.archiveUrl || '').replace(/'/g, "\\'")}')"
               class="px-3 py-1.5 text-xs font-bold bg-amber-800 hover:bg-amber-900 text-white rounded-lg shadow-xs flex items-center gap-1.5 self-start sm:self-center shrink-0 transition-colors">
               <span>📜</span> <span>Zobrazit scan</span>
             </button>
@@ -4336,7 +4339,7 @@ function renderHistoricalMapsSection(filterCategory = "all") {
             <span>✍️ ${mapItem.author}</span>
           </div>
           <p class="text-xs text-slate-600 mt-2 leading-relaxed">
-            ${mapItem.description}
+            ${formatInlineCitations(mapItem.description)}
           </p>
         </div>
 
@@ -4345,7 +4348,7 @@ function renderHistoricalMapsSection(filterCategory = "all") {
             <span class="font-bold text-stone-700 block uppercase tracking-wider text-[9px] flex items-center gap-1">
               <span>📋</span> Archivní záznam a parametry:
             </span>
-            <p class="italic leading-snug">${mapItem.annotation}</p>
+            <p class="italic leading-snug">${formatInlineCitations(mapItem.annotation)}</p>
           </div>
         ` : ''}
 
@@ -4375,7 +4378,7 @@ function renderHistoricalMapsSection(filterCategory = "all") {
         <div class="space-y-1 pt-2 border-t border-amber-100">
           <span class="text-[10px] font-bold uppercase tracking-wider text-slate-400">Klíčové prvky na mapě:</span>
           <ul class="text-[11px] text-slate-600 space-y-1">
-            ${mapItem.keyFeatures.map(f => `<li class="flex items-start gap-1.5"><span class="text-amber-600 font-bold">✓</span> <span>${f}</span></li>`).join("")}
+            ${mapItem.keyFeatures.map(f => `<li class="flex items-start gap-1.5"><span class="text-amber-600 font-bold">✓</span> <span>${formatInlineCitations(f)}</span></li>`).join("")}
           </ul>
         </div>
 
@@ -4828,7 +4831,7 @@ function renderGuideSection() {
               ✔ Ověřeno: Stabilní katastr 1834 + Sčítání 1857–1921 + Matriky 1786–1949
             </span>
           </div>
-          <p class="text-xs text-slate-700 leading-relaxed">${c.overview}</p>
+          <p class="text-xs text-slate-700 leading-relaxed">${formatInlineCitations(c.overview)}</p>
         </div>
 
         <!-- Tři samostatné číselné řady ve farnosti -->
@@ -4839,7 +4842,7 @@ function renderGuideSection() {
                 <strong class="text-amber-950 font-heading text-xs">${s.locality}</strong>
                 <span class="font-mono text-[10px] font-bold bg-amber-100 text-amber-900 px-2 py-0.5 rounded border border-amber-300">${s.range}</span>
               </div>
-              <p class="text-[11px] text-slate-600 leading-snug">${s.cadastralNote}</p>
+              <p class="text-[11px] text-slate-600 leading-snug">${formatInlineCitations(s.cadastralNote)}</p>
             </div>
           `).join('')}
         </div>
@@ -4900,11 +4903,11 @@ function renderGuideSection() {
                 <h4 class="font-bold text-slate-900 text-sm font-heading">${arc.name}</h4>
                 <span class="text-[10px] font-bold bg-amber-100 text-amber-900 px-2 py-0.5 rounded border border-amber-300">${arc.badge || ''}</span>
               </div>
-              <p class="text-xs text-slate-600 leading-relaxed">${arc.description}</p>
+              <p class="text-xs text-slate-600 leading-relaxed">${formatInlineCitations(arc.description)}</p>
               ${arc.signatures ? `
                 <div class="mt-2.5 p-2.5 bg-amber-50/60 rounded-lg border border-amber-200/70 text-xs text-slate-700">
                   <span class="font-bold text-amber-950 block text-[11px] mb-0.5">📑 Použité fondy, signatury & inventáře:</span>
-                  <p class="font-mono text-[11px] text-amber-900 leading-relaxed">${arc.signatures}</p>
+                  <p class="font-mono text-[11px] text-amber-900 leading-relaxed">${formatInlineCitations(arc.signatures)}</p>
                 </div>
               ` : ''}
               ${arc.steps ? `
@@ -4989,7 +4992,7 @@ function renderDictionary(filterQuery = "") {
           <div class="p-3.5 bg-amber-50/80 rounded-xl border border-amber-200 text-xs flex flex-col justify-between hover:bg-amber-100/70 transition-colors shadow-2xs">
             <div>
               <span class="font-extrabold text-amber-950 block text-xs">${item.term}</span>
-              <span class="text-slate-700 block mt-1 leading-snug">${item.cz}</span>
+              <span class="text-slate-700 block mt-1 leading-snug">${formatInlineCitations(item.cz)}</span>
             </div>
             ${matchedCat ? `
               <button onclick="lookupDictionaryTermInRegistry('${matchedCat}', '${item.term}')" 
@@ -5410,6 +5413,358 @@ function switchReferenceTab(mode) {
   });
 }
 
+// ==========================================================================
+// HYPERTEXTOVÉ CITACE A EPISTEMICKÉ ZNAČENÍ ([doc], [ed], [inv], [lit], [hyp])
+// ==========================================================================
+
+const EPISTEMIC_META = {
+  doc: {
+    code: "doc",
+    cls: "ep-doc",
+    cs: { label: "Přímý archivní pramen", desc: "Údaj přečten přímo z originálního archivního skenu (matrika, sčítací arch, gruntovnice, historická mapa)." },
+    en: { label: "Primary Archival Source", desc: "Read directly from an original archival scan (parish register, census sheet, land book, historical map)." },
+    de: { label: "Primäre Archivquelle", desc: "Direkt aus dem originalen Archivscan gelesen (Matrik, Zählbogen, Grundbuch, historische Karte)." }
+  },
+  ed: {
+    code: "ed",
+    cls: "ep-ed",
+    cs: { label: "Kritická edice / úřední lexikon", desc: "Údaj ověřen v tištěných či digitálních edicích pramenů (CDM, RBM, ZDO, KP), úředních lexikonech ČSÚ nebo dobovém tisku." },
+    en: { label: "Critical Edition / Official Gazetteer", desc: "Verified in published source editions (CDM, RBM, ZDO, KP), official ČSÚ gazetteers, or contemporary press." },
+    de: { label: "Kritische Edition / Amtliches Verzeichnis", desc: "Geprüft in Quelleneditionen (CDM, RBM, ZDO, KP), amtlichen ČSÚ-Verzeichnissen oder der zeitgenössischen Presse." }
+  },
+  inv: {
+    code: "inv",
+    cls: "ep-inv",
+    cs: { label: "Archivní inventář / veřejný registr", desc: "Údaj ověřen v archivním katalogu či veřejném registru (ZAO, MZA, NPÚ ÚSKP, ČÚZK RÚIAN, REKOS)." },
+    en: { label: "Archival Inventory / Public Registry", desc: "Verified in an archival catalog or public registry (ZAO, MZA, NPÚ ÚSKP, ČÚZK RÚIAN, REKOS)." },
+    de: { label: "Archivinventar / Öffentliches Register", desc: "Geprüft in Archivkatalogen oder öffentlichen Registern (ZAO, MZA, NPÚ ÚSKP, ČÚZK RÚIAN, REKOS)." }
+  },
+  lit: {
+    code: "lit",
+    cls: "ep-lit",
+    cs: { label: "Odborná literatura / rodinná paměť", desc: "Vlastivědná či odborná literatura (Hosák–Šrámek, Březina, kvalifikační práce) nebo rodinná ústní tradice." },
+    en: { label: "Scholarly Literature / Family Memory", desc: "Regional or scholarly literature (Hosák–Šrámek, Březina, theses) or documented family oral tradition." },
+    de: { label: "Fachliteratur / Familienüberlieferung", desc: "Fach- oder Heimatliteratur (Hosák–Šrámek, Březina, Hochschulschriften) oder mündliche Familientradition." }
+  },
+  hyp: {
+    code: "hyp",
+    cls: "ep-hyp",
+    cs: { label: "Kontextová interpretace / hypotéza / odhad", desc: "Badatelská hypotéza, onomastická rekonstrukce nebo kvantitativní odhad odvozený z kontextu pramenů (nikoli doslovný zápis)." },
+    en: { label: "Contextual Interpretation / Hypothesis / Estimate", desc: "Scholarly hypothesis, onomastic reconstruction, or quantitative estimate inferred from context rather than direct record." },
+    de: { label: "Kontextuelle Deutung / Hypothese / Schätzung", desc: "Wissenschaftliche Hypothese, onomastische Rekonstruktion oder Schätzung aus dem Quellenkontext." }
+  }
+};
+
+function findReferenceById(refId) {
+  if (!refId || typeof referencesData === "undefined") return null;
+  if (Array.isArray(referencesData.items)) {
+    const found = referencesData.items.find(it => it.id === refId);
+    if (found) return found;
+  }
+  const groups = referencesData.downloadableWorks && Array.isArray(referencesData.downloadableWorks.groups)
+    ? referencesData.downloadableWorks.groups
+    : [];
+  for (const g of groups) {
+    if (Array.isArray(g.items)) {
+      const found = g.items.find(it => it.id === refId);
+      if (found) return found;
+    }
+  }
+  return null;
+}
+
+function stripCitationMarkup(str) {
+  if (!str) return "";
+  return String(str)
+    .replace(/\[\[ref:[a-zA-Z0-9_-]+\|([^|\]]+)(?:\|(?:doc|ed|inv|lit|hyp))?\]\]/g, "$1")
+    .replace(/\s*\[(doc|ed|inv|lit|hyp)\]/g, "")
+    .replace(/<[^>]+>/g, " ")
+    .replace(/\s{2,}/g, " ")
+    .trim();
+}
+
+function formatInlineCitations(html) {
+  if (!html) return "";
+  const lang = window.currentLang || "cs";
+  const placeholders = [];
+
+  let out = String(html).replace(
+    /\[\[ref:([a-zA-Z0-9_-]+)\|([^|\]]+)(?:\|(doc|ed|inv|lit|hyp))?\]\]/g,
+    (_, refId, label, ep) => {
+      const epCode = ep && EPISTEMIC_META[ep] ? ep : "";
+      const safeRef = escapeHtmlAttr(refId);
+      const safeLblAttr = escapeHtmlAttr(label);
+      const refObj = findReferenceById(refId);
+      const refTitle = refObj ? (lang === "en" && refObj.titleEn ? refObj.titleEn : (lang === "de" && refObj.titleDe ? refObj.titleDe : refObj.title)) : refId;
+      const tip = escapeHtmlAttr(`${refTitle}${epCode ? ` [${epCode}]` : ""}`);
+      const epHtml = epCode ? `<span class="ep-badge ep-${epCode} ml-0.5">[${epCode}]</span>` : "";
+      const btnHtml = `<button type="button" data-i18n-lock="true" class="inline-cite-link" onclick="event.stopPropagation(); openCitationModal('${safeRef}', '${safeLblAttr}', '${epCode}')" title="${tip}"><span class="opacity-75">📎</span><span>${label}</span>${epHtml}</button>`;
+      const token = `__CITE_PH_${placeholders.length}__`;
+      placeholders.push(btnHtml);
+      return token;
+    }
+  );
+
+  // Nahrazení samostatných epistemických štítků mimo HTML tagy
+  out = out.split(/(<[^>]+>)/g).map(part => {
+    if (part.startsWith("<") && part.endsWith(">")) return part;
+    return part.replace(/\[(doc|ed|inv|lit|hyp)\]/g, (_, code) => {
+      const meta = EPISTEMIC_META[code];
+      const info = meta ? (meta[lang] || meta.cs) : null;
+      const tip = info ? escapeHtmlAttr(`${info.label}: ${info.desc}`) : code;
+      return `<button type="button" data-i18n-lock="true" class="ep-badge ep-${code}" onclick="event.stopPropagation(); openEpistemicLegendModal('${code}')" title="${tip}">[${code}]</button>`;
+    });
+  }).join("");
+
+  placeholders.forEach((btnHtml, i) => {
+    out = out.replace(`__CITE_PH_${i}__`, btnHtml);
+  });
+  return out;
+}
+
+function renderEpistemicLegendBar(targetId = "epistemic-legend-bar") {
+  const el = document.getElementById(targetId);
+  if (!el) return;
+  const lang = window.currentLang || "cs";
+  const titleTxt = lang === "en"
+    ? "Source Reliability Scale:"
+    : lang === "de"
+      ? "Quellenkritische Skala:"
+      : "Epistemická škála pramenů:";
+  const hintTxt = lang === "en"
+    ? "(click any badge or 📎 citation for full archival details)"
+    : lang === "de"
+      ? "(Klicken Sie auf ein Kürzel oder 📎 Zitat für den vollen Archivnachweis)"
+      : "(klikněte na štítek nebo 📎 citaci v textu pro plný archivní odkaz)";
+
+  const badges = ["doc", "ed", "inv", "lit", "hyp"].map(code => {
+    const meta = EPISTEMIC_META[code];
+    const info = meta[lang] || meta.cs;
+    return `
+      <button type="button" onclick="openEpistemicLegendModal('${code}')"
+        class="inline-flex items-center gap-1 px-2 py-0.5 rounded-lg bg-white hover:bg-amber-50 border border-amber-200 text-[11px] text-slate-700 cursor-pointer transition-colors"
+        title="${escapeHtmlAttr(info.desc)}">
+        <span class="ep-badge ${meta.cls}">[${code}]</span>
+        <span class="font-semibold">${info.label}</span>
+      </button>
+    `;
+  }).join("");
+
+  el.setAttribute("data-i18n-lock", "true");
+  el.innerHTML = `
+    <div class="p-2.5 sm:p-3 rounded-xl bg-white/90 border border-amber-200/90 shadow-2xs flex flex-wrap items-center gap-2 text-xs">
+      <span class="font-extrabold text-amber-950 flex items-center gap-1"><span>🔎</span><span>${titleTxt}</span></span>
+      <div class="flex flex-wrap items-center gap-1.5">${badges}</div>
+      <span class="text-[11px] text-slate-500 italic ml-auto hidden xl:inline">${hintTxt}</span>
+    </div>
+  `;
+}
+
+function ensureCitationModalEl() {
+  let modal = document.getElementById("inline-citation-modal");
+  if (modal) return modal;
+  modal = document.createElement("div");
+  modal.id = "inline-citation-modal";
+  modal.className = "hidden fixed inset-0 z-50 archive-viewer-backdrop flex items-center justify-center p-3 sm:p-6";
+  modal.addEventListener("click", (e) => {
+    if (e.target === modal) closeCitationModal();
+  });
+  document.body.appendChild(modal);
+  return modal;
+}
+
+function closeCitationModal() {
+  const modal = document.getElementById("inline-citation-modal");
+  if (modal) modal.classList.add("hidden");
+}
+
+function openCitationModal(refId, detailLabel, epCode) {
+  const modal = ensureCitationModalEl();
+  const lang = window.currentLang || "cs";
+  const refObj = findReferenceById(refId);
+  const meta = epCode && EPISTEMIC_META[epCode] ? EPISTEMIC_META[epCode] : null;
+  const epInfo = meta ? (meta[lang] || meta.cs) : null;
+
+  const pick = (obj, base) => {
+    if (!obj) return "";
+    if (lang === "en" && obj[base + "En"]) return obj[base + "En"];
+    if (lang === "de" && obj[base + "De"]) return obj[base + "De"];
+    return obj[base] || "";
+  };
+
+  const t = {
+    cs: {
+      hdr: "Pramenná citace v textu",
+      citedLoc: "Citované místo / odkaz:",
+      inst: "Instituce / Archiv:",
+      sig: "Signatura / Údaje:",
+      iso: "Citace dle ČSN ISO 690",
+      copy: "📋 Kopírovat citaci",
+      openSrc: "🌐 Otevřít digitální zdroj ↗",
+      openCat: "📚 Zobrazit v Katalogu pramenů →",
+      close: "✕ Zavřít",
+      notFound: "Detail pramene v katalogu (referenční klíč: " + refId + ")."
+    },
+    en: {
+      hdr: "Inline Archival Citation",
+      citedLoc: "Cited passage / location:",
+      inst: "Institution / Archive:",
+      sig: "Call No. / Details:",
+      iso: "Citation (ČSN ISO 690)",
+      copy: "📋 Copy citation",
+      openSrc: "🌐 Open Digital Source ↗",
+      openCat: "📚 View in Source Catalog →",
+      close: "✕ Close",
+      notFound: "Source catalog entry (reference key: " + refId + ")."
+    },
+    de: {
+      hdr: "Quellenzitat im Text",
+      citedLoc: "Zitierte Stelle / Verweis:",
+      inst: "Institution / Archiv:",
+      sig: "Signatur / Angaben:",
+      iso: "Zitation (ČSN ISO 690)",
+      copy: "📋 Zitat kopieren",
+      openSrc: "🌐 Digitalisat öffnen ↗",
+      openCat: "📚 Im Quellenkatalog anzeigen →",
+      close: "✕ Schließen",
+      notFound: "Quelleneintrag im Katalog (Schlüssel: " + refId + ")."
+    }
+  }[lang] || {};
+
+  const title = refObj ? pick(refObj, "title") : refId;
+  const inst = refObj ? (pick(refObj, "institution") || pick(refObj, "author") || "") : "";
+  const sig = refObj ? (refObj.signature || refObj.degreeOrType || "") : "";
+  const desc = refObj ? pick(refObj, "description") : t.notFound;
+  const iso = refObj && refObj.citationIso690 ? refObj.citationIso690 : "";
+  const extUrl = refObj ? (refObj.url || (Array.isArray(refObj.links) && refObj.links[0] ? refObj.links[0].url : "")) : "";
+
+  modal.setAttribute("data-i18n-lock", "true");
+  modal.innerHTML = `
+    <div class="bg-white text-slate-900 rounded-2xl max-w-2xl w-full border-2 border-amber-300 shadow-2xl overflow-hidden flex flex-col max-h-[90vh]">
+      <div class="px-4 sm:px-5 py-3.5 bg-amber-950 text-amber-50 flex items-center justify-between gap-2 border-b border-amber-800">
+        <div class="flex items-center gap-2 flex-wrap">
+          <span class="text-base">📎</span>
+          <h3 class="text-sm sm:text-base font-extrabold font-heading text-amber-100">${t.hdr}</h3>
+          ${meta ? `<span class="ep-badge ${meta.cls}">[${meta.code}]</span>` : ""}
+        </div>
+        <button type="button" onclick="closeCitationModal()" class="px-2.5 py-1 rounded-lg bg-rose-800 hover:bg-rose-700 text-white text-xs font-bold cursor-pointer">${t.close}</button>
+      </div>
+      <div class="p-4 sm:p-5 overflow-y-auto space-y-3.5 text-xs sm:text-sm">
+        ${epInfo ? `
+          <div class="p-2.5 rounded-xl bg-stone-50 border border-stone-200 flex items-start gap-2">
+            <span class="ep-badge ${meta.cls} mt-0.5">[${meta.code}]</span>
+            <div>
+              <strong class="text-slate-900 block text-xs">${epInfo.label}</strong>
+              <span class="text-[11px] text-slate-600 leading-snug block">${epInfo.desc}</span>
+            </div>
+          </div>
+        ` : ""}
+        ${detailLabel ? `
+          <div class="p-2.5 rounded-xl bg-amber-50 border border-amber-200">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-amber-900 block">${t.citedLoc}</span>
+            <span class="font-bold text-amber-950 font-mono text-xs sm:text-sm">${detailLabel}</span>
+          </div>
+        ` : ""}
+        <div class="space-y-1.5">
+          <h4 class="text-base font-extrabold font-heading text-slate-900 leading-snug">${title}</h4>
+          ${inst ? `<p class="text-xs font-bold text-amber-900">🏛️ ${inst}</p>` : ""}
+          ${sig ? `<p class="text-[11px] font-mono bg-amber-50/70 px-2.5 py-1.5 rounded-lg border border-amber-200 text-slate-700"><strong>${t.sig}</strong> ${sig}</p>` : ""}
+          ${desc ? `<p class="text-xs text-slate-700 leading-relaxed pt-1">${desc}</p>` : ""}
+        </div>
+        ${iso ? `
+          <div class="p-3 rounded-xl bg-stone-50 border border-stone-200 space-y-1.5">
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-[10px] font-bold uppercase tracking-wider text-slate-500">${t.iso}</span>
+              <button type="button" onclick="copyCitationText('inline-modal-iso', this)" class="px-2 py-0.5 rounded bg-white hover:bg-amber-800 hover:text-white text-amber-950 border border-amber-300 text-[10px] font-bold cursor-pointer">${t.copy}</button>
+            </div>
+            <p id="inline-modal-iso" class="text-[11px] font-mono text-slate-800 select-all break-words leading-snug">${iso}</p>
+          </div>
+        ` : ""}
+        <div class="pt-2 border-t border-amber-100 flex flex-wrap items-center justify-between gap-2">
+          <a href="reference.html#ref-${encodeURIComponent(refId)}" class="px-3 py-1.5 rounded-xl bg-amber-100 hover:bg-amber-200 text-amber-950 border border-amber-300 text-xs font-bold transition-colors">
+            ${t.openCat}
+          </a>
+          ${extUrl ? `
+            <a href="${extUrl}" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-xl bg-amber-800 hover:bg-amber-900 text-white text-xs font-bold transition-colors">
+              ${t.openSrc}
+            </a>
+          ` : ""}
+        </div>
+      </div>
+    </div>
+  `;
+  modal.classList.remove("hidden");
+}
+
+function openEpistemicLegendModal(highlightCode = "") {
+  const modal = ensureCitationModalEl();
+  const lang = window.currentLang || "cs";
+  const hdr = lang === "en"
+    ? "Source Reliability & Epistemic Scale"
+    : lang === "de"
+      ? "Quellenkritische & epistemische Skala"
+      : "Epistemická škála spolehlivosti pramenů";
+  const closeTxt = lang === "en" ? "✕ Close" : lang === "de" ? "✕ Schließen" : "✕ Zavřít";
+  const refLinkTxt = lang === "en" ? "📚 Open Full Reference Catalog →" : lang === "de" ? "📚 Zum Quellenkatalog →" : "📚 Otevřít Katalog pramenů →";
+
+  const rows = ["doc", "ed", "inv", "lit", "hyp"].map(code => {
+    const meta = EPISTEMIC_META[code];
+    const info = meta[lang] || meta.cs;
+    const isHl = code === highlightCode;
+    return `
+      <div class="p-3 rounded-xl border ${isHl ? "bg-amber-50 border-amber-500 ring-2 ring-amber-400" : "bg-stone-50 border-stone-200"} flex items-start gap-2.5">
+        <span class="ep-badge ${meta.cls} mt-0.5">[${code}]</span>
+        <div>
+          <div class="font-extrabold text-xs sm:text-sm text-slate-900">${info.label}</div>
+          <p class="text-xs text-slate-700 leading-relaxed mt-0.5">${info.desc}</p>
+        </div>
+      </div>
+    `;
+  }).join("");
+
+  modal.setAttribute("data-i18n-lock", "true");
+  modal.innerHTML = `
+    <div class="bg-white text-slate-900 rounded-2xl max-w-2xl w-full border-2 border-amber-300 shadow-2xl overflow-hidden flex flex-col max-h-[90vh]">
+      <div class="px-4 sm:px-5 py-3.5 bg-amber-950 text-amber-50 flex items-center justify-between gap-2 border-b border-amber-800">
+        <h3 class="text-sm sm:text-base font-extrabold font-heading text-amber-100">🔎 ${hdr}</h3>
+        <button type="button" onclick="closeCitationModal()" class="px-2.5 py-1 rounded-lg bg-rose-800 hover:bg-rose-700 text-white text-xs font-bold cursor-pointer">${closeTxt}</button>
+      </div>
+      <div class="p-4 sm:p-5 overflow-y-auto space-y-2.5">${rows}</div>
+      <div class="px-4 sm:px-5 py-3 bg-stone-50 border-t border-amber-200 flex justify-end">
+        <a href="reference.html" class="px-3 py-1.5 rounded-xl bg-amber-800 hover:bg-amber-900 text-white text-xs font-bold">${refLinkTxt}</a>
+      </div>
+    </div>
+  `;
+  modal.classList.remove("hidden");
+}
+
+function scrollToReferenceHash(rawHash) {
+  if (!rawHash) return;
+  const cleanId = rawHash.replace(/^#/, "").replace(/^ref-/, "");
+  const isDw = cleanId.startsWith("dw_");
+  if (typeof switchReferenceTab === "function") {
+    switchReferenceTab(isDw ? "prace" : "catalog");
+  }
+  if (!isDw) {
+    currentRefCategory = "all";
+    currentRefSearch = "";
+    const inp = document.getElementById("references-search-input");
+    if (inp) inp.value = "";
+    renderReferencesSection();
+  } else {
+    currentDownloadGroup = "all";
+    renderDownloadableWorksSection();
+  }
+  setTimeout(() => {
+    const target = document.getElementById(`ref-${cleanId}`) || document.getElementById(cleanId);
+    if (target) {
+      target.scrollIntoView({ behavior: "smooth", block: "center" });
+      target.classList.add("ref-card-highlight");
+      setTimeout(() => target.classList.remove("ref-card-highlight"), 4000);
+    }
+  }, 150);
+}
+
 function renderReferencesSection() {
   const filtersEl = document.getElementById("references-category-filters");
   const gridEl = document.getElementById("references-grid");
@@ -5470,7 +5825,7 @@ function renderReferencesSection() {
     gridEl.innerHTML = filtered.map(it => {
       const cid = `cit-${it.id}`;
       return `
-        <article class="p-4 sm:p-5 rounded-2xl bg-white border border-amber-200 shadow-2xs flex flex-col justify-between gap-3 hover:border-amber-400 transition-all">
+        <article id="ref-${it.id}" class="p-4 sm:p-5 rounded-2xl bg-white border border-amber-200 shadow-2xs flex flex-col justify-between gap-3 hover:border-amber-400 transition-all">
           <div class="space-y-2.5">
             <div class="flex flex-wrap items-center justify-between gap-2">
               <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-amber-100 text-amber-950 border border-amber-300">
@@ -5682,7 +6037,7 @@ function renderDownloadableWorksSection() {
       `).join("");
 
       return `
-        <article id="${it.id}" class="p-4 rounded-xl bg-white border border-amber-200/90 shadow-2xs flex flex-col justify-between gap-2.5 hover:border-amber-400 transition-all">
+        <article id="ref-${it.id}" class="p-4 rounded-xl bg-white border border-amber-200/90 shadow-2xs flex flex-col justify-between gap-2.5 hover:border-amber-400 transition-all">
           <div class="space-y-1.5">
             <div class="flex flex-wrap items-center justify-between gap-2">
               <span class="px-2 py-0.5 rounded-full text-[10px] font-bold border ${g.badgeClass || "bg-amber-100 text-amber-950 border-amber-300"}">
@@ -5786,17 +6141,24 @@ function searchReferences(query) {
 }
 
 function copyCitationText(elementId, btnEl) {
-  const el = document.getElementById(elementId);
-  if (!el) return;
-  const text = (el.textContent || "").trim();
+  let text = "";
+  let targetBtn = btnEl;
+  if (elementId && typeof elementId === "object") {
+    targetBtn = elementId;
+    text = (targetBtn.getAttribute("data-citation") || "").trim();
+  } else {
+    const el = document.getElementById(elementId);
+    if (el) text = (el.textContent || "").trim();
+  }
+  if (!text) return;
   const lang = window.currentLang || "cs";
   const doneLabel = lang === "en" ? "✔ Copied" : lang === "de" ? "✔ Kopiert" : "✔ Zkopírováno";
-  const origLabel = btnEl ? btnEl.textContent : "";
+  const origLabel = targetBtn ? targetBtn.textContent : "";
 
   const markDone = () => {
-    if (!btnEl) return;
-    btnEl.textContent = doneLabel;
-    setTimeout(() => { btnEl.textContent = origLabel; }, 1800);
+    if (!targetBtn) return;
+    targetBtn.textContent = doneLabel;
+    setTimeout(() => { targetBtn.textContent = origLabel; }, 1800);
   };
 
   if (navigator.clipboard && navigator.clipboard.writeText) {
@@ -5840,6 +6202,7 @@ function setupEventListeners() {
   document.addEventListener("keydown", (e) => {
     if (e.key === "Escape") {
       closeArchiveViewer();
+      closeCitationModal();
       closePersonModal();
       closeAddHouseModal();
       closeLicenceModal();
@@ -7298,7 +7661,7 @@ function renderStorySection() {
       <div class="p-3.5 bg-white rounded-xl border border-amber-200 shadow-2xs flex flex-col justify-between">
         <span class="text-[11px] font-bold uppercase tracking-wider text-amber-800">${st.label}</span>
         <span class="text-lg sm:text-xl font-extrabold font-heading text-slate-900 mt-0.5">${st.value}</span>
-        <span class="text-[11px] text-slate-500 mt-0.5">${st.detail}</span>
+        <span class="text-[11px] text-slate-500 mt-0.5">${formatInlineCitations(st.detail)}</span>
       </div>
     `).join("");
   }
@@ -7324,7 +7687,7 @@ function renderStorySection() {
             ${fact.title}
           </h4>
           <p class="text-sm sm:text-base text-slate-800 font-serif-body leading-relaxed">
-            ${fact.text}
+            ${formatInlineCitations(fact.text)}
           </p>
         </div>
         ${fact.action ? `
@@ -7433,27 +7796,27 @@ function renderStoryChapters() {
             ${ch.title}
           </h3>
           <p class="text-sm sm:text-base text-amber-900 font-semibold mt-1.5 italic leading-relaxed">
-            ${ch.summary}
+            ${formatInlineCitations(ch.summary)}
           </p>
         </div>
 
         ${ch.image && ch.secondaryImage ? `
           <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 max-w-5xl">
             <figure class="rounded-2xl overflow-hidden border-2 border-amber-200/90 bg-amber-50/50 shadow-sm group flex flex-col justify-between">
-              <div class="relative overflow-hidden cursor-pointer" onclick="openArchiveViewer('${ch.image}', '${ch.number} ${ch.title.replace(/'/g, "\\'")}', '${(ch.imageCaption || ch.summary).replace(/'/g, "\\'")}')">
-                <img src="${ch.image}" alt="${ch.title}" loading="lazy" class="w-full h-auto object-cover aspect-[4/3] transition-transform duration-300 group-hover:scale-[1.02]">
+              <div class="relative overflow-hidden cursor-pointer" onclick="openArchiveViewer('${ch.image}', '${escapeHtmlAttr(ch.number + ' ' + stripCitationMarkup(ch.title))}', '${escapeHtmlAttr(stripCitationMarkup(ch.imageCaption || ch.summary))}')">
+                <img src="${ch.image}" alt="${escapeHtmlAttr(stripCitationMarkup(ch.title))}" loading="lazy" class="w-full h-auto object-cover aspect-[4/3] transition-transform duration-300 group-hover:scale-[1.02]">
                 <span class="absolute bottom-2.5 right-2.5 px-2.5 py-1 rounded-lg bg-stone-900/80 text-amber-100 text-[11px] font-bold backdrop-blur-xs shadow-sm opacity-90 group-hover:opacity-100 transition-opacity">
                   🔍 Zvětšit ilustraci
                 </span>
               </div>
               ${ch.imageCaption ? `
                 <figcaption class="px-3.5 py-2 text-xs text-amber-950/80 font-medium border-t border-amber-200/70 bg-amber-50/70 flex items-center gap-1.5">
-                  <span>🎨</span><span>${ch.imageCaption}</span>
+                  <span>🎨</span><span>${formatInlineCitations(ch.imageCaption)}</span>
                 </figcaption>
               ` : ""}
             </figure>
             <figure class="rounded-2xl overflow-hidden border-2 border-amber-200/90 bg-amber-50/50 shadow-sm group flex flex-col justify-between">
-              <div class="relative overflow-hidden cursor-pointer" onclick="openArchiveViewer('${ch.secondaryImage}', '${ch.number} Směry středověké kolonizace podhůří', '${(ch.secondaryImageCaption || ch.summary).replace(/'/g, "\\'")}')">
+              <div class="relative overflow-hidden cursor-pointer" onclick="openArchiveViewer('${ch.secondaryImage}', '${escapeHtmlAttr(ch.number + ' Směry středověké kolonizace podhůří')}', '${escapeHtmlAttr(stripCitationMarkup(ch.secondaryImageCaption || ch.summary))}')">
                 <img src="${ch.secondaryImage}" alt="Komiksová mapa středověkého osídlování okolí Dlouhomilova" loading="lazy" class="w-full h-auto object-cover aspect-[4/3] transition-transform duration-300 group-hover:scale-[1.02]">
                 <span class="absolute bottom-2.5 right-2.5 px-2.5 py-1 rounded-lg bg-stone-900/80 text-amber-100 text-[11px] font-bold backdrop-blur-xs shadow-sm opacity-90 group-hover:opacity-100 transition-opacity">
                   🔍 Zvětšit mapu
@@ -7461,29 +7824,29 @@ function renderStoryChapters() {
               </div>
               ${ch.secondaryImageCaption ? `
                 <figcaption class="px-3.5 py-2 text-xs text-amber-950/80 font-medium border-t border-amber-200/70 bg-amber-50/70 flex items-center gap-1.5">
-                  <span>🧭</span><span>${ch.secondaryImageCaption}</span>
+                  <span>🧭</span><span>${formatInlineCitations(ch.secondaryImageCaption)}</span>
                 </figcaption>
               ` : ""}
             </figure>
           </div>
         ` : ch.image ? `
           <figure class="max-w-3xl rounded-2xl overflow-hidden border-2 border-amber-200/90 bg-amber-50/50 shadow-sm group">
-            <div class="relative overflow-hidden cursor-pointer" onclick="openArchiveViewer('${ch.image}', '${ch.number} ${ch.title.replace(/'/g, "\\'")}', '${(ch.imageCaption || ch.summary).replace(/'/g, "\\'")}')">
-              <img src="${ch.image}" alt="${ch.title}" loading="lazy" class="w-full h-auto object-cover aspect-[4/3] transition-transform duration-300 group-hover:scale-[1.02]">
+            <div class="relative overflow-hidden cursor-pointer" onclick="openArchiveViewer('${ch.image}', '${escapeHtmlAttr(ch.number + ' ' + stripCitationMarkup(ch.title))}', '${escapeHtmlAttr(stripCitationMarkup(ch.imageCaption || ch.summary))}')">
+              <img src="${ch.image}" alt="${escapeHtmlAttr(stripCitationMarkup(ch.title))}" loading="lazy" class="w-full h-auto object-cover aspect-[4/3] transition-transform duration-300 group-hover:scale-[1.02]">
               <span class="absolute bottom-2.5 right-2.5 px-2.5 py-1 rounded-lg bg-stone-900/80 text-amber-100 text-[11px] font-bold backdrop-blur-xs shadow-sm opacity-90 group-hover:opacity-100 transition-opacity">
                 🔍 Zvětšit ilustraci
               </span>
             </div>
             ${ch.imageCaption ? `
               <figcaption class="px-3.5 py-2 text-xs text-amber-950/80 font-medium border-t border-amber-200/70 bg-amber-50/70 flex items-center gap-1.5">
-                <span>🎨</span><span>${ch.imageCaption}</span>
+                <span>🎨</span><span>${formatInlineCitations(ch.imageCaption)}</span>
               </figcaption>
             ` : ""}
           </figure>
         ` : ""}
 
         <div class="space-y-4 text-base sm:text-[17px] text-slate-800 font-serif-body leading-relaxed max-w-4xl">
-          ${ch.paragraphs.map(p => (/^\s*<(div|figure)\b/i.test(p) ? p : `<p>${p}</p>`)).join("")}
+          ${ch.paragraphs.map(p => (/^\s*<(div|figure)\b/i.test(p) ? formatInlineCitations(p) : `<p>${formatInlineCitations(p)}</p>`)).join("")}
         </div>
 
         ${Array.isArray(ch.links) && ch.links.length > 0 ? `
@@ -7591,8 +7954,8 @@ function renderComicSection(pageFilter = "all") {
       <!-- Mřížka komiksových panelů na straně -->
       <div class="grid grid-cols-1 ${page.panels.length === 2 ? 'lg:grid-cols-2' : 'lg:grid-cols-3'} gap-5">
         ${page.panels.map(panel => {
-          const safeTitle = (panel.title || "").replace(/'/g, "\\'");
-          const safeNarrator = (panel.narrator || "").replace(/'/g, "\\'");
+          const safeTitle = escapeHtmlAttr(stripCitationMarkup(panel.title || ""));
+          const safeNarrator = escapeHtmlAttr(stripCitationMarkup(panel.narrator || ""));
           const bubbleCountClass = Array.isArray(panel.bubbles) && panel.bubbles.length > 1 ? "two-bubbles" : "";
           return `
             <article class="comic-panel-card" id="${panel.id}">
@@ -7603,7 +7966,7 @@ function renderComicSection(pageFilter = "all") {
                     <span class="w-6 h-6 rounded-full bg-amber-500 text-stone-950 font-extrabold text-xs flex items-center justify-center shrink-0 shadow-xs">
                       ${panel.number}
                     </span>
-                    <h5 class="text-xs sm:text-sm font-extrabold font-heading truncate text-amber-100" title="${panel.title}">
+                    <h5 class="text-xs sm:text-sm font-extrabold font-heading truncate text-amber-100" title="${safeTitle}">
                       ${panel.title}
                     </h5>
                   </div>
@@ -7617,13 +7980,13 @@ function renderComicSection(pageFilter = "all") {
                   <div class="text-[10px] font-mono uppercase tracking-wider font-extrabold text-amber-900 mb-0.5 flex items-center gap-1">
                     <span>📍</span> <span>${panel.location}</span>
                   </div>
-                  <p>${panel.narrator}</p>
+                  <p>${formatInlineCitations(panel.narrator)}</p>
                 </div>
 
                 <!-- Samotná ilustrace panelu (klikací pro Lightbox) -->
                 <div class="comic-artwork-stage group cursor-pointer"
                      onclick="openArchiveViewer('${panel.image}', 'Obraz ${panel.number}: ${safeTitle} (${panel.year})', '${safeNarrator}')">
-                  <img src="${panel.image}" alt="Komiksový panel ${panel.number}: ${panel.title}" loading="lazy">
+                  <img src="${panel.image}" alt="Komiksový panel ${panel.number}: ${safeTitle}" loading="lazy">
                   <div class="absolute top-2.5 right-2.5 px-2 py-1 rounded-md bg-stone-950/75 text-amber-100 text-[10px] font-bold opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none comic-no-print">
                     🔍 Zvětšit obraz
                   </div>
@@ -7635,7 +7998,7 @@ function renderComicSection(pageFilter = "all") {
                     ${panel.bubbles.map((b, bIdx) => `
                       <div class="comic-speech-bubble ${bIdx % 2 === 1 ? 'bubble-right' : 'bubble-left'}">
                         <span class="comic-speaker-tag">💬 ${b.speaker}</span>
-                        <p class="font-medium italic">„${b.text}“</p>
+                        <p class="font-medium italic">„${formatInlineCitations(b.text)}“</p>
                       </div>
                     `).join("")}
                   </div>
@@ -7645,7 +8008,7 @@ function renderComicSection(pageFilter = "all") {
               <!-- Patička panelu: pramen a interaktivní prokliky -->
               <div class="p-3 bg-stone-100 border-t-2 border-stone-800 space-y-2">
                 <div class="text-[10px] text-stone-600 leading-snug">
-                  📜 <strong>Pramen:</strong> ${panel.sourceNote}
+                  📜 <strong>Pramen:</strong> ${formatInlineCitations(panel.sourceNote)}
                 </div>
                 ${Array.isArray(panel.actions) && panel.actions.length > 0 ? `
                   <div class="flex flex-wrap items-center gap-1.5 pt-1 comic-no-print">
@@ -10452,8 +10815,8 @@ function renderDemographyLivelihoodComic(year) {
           ${censusYearsOrder.map(yr => {
             const item = censusLivelihoodAtlas[yr];
             if (!item) return "";
-            const safeHead = (item.headline || "").replace(/'/g, "\'");
-            const safeSum = (item.summary || "").replace(/'/g, "\'");
+            const safeHead = escapeHtmlAttr(stripCitationMarkup(item.headline || ""));
+            const safeSum = escapeHtmlAttr(stripCitationMarkup(item.summary || ""));
             return `
               <div class="bg-white rounded-xl border border-amber-300 overflow-hidden shadow-2xs flex flex-col justify-between hover:shadow-md transition-all">
                 <div>
@@ -10470,7 +10833,7 @@ function renderDemographyLivelihoodComic(year) {
                   </div>
                   <div class="p-3 space-y-1.5">
                     <h5 class="text-xs font-extrabold text-amber-950 font-heading leading-snug">${item.headline}</h5>
-                    <p class="text-[11px] text-slate-600 leading-relaxed line-clamp-3">${item.summary}</p>
+                    <p class="text-[11px] text-slate-600 leading-relaxed line-clamp-3">${formatInlineCitations(item.summary)}</p>
                   </div>
                 </div>
                 <div class="px-3 pb-3 pt-1 flex items-center justify-between gap-1.5">
@@ -10499,8 +10862,8 @@ function renderDemographyLivelihoodComic(year) {
     });
   }
 
-  const safeHead = (item.headline || "").replace(/'/g, "\'");
-  const safeSum = (item.summary || "").replace(/'/g, "\'");
+  const safeHead = escapeHtmlAttr(stripCitationMarkup(item.headline || ""));
+  const safeSum = escapeHtmlAttr(stripCitationMarkup(item.summary || ""));
   const bubblesHtml = panelObj && Array.isArray(panelObj.bubbles)
     ? panelObj.bubbles.map((b, idx) => `
         <div class="p-2.5 rounded-xl bg-amber-50/90 border border-amber-300 text-xs shadow-2xs">
@@ -10519,7 +10882,7 @@ function renderDemographyLivelihoodComic(year) {
               🎨 Komiksový pohled na obživu • ${item.badge}
             </span>
             <span class="text-xs font-mono font-bold text-amber-950 bg-amber-100 px-2 py-0.5 rounded border border-amber-300">
-              ${item.estVillagePop}
+              ${formatInlineCitations(item.estVillagePop)}
             </span>
           </div>
           <h4 class="text-base sm:text-lg font-extrabold text-amber-950 font-heading mt-1">
@@ -10552,7 +10915,7 @@ function renderDemographyLivelihoodComic(year) {
         <!-- Pravý sloupec: Rozbor obživy a profesních skupin v daném roce sčítání -->
         <div class="lg:col-span-6 space-y-3.5">
           <p class="text-xs sm:text-sm text-slate-700 leading-relaxed bg-white p-3.5 rounded-xl border border-amber-200 shadow-2xs">
-            ${item.summary}
+            ${formatInlineCitations(item.summary)}
           </p>
 
           <div class="bg-white p-3.5 sm:p-4 rounded-xl border border-amber-200 shadow-2xs space-y-3">

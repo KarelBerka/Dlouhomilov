@@ -1008,7 +1008,7 @@ const valleyBoundariesData = {
       "houseId": null
     },
     "kaple_benkov": {
-      "label": "Kaple sv. Antonína Paduánského (Benkov)",
+      "label": "Kaple se zvonicí (Benkov)",
       "lat": 49.8947477,
       "lng": 17.0231412,
       "houseId": "kaple_benkov"

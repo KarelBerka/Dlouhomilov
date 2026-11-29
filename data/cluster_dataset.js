@@ -11076,7 +11076,7 @@ const clusterDataset = {
       "maidenName": null,
       "apartment": "1",
       "sex": "M",
-      "reviewNote": "Analýza: Nesrovnalost: V rámci sčítání 1857 u Karla Dvořáka existuje rozpor v datu narození: záznam 3 uvádí 08.07.1829, zatímco záznam 6 uvádí 03.07.1839 (u záznamu 6 je zmíněn křestní list)., Karel Dvořák narozený 1839 se objevuje jako syn v roce 1857 v Dlouhomilově (záznam 6) a následně jako hlava rodiny v roce 1869 v Hrotovicích (záznamy 7, 18, 29). Sleduje to jeho životní dráhu."
+      "reviewNote": "Analýza: Nesrovnalost: V rámci sčítání 1857 u Karla Dvořáka existuje rozpor v datu narození: záznam na rychtě uvádí 08.07.1829, zatímco na čp. 29 je Karel Dvořák (*03.07.1839, syn hospodáře Johanna) s přiloženým křestním listem; pozn.: nájemcem dvora v Hrotovicích 1869 nebyl Karel Dvořák, ale dědičný rychtář Jan Merta (čp. 7)."
     },
     {
       "id": "cen_336",
@@ -11110,7 +11110,7 @@ const clusterDataset = {
       "maidenName": null,
       "apartment": "1",
       "sex": "M",
-      "reviewNote": "Analýza: Duplicita (záznamy 8,19,30), Karel Dvořák narozený 1839 se objevuje jako syn v roce 1857 v Dlouhomilově (záznam 6) a následně jako hlava rodiny v roce 1869 v Hrotovicích (záznamy 7, 18, 29). Sleduje to jeho životní dráhu."
+      "reviewNote": "Analýza: V roce 1869 je Karel Dvořák (*1839) doložen přímo jako sedlák na čp. 29 (nikoli v Hrotovicích; tamní pacht náležel Janu Mertovi z čp. 7)."
     },
     {
       "id": "cen_337",
@@ -173690,7 +173690,7 @@ const clusterDataset = {
       "categoryKey": "grunt",
       "categoryLabel": "Držitel gruntu / Hospodář",
       "categoryIcon": "🏡",
-      "notes": "Zápis o narození na rodném gruntě v matrice narozených farnosti Dlouhomilov. | Překlad: Dne 2. srpna 1795 narozen a pokřtěn: Johann (Jan). Náboženství: katolické, manželské. Otec: Jiří (Georg) Dvořák, zahradník (domkář). Matka: Alžběta (Elisabeth) rozená Franková. Kmotři: Johann Wölfl, dědičný rychtář; Anna, manželka Josefa Šaněla.",
+      "notes": "Křestní zápis Johannese Dvořáka (syn hospodáře Jana Dvořáka a Marianny na čp. 29) z konce 18. století v matrice Zá II 1 (farnost Dlouhomilov). Pozn.: Zápis z 2. 8. 1795 na sn. 62 (Zá II 1, N 1786–1855) náleží jinému páru jmenovců — Jiřímu (Georgovi) Dvořákovi, zahradníku z čp. 11/domkáři, a Alžbětě roz. Frankové; přesná identifikace křtu našeho Johanna (*1795, syna Jana a Marianny) vyžaduje přímou kontrolu příslušných listů Zá II 1.",
       "fatherHint": "Jan Dvořák (hospodář na čp. 29 od r. 1777, syn rychtáře Pavla Dvořáka)",
       "motherHint": "Marianna Dvořáková",
       "spouseHint": "Elisabeth Frank (*cca 1800, svatební smlouva 1819/1820)",
@@ -173762,12 +173762,12 @@ const clusterDataset = {
       "categoryKey": "grunt",
       "categoryLabel": "Držitel gruntu / Hospodář",
       "categoryIcon": "🏡",
-      "notes": "Zápis ve Stabilním katastru (Císařský povinný otisk) pro stavební parcelu st. 38 jako Rustikal-Besitzer (držitel gruntu). | Překlad: Stavební parcela č. 38, hospodářský dvůr a obytný dům čp. 29. Rustikální držitel: Jan (Johann) Dvořák, sedlák v Dlouhomilově.",
+      "notes": "Zápis ve Stabilním katastru (Císařský povinný otisk) pro stavební parcely st. 63 (dům a dvůr) a st. 62 (stodola) jako Rustikal-Besitzer (držitel gruntu čp. 29). | Překlad: Stavební parcely st. 63 (obytný dům a dvůr) a st. 62 (stodola), usedlost čp. 29. Rustikální držitel: Jan (Johann) Dvořák, sedlák v Dlouhomilově.",
       "fatherHint": "Jan Dvořák (hospodář na čp. 29 od r. 1777, syn rychtáře Pavla Dvořáka)",
       "motherHint": "Marianna Dvořáková",
       "spouseHint": "Elisabeth Frank (*cca 1800, svatební smlouva 1819/1820)",
       "scanFile": "assets/archives/cp29/katastr_1834_autenticky.jpg",
-      "scanTitle": "Císařský povinný otisk 1834 – stavební parcela st. 38 (čp. 29)",
+      "scanTitle": "Císařský povinný otisk 1834 – stavební parcely st. 63 a st. 62 (čp. 29)",
       "normFull": "jan dvorak",
       "normFirst": "jan",
       "normFirstPrimary": "jan",
@@ -173794,7 +173794,7 @@ const clusterDataset = {
       "birthDate": "1826",
       "birthPlace": "Dlouhomilov čp. 29",
       "relation": "Narození",
-      "occupation": "Doktor práv (Jurist in Prag / Advokát)",
+      "occupation": "Doktor práv (Jurist in Prag II / JUDr.)",
       "categoryKey": "vzdelanec",
       "categoryLabel": "Vzdělanec / Správa / Duchovní",
       "categoryIcon": "🎓",
@@ -194904,7 +194904,7 @@ const clusterDataset = {
       "categoryLabel": "Vzdělanec / Správa / Duchovní",
       "categoryIcon": "🎓",
       "categoryBadgeClass": "bg-indigo-100 text-indigo-950 border-indigo-300",
-      "role": "Doktor práv (Jurist in Prag / Advokát)",
+      "role": "Doktor práv (Jurist in Prag II / JUDr.)",
       "father": "Johann Dvořák (*1795)",
       "mother": "Elisabeth Frank",
       "spouse": "Neuvedeno",
@@ -194974,7 +194974,7 @@ const clusterDataset = {
           "edgeId": "ge_46",
           "edgeType": "WORKS_AT",
           "direction": "out",
-          "label": "Doktor práv (Jurist in Prag / Advokát)",
+          "label": "Doktor práv (Jurist in Prag II / JUDr.)",
           "targetId": "emp_state_school_post",
           "targetType": "employer",
           "targetLabel": "Národní škola, Poštovní úřad, Fara a správa"
@@ -855226,7 +855226,7 @@ const clusterDataset = {
         "recordCount": 3,
         "primaryLocality": "Dlouhomilov",
         "primaryHouseNumber": "29",
-        "subtitle": "*1826 • Doktor práv (Jurist in Prag / Advokát)"
+        "subtitle": "*1826 • Doktor práv (Jurist in Prag II / JUDr.)"
       },
       {
         "degree": 3,
@@ -914981,7 +914981,7 @@ const clusterDataset = {
         "source": "p_dr_jan_dvorak_1826",
         "target": "emp_state_school_post",
         "edgeType": "WORKS_AT",
-        "label": "Doktor práv (Jurist in Prag / Advokát)"
+        "label": "Doktor práv (Jurist in Prag II / JUDr.)"
       },
       {
         "id": "ge_47",

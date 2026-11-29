@@ -23,27 +23,27 @@ const peopleData = [
     children: ["Jan Dvořák (*1866)", "Emílie Dvořáková (*1870)", "Josef Dvořák (*1874)"],
     aliases: ["Alois Dvořák", "Alois Dworák", "Aloisius Dworzak"],
     linkedCensusIds: ["cen_345", "cen_362"],
-    biography: "Významný hospodář selského gruntu čp. 29 ve druhé polovině 19. století. Vedle zemědělství provozoval tkalcovství. Dožil se 78 let a zemřel v Dlouhomilově roku 1908.",
+    biography: "Významný hospodář selského gruntu čp. 29 ve druhé polovině 19. století [[ref:ref_zao_scitani_dlouhomilov|Sčítání 1890|doc]]. Vedle zemědělství provozoval tkalcovství. V rejstříku zemřelých Dlouhomilov (Zá II 7) jsou u jména Alois Dvořák na čp. 29 uvedeny dva zápisy (14. 10. 1905, str. 63, a 1. 12. 1908, str. 74) [[ref:ref_zao_matriky|ZAO Zá II 7|doc]].",
     events: [
       {
         type: "Narození",
         year: "1830",
         date: "2. září 1830",
         place: "Dlouhomilov čp. 29",
-        description: "Narození a křest v kostele Všech svatých v Dlouhomilově. Otec Johann Dvořák (sedlák), matka Elisabeth roz. Frank.",
+        description: "Narození a křest v kostele Všech svatých v Dlouhomilově. Otec Johann Dvořák (sedlák), matka Elisabeth roz. Frank [[ref:ref_zao_matriky|ZAO Zá II 1|doc]].",
         transcription: "Den 2. September 1830 geboren und getauft: Aloisius. Religion: katholisch, Geschlecht: männlich, ehelich. Vater: Johann Dworzak, Bauer allda. Mutter: Elisabeth Tochter des Georg Frank, Gärtlers von Lomigsdorf.",
         translation: "Dne 2. září 1830 narozen a pokřtěn: Alois. Náboženství: katolické, pohlaví: mužské, lože manželské. Otec: Jan (Johann) Dvořák, zdejší sedlák. Matka: Alžběta, dcera Jiřího Franka, chalupníka z Dlouhomilova.",
-        source: "Farní úřad Dlouhomilov, Kniha narozených 1786–1855, inv. č. 8359, sign. Za II 1, ZAO.",
-        scanFile: "assets/archives/matriky/N_inv_c_8359_sig_Za_II_1_1786_-_1855_Dlouhomilov-_Horni_Olesna-_Dolni_Olesna_0062.jpg",
-        scanTitle: "Matrika narozených (1830) – křest Aloise Dvořáka"
+        source: "Farní úřad Dlouhomilov, Kniha narozených 1786–1855, inv. č. 8359, sign. Zá II 1, ZAO.",
+        scanFile: null,
+        scanTitle: "Matrika narozených Zá II 1 (připravujeme ověřený výřez r. 1830)"
       },
       {
         type: "Sňatek",
-        year: "cca 1858",
-        date: "kolem 1858",
+        year: "cca 1858 [hyp]",
+        date: "kolem 1858 [hyp]",
         place: "Dlouhomilov",
-        description: "Sňatek s Magdalenou (*1830).",
-        source: "Farní matrika oddaných Dlouhomilov.",
+        description: "Přibližná datace sňatku s Magdalenou (*1830) odvozená ze sčítání lidu [hyp].",
+        source: "Odvozeno ze sčítání lidu 1890 (nutno ověřit v matrice O Zá II).",
         scanFile: null
       },
       {
@@ -51,22 +51,20 @@ const peopleData = [
         year: "1890",
         date: "31. prosince 1890",
         place: "Dlouhomilov čp. 29",
-        description: "Zapsán jako hlava rodiny a hospodář (rolník a tkadlec) s manž. Magdalenou a dětmi Janem, Josefem a Emílií.",
+        description: "Zapsán jako hlava rodiny a hospodář (rolník a tkadlec) s manž. Magdalenou a dětmi Janem, Josefem a Emílií [[ref:ref_zao_scitani_dlouhomilov|ZAO 1890|doc]].",
         source: "Sčítání lidu 1890, fond Okresní hejtmanství Zábřeh, ZAO.",
         scanFile: "assets/archives/cp29/su1000_c_pom_411_inv_c_1560_karton_356_null_dlouhomilov_serie_cp_1_3_50_52_53_1890_0084.jpg",
-        scanTitle: "Sčítací lidu 1890 – domácnost Aloise Dvořáka"
+        scanTitle: "Sčítací arch 1890 – domácnost Aloise Dvořáka"
       },
       {
         type: "Úmrtí",
-        year: "1908",
-        date: "14. října 1908",
+        year: "1908 (nebo 1905)",
+        date: "14. 10. 1905 / 1. 12. 1908",
         place: "Dlouhomilov čp. 29",
-        description: "Úmrtí ve věku 78 let na sešlost věkem. Pohřben na místním hřbitově u kostela Všech svatých.",
-        transcription: "Gestorben am 14. October 1908, begraben am 16. October. Alois Dvořák, Auszügler und gewesener Bauer in Lomigsdorf Nr. 29, ehelicher Sohn des Johann Dvořák, Bauers in Lomigsdorf. Todesursache: Altersschwäche.",
-        translation: "Zemřel 14. října 1908, pohřben 16. října. Alois Dvořák, výměnkář a bývalý sedlák v Dlouhomilově čp. 29, manželský syn Jana Dvořáka, sedláka v Dlouhomilově. Příčina úmrtí: sešlost věkem (Altersschwäche).",
-        source: "Farní úřad Dlouhomilov, Kniha zemřelých 1889–1929, inv. č. 11248, sign. Za II 7, ZAO.",
+        description: "V indexu zemřelých farnosti Dlouhomilov (Zá II 7, sn. 342) figurují pod čp. 29 dvě úmrtí jmenovců Aloise Dvořáka: 14. 10. 1905 (str. 63) a 1. 12. 1908 (str. 74; Alois *4. 2. 1839, bratr Karla z čp. 77). Přesné rozlišení vyžaduje nahlédnutí do vlastní matriky Z str. 63 a 74 [inv].",
+        source: "Farní úřad Dlouhomilov, Rejstřík zemřelých I–Z 1889–1929, inv. č. 11248, sign. Zá II 7, sn. 342 (písmeno D), ZAO [[ref:ref_zao_matriky|ZAO Zá II 7|doc]].",
         scanFile: "assets/archives/matriky/O-_I-O-_Z-_I-Z_inv_c_11248_sig_Za_II_7_1889_-_1929_Dlouhomilov-_Horni_Olesna-_Dolni_Olesna_0342.jpg",
-        scanTitle: "Kniha zemřelých (1908) – úmrtní zápis Aloise Dvořáka"
+        scanTitle: "Rejstřík zemřelých Zá II 7 (písmeno D) – Alois Dvořák čp. 29 (1905 / 1908)"
       }
     ]
   },
@@ -90,19 +88,17 @@ const peopleData = [
     children: ["Dr. Jan Dvořák (*1826)", "Alois Dvořák (*1830)", "Karel Dvořák (*1839)"],
     aliases: ["Johann (Jan) Dvořák", "Johann Dworák", "Johann Dvořák", "Jan Dvořák", "Johann Dworžak"],
     linkedCensusIds: ["cen_333"],
-    biography: "Hospodář na gruntě čp. 29 v první polovině 19. století (1819–1868). Pozemková kniha (inv. č. 207, fol. 126v–127) dokládá, že grunt převzal po † otci Janovi 3. ledna / 9. června 1819 za 2000 fl. W.W. (s podíly pro bratra Petra a matku Mariannu) a s manželkou Alžbětou roz. Frankovou uzavřel svatební smlouvu (8. 1. 1819 / 4. 4. 1820). Zemřel 4. dubna 1868 (odevzdací listina pro syna Karla z 29. 8. 1868, inv. 207 fol. 131v). Jeho nejstarší syn Jan vystudoval práva v Praze a stal se doktorem práv.",
+    biography: "Hospodář na gruntě čp. 29 v první polovině 19. století (1819–1868) [[ref:ref_mza_pozemkove|ZAO GK inv. 207|doc]]. Pozemková kniha (inv. č. 207, fol. 126v–127) dokládá, že grunt převzal po † otci Janovi 3. ledna / 9. června 1819 za 2000 fl. W.W. (s podíly pro bratra Petra a matku Mariannu) a s manželkou Alžbětou roz. Frankovou uzavřel svatební smlouvu (8. 1. 1819 / 4. 4. 1820). Zemřel 4. dubna 1868 (odevzdací listina pro syna Karla z 29. 8. 1868, inv. 207 fol. 131v). Jeho nejstarší syn Jan vystudoval práva v Praze a získal titul doktora práv [[ref:ref_zao_scitani_dlouhomilov|Sčítání 1857 & 1869|doc]].",
     events: [
       {
         type: "Narození",
         year: "1795",
-        date: "2. srpna 1795",
+        date: "1795 (dle sčítání 1857)",
         place: "Dlouhomilov čp. 29",
-        description: "Zápis o narození na rodném gruntě v matrice narozených farnosti Dlouhomilov.",
-        transcription: "Den 2. August 1795 geboren und getauft: Johann. Religion: katholisch, ehelich. Vater: Georg Dworzak Gärtler. Mutter: Elisabeth geborene Frank. Pathen: Johann Wolfl Erbrichter, Anna des Joseph Schaniel Eheweib.",
-        translation: "Dne 2. srpna 1795 narozen a pokřtěn: Johann (Jan). Náboženství: katolické, manželské. Otec: Jiří (Georg) Dvořák, zahradník (domkář). Matka: Alžběta (Elisabeth) rozená Franková. Kmotři: Johann Wölfl, dědičný rychtář; Anna, manželka Josefa Šaněla.",
-        source: "Farní matrika narozených Dlouhomilov, inv. č. 8359, sign. Za II 1, ZAO.",
-        scanFile: "assets/archives/matriky/N_inv_c_8359_sig_Za_II_1_1786_-_1855_Dlouhomilov-_Horni_Olesna-_Dolni_Olesna_0062.jpg",
-        scanTitle: "Matrika narozených (1795) – rod Dvořáků"
+        description: "Syn hospodáře Jana Dvořáka (na čp. 29 od r. 1777) a Marianny; podle věku ve sčítání lidu 1857 narozen kolem r. 1795 (přesný křestní zápis v Zá II 1 je předmětem dohledání).",
+        source: "Odvozeno ze sčítání 1857 a gruntovní knihy inv. č. 207, fol. 126v [[ref:ref_mza_pozemkove|ZAO GK inv. 207|doc]]; matrika Zá II 1 [[ref:ref_zao_matriky|ZAO Zá II 1|doc]].",
+        scanFile: null,
+        scanTitle: "Matrika narozených Zá II 1 (připravujeme ověřený výřez r. 1795)"
       },
       {
         type: "Gruntovní kniha",
@@ -110,7 +106,7 @@ const peopleData = [
         date: "3. ledna / 9. června 1819",
         place: "Dlouhomilov čp. 29",
         description: "Převzetí selského gruntu čp. 29 po † otci Janu Dvořákovi v ceně 2000 fl. W.W. (podíly bratru Petru 1500 fl. a matce Marianně 500 fl.) a svatební smlouva s Elisabeth Frankovou z 8. 1. 1819 / 4. 4. 1820 (2200 fl.). Zemřel 4. dubna 1868.",
-        source: "ZAO Opava – pobočka Olomouc, fond Velkostatek Zábřeh (NAD 1549), Gruntovní kniha inv. č. 207, fol. 126v–127 (sn. 62) a fol. 131v (sn. 67).",
+        source: "ZAO Opava – pobočka Olomouc, fond Velkostatek Zábřeh (NAD 1549), Gruntovní kniha inv. č. 207, fol. 126v–127 (sn. 62) a fol. 131v (sn. 67) [[ref:ref_mza_pozemkove|ZAO GK inv. 207|doc]].",
         scanFile: "assets/archives/gruntovnice/zao_gk_inv207_sn062_cp29_johann_dvorak_1819.jpg",
         scanTitle: "Pozemková kniha Dlouhomilov (inv. 207, sn. 62) – Johann Dvořák 1819/1820"
       },
@@ -119,19 +115,17 @@ const peopleData = [
         year: "1834",
         date: "1834",
         place: "Dlouhomilov čp. 29",
-        description: "Zápis ve Stabilním katastru (Císařský povinný otisk) pro stavební parcelu st. 38 jako Rustikal-Besitzer (držitel gruntu).",
-        transcription: "Bauparzelle Nr. 38, Hofraum und Wohnhaus Nr. 29. Rustikal-Besitzer: Johann Dworžak, Bauer in Lomigsdorf.",
-        translation: "Stavební parcela č. 38, hospodářský dvůr a obytný dům čp. 29. Rustikální držitel: Jan (Johann) Dvořák, sedlák v Dlouhomilově.",
-        source: "ÚAZK ČÚZK, Stabilní katastr 1834, sign. MOR102618340.",
+        description: "Zákres usedlosti čp. 29 v Císařském povinném otisku stabilního katastru (1834) na stavebních parcelách st. 63 (zděné obytné stavení a dvůr) a st. 62 (stodola). Na indikační skici je zapsán Franz Dworzak, ve vceňovacím kontextu pak Johann Dvořák (1819–1868) [[ref:ref_cuzk_stabilni_katastr|ÚAZK Stabilní katastr|doc]].",
+        source: "ÚAZK ČÚZK, Stabilní katastr 1834, sign. MOR102618340, k.ú. Lomigsdorf, parcely st. 63 a st. 62.",
         scanFile: "assets/archives/cp29/katastr_1834_autenticky.jpg",
-        scanTitle: "Císařský povinný otisk 1834 – stavební parcela st. 38 (čp. 29)"
+        scanTitle: "Císařský povinný otisk 1834 – stavební parcely st. 63 a st. 62 (čp. 29)"
       },
       {
         type: "Sčítání lidu",
         year: "1857",
         date: "31. října 1857",
         place: "Dlouhomilov čp. 29",
-        description: "Zapsán jako Hausbesitzer / Grundbesitzer. Na archu jsou uvedeni synové Johann (*1826, Jurist in Prag) a Karl (*1839).",
+        description: "Zapsán jako Hausbesitzer / Grundbesitzer. Na archu jsou uvedeni synové Johann (*1826, Jurist in Prag) a Karl (*1839) [[ref:ref_zao_scitani_dlouhomilov|Sčítání 1857|doc]].",
         source: "ZAO, Sčítání lidu 1857, karton 253, dům čp. 29.",
         scanFile: "assets/archives/cp29/su1000_c_pom_411_inv_c_1299_karton_253_null_dlouhomilov_serie_cp_1_80_1857_0119.jpg",
         scanTitle: "Sčítací arch 1857 – Johann Dvořák"
@@ -141,7 +135,7 @@ const peopleData = [
 
   {
     id: "p_dr_jan_dvorak_1826",
-    name: "JUDr. Jan Dvořák",
+    name: "Dr. Jan Dvořák",
     birthYear: "1826",
     deathYear: "-",
     lifeSpan: "*1826",
@@ -151,24 +145,24 @@ const peopleData = [
     categoryLabel: "Vzdělanec / Správa / Duchovní",
     categoryIcon: "🎓",
     categoryBadgeClass: "bg-indigo-100 text-indigo-950 border-indigo-300",
-    role: "Doktor práv (Jurist in Prag / Advokát)",
+    role: "Doktor práv (Jurist in Prag / Doktor)",
     father: "Johann Dvořák (*1795)",
     mother: "Elisabeth Frank",
     spouse: "Neuvedeno",
     children: [],
-    aliases: ["JUDr. Jan Dvořák", "Dr. Jan Dvořák", "Johann Dworák", "Johann Dvořák", "Jan Dvořák"],
+    aliases: ["Dr. Jan Dvořák", "JUDr. Jan Dvořák", "Johann Dworák", "Johann Dvořák", "Jan Dvořák"],
     linkedCensusIds: ["cen_334", "cen_341"],
-    biography: "Syn sedláka Johanna Dvořáka z čp. 29. Získal vysokoškolské právnické vzdělání na univerzitě v Praze. Ve sčítání 1857 je zaznamenán jako 'Jurist in Prag', ve sčítání 1869 je zapsán jako bratr hospodáře s titulem doktor.",
+    biography: "Syn sedláka Johanna Dvořáka z čp. 29. Získal vysokoškolské právnické vzdělání v Praze. Ve sčítání 1857 je zaznamenán jako 'Jurist in Prag II', ve sčítání 1869 u bratra Karla jako doktor práv ('Doktor') [[ref:ref_zao_scitani_dlouhomilov|Sčítání 1857 & 1869|doc]].",
     events: [
       {
         type: "Narození",
         year: "1826",
         date: "29. března 1826",
         place: "Dlouhomilov čp. 29",
-        description: "Narození na gruntě čp. 29.",
-        source: "Farní matrika Dlouhomilov, ZAO.",
-        scanFile: "assets/archives/matriky/N_inv_c_8359_sig_Za_II_1_1786_-_1855_Dlouhomilov-_Horni_Olesna-_Dolni_Olesna_0062.jpg",
-        scanTitle: "Křestní zápis Jana Dvořáka"
+        description: "Narození na gruntě čp. 29 (dle sčítání lidu 1857 a 1869).",
+        source: "Farní matrika Dlouhomilov (Zá II 1) & Sčítání 1857 [[ref:ref_zao_scitani_dlouhomilov|Sčítání 1857|doc]].",
+        scanFile: null,
+        scanTitle: "Matrika narozených Zá II 1 (připravujeme ověřený výřez r. 1826)"
       },
       {
         type: "Sčítání lidu",
@@ -212,7 +206,7 @@ const peopleData = [
     children: ["Oswald Dvořák (*1866)", "Emilie Dvořáková (*1868)", "Paulina Dvořáková (*1869)"],
     aliases: ["Karel Dvořák", "Karl Dworák", "Karl Dvořák"],
     linkedCensusIds: ["cen_335", "cen_336"],
-    biography: "Hospodář na gruntě čp. 29 v 60. letech 19. století. Za jeho držby byl na usedlosti vykazován rozsáhlý chov 49 ovcí a tažných koní. Později působil též v Hrotovicích.",
+    biography: "Hospodář na gruntě čp. 29 v 60. letech 19. století [[ref:ref_mza_pozemkove|ZAO GK inv. 207|doc]]; ve sčítání lidu z roku 1869 je na jeho usedlosti vykázán chov 49 ovcí a tažných koní [[ref:ref_zao_scitani_dlouhomilov|Sčítání 1869|doc]]. Poznámka o působení v Hrotovicích (která je v téže době archivně doložena u rychtáře Jana Merty na čp. 7) není u Karla Dvořáka z čp. 29 v tamních pramenech ověřena [inv].",
     events: [
       {
         type: "Narození",
@@ -284,9 +278,9 @@ const peopleData = [
         date: "15. července 1907",
         place: "Dlouhomilov",
         description: "Sňatek s Amálií Motykovou (* 18. 7. 1888 Bludov), bytem v Dlouhomilově čp. 29; oddával Alois Dvořák, farář na odpočinku.",
-        source: "ZAO, matrika oddaných Dlouhomilov, sign. Zá II 7, sn. 38 (zobrazený snímek je jen stránka rejstříku).",
-        scanFile: "assets/archives/matriky/O-_I-O-_Z-_I-Z_inv_c_11248_sig_Za_II_7_1889_-_1929_Dlouhomilov-_Horni_Olesna-_Dolni_Olesna_0342.jpg",
-        scanTitle: "Rejstřík Zá II 7 (písmeno D)"
+        source: "ZAO, matrika oddaných Dlouhomilov, sign. Zá II 7, sn. 38 [[ref:ref_zao_matriky|ZAO Zá II 7|doc]].",
+        scanFile: null,
+        scanTitle: "Matrika oddaných Zá II 7 (sn. 38 – sňatek 15. 7. 1907)"
       },
       {
         type: "Sčítání lidu",
@@ -324,7 +318,7 @@ const peopleData = [
     id: "p_amalie_dvorakova_1878",
     name: "Amalie Dvořáková (roz. Motyková)",
     birthYear: "1888",
-    deathYear: "po 1930",
+    deathYear: "po 1947",
     lifeSpan: "1888 – po 1947",
     houseNumber: "29",
     houseId: "cp29",
@@ -390,7 +384,7 @@ const peopleData = [
     mother: "Neznámá",
     spouse: "Neznámá",
     children: ["Jan (Hanß) Dvořák (doložen 27. 9. 1654 se svým otcem Pavlem v matrice Dubicko Zá IV 1, pag. 313; hospodář na 60 měřicích v Lánovém rejstříku 1677)"],
-    biography: "Nejstarší jmenovitě doložený příslušník rodu Dvořáků na čp. 29 v Dlouhomilově: po zmínce v zábřežské matrice roku 1651 (Zá I 1, str. 263) vystupuje dne 27. září 1654 v matrice farnosti Dubicko (Zá IV 1, sn. 160, pag. 313) společně se svým synem Hanßem jako svědek („Pawel Dworžák z Dlauhomilowa a Hanß geho Syn“) na sňatku Jiříka z Medelského a Anežky z Benkova. V první lánové vizitaci 1656–1657 držel plný velký grunt o výměře 60 měřic, který nejpozději roku 1677 převzal syn Hanß (= Jan) Dvořák (MZA Brno D 1, sign. 141, fol. 76v). Roku 1679 v nejstarší gruntovní knize (inv. č. 164, fol. 194 / sn. 191, původní staré č. 12) kupuje grunt „po Neb: Janowi Dworžakowi“ jeho syn Pavel Dvořák za 800 zl., a 13. května 1684 následuje koupě Jakuba Dvořáka. Nejde o pozdějšího Pavla Dvořáka (* 9. 9. 1763), otce Petra Dvořáka z čp. 22.",
+    biography: "Nejstarší jmenovitě doložená generace rodu Dvořáků na čp. 29 v Dlouhomilově: po zmínce v zábřežské matrice roku 1651 (Zá I 1, str. 263) vystupuje dne 27. září 1654 v matrice farnosti Dubicko (Zá IV 1, sn. 160, pag. 313) [[ref:ref_zao_matriky_dubicko_rohle_1650_1785|Dubicko Zá IV 1|doc]] společně se svým synem Hanßem jako svědek („Pawel Dworžák z Dlauhomilowa a Hanß geho Syn“) na sňatku Jiříka z Medelského a Anežky z Benkova. V první lánové vizitaci 1656–1657 držel plný velký grunt o výměře 60 měřic, který nejpozději roku 1677 převzal syn Hanß (= Jan) Dvořák (MZA Brno D 1, sign. 141, fol. 76v) [[ref:ref_mza_d1_d2_lanove_rektifikacni|MZA D 1, sign. 141|doc]]. Roku 1679 v nejstarší gruntovní knize (inv. č. 164, fol. 194 / sn. 191, původní staré č. 12) kupuje grunt „po Neb: Janowi Dworžakowi“ vnuk Pavel Dvořák ml. za 800 zl. (jde tedy o děda a vnuka téhož křestního jména; 13. května 1684 pak následuje koupě Jakuba Dvořáka) [[ref:ref_mza_pozemkove|ZAO GK inv. 164|doc]].",
     events: [
       {
         type: "Svědek na svatbě",
@@ -732,19 +726,19 @@ const peopleData = [
     role: "Samostatný rolník a hospodář na gruntě čp. 22 (1919–1942)",
     father: "Josef Dvořák st. (1857–1940), sedlák na čp. 22",
     mother: "Anna Dvořáková roz. Kouřilová (1857–1949) z čp. 24",
-    spouse: "Anna / Ludmila roz. Maulerová (sňatek 13. 9. 1919)",
-    children: ["Ludmila Dvořáková (* 24. 3. 1916, provd. 1936 za Karla Šafáře na čp. 10)", "Karel Dvořák ml. (*1918)", "Drahomíra Dvořáková (*1921)"],
+    spouse: "1. Ludmila roz. Maulerová († 23. 11. 1918); 2. Anna (* 25. 7. 1890, sňatek 13. 9. 1919)",
+    children: ["Ludmila Dvořáková (* 25. 6. 1916, provd. 1936 za Karla Šafáře na čp. 10)", "Karel Dvořák ml. (* 14. 6. 1917)", "Drahomíra Dvořáková (* 2. 8. 1919)"],
     aliases: ["Karel Dvořák", "Karl Dworzak"],
     linkedCensusIds: ["cen_197", "cen_205", "cen_214", "cen_222", "cen_228"],
-    biography: "Druhorozený syn Josefa Dvořáka (*1857) a Anny roz. Kouřilové (*1857) na čp. 22, mladší bratr Josefa Dvořáka (*1879) z čp. 29. Zatímco starší bratr Josef přešel roku 1907 sňatkem na čp. 29, Karel zůstal na rodném gruntě čp. 22, který po první světové válce převzal a vedl až do své smrti 5. května 1942. Jeho dcera Ludmila (*1916) se roku 1936 provdala za souseda Karla Šafáře z gruntu čp. 10.",
+    biography: "Druhorozený syn Josefa Dvořáka (*1857) a Anny roz. Kouřilové (*1857) na čp. 22, mladší bratr Josefa Dvořáka (*1879) z čp. 29 [[ref:ref_zao_scitani_dlouhomilov|Sčítání 1880–1921|doc]]. Zatímco starší bratr Josef přešel roku 1907 sňatkem na čp. 29, Karel zůstal na rodném gruntě čp. 22; po úmrtí první ženy Ludmily roz. Maulerové († 23. 11. 1918) se 13. 9. 1919 oženil s Annou (* 25. 7. 1890) a statek vedl až do své smrti 5. května 1942 [[ref:ref_zao_matriky|ZAO Zá II 10|doc]]. Jeho dcera Ludmila (*1916) se roku 1936 provdala za souseda Karla Šafáře z gruntu čp. 10.",
     events: [
       {
         type: "Narození",
         year: "1880",
-        date: "7. listopadu 1880",
+        date: "7. listopadu 1880 (v operátu 1921 též 2. 11. 1880)",
         place: "Dlouhomilov čp. 22",
-        description: "Narozen na čp. 22 jako syn sedláka Josefa Dvořáka a Anny roz. Kouřilové; ve sčítání z 31. 12. 1880 je zapsán jako dvouměsíční kojenec.",
-        source: "ZAO Opava, Sčítání lidu 1880, karton 330, arch čp. 22.",
+        description: "Narozen na čp. 22 jako syn sedláka Josefa Dvořáka a Anny roz. Kouřilové; ve sčítání z 31. 12. 1880 je zapsán jako dvouměsíční kojenec (křestní zápis je uložen v matrice narozených Zá II 3) [[ref:ref_zao_matriky|ZAO Zá II 3|doc]].",
+        source: "ZAO Opava, Sčítání lidu 1880, karton 330, arch čp. 22 [[ref:ref_zao_scitani_dlouhomilov|ZAO 1880|doc]]; matrika N Zá II 3.",
         scanFile: "assets/archives/cp22/1880-Dlouhomilov_22-a.jpg",
         scanTitle: "Sčítací arch 1880 – kojenec Karel Dvořák (*7. 11. 1880)"
       },
@@ -753,7 +747,7 @@ const peopleData = [
         year: "1921",
         date: "15. února 1921",
         place: "Dlouhomilov čp. 22",
-        description: "Samostatný rolník a majitel usedlosti čp. 22 s rodinou a 4 čeledními silami.",
+        description: "Samostatný rolník a majitel usedlosti čp. 22 s druhou manželkou Annou (* 25. 7. 1890), dětmi Ludmilou (*1916), Karlem (*1917), Drahomírou (*1919) a 4 čeledními silami [[ref:ref_zao_scitani_dlouhomilov|ZAO 1921|doc]].",
         source: "SOkA Šumperk / ZAO, Sčítání lidu 1921, fascikl 3, arch čp. 22.",
         scanFile: "assets/archives/cp22/1921-Dlouhomilov_22a-Dvorak.jpg",
         scanTitle: "Sčítací arch 1921 – hospodář Karel Dvořák na čp. 22"
@@ -763,7 +757,7 @@ const peopleData = [
         year: "1942",
         date: "5. května 1942",
         place: "Dlouhomilov čp. 22",
-        description: "Zemřel na čp. 22 jako rolník ve věku 61 let, 5 měsíců a 28 dnů (sezdán 13. 9. 1919).",
+        description: "Zemřel na čp. 22 jako rolník ve věku 61 let, 5 měsíců a 28 dnů (podruhé sezdán 13. 9. 1919) [[ref:ref_zao_matriky|ZAO Zá II 10|doc]].",
         source: "ZAO Opava, Sbírka matrik, farnost Dlouhomilov, sign. Zá II 10 (Z 1930–1949), snímek 181 (rejstřík sn. 219).",
         scanFile: null
       }

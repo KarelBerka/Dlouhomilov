@@ -652,3 +652,78 @@ html, body {
     max-width: 100%;
   }
 }
+
+/* Epistemické štítky a hypertextové citace v textu (vzor České Petrovice+) */
+.ep-badge {
+  display: inline-flex;
+  align-items: center;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 10px;
+  line-height: 1.2;
+  font-weight: 700;
+  padding: 1px 5px;
+  border-radius: 5px;
+  border-width: 1px;
+  border-style: solid;
+  vertical-align: baseline;
+  cursor: pointer;
+  transition: filter 0.15s ease, transform 0.15s ease;
+  white-space: nowrap;
+}
+.ep-badge:hover {
+  filter: brightness(0.95);
+}
+.ep-doc {
+  background-color: #ecfdf5;
+  color: #065f46;
+  border-color: #6ee7b7;
+}
+.ep-ed {
+  background-color: #f0f9ff;
+  color: #075985;
+  border-color: #7dd3fc;
+}
+.ep-inv {
+  background-color: #f0fdfa;
+  color: #115e59;
+  border-color: #5eead4;
+}
+.ep-lit {
+  background-color: #fffbeb;
+  color: #92400e;
+  border-color: #fcd34d;
+}
+.ep-hyp {
+  background-color: #faf5ff;
+  color: #6b21a8;
+  border-color: #d8b4fe;
+}
+.inline-cite-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 0 5px;
+  margin: 0 1px;
+  border-radius: 6px;
+  background-color: rgba(255, 251, 235, 0.92);
+  color: #451a03;
+  border: 1px solid rgba(252, 211, 77, 0.9);
+  font-family: ui-sans-serif, system-ui, -apple-system, sans-serif;
+  font-size: 0.82em;
+  line-height: 1.35;
+  font-weight: 600;
+  font-style: normal;
+  text-decoration: none;
+  cursor: pointer;
+  vertical-align: baseline;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+.inline-cite-link:hover {
+  background-color: rgba(253, 230, 138, 0.95);
+  border-color: #d97706;
+}
+.ref-card-highlight {
+  box-shadow: 0 0 0 3px #d97706, 0 10px 25px -5px rgba(180, 83, 9, 0.25) !important;
+  background-color: #fffbeb !important;
+  transition: box-shadow 0.3s ease, background-color 0.3s ease;
+}
