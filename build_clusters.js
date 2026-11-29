@@ -413,11 +413,11 @@ function stripNameAnnotations(rawName) {
 function extractBirthYear(birthDateStr, notesStr = '', eventYear = null) {
   if (birthDateStr && birthDateStr !== '-' && birthDateStr !== 'null') {
     const s = birthDateStr.toString();
-    const m4 = s.match(/\b(1[6789]\d\d|19[01234]\d)\b/);
+    const m4 = s.match(/\b(1[2-9]\d\d)\b/);
     if (m4) return parseInt(m4[1], 10);
   }
   if (notesStr) {
-    const mBorn = notesStr.match(/(?:\*|nar\.|narozen[aá]?)\s*(?:dne\s*)?(?:\d{1,2}\.\s*\d{1,2}\.\s*)?(?:cca\s*)?(1[6789]\d\d|19[01234]\d)/i);
+    const mBorn = notesStr.match(/(?:\*|nar\.|narozen[aá]?)\s*(?:dne\s*)?(?:\d{1,2}\.\s*\d{1,2}\.\s*)?(?:cca\s*)?(1[2-9]\d\d)/i);
     if (mBorn) return parseInt(mBorn[1], 10);
     const mAge = notesStr.match(/věk[u]?\s+(\d{1,2})\s*let/i);
     if (mAge && eventYear) {
@@ -830,34 +830,64 @@ if (fs.existsSync(f29)) {
 
 // 2B. Matriční a pozemkové události z data/people.js
 let matCounter = 1;
+const historicalPreCensusEntries = [];
 peopleData.forEach(p => {
+  const resolvedLoc = p.locality || (p.houseId && p.houseId.startsWith('medelske') ? 'Medelské' : (p.houseId && p.houseId.startsWith('benkov') ? 'Benkov' : 'Dlouhomilov'));
+  const resolvedHouseId = p.houseId || (p.houseNumber ? `cp${p.houseNumber}` : null);
+  const resolvedHouseNum = p.houseNumber ? String(p.houseNumber) : '-';
+
+  if (p.isHistoricalPreCensus) {
+    const eventYears = (p.events || []).map(ev => extractBirthYear(ev.year) || extractBirthYear(ev.date)).filter(Boolean);
+    const refYear = extractBirthYear(p.birthYear) || eventYears[0] || extractBirthYear(p.lifeSpan) || 1700;
+    const rawNames = [p.name, ...(p.aliases || [])];
+    const normSet = new Set();
+    rawNames.forEach(nm => {
+      const cleaned = nm.replace(/\([^)]*\)/g, '').replace(/,.*$/, '').replace(/^JUDr\.\s*|^Dr\.\s*|^P\.\s*/i, '').trim();
+      const nt = normalizeNameToken(stripNameAnnotations(cleaned) || cleaned);
+      if (nt) normSet.add(nt);
+    });
+    historicalPreCensusEntries.push({
+      id: p.id,
+      houseId: resolvedHouseId,
+      locality: resolvedLoc,
+      refYear,
+      normSet
+    });
+  }
+
   (p.events || []).forEach(ev => {
     const isCensus = /sčítání/i.test(ev.type || '');
     if (isCensus) return;
-    const evYear = extractBirthYear(ev.year) || extractBirthYear(ev.date) || Number(p.birthYear) || 1850;
-    const nameParts = p.name.replace(/^JUDr\.\s*/i, '').trim().split(/\s+/);
+    const evYear = extractBirthYear(ev.year) || extractBirthYear(ev.date) || extractBirthYear(p.birthYear) || extractBirthYear(p.lifeSpan) || 1850;
+    const cleanBaseName = p.name.replace(/\([^)]*\)/g, '').replace(/,.*$/, '').replace(/^JUDr\.\s*|^Dr\.\s*/i, '').trim();
+    const nameParts = cleanBaseName.split(/\s+/).filter(Boolean);
     const fName = nameParts[0] || '';
     const lName = nameParts.slice(1).join(' ') || '';
     addRecord({
       id: `mat_${matCounter++}`,
       seedPersonId: p.id,
+      isHistoricalPreCensus: Boolean(p.isHistoricalPreCensus),
       sourceGroup: 'matriky',
-      sourceTypeLabel: `Matrika / Archiv (${ev.type})`,
-      recordKind: ev.type === 'Narození' ? 'birth' : (ev.type === 'Sňatek' ? 'marriage' : (ev.type === 'Úmrtí' ? 'death' : 'land_record')),
+      sourceTypeLabel: `${ev.type || 'Archiv'} (${evYear})`,
+      recordKind: ev.type === 'Narození' ? 'birth' : (ev.type === 'Sňatek' || /matrika oddaných/i.test(ev.type || '') ? 'marriage' : (ev.type === 'Úmrtí' ? 'death' : 'land_record')),
       year: evYear,
-      locality: p.houseId && p.houseId.startsWith('medelske') ? 'Medelské' : 'Dlouhomilov',
-      houseNumber: String(p.houseNumber || ''),
-      houseId: p.houseId || `cp${p.houseNumber}`,
-      fullName: p.name,
+      locality: resolvedLoc,
+      houseNumber: resolvedHouseNum,
+      houseId: resolvedHouseId,
+      placeLabel: ev.place || p.placeLabel || '',
+      fullName: p.isHistoricalPreCensus ? cleanBaseName : p.name,
       firstName: fName,
       lastName: lName,
-      birthDate: p.birthYear || '-',
-      birthPlace: ev.place || 'Dlouhomilov',
+      birthYear: /^\d{4}$/.test(String(p.birthYear || '').trim()) ? Number(p.birthYear) : null,
+      birthDate: ev.date || (p.birthYear && p.birthYear !== '?' ? p.birthYear : String(evYear)),
+      birthPlace: p.isHistoricalPreCensus ? resolvedLoc : (ev.place || resolvedLoc),
       relation: ev.type || 'Matriční zápis',
       occupation: p.role || '-',
       categoryKey: p.categoryKey || 'grunt',
       categoryLabel: p.categoryLabel || 'Držitel gruntu / Hospodář',
       categoryIcon: p.categoryIcon || '📜',
+      sourceCitation: ev.source || 'Matriky / Archivy',
+      archiveUrl: ev.archiveUrl || null,
       notes: `${ev.description || ''}${ev.translation ? ' | Překlad: ' + ev.translation : ''}`,
       fatherHint: p.father || null,
       motherHint: p.mother || null,
@@ -868,6 +898,24 @@ peopleData.forEach(p => {
   });
 });
 
+function isCoveredByHistoricalProfile(cleanName, evYear, houseId, locality, rawTimelineYear = '') {
+  if (evYear >= 1790) return false;
+  const candNorm = normalizeNameToken(stripNameAnnotations(cleanName) || cleanName);
+  if (!candNorm) return false;
+  return historicalPreCensusEntries.some(hp => {
+    if (!hp.normSet.has(candNorm)) return false;
+    if (hp.houseId && houseId && hp.houseId === houseId) {
+      if (Math.abs(evYear - hp.refYear) <= 35) return true;
+      // Časově rozpjaté milníky v houses.js (např. "1668–1789") nesou úvodní rok místo roku konkrétního držitele
+      if (String(rawTimelineYear || '').includes('–') || String(rawTimelineYear || '').includes('-')) {
+        return evYear <= hp.refYear + 15;
+      }
+      return false;
+    }
+    return hp.locality === locality && Math.abs(evYear - hp.refYear) <= 25;
+  });
+}
+
 // 2C. Matriční a pozemkové milníky jednotlivých osob z data/houses.js (všech 56 stavení)
 housesData.forEach(h => {
   const houseLoc = h.id && h.id.startsWith('medelske') ? 'Medelské' : (h.id && h.id.includes('benkov') ? 'Benkov' : 'Dlouhomilov');
@@ -875,7 +923,7 @@ housesData.forEach(h => {
     const evText = t.event || '';
     const ownerText = t.owner || '';
     if (/sčítání/i.test(evText)) return;
-    if (/památková ochrana|kulturní památka|svobodný rychtář|dědičný rychtář|sedlák čp\.|sedlák u |stavení čp\.|usedlost čp\.|dům čp\.|obyvatelé domu|výměna držitelů|kaplička|kostel|farnost|farní úřad|obec |místní školní|osada medelské|domkář čp\.|hospodář čp\.|chalupník čp\.|majitel domu čp\.|selský grunt|domkářské stavení|venkovská chalupa|hospodář ve svahu|hospodáře na|duchovní správa|stabilní katastr|vznik čp\.|spolek |dary farníků|matriky |tunklové|řídící učitel|syn sedláka|kolářský mistr/i.test(ownerText)) {
+    if (/památková ochrana|kulturní památka|svobodný rychtář|dědičný rychtář|sedlák čp\.|sedlák u |stavení čp\.|usedlost čp\.|dům čp\.|obyvatelé domu|výměna držitelů|kaplička|kostel|farnost|farní úřad|obec |místní školní|osada medelské|domkář čp\.|hospodář čp\.|chalupník čp\.|majitel domu čp\.|selský grunt|domkářské stavení|venkovská chalupa|hospodář ve svahu|hospodáře na|duchovní správa|stabilní katastr|vznik čp\.|spolek |dary farníků|matriky |tunklové|řídící učitel|syn sedláka|kolářský mistr|dlouhomilovská rychta|obnovený farní chrám|původní dvorce medelského|rychtář v benkově/i.test(ownerText)) {
       return;
     }
 
@@ -909,6 +957,7 @@ housesData.forEach(h => {
       .filter(s => s.length >= 4 && !/^(?:rodina|rod|faráři|dvojitá|spolek|dary|matriky|tunklové|obyvatelé|dům\b|čp\.|syn\b|dcera\b|vdova\b)/i.test(s));
 
     rawPersons.forEach(pStr => {
+      if (/;\s*svědc/i.test(pStr)) return;
       const bYearMatch = pStr.match(/\*(\d{4})/);
       const bYear = bYearMatch ? parseInt(bYearMatch[1], 10) : extractBirthYear('', evText, null);
       const cleanName = pStr
@@ -919,8 +968,9 @@ housesData.forEach(h => {
         .replace(/\s+/g, ' ')
         .trim();
 
-      if (!cleanName || /^(?:čp\.|dům|úmrtí|syn|dcera|synové|děti|hospodář)/i.test(cleanName)) return;
+      if (!cleanName || /^(?:čp\.|dům|úmrtí|syn|dcera|synové|děti|hospodář|rychtář|hanß dvořákovi)$/i.test(cleanName)) return;
       if (/\b(?:Kouřila|Dvořáka)\b$/i.test(cleanName)) return;
+      if (isCoveredByHistoricalProfile(cleanName, evYear, h.id, houseLoc, t.year)) return;
 
       const words = cleanName.split(/\s+/).filter(Boolean);
       if (words.length < 2) return;
@@ -1633,10 +1683,12 @@ const recordClusterMap = new Map();
 const clustersById = new Map();
 
 function canAttachRecordToVerifiedProfile(cl, rec) {
+  if (cl.isHistoricalPreCensus || cl.id === 'p_pavel_dvorak_1750') {
+    if (rec.recordKind === 'census' || rec.year >= 1795) return false;
+  }
   if (rec.recordKind === 'census') {
-    if (cl.id === 'p_pavel_dvorak_1750') return false;
     if (cl.birthYear && rec.year < cl.birthYear - 1) return false;
-    const deathNum = cl.deathYear ? parseInt(String(cl.deathYear).match(/\b(1[6-9]\d\d)\b/)?.[1] || '', 10) : NaN;
+    const deathNum = cl.deathYear ? parseInt(String(cl.deathYear).match(/\b(1[2-9]\d\d)\b/)?.[1] || '', 10) : NaN;
     if (!Number.isNaN(deathNum) && !/po\s+/i.test(String(cl.deathYear || '')) && rec.year > deathNum + 1) {
       return false;
     }
@@ -1660,18 +1712,23 @@ function canAttachRecordToVerifiedProfile(cl, rec) {
 peopleData.forEach(p => {
   const clusterId = p.id;
   const recIds = (seedPersonLinks[p.id] || []).filter(id => recordById.has(id));
-  const place = resolveCanonicalPlace(p.houseId || `cp${p.houseNumber}`, p.houseNumber);
+  const resolvedHouseId = p.houseId || (p.houseNumber ? `cp${p.houseNumber}` : null);
+  const place = resolveCanonicalPlace(resolvedHouseId, p.houseNumber || '', '', '', p.locality || 'Dlouhomilov');
+  const parsedBirth = /^\d{4}$/.test(String(p.birthYear || '').trim()) ? Number(p.birthYear) : null;
   const clusterObj = {
     id: clusterId,
     isVerifiedProfile: true,
+    isHistoricalPreCensus: Boolean(p.isHistoricalPreCensus),
+    era: p.era || 'census',
     personProfileId: p.id,
     canonicalName: p.name,
-    birthYear: Number(p.birthYear) || null,
-    deathYear: p.deathYear && p.deathYear !== '-' ? p.deathYear : null,
-    lifeSpan: p.lifeSpan || `*${p.birthYear}`,
+    birthYear: parsedBirth,
+    deathYear: p.deathYear && p.deathYear !== '-' && p.deathYear !== '?' ? p.deathYear : null,
+    lifeSpan: p.lifeSpan || (parsedBirth ? `*${parsedBirth}` : '-'),
     primaryLocality: place.locality,
-    primaryHouseNumber: place.houseNumber,
-    primaryHouseId: p.houseId || `cp${p.houseNumber}`,
+    primaryHouseNumber: p.houseNumber ? place.houseNumber : '-',
+    primaryHouseId: resolvedHouseId,
+    placeLabel: p.placeLabel || '',
     categoryKey: p.categoryKey || 'grunt',
     categoryLabel: p.categoryLabel || 'Držitel gruntu / Hospodář',
     categoryIcon: p.categoryIcon || '🏡',
@@ -1685,7 +1742,7 @@ peopleData.forEach(p => {
     recordIds: [...recIds],
     confidence: 99,
     certainty: 'doc',
-    matchReasons: ['Ověřený biografický a matriční profil (people.js)']
+    matchReasons: [p.isHistoricalPreCensus ? 'Nejstarší historická osobnost (people.js)' : 'Ověřený biografický a matriční profil (people.js)']
   };
   clustersById.set(clusterId, clusterObj);
   recIds.forEach(rid => recordClusterMap.set(rid, clusterId));
@@ -1734,6 +1791,7 @@ for (const bucket of recordsByFirstBucket.values()) {
     for (let j = i + 1; j < bucket.length; j++) {
       const a = bucket[i];
       const b = bucket[j];
+      if (a.isHistoricalPreCensus || b.isHistoricalPreCensus) continue;
       const sim = scoreRecordPair(a, b);
       if (sim.canAutoMerge || sim.certainty === 'prob' || sim.isHomonymGeneration) {
         allCandidateEdges.push({
@@ -2322,6 +2380,7 @@ allCandidateEdges.forEach(edge => {
   const clA = clusterByIdMap.get(cidA);
   const clB = clusterByIdMap.get(cidB);
   if (!clA || !clB) return;
+  if (clA.isHistoricalPreCensus || clB.isHistoricalPreCensus) return;
   if (clA.sex && clB.sex && clA.sex !== clB.sex) return;
 
   // Pokud mají oba clustery potvrzené záznamy ze stejného roku sčítání, nemohou být tentýž člověk (kromě jmenovců)
@@ -2558,7 +2617,7 @@ housesData.forEach(h => {
 
 // Zajistit uzly domů i pro všechna čp. navštívená v záznamech, která nejsou v housesData
 allRecords.forEach(r => {
-  if (r.houseId && !addedHouseIds.has(r.houseId) && ['Dlouhomilov', 'Medelské', 'Benkov'].includes(r.locality)) {
+  if (r.houseId && r.houseNumber && r.houseNumber !== '-' && !addedHouseIds.has(r.houseId) && ['Dlouhomilov', 'Medelské', 'Benkov'].includes(r.locality)) {
     const hs = houseStatsMap.get(r.houseId);
     const residentCount = hs ? hs.clusterIds.size : 1;
     const mainClan = getHouseMainClan(r.houseId);
@@ -2798,8 +2857,8 @@ allIdentityClusters.forEach(cl => {
     });
   }
 
-  // Vazba MIGRATED_BETWEEN (přesuny mezi čp. a příchody z obcí původu)
-  if (cl.birthPlaceNorm && !['Dlouhomilov', 'Medelské', 'Benkov'].includes(cl.birthPlaceNorm)) {
+  // Vazba MIGRATED_BETWEEN (přesuny mezi čp. a příchody z obcí původu; pouze moderní éra od r. 1850)
+  if (!cl.isHistoricalPreCensus && cl.birthPlaceNorm && !['Dlouhomilov', 'Medelské', 'Benkov'].includes(cl.birthPlaceNorm)) {
     const origId = `orig_${normalizeNameToken(cl.birthPlaceNorm).replace(/\s+/g, '_')}`;
     addGraphNode({
       id: origId,
@@ -2819,17 +2878,18 @@ allIdentityClusters.forEach(cl => {
     }
   }
 
-  for (let i = 0; i < houseRecs.length - 1; i++) {
-    const hA = `house_${houseRecs[i].houseId}`;
-    const hB = `house_${houseRecs[i + 1].houseId}`;
-    const locA = `${houseRecs[i].locality} čp. ${houseRecs[i].houseNumber}`;
-    const locB = `${houseRecs[i + 1].locality} čp. ${houseRecs[i + 1].houseNumber}`;
+  const modernHouseRecs = cl.isHistoricalPreCensus ? [] : houseRecs.filter(r => r.year >= 1850);
+  for (let i = 0; i < modernHouseRecs.length - 1; i++) {
+    const hA = `house_${modernHouseRecs[i].houseId}`;
+    const hB = `house_${modernHouseRecs[i + 1].houseId}`;
+    const locA = `${modernHouseRecs[i].locality} čp. ${modernHouseRecs[i].houseNumber}`;
+    const locB = `${modernHouseRecs[i + 1].locality} čp. ${modernHouseRecs[i + 1].houseNumber}`;
     if (hA !== hB && locA !== locB) {
-      addGraphEdge(hA, hB, 'MIGRATED_BETWEEN', `přesun: ${cl.canonicalName} (${houseRecs[i].year}➔${houseRecs[i + 1].year})`, {
+      addGraphEdge(hA, hB, 'MIGRATED_BETWEEN', `přesun: ${cl.canonicalName} (${modernHouseRecs[i].year}➔${modernHouseRecs[i + 1].year})`, {
         personId: cl.id,
         personName: cl.canonicalName,
-        fromYear: houseRecs[i].year,
-        toYear: houseRecs[i + 1].year
+        fromYear: modernHouseRecs[i].year,
+        toYear: modernHouseRecs[i + 1].year
       });
     }
   }
@@ -3083,9 +3143,10 @@ allIdentityClusters.forEach(cl => {
 // ---------------------------------------------------------------------------
 const migrationFlows = [];
 allIdentityClusters.forEach(cl => {
+  if (cl.isHistoricalPreCensus) return;
   const recs = cl.recordIds
     .map(id => recordById.get(id))
-    .filter(r => r && r.recordKind !== 'parish_note' && r.houseId)
+    .filter(r => r && r.recordKind !== 'parish_note' && r.houseId && r.year >= 1850)
     .sort((a, b) => a.year - b.year);
   if (recs.length > 0) {
     const first = recs[0];
@@ -3258,6 +3319,9 @@ const linkedPeopleForRegistry = allIdentityClusters
     return {
       id: cl.id,
       isVerifiedProfile: cl.isVerifiedProfile,
+      isHistoricalPreCensus: Boolean(cl.isHistoricalPreCensus),
+      era: cl.era || 'census',
+      placeLabel: cl.placeLabel || '',
       name: cl.canonicalName,
       variantNames: cl.variantNames,
       sex: cl.sex,
@@ -3290,6 +3354,14 @@ const linkedPeopleForRegistry = allIdentityClusters
   })
   .filter(p => p.isVerifiedProfile || p.linkedCensusIds.length >= 2)
   .sort((a, b) => {
+    if (Boolean(a.isHistoricalPreCensus) !== Boolean(b.isHistoricalPreCensus)) {
+      return a.isHistoricalPreCensus ? 1 : -1;
+    }
+    if (a.isHistoricalPreCensus && b.isHistoricalPreCensus) {
+      const ya = (a.yearsObserved && a.yearsObserved[0]) || 1800;
+      const yb = (b.yearsObserved && b.yearsObserved[0]) || 1800;
+      return ya - yb;
+    }
     if (a.isVerifiedProfile !== b.isVerifiedProfile) return a.isVerifiedProfile ? -1 : 1;
     if (b.censusCount !== a.censusCount) return b.censusCount - a.censusCount;
     return a.name.localeCompare(b.name, 'cs');
@@ -3321,15 +3393,18 @@ const candidateSuggestionsForRegistry = clusterPairSuggestions
   .slice(0, 400);
 
 const linkedRecordsTotalCount = linkedPeopleForRegistry.reduce((sum, p) => sum + p.linkedCensusIds.length, 0);
+const censusLinkedPeopleOnly = linkedPeopleForRegistry.filter(p => !p.isHistoricalPreCensus);
+const historicalProfilesCount = linkedPeopleForRegistry.filter(p => p.isHistoricalPreCensus).length;
 
 const censusLinksPayload = {
   version: 'v2',
   generatedAt,
   stats: {
-    linkedPeopleCount: linkedPeopleForRegistry.length,
+    linkedPeopleCount: censusLinkedPeopleOnly.length,
+    historicalProfilesCount,
     linkedRecordsCount: linkedRecordsTotalCount,
-    threePlusCount: linkedPeopleForRegistry.filter(p => p.censusCount >= 3).length,
-    movedHousesCount: linkedPeopleForRegistry.filter(p => p.housesVisited.length > 1).length,
+    threePlusCount: censusLinkedPeopleOnly.filter(p => p.censusCount >= 3).length,
+    movedHousesCount: censusLinkedPeopleOnly.filter(p => p.housesVisited.length > 1).length,
     probSuggestionsCount: candidateSuggestionsForRegistry.length
   },
   linkedPeople: linkedPeopleForRegistry,

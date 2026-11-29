@@ -483,6 +483,16 @@ function applyClusterFilters() {
   }
 }
 
+function formatClusterPlace(cl) {
+  if (!cl) return '-';
+  if (cl.housesVisited && cl.housesVisited.length > 0) return cl.housesVisited.join(' ➔ ');
+  if (cl.placeLabel) return cl.placeLabel;
+  if (cl.primaryHouseNumber && cl.primaryHouseNumber !== '-') {
+    return `${cl.primaryLocality || 'Dlouhomilov'} čp. ${cl.primaryHouseNumber}`;
+  }
+  return cl.primaryLocality || 'Dlouhomilov';
+}
+
 function renderClustersList(clusters) {
   const container = document.getElementById('clusters-list-container');
   if (!container) return;
@@ -499,7 +509,7 @@ function renderClustersList(clusters) {
 
   container.innerHTML = clusters.slice(0, 250).map(cl => {
     const isSelected = cl.id === appState.selectedClusterId;
-    const housesText = (cl.housesVisited || []).join(' ➔ ') || `${cl.primaryLocality} čp. ${cl.primaryHouseNumber}`;
+    const housesText = formatClusterPlace(cl);
 
     return `
       <div onclick="selectCluster('${cl.id}')"
@@ -580,13 +590,14 @@ function renderClusterInspector(clusterId) {
     .filter(c => c.id !== cl.id)
     .slice(0, 300);
 
-  const deepLinkHouse = cl.primaryHouseId || (
+  const hasValidHouseNum = Boolean(cl.primaryHouseNumber && cl.primaryHouseNumber !== '-');
+  const deepLinkHouse = cl.primaryHouseId || (hasValidHouseNum ? (
     cl.primaryLocality === 'Medelské'
       ? `medelske_cp${cl.primaryHouseNumber}`
       : (cl.primaryLocality === 'Benkov'
         ? `benkov_cp${cl.primaryHouseNumber}`
-        : (cl.primaryLocality === 'Dlouhomilov' && cl.primaryHouseNumber && cl.primaryHouseNumber !== '-' ? `cp${cl.primaryHouseNumber}` : null))
-  );
+        : (cl.primaryLocality === 'Dlouhomilov' ? `cp${cl.primaryHouseNumber}` : null))
+  ) : null);
 
   container.innerHTML = `
     <div class="space-y-5">
@@ -743,7 +754,7 @@ function renderClusterInspector(clusterId) {
               <div class="p-2.5 rounded-xl bg-amber-50/80 border border-amber-300 flex items-center justify-between gap-2 text-xs">
                 <div>
                   <span class="font-bold text-slate-900">${other.canonicalName}</span>
-                  <span class="text-slate-600">(${other.lifeSpan}, ${other.primaryLocality} čp. ${other.primaryHouseNumber}, ${other.recordCount} zázn.)</span>
+                  <span class="text-slate-600">(${other.lifeSpan}, ${formatClusterPlace(other)}, ${other.recordCount} zázn.)</span>
                   <span class="ml-1 px-1.5 py-0.2 rounded text-[10px] font-bold ${pair.relationType === 'homonym_generation' ? 'bg-purple-100 text-purple-900' : 'bg-amber-200 text-amber-950'}">
                     ${pair.relationType === 'homonym_generation' ? '👨‍👦 Jmenovec (jiná generace)' : `Shoda ${pair.score} %`}
                   </span>
@@ -760,7 +771,7 @@ function renderClusterInspector(clusterId) {
         <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2">
           <select id="manual-merge-target-select" class="flex-1 px-3 py-2 text-xs rounded-xl border border-amber-300 bg-white">
             ${otherClusters.map(o => `
-              <option value="${o.id}">${o.canonicalName} (${o.lifeSpan}) – ${o.primaryLocality} čp. ${o.primaryHouseNumber} [${o.recordCount} zázn.]</option>
+              <option value="${o.id}">${o.canonicalName} (${o.lifeSpan}) – ${formatClusterPlace(o)} [${o.recordCount} zázn.]</option>
             `).join('')}
           </select>
           <button onclick="executeManualMergeFromInspector('${cl.id}')"
@@ -1060,7 +1071,11 @@ let scatterPlotPoints = [];
 
 function getFilteredTypologyPool() {
   const onlyMulti = document.getElementById('typo-only-multi')?.checked;
-  return appState.clusters.filter(c => !onlyMulti || c.recordCount >= 2);
+  return appState.clusters.filter(c =>
+    !c.isHistoricalPreCensus &&
+    (c.firstYear || 1900) >= 1780 &&
+    (!onlyMulti || c.recordCount >= 2)
+  );
 }
 
 function runTypologyClustering() {
@@ -1401,7 +1416,7 @@ function setupTypologyCanvasEvents() {
       tooltip.innerHTML = `
         <div class="font-bold text-amber-300">${hit.cl.canonicalName}</div>
         <div class="text-[11px] text-slate-300">${hit.cl.lifeSpan} • ${hit.cl.recordCount} zázn.</div>
-        <div class="text-[11px] text-white mt-0.5">${hit.cl.housesVisited.join(' ➔ ') || `${hit.cl.primaryLocality} čp. ${hit.cl.primaryHouseNumber}`}</div>
+        <div class="text-[11px] text-white mt-0.5">${formatClusterPlace(hit.cl)}</div>
         <div class="text-[10px] text-amber-200/90 mt-1">${hit.groupLabel}</div>
       `;
     } else {
@@ -2062,7 +2077,7 @@ function extractVisualClusters(nodes, edges) {
       if (n.nodeType === 'house') {
         key = n.id;
         label = n.label;
-      } else if (n.nodeType === 'person' && n.cluster && n.cluster.primaryHouseNumber) {
+      } else if (n.nodeType === 'person' && n.cluster && n.cluster.primaryHouseNumber && n.cluster.primaryHouseNumber !== '-') {
         key = `house_${n.cluster.primaryLocality || 'dl'}_cp${n.cluster.primaryHouseNumber}`;
         label = `${n.cluster.primaryLocality || 'Dlouhomilov'} čp. ${n.cluster.primaryHouseNumber}`;
       }

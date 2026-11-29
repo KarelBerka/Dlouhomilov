@@ -1,6 +1,6 @@
 ---
 name: scitani-1921-dlouhomilov
-description: Metodika a automatizovaný workflow pro systematické zpracování sčítacích operátů z roku 1921 (ZAO Opava, inv. č. 1863, fascikl 3) pro obec Dlouhomilov a osadu Medelské. Zahrnuje stahování Zoomify dlaždic, archivní ukládání, generování webových náhledů, transkripci obyvatel, aktualizaci data/houses.js, rebuild rejstříku obyvatel a publikaci na GitHub.
+description: Metodika a automatizovaný workflow pro systematické zpracování sčítacích operátů z roku 1921 (ZAO Opava, inv. č. 1863, fascikl 3) i navazujících operátů 1857–1910 pro Dlouhomilov, osadu Medelské a Benkov. Zahrnuje šetrné stahování Zoomify dlaždic se sdílenou ochranou proti blokaci ZAO Opava (zao_rate_guard), archivní ukládání, generování webových náhledů, transkripci obyvatel, aktualizaci data/houses.js, rebuild rejstříku obyvatel a publikaci na GitHub.
 ---
 
 # Sčítání lidu 1921 – Metodika zpracování operátů (Dlouhomilov a Medelské)
@@ -40,15 +40,31 @@ Při obdržení Zoomify URL provede agent následující sekvenci operací:
 ### Krok 1: Bezpečné a šetrné stažení master scanu (Full resolution)
 * **Pravidlo nulového scrapingu a ochrany archivu:**
   * Nikdy nesahat skriptem na webové rozhraní `digi.archives.cz` a nikdy nespouštět paralelní smyčky ani dávky přes celé svazky.
-  * **Omezení ZAO Opava (od 11/2026):** Archiv hlídá rychlé dotazy a má denní limit (cca **50 snímků/den**). Pokud server vrátí HTTP `403`, `429`, `503` nebo `404` či hlášku „Access blocked“ / „Server Exception“, **okamžitě skončit**, blokaci neobcházet a ten den už z ZAO Opava nestahovat. *(Pozn.: „Server Exception“ hned po CAPTCHA limit není – stačí znovu otevřít `https://digi.archives.cz/da/`).*
-  * Před stažením vždy ověřit, zda už scan není v `pracovni/` nebo v archivu (stejný snímek nestahovat dvakrát).
+  * **Sdílený stav a zámek přes Dropbox (`pracovni/zao_images_state.json` & `pracovni/zao_rate_guard.py`):**
+    * Tento soubor a hlídač se synchronizují přes Dropbox a platí pro **oba počítače i všechny souběžné konverzace** (sčítání 1857–1921 i matriky).
+    * Před **každým** dotazem na `digi.archives.cz` nebo `images.archives.cz` (z Pythonu i z prohlížeče) nejdříve spusť `python -X utf8 pracovni/zao_rate_guard.py status`.
+    * Pokud je nastaveno `blocked_since`, **OKAMŽITĚ ZASTAV** a na servery ZAO Opava vůbec nesahej, dokud uživatel ručně v prohlížeči neověří, že se zase zobrazují skutečné archivní skeny (teprve pak stav vyčisti přes `python -X utf8 pracovni/zao_rate_guard.py clear-block` nebo přepínač `--clear-block`).
+    * Před dávkou v prohlížeči (`showZoomify`) uzamkni sdílený stav příkazem `python -X utf8 pracovni/zao_rate_guard.py acquire --label "browser_<celek>"` a po skončení nebo přerušení jej uvolni příkazem `python -X utf8 pracovni/zao_rate_guard.py release`.
+  * **Přísný zákaz souběhu (pravidlo jediné větve napříč počítači i konverzacemi):**
+    * Proti `images.archives.cz` smí vždy běžet jen **jedna jediná větev** – **NIKDY** nespouštět souběžně Python downloader (`dlouhomilov_zoomify.py` / `*_stahni.py`) a prohlížeč (`showZoomify`), protože každé otevření `showZoomify` odesílá ~25–30 dlaždicových požadavků na tutéž doménu `images.archives.cz`!
+    * **NIKDY** nestahovat souběžně sčítání a matriky, ani ze dvou počítačů za stejnou veřejnou IP adresou.
+  * **Rozpoznání blokace `DOČASNĚ BLOKOVÁNO / TEMP BLOCKED` (poučení z 23. 11. 2026):**
+    * Při přetížení IP adresy vrací `images.archives.cz` na `ImageProperties.xml` chybu **`HTTP 404 Not Found`**, zatímco na dlaždice `TileGroup*/*.jpg` vrací **`HTTP 200`** s růžovým zástupným obrázkem *„DOČASNĚ BLOKOVÁNO / TEMP BLOCKED“* (`10 347 B`, SHA-256 `21a22bc28529c2769f62c8925a8c8331d09909a7b1212e4f36b3afdaee3b7f6c`).
+    * **Povinné Fail-Fast pravidlo pro browser subagenta:** Jakmile na screenshotu **1. snímku** uvidíš růžové dlaždice `DOČASNĚ BLOKOVÁNO` / `TEMP BLOCKED`, **OKAMŽITĚ ZASTAV už na 1. snímku**, i když síťové požadavky hlásí `HTTP 200` a `digi.archives.cz` vrací platná UUID! Blokaci ihned zapiš příkazem `python -X utf8 pracovni/zao_rate_guard.py set-block --reason "DOČASNĚ BLOKOVÁNO v prohlížeči"`, aby druhý počítač nepokračoval.
+    * Při projevu Radware ochrany (`validate.perfdrive.com`, `/da/human/challenge`, `HTTP 403`, `429`, `503`, `404` na `ImageProperties.xml` či „Access blocked“) **okamžitě zastav** — CAPTCHA řeší výhradně uživatel v okně prohlížeče, agent ji nikdy nesmí obcházet, odklikávat ani čekat na vypršení. *(Pozn.: Jednorázová „Server Exception“ na `digi.archives.cz` bez CAPTCHA limit není – stačí dvoukrokově znovu otevřít `permalink` -> `entityDetail`.)*
+  * **Šetrné objemy a pauzy:**
+    * 1 sčítací snímek v rozlišení `red=1` (`~3277×2186 px`) = **`~118` HTTP požadavků** na `images.archives.cz` (masivní jednodenní dávky typu 800 snímků/den = ~95 000 požadavků vedou k IP blokaci).
+    * Výchozí tempo skriptu `dlouhomilov_zoomify.py` je **`--delay 0.60`** s/dlaždici, v hromadných skriptech `*_stahni.py` pak **`--delay 0.75`** s/dlaždici a pauza **`35 s`** mezi snímky (`SCAN_PAUSE_SEC = 35`).
+    * Společný denní strop pro oba počítače a všechny operáty je **`50–80` snímků/den** (hlídáno automaticky přes `pracovni/zao_images_state.json`, výchozí `--daily-limit 80`).
+    * V prohlížeči při extrakci URL přes `showZoomify`: maximálně 1 navigace na krok s čekáním **`20 s`** před `page.goto(...)` (reálný rozestup ~35–45 s) a max. dávky po `25` snímcích.
+  * Před stažením vždy ověřit, zda už scan není v `pracovni/`, `scitani_*/` nebo v rodokmenovém archivu (stejný snímek nestahovat dvakrát).
 * **Cesta A – šetrný Zoomify skript (pokud máš `zoomifyImgPath`):**
-  * Nástroj: `pracovni/scitani_1921/dlouhomilov_zoomify.py` (sekvenční stahování s prodlevou `--delay 0.15`, povinný `'Referer': 'https://digi.archives.cz/'`, automatické rozdělení `--split` a případné zesílení `--enhance`).
+  * Nástroj: `pracovni/scitani_1921/dlouhomilov_zoomify.py` (sekvenční stahování s výchozí prodlevou `--delay 0.60`, sdíleným hlídačem `pracovni/zao_rate_guard.py`, povinným `'Referer': 'https://digi.archives.cz/'`, detekcí `TEMP BLOCKED` přes SHA-256, automatickým rozdělením `--split` a případným zesílením `--enhance`).
   * Příkaz:
     ```powershell
     python -X utf8 pracovni/scitani_1921/dlouhomilov_zoomify.py <URL> 1 temp_inspect.jpg --split
     ```
-    *(Úroveň přiblížení `1` odpovídá plnému rozlišení, obvykle 3127 × 2186 px. Pro vybledlé tužkové poznámky přidej `--enhance`.)*
+    *(Úroveň přiblížení `1` odpovídá plnému rozlišení sčítání, obvykle 3127 × 2186 px. Pro vybledlé tužkové poznámky přidej `--enhance`.)*
 * **Cesta B – záložní postup přes prohlížeč (když ZAO Opava skript odmítá):**
   * V prohlížeči otevřít snímek přímou adresou `/da/showZoomifySeparate?imageNumberSeparate=N&myEntityUuid=<entita>&myImageUuid=<uuid>` (pauza min. **5 s** mezi snímky, žádné `fetch` smyčky) a uložit snímek tlačítkem stažení v prohlížeči (nebo zachytit načtené dlaždice v Playwrightu bez dotazů navíc), poté nad uloženým souborem spustit `--split [--enhance]`.
   * **Záloha FamilySearch:** Matriky a pozemkové knihy ZAO Opava jsou i na FamilySearch v plném rozlišení bez CAPTCHA (párování přes `vol. NNNN` = inv. č. ZAO; **pozor na posun čísel snímků**, vždy ověřit podle folia, roku a jmen).

@@ -4,9 +4,10 @@
  */
 const censusLinksData = {
   "version": "v2",
-  "generatedAt": "2026-11-23T19:37:59.526Z",
+  "generatedAt": "2026-11-23T22:34:46.739Z",
   "stats": {
-    "linkedPeopleCount": 1328,
+    "linkedPeopleCount": 1327,
+    "historicalProfilesCount": 26,
     "linkedRecordsCount": 3636,
     "threePlusCount": 624,
     "movedHousesCount": 540,
@@ -16,6 +17,9 @@ const censusLinksData = {
     {
       "id": "p_josef_dvorak_1857",
       "isVerifiedProfile": true,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "Dlouhomilov • čp. 22",
       "name": "Josef Dvořák st.",
       "variantNames": [
         "Josef Dvořák st.",
@@ -92,53 +96,53 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_21",
-          "type": "Matrika / Archiv (Narození)",
+          "id": "mat_50",
+          "type": "Narození (1857)",
           "recordKind": "birth",
           "year": 1857,
-          "date": "1857",
-          "place": "Dlouhomilov čp. 22",
+          "date": "9. února 1857",
+          "place": "Temenice čp. 35 (u Šumperka)",
           "description": "Narozen v Temenici čp. 35 jako syn sedláka Josefa Dvořáka (*1816) a Anny roz. Dvořákové (*1828).",
-          "source": "Matriky / Archivy (ZAO Opava)",
+          "source": "ZAO Opava, Sbírka matrik, farnost Šumperk (Temenice), sign. Šu XVI 13, snímek 160.",
           "archiveUrl": null,
           "scanFile": null,
           "scanTitle": "Narození – Josef Dvořák st. (1857)"
         },
         {
-          "id": "mat_22",
-          "type": "Matrika / Archiv (Sňatek)",
+          "id": "mat_51",
+          "type": "Sňatek (1878)",
           "recordKind": "marriage",
           "year": 1878,
-          "date": "1857",
-          "place": "Dlouhomilov čp. 22",
+          "date": "29. července 1878",
+          "place": "Dlouhomilov (čp. 22 a čp. 24)",
           "description": "Dvojitá svatba v Dlouhomilově: Josef Dvořák (*1857) si bere Annu Kouřilovou (*1857) z čp. 24 a jeho bratr Karel si bere její sestru Ludmilu.",
-          "source": "Matriky / Archivy (ZAO Opava)",
+          "source": "ZAO Opava, Sbírka matrik, farnost Dlouhomilov, sign. Zá II 5 (O), snímek 30.",
           "archiveUrl": null,
           "scanFile": null,
           "scanTitle": "Sňatek – Josef Dvořák st. (1878)"
         },
         {
-          "id": "mat_23",
-          "type": "Matrika / Archiv (Gruntovní kniha)",
+          "id": "mat_52",
+          "type": "Gruntovní kniha (1879)",
           "recordKind": "land_record",
           "year": 1879,
-          "date": "1857",
+          "date": "8. května 1879 / vklad 2. března 1880",
           "place": "Dlouhomilov čp. 22",
           "description": "Postupní smlouvou s otcem Josefem Dvořákem (*1816) nabývají spoluvlastnictví gruntu čp. 22 v ceně 6500 fl. ö.W. (včetně pozemku/domku Haltýř fol. 123) po jedné polovině Josef Dvořák (*1857) a Anna roz. Kouřilová (*1857), se zajištěním odbytného 3000 fl. ö.W. a výměnku pro rodiče.",
-          "source": "Matriky / Archivy (ZAO Opava)",
+          "source": "ZAO Opava – pobočka Olomouc, fond Velkostatek Zábřeh (NAD 1549), Gruntovní kniha inv. č. 207, fol. 275v (sn. 123).",
           "archiveUrl": null,
           "scanFile": "assets/archives/gruntovnice/zao_gk_inv207_sn123_cp22_josef_anna_dvorak_1879.jpg",
           "scanTitle": "Pozemková kniha Dlouhomilov (inv. 207, sn. 123) – převod na Josefa a Annu Dvořákovy 1879/1880"
         },
         {
-          "id": "mat_24",
-          "type": "Matrika / Archiv (Úmrtí)",
+          "id": "mat_53",
+          "type": "Úmrtí (1940)",
           "recordKind": "death",
           "year": 1940,
-          "date": "1857",
+          "date": "10. července 1940",
           "place": "Dlouhomilov čp. 22",
           "description": "Zemřel na čp. 22 jako selský výměnkář ve věku 83 let, 5 měsíců a 1 dne.",
-          "source": "Matriky / Archivy (ZAO Opava)",
+          "source": "ZAO Opava, Sbírka matrik, farnost Dlouhomilov, sign. Zá II 10 (Z 1930–1949), snímek 178.",
           "archiveUrl": null,
           "scanFile": null,
           "scanTitle": "Úmrtí – Josef Dvořák st. (1940)"
@@ -148,6 +152,9 @@ const censusLinksData = {
     {
       "id": "p_anna_dvorakova_1857",
       "isVerifiedProfile": true,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "Dlouhomilov • čp. 22",
       "name": "Anna Dvořáková (roz. Kouřilová)",
       "variantNames": [
         "Anna Dvořáková (roz. Kouřilová)",
@@ -223,33 +230,33 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_25",
-          "type": "Matrika / Archiv (Narození)",
+          "id": "mat_54",
+          "type": "Narození (1857)",
           "recordKind": "birth",
           "year": 1857,
-          "date": "1857",
-          "place": "Dlouhomilov čp. 22",
+          "date": "9. prosince 1857",
+          "place": "Dlouhomilov čp. 24",
           "description": "Narozena na čp. 24 jako dcera dědičného sedláka Františka Kouřila a Mariany roz. Vlčkové.",
-          "source": "Matriky / Archivy (ZAO Opava)",
+          "source": "ZAO Opava, Sbírka matrik, farnost Dlouhomilov, sign. Zá II 2 (N 1856–1864), snímek 12.",
           "archiveUrl": null,
           "scanFile": null,
           "scanTitle": "Narození – Anna Dvořáková (roz. Kouřilová) (1857)"
         },
         {
-          "id": "mat_26",
-          "type": "Matrika / Archiv (Sňatek)",
+          "id": "mat_55",
+          "type": "Sňatek (1878)",
           "recordKind": "marriage",
           "year": 1878,
-          "date": "1857",
-          "place": "Dlouhomilov čp. 22",
+          "date": "29. července 1878",
+          "place": "Dlouhomilov (čp. 24 a čp. 22)",
           "description": "Dvojitá svatba sester Anny a Ludmily Kouřilových z čp. 24 s bratry Josefem a Karlem Dvořákovými z čp. 22.",
-          "source": "Matriky / Archivy (ZAO Opava)",
+          "source": "ZAO Opava, Sbírka matrik, farnost Dlouhomilov, sign. Zá II 5 (O), snímek 30.",
           "archiveUrl": null,
           "scanFile": null,
           "scanTitle": "Sňatek – Anna Dvořáková (roz. Kouřilová) (1878)"
         },
         {
-          "id": "mat_121",
+          "id": "mat_141",
           "type": "Matrika oddaných (1878)",
           "recordKind": "marriage",
           "year": 1878,
@@ -262,20 +269,20 @@ const censusLinksData = {
           "scanTitle": "Matrika oddaných (1878) – Anna Kouřilová (Dlouhomilov čp. 22)"
         },
         {
-          "id": "mat_27",
-          "type": "Matrika / Archiv (Gruntovní kniha)",
+          "id": "mat_56",
+          "type": "Gruntovní kniha (1879)",
           "recordKind": "land_record",
           "year": 1879,
-          "date": "1857",
+          "date": "8. května 1879 / vklad 2. března 1880",
           "place": "Dlouhomilov čp. 22",
           "description": "Postupní smlouvou s Josefem Dvořákem (*1816) nabývají spoluvlastnické právo na grunt čp. 22 (6500 fl. ö.W. vč. Haltýře) po jedné polovině Josef Dvořák (*1857) a Anna roz. Kouřilová (*1857).",
-          "source": "Matriky / Archivy (ZAO Opava)",
+          "source": "ZAO Opava – pobočka Olomouc, fond Velkostatek Zábřeh (NAD 1549), Gruntovní kniha inv. č. 207, fol. 275v (sn. 123).",
           "archiveUrl": null,
           "scanFile": "assets/archives/gruntovnice/zao_gk_inv207_sn123_cp22_josef_anna_dvorak_1879.jpg",
           "scanTitle": "Pozemková kniha Dlouhomilov (inv. 207, sn. 123) – spoluvlastnictví čp. 22 (1879/1880)"
         },
         {
-          "id": "mat_122",
+          "id": "mat_142",
           "type": "Matrika oddaných (1879)",
           "recordKind": "marriage",
           "year": 1879,
@@ -288,14 +295,14 @@ const censusLinksData = {
           "scanTitle": "Pozemková kniha (inv. 207, fol. 275v / sn. 123) – Převod na Josefa a Annu Dvořákovy 1879/1880"
         },
         {
-          "id": "mat_28",
-          "type": "Matrika / Archiv (Úmrtí)",
+          "id": "mat_57",
+          "type": "Úmrtí (1949)",
           "recordKind": "death",
           "year": 1949,
-          "date": "1857",
+          "date": "29. května 1949",
           "place": "Dlouhomilov čp. 22",
           "description": "Zemřela na čp. 22 jako rolnice-výměnice, vdova po Josefu Dvořákovi, v požehnaném věku 91 let, 5 měsíců a 20 dnů.",
-          "source": "Matriky / Archivy (ZAO Opava)",
+          "source": "ZAO Opava, Sbírka matrik, farnost Dlouhomilov, sign. Zá II 10 (Z 1930–1949), snímek 198 (rejstřík sn. 219).",
           "archiveUrl": null,
           "scanFile": null,
           "scanTitle": "Úmrtí – Anna Dvořáková (roz. Kouřilová) (1949)"
@@ -305,6 +312,9 @@ const censusLinksData = {
     {
       "id": "p_karel_dvorak_1880",
       "isVerifiedProfile": true,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "Dlouhomilov • čp. 22",
       "name": "Karel Dvořák",
       "variantNames": [
         "Karel Dvořák"
@@ -368,27 +378,27 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_29",
-          "type": "Matrika / Archiv (Narození)",
+          "id": "mat_61",
+          "type": "Narození (1880)",
           "recordKind": "birth",
           "year": 1880,
-          "date": "1880",
+          "date": "7. listopadu 1880",
           "place": "Dlouhomilov čp. 22",
           "description": "Narozen na čp. 22 jako syn sedláka Josefa Dvořáka a Anny roz. Kouřilové; ve sčítání z 31. 12. 1880 je zapsán jako dvouměsíční kojenec.",
-          "source": "Matriky / Archivy (ZAO Opava)",
+          "source": "ZAO Opava, Sčítání lidu 1880, karton 330, arch čp. 22.",
           "archiveUrl": null,
           "scanFile": "assets/archives/cp22/1880-Dlouhomilov_22-a.jpg",
           "scanTitle": "Sčítací arch 1880 – kojenec Karel Dvořák (*7. 11. 1880)"
         },
         {
-          "id": "mat_30",
-          "type": "Matrika / Archiv (Úmrtí)",
+          "id": "mat_62",
+          "type": "Úmrtí (1942)",
           "recordKind": "death",
           "year": 1942,
-          "date": "1880",
+          "date": "5. května 1942",
           "place": "Dlouhomilov čp. 22",
           "description": "Zemřel na čp. 22 jako rolník ve věku 61 let, 5 měsíců a 28 dnů (sezdán 13. 9. 1919).",
-          "source": "Matriky / Archivy (ZAO Opava)",
+          "source": "ZAO Opava, Sbírka matrik, farnost Dlouhomilov, sign. Zá II 10 (Z 1930–1949), snímek 181 (rejstřík sn. 219).",
           "archiveUrl": null,
           "scanFile": null,
           "scanTitle": "Úmrtí – Karel Dvořák (1942)"
@@ -398,6 +408,9 @@ const censusLinksData = {
     {
       "id": "p_josef_dvorak_1877",
       "isVerifiedProfile": true,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "Dlouhomilov • čp. 29",
       "name": "Josef Dvořák",
       "variantNames": [
         "Josef Dvořák",
@@ -460,40 +473,40 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_10",
-          "type": "Matrika / Archiv (Narození)",
+          "id": "mat_58",
+          "type": "Narození (1879)",
           "recordKind": "birth",
           "year": 1879,
-          "date": "1879",
-          "place": "Dlouhomilov čp. 29",
+          "date": "3. června 1879",
+          "place": "Dlouhomilov čp. 22",
           "description": "Narození a křest v Dlouhomilově.",
-          "source": "Matriky / Archivy (ZAO Opava)",
+          "source": "ZAO, matrika narozených Dlouhomilov, sign. Zá II 3, fol. 63 (zobrazený snímek je jen stránka rejstříku).",
           "archiveUrl": null,
           "scanFile": "assets/archives/matriky/N_inv_c_8361_sig_Za_II_3_1864_-_1890_Dlouhomilov-_Horni_Olesna-_Dolni_Olesna_0287.jpg",
           "scanTitle": "Rejstřík narozených Zá II 3 (písmeno D)"
         },
         {
-          "id": "mat_11",
-          "type": "Matrika / Archiv (Sňatek)",
+          "id": "mat_59",
+          "type": "Sňatek (1907)",
           "recordKind": "marriage",
           "year": 1907,
-          "date": "1879",
-          "place": "Dlouhomilov čp. 29",
+          "date": "15. července 1907",
+          "place": "Dlouhomilov",
           "description": "Sňatek s Amálií Motykovou (* 18. 7. 1888 Bludov), bytem v Dlouhomilově čp. 29; oddával Alois Dvořák, farář na odpočinku.",
-          "source": "Matriky / Archivy (ZAO Opava)",
+          "source": "ZAO, matrika oddaných Dlouhomilov, sign. Zá II 7, sn. 38 (zobrazený snímek je jen stránka rejstříku).",
           "archiveUrl": null,
           "scanFile": "assets/archives/matriky/O-_I-O-_Z-_I-Z_inv_c_11248_sig_Za_II_7_1889_-_1929_Dlouhomilov-_Horni_Olesna-_Dolni_Olesna_0342.jpg",
           "scanTitle": "Rejstřík Zá II 7 (písmeno D)"
         },
         {
-          "id": "mat_12",
-          "type": "Matrika / Archiv (Úmrtí)",
+          "id": "mat_60",
+          "type": "Úmrtí (1938)",
           "recordKind": "death",
           "year": 1938,
-          "date": "1879",
+          "date": "8. září 1938",
           "place": "Dlouhomilov čp. 29",
           "description": "Úmrtí hospodáře Josefa Dvořáka na usedlosti čp. 29 ve věku 59 let, 3 měsíců a 5 dnů (syn Josefa Dvořáka, rolníka v Dlouhomilově čp. 22, a Anny roz. Kouřilové; sezdán 15. 7. 1907).",
-          "source": "Matriky / Archivy (ZAO Opava)",
+          "source": "ZAO Opava, Sbírka matrik, farnost Dlouhomilov, sign. Zá II 10 (Z 1930–1949), snímek 175 (rejstřík sn. 219).",
           "archiveUrl": null,
           "scanFile": null,
           "scanTitle": "Úmrtí – Josef Dvořák (1938)"
@@ -503,6 +516,9 @@ const censusLinksData = {
     {
       "id": "p_alois_dvorak_1830",
       "isVerifiedProfile": true,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "Dlouhomilov • čp. 29",
       "name": "Alois Dvořák",
       "variantNames": [
         "Alois Dvořák",
@@ -566,40 +582,40 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_1",
-          "type": "Matrika / Archiv (Narození)",
+          "id": "mat_45",
+          "type": "Narození (1830)",
           "recordKind": "birth",
           "year": 1830,
-          "date": "1830",
+          "date": "2. září 1830",
           "place": "Dlouhomilov čp. 29",
           "description": "Narození a křest v kostele Všech svatých v Dlouhomilově. Otec Johann Dvořák (sedlák), matka Elisabeth roz. Frank. | Překlad: Dne 2. září 1830 narozen a pokřtěn: Alois. Náboženství: katolické, pohlaví: mužské, lože manželské. Otec: Jan (Johann) Dvořák, zdejší sedlák. Matka: Alžběta, dcera Jiřího Franka, chalupníka z Dlouhomilova.",
-          "source": "Matriky / Archivy (ZAO Opava)",
+          "source": "Farní úřad Dlouhomilov, Kniha narozených 1786–1855, inv. č. 8359, sign. Zá II 1, ZAO.",
           "archiveUrl": null,
           "scanFile": "assets/archives/matriky/N_inv_c_8359_sig_Za_II_1_1786_-_1855_Dlouhomilov-_Horni_Olesna-_Dolni_Olesna_0062.jpg",
           "scanTitle": "Matrika narozených (1830) – křest Aloise Dvořáka"
         },
         {
-          "id": "mat_2",
-          "type": "Matrika / Archiv (Sňatek)",
+          "id": "mat_46",
+          "type": "Sňatek (1858)",
           "recordKind": "marriage",
           "year": 1858,
-          "date": "1830",
-          "place": "Dlouhomilov čp. 29",
+          "date": "kolem 1858",
+          "place": "Dlouhomilov",
           "description": "Sňatek s Magdalenou (*1830).",
-          "source": "Matriky / Archivy (ZAO Opava)",
+          "source": "Farní matrika oddaných Dlouhomilov.",
           "archiveUrl": null,
           "scanFile": null,
           "scanTitle": "Sňatek – Alois Dvořák (cca 1858)"
         },
         {
-          "id": "mat_3",
-          "type": "Matrika / Archiv (Úmrtí)",
+          "id": "mat_47",
+          "type": "Úmrtí (1908)",
           "recordKind": "death",
           "year": 1908,
-          "date": "1830",
+          "date": "14. října 1908",
           "place": "Dlouhomilov čp. 29",
           "description": "Úmrtí ve věku 78 let na sešlost věkem. Pohřben na místním hřbitově u kostela Všech svatých. | Překlad: Zemřel 14. října 1908, pohřben 16. října. Alois Dvořák, výměnkář a bývalý sedlák v Dlouhomilově čp. 29, manželský syn Jana Dvořáka, sedláka v Dlouhomilově. Příčina úmrtí: sešlost věkem (Altersschwäche).",
-          "source": "Matriky / Archivy (ZAO Opava)",
+          "source": "Farní úřad Dlouhomilov, Kniha zemřelých 1889–1929, inv. č. 11248, sign. Zá II 7, ZAO.",
           "archiveUrl": null,
           "scanFile": "assets/archives/matriky/O-_I-O-_Z-_I-Z_inv_c_11248_sig_Za_II_7_1889_-_1929_Dlouhomilov-_Horni_Olesna-_Dolni_Olesna_0342.jpg",
           "scanTitle": "Kniha zemřelých (1908) – úmrtní zápis Aloise Dvořáka"
@@ -609,6 +625,9 @@ const censusLinksData = {
     {
       "id": "p_amalie_dvorakova_1878",
       "isVerifiedProfile": true,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "Dlouhomilov • čp. 29",
       "name": "Amalie Dvořáková (roz. Motyková)",
       "variantNames": [
         "Amalie Dvořáková (roz. Motyková)",
@@ -669,20 +688,20 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_13",
-          "type": "Matrika / Archiv (Narození)",
+          "id": "mat_63",
+          "type": "Narození (1888)",
           "recordKind": "birth",
           "year": 1888,
-          "date": "1888",
-          "place": "Dlouhomilov čp. 29",
+          "date": "18. července 1888",
+          "place": "Bludov čp. 224",
           "description": "Narozena v Bludově jako dcera koláře Antonína Motyky a Amálie roz. Dvořákové.",
-          "source": "Matriky / Archivy (ZAO Opava)",
+          "source": "ZAO, matrika narozených Bludov 1888 (inv. č. 8055), str. 48.",
           "archiveUrl": null,
           "scanFile": null,
           "scanTitle": "Narození – Amalie Dvořáková (roz. Motyková) (1888)"
         },
         {
-          "id": "mat_44",
+          "id": "mat_75",
           "type": "Matrika oddaných (1907)",
           "recordKind": "marriage",
           "year": 1907,
@@ -699,6 +718,9 @@ const censusLinksData = {
     {
       "id": "p_dr_jan_dvorak_1826",
       "isVerifiedProfile": true,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "Dlouhomilov • čp. 29",
       "name": "JUDr. Jan Dvořák",
       "variantNames": [
         "JUDr. Jan Dvořák",
@@ -748,14 +770,14 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_7",
-          "type": "Matrika / Archiv (Narození)",
+          "id": "mat_44",
+          "type": "Narození (1826)",
           "recordKind": "birth",
           "year": 1826,
-          "date": "1826",
+          "date": "29. března 1826",
           "place": "Dlouhomilov čp. 29",
           "description": "Narození na gruntě čp. 29.",
-          "source": "Matriky / Archivy (ZAO Opava)",
+          "source": "Farní matrika Dlouhomilov, ZAO.",
           "archiveUrl": null,
           "scanFile": "assets/archives/matriky/N_inv_c_8359_sig_Za_II_1_1786_-_1855_Dlouhomilov-_Horni_Olesna-_Dolni_Olesna_0062.jpg",
           "scanTitle": "Křestní zápis Jana Dvořáka"
@@ -765,6 +787,9 @@ const censusLinksData = {
     {
       "id": "p_karel_dvorak_1839",
       "isVerifiedProfile": true,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "Dlouhomilov • čp. 29",
       "name": "Karel Dvořák",
       "variantNames": [
         "Karel Dvořák",
@@ -822,27 +847,27 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_8",
-          "type": "Matrika / Archiv (Narození)",
+          "id": "mat_48",
+          "type": "Narození (1839)",
           "recordKind": "birth",
           "year": 1839,
-          "date": "1839",
+          "date": "3. července 1839",
           "place": "Dlouhomilov čp. 29",
           "description": "Narození na gruntě čp. 29. Křestní list přiložen k archiváliím ze 6. 10. 1857.",
-          "source": "Matriky / Archivy (ZAO Opava)",
+          "source": "Farní matrika narozených Dlouhomilov & křestní list.",
           "archiveUrl": null,
           "scanFile": "assets/archives/cp29/su1000_c_pom_411_inv_c_1299_karton_253_null_dlouhomilov_serie_cp_1_80_1857_0119.jpg",
           "scanTitle": "Křestní záznam Karla Dvořáka"
         },
         {
-          "id": "mat_9",
-          "type": "Matrika / Archiv (Gruntovní kniha)",
+          "id": "mat_49",
+          "type": "Gruntovní kniha (1868)",
           "recordKind": "land_record",
           "year": 1868,
-          "date": "1839",
+          "date": "29. srpna 1868 / 8. května 1869",
           "place": "Dlouhomilov čp. 29",
           "description": "Dědictví selského gruntu čp. 29 spolu s činžovní loukou Haltýř v ceně 6000 fl. po otci Johannu Dvořákovi zemřelém 4. 4. 1868 (zmiňuje sourozence Johanna, Annu, Mariannu a Terezii; navazující zápůjčky a exekuce z let 1873–1878).",
-          "source": "Matriky / Archivy (ZAO Opava)",
+          "source": "ZAO Opava – pobočka Olomouc, fond Velkostatek Zábřeh (NAD 1549), Gruntovní kniha inv. č. 207, fol. 131v–133 (sn. 67–68).",
           "archiveUrl": null,
           "scanFile": "assets/archives/gruntovnice/zao_gk_inv207_sn067_cp29_karl_dvorak_1868.jpg",
           "scanTitle": "Pozemková kniha Dlouhomilov (inv. 207, sn. 67) – odevzdací listina Karla Dvořáka 1868/1869"
@@ -852,6 +877,9 @@ const censusLinksData = {
     {
       "id": "p_petr_dvorak_1793",
       "isVerifiedProfile": true,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "Dlouhomilov • čp. 22",
       "name": "Petr Dvořák",
       "variantNames": [
         "Petr Dvořák",
@@ -910,46 +938,46 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_16",
-          "type": "Matrika / Archiv (Křest otce)",
+          "id": "mat_36",
+          "type": "Křest otce (1763)",
           "recordKind": "land_record",
           "year": 1763,
-          "date": "1793",
-          "place": "Dlouhomilov čp. 22",
+          "date": "9. září 1763",
+          "place": "Dlouhomilov (farnost Rohle)",
           "description": "Matrika narozených farnosti Rohle (sn. 207, pag. 405): pokřtěn Paulus, syn sedláka Pavla Dvořáka st. („Paulus Dworžak rusticus Dlomilovio“) a jeho manželky Barbory — přímý doklad opravující starší domněnku o otcovství Jiřího Dvořáka. | Překlad: V září 1763, dne 9.: Křtící velebníček pan farář. Pokřtěný: Pavel. Rodiče: Pavel Dvořák, sedlák v Dlouhomilově, a Barbora. Kmotři: Václav [...] a Marina, manželka [Jiřího?] Dvořáka, sedláka v Dlouhomilově.",
-          "source": "Matriky / Archivy (ZAO Opava)",
-          "archiveUrl": null,
+          "source": "ZAO Opava – pobočka Olomouc, Sbírka matrik, farnost Rohle, sign. Zá VIII 1 (inv. č. 8409), sn. 207, pag. 405 (index Zá VIII 14 fol. 405).",
+          "archiveUrl": "https://digi.archives.cz/da/permalink?xid=be97b69a-f13c-102f-8255-0050568c0263",
           "scanFile": "assets/archives/zao_matriky_pred1786/zao_rohle_zaVIII1_p405_1763_pavel_dvorak.jpg",
           "scanTitle": "Rohle Zá VIII 1 (pag. 405, 9. 9. 1763) – křest Pavla Dvořáka, syna Pavla a Barbory"
         },
         {
-          "id": "mat_17",
-          "type": "Matrika / Archiv (Narození)",
+          "id": "mat_37",
+          "type": "Narození (1793)",
           "recordKind": "birth",
           "year": 1793,
-          "date": "1793",
+          "date": "kolem 1793",
           "place": "Dlouhomilov čp. 22",
           "description": "Narozen v Dlouhomilově čp. 22 jako syn sedláka Pavla Dvořáka (* 9. 9. 1763) a Mariny roz. Weinlichové.",
-          "source": "Matriky / Archivy (ZAO Opava)",
+          "source": "Farní matrika Dlouhomilov & sčítací operáty 1857 a 1869.",
           "archiveUrl": null,
           "scanFile": null,
           "scanTitle": "Narození – Petr Dvořák (1793)"
         },
         {
-          "id": "mat_18",
-          "type": "Matrika / Archiv (Gruntovní kniha)",
+          "id": "mat_38",
+          "type": "Gruntovní kniha (1818)",
           "recordKind": "land_record",
           "year": 1818,
-          "date": "1793",
+          "date": "1. května / 8. srpna 1818",
           "place": "Dlouhomilov čp. 22",
           "description": "Koupě selského gruntu čp. 22 od otce Pavla Dvořáka za 2500 fl. W.W. (330 fl. hotově, 300 fl. sirotčí dluh, 870 fl. po vkladu, 1000 fl. v deseti splátkách po 100 fl. v letech 1819–1828; Urkundenbuch N. I. Fol. 170).",
-          "source": "Matriky / Archivy (ZAO Opava)",
+          "source": "ZAO Opava – pobočka Olomouc, fond Velkostatek Zábřeh (NAD 1549), Gruntovní kniha inv. č. 207, fol. 274–274v (sn. 121–122).",
           "archiveUrl": null,
           "scanFile": "assets/archives/gruntovnice/zao_gk_inv207_sn121_cp22_petr_dvorak_1818.jpg",
           "scanTitle": "Pozemková kniha Dlouhomilov (inv. 207, sn. 121) – koupě Petra Dvořáka 1818"
         },
         {
-          "id": "mat_118",
+          "id": "mat_138",
           "type": "Katastr / Gruntovnice (1834)",
           "recordKind": "land_record",
           "year": 1834,
@@ -962,27 +990,27 @@ const censusLinksData = {
           "scanTitle": "Katastr / Gruntovnice (1834) – Petr Dvořák (Dlouhomilov čp. 22)"
         },
         {
-          "id": "mat_19",
-          "type": "Matrika / Archiv (Gruntovní kniha)",
+          "id": "mat_39",
+          "type": "Gruntovní kniha (1847)",
           "recordKind": "land_record",
           "year": 1847,
-          "date": "1793",
+          "date": "7. ledna 1847 / 1851 / 1855",
           "place": "Dlouhomilov čp. 22",
           "description": "Prodej usedlosti synu Josefu Dvořákovi (*1816) za 2400 fl. C.M. (podíly bratru Johannovi 1600 fl., otci Petrovi 400 fl., Anně Dvořákové 400 fl. a výměnek strýci Ignáci). Odevzdací listina ze 31. 1. 1851 po 1. manželce Anně († 12. 12. 1850) převádí její podíl 400 fl. C.M. na syna Josefa; 14. 3. / 5. 4. 1855 vložena svatební smlouva s 2. manželkou Annou.",
-          "source": "Matriky / Archivy (ZAO Opava)",
+          "source": "ZAO Opava – pobočka Olomouc, fond Velkostatek Zábřeh (NAD 1549), Gruntovní kniha inv. č. 207, fol. 274v–275 (sn. 122).",
           "archiveUrl": null,
           "scanFile": "assets/archives/gruntovnice/zao_gk_inv207_sn122_cp22_josef_dvorak_1847_anna_1850.jpg",
           "scanTitle": "Pozemková kniha Dlouhomilov (inv. 207, sn. 122) – předání 1847, úmrtí Anny 1850 a sňatek 1855"
         },
         {
-          "id": "mat_20",
-          "type": "Matrika / Archiv (Úmrtí)",
+          "id": "mat_40",
+          "type": "Úmrtí (1878)",
           "recordKind": "death",
           "year": 1878,
-          "date": "1793",
+          "date": "9. prosince 1878",
           "place": "Dlouhomilov čp. 22",
           "description": "Zemřel na čp. 22 ve věku 84 let jako výměnkář, syn Pavla Dvořáka a Mariany roz. Weinlichové.",
-          "source": "Matriky / Archivy (ZAO Opava)",
+          "source": "ZAO Opava, Sbírka matrik, farnost Dlouhomilov, sign. Zá II 5 (Z), snímek 147.",
           "archiveUrl": null,
           "scanFile": null,
           "scanTitle": "Úmrtí – Petr Dvořák (1878)"
@@ -992,6 +1020,9 @@ const censusLinksData = {
     {
       "id": "p_johann_dvorak_1795",
       "isVerifiedProfile": true,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "Dlouhomilov • čp. 29",
       "name": "Johann (Jan) Dvořák",
       "variantNames": [
         "Johann (Jan) Dvořák",
@@ -1050,40 +1081,40 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_4",
-          "type": "Matrika / Archiv (Narození)",
+          "id": "mat_41",
+          "type": "Narození (1795)",
           "recordKind": "birth",
           "year": 1795,
-          "date": "1795",
+          "date": "2. srpna 1795",
           "place": "Dlouhomilov čp. 29",
-          "description": "Křestní zápis Johannese Dvořáka (syn hospodáře Jana Dvořáka a Marianny na čp. 29) z konce 18. století v matrice Zá II 1 (farnost Dlouhomilov). Pozn.: Zápis z 2. 8. 1795 na sn. 62 (Zá II 1, N 1786–1855) náleží jinému páru jmenovců — Jiřímu (Georgovi) Dvořákovi, zahradníku z čp. 11/domkáři, a Alžbětě roz. Frankové; přesná identifikace křtu našeho Johanna (*1795, syna Jana a Marianny) vyžaduje přímou kontrolu příslušných listů Zá II 1.",
-          "source": "Matriky / Archivy (ZAO Opava)",
+          "description": "Křestní zápis Johannese Dvořáka (syn hospodáře Jana Dvořáka a Marianny na čp. 29) z konce 18. století v matrice Zá II 1 (farnost Dlouhomilov). Pozn.: Zápis z 2. 8. 1795 na sn. 62 (Zá II 1, N 1786–1855) náleží jinému páru jmenovců — Jiřímu (Georgovi) Dvořákovi, zahradníku/domkáři, a Alžbětě roz. Frankové; přesná identifikace křtu našeho Johanna (*1795, syna Jana a Marianny) vyžaduje přímou kontrolu příslušných listů Zá II 1.",
+          "source": "Farní matrika narozených Dlouhomilov, inv. č. 8359, sign. Zá II 1, ZAO.",
           "archiveUrl": null,
           "scanFile": "assets/archives/matriky/N_inv_c_8359_sig_Za_II_1_1786_-_1855_Dlouhomilov-_Horni_Olesna-_Dolni_Olesna_0062.jpg",
           "scanTitle": "Matrika narozených (1795) – rod Dvořáků"
         },
         {
-          "id": "mat_5",
-          "type": "Matrika / Archiv (Gruntovní kniha)",
+          "id": "mat_42",
+          "type": "Gruntovní kniha (1819)",
           "recordKind": "land_record",
           "year": 1819,
-          "date": "1795",
+          "date": "3. ledna / 9. června 1819",
           "place": "Dlouhomilov čp. 29",
           "description": "Převzetí selského gruntu čp. 29 po † otci Janu Dvořákovi v ceně 2000 fl. W.W. (podíly bratru Petru 1500 fl. a matce Marianně 500 fl.) a svatební smlouva s Elisabeth Frankovou z 8. 1. 1819 / 4. 4. 1820 (2200 fl.). Zemřel 4. dubna 1868.",
-          "source": "Matriky / Archivy (ZAO Opava)",
+          "source": "ZAO Opava – pobočka Olomouc, fond Velkostatek Zábřeh (NAD 1549), Gruntovní kniha inv. č. 207, fol. 126v–127 (sn. 62) a fol. 131v (sn. 67).",
           "archiveUrl": null,
           "scanFile": "assets/archives/gruntovnice/zao_gk_inv207_sn062_cp29_johann_dvorak_1819.jpg",
           "scanTitle": "Pozemková kniha Dlouhomilov (inv. 207, sn. 62) – Johann Dvořák 1819/1820"
         },
         {
-          "id": "mat_6",
-          "type": "Matrika / Archiv (Pozemková kniha / Katastr)",
+          "id": "mat_43",
+          "type": "Pozemková kniha / Katastr (1834)",
           "recordKind": "land_record",
           "year": 1834,
-          "date": "1795",
+          "date": "1834",
           "place": "Dlouhomilov čp. 29",
           "description": "Zápis ve Stabilním katastru (Císařský povinný otisk) pro stavební parcely st. 63 (dům a dvůr) a st. 62 (stodola) jako Rustikal-Besitzer (držitel gruntu čp. 29). | Překlad: Stavební parcely st. 63 (obytný dům a dvůr) a st. 62 (stodola), usedlost čp. 29. Rustikální držitel: Jan (Johann) Dvořák, sedlák v Dlouhomilově.",
-          "source": "Matriky / Archivy (ZAO Opava)",
+          "source": "ÚAZK ČÚZK, Stabilní katastr 1834, sign. MOR102618340.",
           "archiveUrl": null,
           "scanFile": "assets/archives/cp29/katastr_1834_autenticky.jpg",
           "scanTitle": "Císařský povinný otisk 1834 – stavební parcely st. 63 a st. 62 (čp. 29)"
@@ -1091,83 +1122,11 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "p_pavel_dvorak_1750",
-      "isVerifiedProfile": true,
-      "name": "Pavel Dvořák (svědek 1654, držitel gruntu 1657–1679)",
-      "variantNames": [
-        "Pavel Dvořák (svědek 1654, držitel gruntu 1657–1679)"
-      ],
-      "sex": "M",
-      "birthYear": null,
-      "birthDate": "-",
-      "deathYear": "?",
-      "lifeSpan": "doložen 1651–1679",
-      "locality": "Dlouhomilov",
-      "houseNumber": "29",
-      "houseId": "cp29",
-      "housesVisited": [
-        "Dlouhomilov čp. 29"
-      ],
-      "yearsObserved": [
-        1654,
-        1679
-      ],
-      "censusCount": 0,
-      "parishCount": 2,
-      "categoryKey": "grunt",
-      "categoryLabel": "Držitel gruntu / Hospodář",
-      "categoryIcon": "🏡",
-      "categoryBadgeClass": "bg-emerald-100 text-emerald-950 border-emerald-300",
-      "role": "Sedlák v Dlouhomilově doložený 1651–1679 (matrika Zábřeh/Dubicko, Lánový rejstřík & gruntovnice čp. 29)",
-      "certainty": "doc",
-      "matchReasons": [
-        "Ověřený biografický a matriční profil (people.js)"
-      ],
-      "father": "Neznámý",
-      "mother": "Neznámá",
-      "spouse": "Neznámá",
-      "children": [
-        "Jan (Hanß) Dvořák (doložen 27. 9. 1654 se svým otcem Pavlem v matrice Dubicko Zá IV 1, pag. 313; hospodář na 60 měřicích v Lánovém rejstříku 1677)"
-      ],
-      "linkedFamilyLinks": {
-        "fatherId": null,
-        "motherId": null,
-        "spouseId": null,
-        "childIds": []
-      },
-      "linkedCensusIds": [],
-      "parishEvents": [
-        {
-          "id": "mat_14",
-          "type": "Matrika / Archiv (Svědek na svatbě)",
-          "recordKind": "land_record",
-          "year": 1654,
-          "date": "?",
-          "place": "Dlouhomilov čp. 29",
-          "description": "Matrika oddaných farnosti Dubicko (sn. 160, pag. 313): Jiřík po neb. Jakubovi z Medelského bere si Anežku po neb. Janovi z Benkova („w Dubicžku“); jako svědkové zapsáni společně Pavel Dvořák z Dlouhomilova a jeho syn Hanß — přímý doklad otcovsko-synovské návaznosti doložené i v Lánovém rejstříku 1657/1677 na čp. 29. | Překlad: 27. září 1654: Poctivý mládenec Jiřík po nebožtíku Jakubovi z Medelského s poctivou děvečkou Anežkou po nebožtíku Janovi z Benkova. Oddáni v Dubicku. Svědkové: Pavel Dvořák z Dlouhomilova a Jan (Hanß), jeho syn odtudž.",
-          "source": "Matriky / Archivy (ZAO Opava)",
-          "archiveUrl": null,
-          "scanFile": "assets/archives/zao_matriky_pred1786/zao_dubicko_zaIV1_p312_313_1653_1654_snatek.jpg",
-          "scanTitle": "Dubicko Zá IV 1 (pag. 313, 27. 9. 1654) – svědci Pavel Dvořák a syn Hanß; z Medelskýho"
-        },
-        {
-          "id": "mat_15",
-          "type": "Matrika / Archiv (Gruntovní kniha)",
-          "recordKind": "land_record",
-          "year": 1679,
-          "date": "?",
-          "place": "Dlouhomilov čp. 29",
-          "description": "Gruntovní kniha (inv. č. 164, fol. 194 / sn. 191, původní staré č. 12): oddíl „Grunt Pawla Dworžaka“, kde roku 1679 kupuje grunt po † Janu Dvořákovi jeho syn Pavel za 800 fl., a dne 13. 5. 1684 následuje koupě Jakuba Dvořáka. | Překlad: Grunt Pavla Dvořáka. Léta 1679. Při soudě, od rychtáře a konšelů prodán grunt po nebožtíku Janu Dvořákovi, Pavlovi synu jeho, za sumu 800 zl. […] Koupě Jakuba Dvořáka, léta Páně 1684 dne 13. května…",
-          "source": "Matriky / Archivy (ZAO Opava)",
-          "archiveUrl": null,
-          "scanFile": "assets/archives/gruntovnice/Gruntovni_kniha_pro_vsi_Dluhomilov_a_Medelske_inv_c_164_sig_428_191.jpg",
-          "scanTitle": "Gruntovní kniha Dlouhomilov (inv. 164, fol. 194 / sn. 191) – Grunt Pavla Dvořáka (1679)"
-        }
-      ]
-    },
-    {
       "id": "cl_0091",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Karel Jílek",
       "variantNames": [
         "Karl Pilch (Karel Jílek)",
@@ -1251,6 +1210,9 @@ const censusLinksData = {
     {
       "id": "cl_0090",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Jílek",
       "variantNames": [
         "Franz Pilch",
@@ -1317,6 +1279,9 @@ const censusLinksData = {
     {
       "id": "cl_0019",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Taláček",
       "variantNames": [
         "Jan Taláček ml.",
@@ -1399,7 +1364,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_348",
+          "id": "mat_364",
           "type": "Matrika zemřelých (1934)",
           "recordKind": "death",
           "year": 1934,
@@ -1416,6 +1381,9 @@ const censusLinksData = {
     {
       "id": "cl_0098",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Vepřek",
       "variantNames": [
         "Josef Vepřek"
@@ -1481,7 +1449,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_141",
+          "id": "mat_160",
           "type": "Matriční / archivní záznam",
           "recordKind": "parish_event",
           "year": 1908,
@@ -1498,6 +1466,9 @@ const censusLinksData = {
     {
       "id": "cl_1499",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Adolf Minář",
       "variantNames": [
         "Adolf Minář"
@@ -1573,6 +1544,9 @@ const censusLinksData = {
     {
       "id": "cl_2007",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Alois Berka",
       "variantNames": [
         "Alois Berka"
@@ -1654,6 +1628,9 @@ const censusLinksData = {
     {
       "id": "cl_1025",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Alois Dvořak",
       "variantNames": [
         "Alois Dvořák",
@@ -1728,6 +1705,9 @@ const censusLinksData = {
     {
       "id": "cl_0159",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Alois Dvořák",
       "variantNames": [
         "Alois Dvořák"
@@ -1806,7 +1786,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_127",
+          "id": "mat_147",
           "type": "Matrika zemřelých (1863)",
           "recordKind": "death",
           "year": 1863,
@@ -1823,6 +1803,9 @@ const censusLinksData = {
     {
       "id": "cl_1703",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Alois Ryznar st.",
       "variantNames": [
         "Alois Ryznar",
@@ -1898,6 +1881,9 @@ const censusLinksData = {
     {
       "id": "cl_0854",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Alois Sládek",
       "variantNames": [
         "Alois Sládek"
@@ -1966,7 +1952,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_201",
+          "id": "mat_217",
           "type": "Matrika narozených (1864)",
           "recordKind": "birth",
           "year": 1864,
@@ -1979,7 +1965,7 @@ const censusLinksData = {
           "scanTitle": "Matrika narozených (1864) – Alois Sládek (Medelské čp. 3)"
         },
         {
-          "id": "mat_514",
+          "id": "mat_527",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1949,
@@ -1996,6 +1982,9 @@ const censusLinksData = {
     {
       "id": "cl_1521",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Alois Vitásek st.",
       "variantNames": [
         "Alois Vitásek",
@@ -2066,7 +2055,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_497",
+          "id": "mat_510",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1937,
@@ -2083,6 +2072,9 @@ const censusLinksData = {
     {
       "id": "cl_0604",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Amálie Dvořáková",
       "variantNames": [
         "Amálie Dvořáková",
@@ -2155,6 +2147,9 @@ const censusLinksData = {
     {
       "id": "cl_0645",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Amálie Minářová",
       "variantNames": [
         "Amálie Kožoušková",
@@ -2240,6 +2235,9 @@ const censusLinksData = {
     {
       "id": "cl_0784",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Amálie Sládková (roz. Šindlerová)",
       "variantNames": [
         "Amálie Šindlerová",
@@ -2323,7 +2321,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_156",
+          "id": "mat_175",
           "type": "Matrika narozených (1860)",
           "recordKind": "birth",
           "year": 1860,
@@ -2336,7 +2334,7 @@ const censusLinksData = {
           "scanTitle": "Matrika narozených (1860) – Amálie Šindlerová (Dlouhomilov čp. 26)"
         },
         {
-          "id": "mat_166",
+          "id": "mat_185",
           "type": "Matrika oddaných (1941)",
           "recordKind": "marriage",
           "year": 1941,
@@ -2353,6 +2351,9 @@ const censusLinksData = {
     {
       "id": "cl_0033",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Boxanová (Boksanová)",
       "variantNames": [
         "Anna Boxanová",
@@ -2423,6 +2424,9 @@ const censusLinksData = {
     {
       "id": "cl_0187",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Braná",
       "variantNames": [
         "Anna Braná"
@@ -2513,7 +2517,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_289",
+          "id": "mat_305",
           "type": "Matrika narozených (1837)",
           "recordKind": "birth",
           "year": 1837,
@@ -2530,6 +2534,9 @@ const censusLinksData = {
     {
       "id": "cl_0898",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Eibová",
       "variantNames": [
         "Anna Körnerová",
@@ -2599,6 +2606,9 @@ const censusLinksData = {
     {
       "id": "cl_0580",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Hrochová",
       "variantNames": [
         "Anna Hrochová",
@@ -2684,6 +2694,9 @@ const censusLinksData = {
     {
       "id": "cl_1627",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Jílková",
       "variantNames": [
         "Anna Urbánková",
@@ -2746,6 +2759,9 @@ const censusLinksData = {
     {
       "id": "cl_0660",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Körnerová st.",
       "variantNames": [
         "Anna Vlčková",
@@ -2823,7 +2839,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_465",
+          "id": "mat_478",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1948,
@@ -2840,6 +2856,9 @@ const censusLinksData = {
     {
       "id": "cl_1026",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Podhorná",
       "variantNames": [
         "Anna Podhorná",
@@ -2915,7 +2934,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_282",
+          "id": "mat_298",
           "type": "Matrika narozených (1863)",
           "recordKind": "birth",
           "year": 1863,
@@ -2932,6 +2951,9 @@ const censusLinksData = {
     {
       "id": "cl_1309",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Antonín Helar",
       "variantNames": [
         "Antonín Heller",
@@ -3011,7 +3033,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_489",
+          "id": "mat_502",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1938,
@@ -3028,6 +3050,9 @@ const censusLinksData = {
     {
       "id": "cl_0281",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Antonín Hrubý",
       "variantNames": [
         "Antonín Hrubý"
@@ -3113,6 +3138,9 @@ const censusLinksData = {
     {
       "id": "cl_1607",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Antonín Katcer st.",
       "variantNames": [
         "Antonín Katzer",
@@ -3185,7 +3213,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_511",
+          "id": "mat_524",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1940,
@@ -3202,6 +3230,9 @@ const censusLinksData = {
     {
       "id": "cl_0887",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Antonín Knír",
       "variantNames": [
         "Antonín Knýř",
@@ -3268,6 +3299,9 @@ const censusLinksData = {
     {
       "id": "cl_2854",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Antonín Knír st.",
       "variantNames": [
         "Antonín Knýř",
@@ -3344,6 +3378,9 @@ const censusLinksData = {
     {
       "id": "cl_0003",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Arnošt Merta",
       "variantNames": [
         "Ernest (Arnošt) Merta",
@@ -3437,6 +3474,9 @@ const censusLinksData = {
     {
       "id": "cl_1698",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Berta Věnosová roz. Mynářová",
       "variantNames": [
         "Berta Minářová",
@@ -3507,7 +3547,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_546",
+          "id": "mat_559",
           "type": "Matrika oddaných (Zá II 10)",
           "recordKind": "marriage",
           "year": 1949,
@@ -3524,6 +3564,9 @@ const censusLinksData = {
     {
       "id": "cl_0167",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Emilie Hrubá roz. Dvořáková",
       "variantNames": [
         "Emilie Dvořáková",
@@ -3608,7 +3651,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_409",
+          "id": "mat_425",
           "type": "Matrika oddaných (1905)",
           "recordKind": "marriage",
           "year": 1905,
@@ -3625,6 +3668,9 @@ const censusLinksData = {
     {
       "id": "cl_0171",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Boxan st.",
       "variantNames": [
         "František Boxan",
@@ -3705,6 +3751,9 @@ const censusLinksData = {
     {
       "id": "cl_0131",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Dvořák",
       "variantNames": [
         "František Dvořák"
@@ -3784,6 +3833,9 @@ const censusLinksData = {
     {
       "id": "cl_2861",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Dvořák",
       "variantNames": [
         "František Dvořák"
@@ -3861,6 +3913,9 @@ const censusLinksData = {
     {
       "id": "cl_0691",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Elefant",
       "variantNames": [
         "František Elefant"
@@ -3911,8 +3966,6 @@ const censusLinksData = {
       "mother": "Veronika Elefantová (*1827)",
       "spouse": "Františka Elefantová roz. Herzigová (*1858)",
       "children": [
-        "Marie Soklová roz. Macková (*1853)",
-        "Terezie Geclová roz. Minářová (*1873)",
         "Karel Elefant (*1888)",
         "Františka Elefantová (*1890)",
         "Anna Elefantová (*1893)"
@@ -3922,8 +3975,6 @@ const censusLinksData = {
         "motherId": "cl_0690",
         "spouseId": "cl_1974",
         "childIds": [
-          "cl_0529",
-          "cl_1492",
           "cl_1975",
           "cl_1976",
           "cl_1994"
@@ -3938,7 +3989,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_368",
+          "id": "mat_384",
           "type": "Matrika zemřelých (1934)",
           "recordKind": "death",
           "year": 1934,
@@ -3951,7 +4002,7 @@ const censusLinksData = {
           "scanTitle": "Matrika zemřelých (1934) – František Elefant (Dlouhomilov čp. 98)"
         },
         {
-          "id": "mat_369",
+          "id": "mat_385",
           "type": "Matrika zemřelých (1936)",
           "recordKind": "death",
           "year": 1936,
@@ -3968,6 +4019,9 @@ const censusLinksData = {
     {
       "id": "cl_0977",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Gecl st.",
       "variantNames": [
         "František Gecl",
@@ -4046,7 +4100,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_254",
+          "id": "mat_270",
           "type": "Matrika narozených (1865)",
           "recordKind": "birth",
           "year": 1865,
@@ -4059,7 +4113,7 @@ const censusLinksData = {
           "scanTitle": "Matrika narozených (1865) – František Gecl (Dlouhomilov čp. 44)"
         },
         {
-          "id": "mat_478",
+          "id": "mat_491",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1942,
@@ -4076,6 +4130,9 @@ const censusLinksData = {
     {
       "id": "cl_1820",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Chlebníček",
       "variantNames": [
         "František Chlebníček"
@@ -4150,6 +4207,9 @@ const censusLinksData = {
     {
       "id": "cl_0566",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Jílek",
       "variantNames": [
         "František Jílek",
@@ -4236,7 +4296,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_468",
+          "id": "mat_481",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1944,
@@ -4253,6 +4313,9 @@ const censusLinksData = {
     {
       "id": "cl_0310",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Minář",
       "variantNames": [
         "František Minář"
@@ -4327,6 +4390,9 @@ const censusLinksData = {
     {
       "id": "cl_0473",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Františka Dvořáková roz. Sládková",
       "variantNames": [
         "Františka Dvořáková"
@@ -4398,7 +4464,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_574",
+          "id": "mat_587",
           "type": "Matrika – rodné příjmení (Zá II 10)",
           "recordKind": "parish_note",
           "year": 1948,
@@ -4415,6 +4481,9 @@ const censusLinksData = {
     {
       "id": "cl_0375",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Františka Vénosová",
       "variantNames": [
         "Františka Venosová",
@@ -4497,6 +4566,9 @@ const censusLinksData = {
     {
       "id": "cl_1720",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Gustav Sadil st.",
       "variantNames": [
         "Gustav Sadil",
@@ -4582,6 +4654,9 @@ const censusLinksData = {
     {
       "id": "cl_0863",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Hynek Šindler",
       "variantNames": [
         "Ignác Šindler",
@@ -4670,6 +4745,9 @@ const censusLinksData = {
     {
       "id": "cl_1281",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Isidor Braný",
       "variantNames": [
         "Isidor Braný"
@@ -4740,7 +4818,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_466",
+          "id": "mat_479",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1945,
@@ -4757,6 +4835,9 @@ const censusLinksData = {
     {
       "id": "cl_0697",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Isidor Minář st.",
       "variantNames": [
         "Isidor Minář",
@@ -4840,6 +4921,9 @@ const censusLinksData = {
     {
       "id": "cl_1061",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jakub Ridl (Riedl)",
       "variantNames": [
         "Jakob Riedl",
@@ -4911,7 +4995,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_359",
+          "id": "mat_375",
           "type": "Matrika oddaných (1907)",
           "recordKind": "marriage",
           "year": 1907,
@@ -4928,6 +5012,9 @@ const censusLinksData = {
     {
       "id": "cl_1630",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Balcárek",
       "variantNames": [
         "Jan Balcárek"
@@ -4995,6 +5082,9 @@ const censusLinksData = {
     {
       "id": "cl_0174",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Dvořák",
       "variantNames": [
         "Jan Dvořák"
@@ -5065,7 +5155,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_480",
+          "id": "mat_493",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1938,
@@ -5082,6 +5172,9 @@ const censusLinksData = {
     {
       "id": "cl_1468",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Indra",
       "variantNames": [
         "Jan Indra",
@@ -5156,6 +5249,9 @@ const censusLinksData = {
     {
       "id": "cl_1470",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Indra st.",
       "variantNames": [
         "Jan Indra",
@@ -5237,6 +5333,9 @@ const censusLinksData = {
     {
       "id": "cl_0205",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Minář",
       "variantNames": [
         "Jan Minář",
@@ -5321,6 +5420,9 @@ const censusLinksData = {
     {
       "id": "cl_0199",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Minář",
       "variantNames": [
         "Jan Minář",
@@ -5406,6 +5508,9 @@ const censusLinksData = {
     {
       "id": "cl_1933",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Poisel",
       "variantNames": [
         "Jan Poisel"
@@ -5471,6 +5576,9 @@ const censusLinksData = {
     {
       "id": "cl_2014",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Pospíšil st.",
       "variantNames": [
         "Jan Pospíšil",
@@ -5548,7 +5656,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_373",
+          "id": "mat_389",
           "type": "Matrika zemřelých (1934)",
           "recordKind": "death",
           "year": 1934,
@@ -5565,6 +5673,9 @@ const censusLinksData = {
     {
       "id": "cl_0796",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Šafář",
       "variantNames": [
         "Jan Šafář",
@@ -5645,7 +5756,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_170",
+          "id": "mat_189",
           "type": "Matrika narozených (1871)",
           "recordKind": "birth",
           "year": 1871,
@@ -5658,7 +5769,7 @@ const censusLinksData = {
           "scanTitle": "Matrika narozených (1871) – Jan Šafář (Dlouhomilov čp. 27)"
         },
         {
-          "id": "mat_172",
+          "id": "mat_191",
           "type": "Matrika oddaných (1904)",
           "recordKind": "marriage",
           "year": 1904,
@@ -5675,6 +5786,9 @@ const censusLinksData = {
     {
       "id": "cl_1106",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Vitásek",
       "variantNames": [
         "Jan Vitásek"
@@ -5742,7 +5856,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_290",
+          "id": "mat_306",
           "type": "Matrika narozených (1860)",
           "recordKind": "birth",
           "year": 1860,
@@ -5759,6 +5873,9 @@ const censusLinksData = {
     {
       "id": "cl_0766",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Dvořák",
       "variantNames": [
         "Josef Dvořák"
@@ -5841,7 +5958,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_151",
+          "id": "mat_170",
           "type": "Matrika narozených (1874)",
           "recordKind": "birth",
           "year": 1874,
@@ -5854,7 +5971,7 @@ const censusLinksData = {
           "scanTitle": "Matrika narozených (1874) – Josef Dvořák (Dlouhomilov čp. 25)"
         },
         {
-          "id": "mat_152",
+          "id": "mat_171",
           "type": "Matrika oddaných (1902)",
           "recordKind": "marriage",
           "year": 1902,
@@ -5871,6 +5988,9 @@ const censusLinksData = {
     {
       "id": "cl_0809",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Dvořák",
       "variantNames": [
         "Josef Dvořák"
@@ -5948,7 +6068,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_398",
+          "id": "mat_414",
           "type": "Matrika zemřelých (1935)",
           "recordKind": "death",
           "year": 1935,
@@ -5965,6 +6085,9 @@ const censusLinksData = {
     {
       "id": "cl_1491",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Gecl",
       "variantNames": [
         "Josef Götzel",
@@ -6038,6 +6161,9 @@ const censusLinksData = {
     {
       "id": "cl_0579",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Hroch",
       "variantNames": [
         "Josef Hroch"
@@ -6121,6 +6247,9 @@ const censusLinksData = {
     {
       "id": "cl_1094",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Jílek",
       "variantNames": [
         "Josef Jílek"
@@ -6197,6 +6326,9 @@ const censusLinksData = {
     {
       "id": "cl_0311",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Minář",
       "variantNames": [
         "Josef Minář"
@@ -6273,6 +6405,9 @@ const censusLinksData = {
     {
       "id": "cl_1931",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Poisel",
       "variantNames": [
         "Josef Poisel"
@@ -6351,7 +6486,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_356",
+          "id": "mat_372",
           "type": "Matriční / archivní záznam",
           "recordKind": "parish_event",
           "year": 1851,
@@ -6368,6 +6503,9 @@ const censusLinksData = {
     {
       "id": "cl_0844",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josefa Člupná (roz. Krátká)",
       "variantNames": [
         "Josefa Krátká",
@@ -6449,7 +6587,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_188",
+          "id": "mat_207",
           "type": "Matrika narozených (1868)",
           "recordKind": "birth",
           "year": 1868,
@@ -6466,6 +6604,9 @@ const censusLinksData = {
     {
       "id": "cl_1884",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josefa Nováková",
       "variantNames": [
         "Josefa Leharová",
@@ -6541,7 +6682,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_352",
+          "id": "mat_368",
           "type": "Matrika zemřelých (1931)",
           "recordKind": "death",
           "year": 1931,
@@ -6558,6 +6699,9 @@ const censusLinksData = {
     {
       "id": "cl_0865",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josefa Šindlerová",
       "variantNames": [
         "Josefa Šindlerová",
@@ -6624,6 +6768,9 @@ const censusLinksData = {
     {
       "id": "cl_1726",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Karel Boxan",
       "variantNames": [
         "Karel Boxan"
@@ -6703,6 +6850,9 @@ const censusLinksData = {
     {
       "id": "cl_0906",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Karel Poisel",
       "variantNames": [
         "Karel Poisel"
@@ -6773,6 +6923,9 @@ const censusLinksData = {
     {
       "id": "cl_0334",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Kateřina Dvořáková",
       "variantNames": [
         "Kateřina Dvořáková"
@@ -6858,6 +7011,9 @@ const censusLinksData = {
     {
       "id": "cl_0256",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Kateřina Hrubá roz. Krobotová",
       "variantNames": [
         "Kateřina Hrubá",
@@ -6932,7 +7088,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_144",
+          "id": "mat_163",
           "type": "Domovský / matriční záznam příchodu (1865)",
           "recordKind": "migration_record",
           "year": 1865,
@@ -6945,7 +7101,7 @@ const censusLinksData = {
           "scanTitle": "Domovský / matriční záznam příchodu (1865) – Kateřina Hrubá (Dlouhomilov čp. 20)"
         },
         {
-          "id": "mat_553",
+          "id": "mat_566",
           "type": "Matrika – rodné příjmení (Zá II 10)",
           "recordKind": "parish_note",
           "year": 1940,
@@ -6962,6 +7118,9 @@ const censusLinksData = {
     {
       "id": "cl_0438",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Ludmila Ptáčková",
       "variantNames": [
         "Ludmila Dvořáková",
@@ -7033,7 +7192,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_486",
+          "id": "mat_499",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1935,
@@ -7050,6 +7209,9 @@ const censusLinksData = {
     {
       "id": "cl_0663",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Magdalena Vlčková roz. Kouřilová",
       "variantNames": [
         "Magdalena Vlčková",
@@ -7125,7 +7287,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_552",
+          "id": "mat_565",
           "type": "Matrika – rodné příjmení (Zá II 10)",
           "recordKind": "parish_note",
           "year": 1940,
@@ -7142,6 +7304,9 @@ const censusLinksData = {
     {
       "id": "cl_0104",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Jílková",
       "variantNames": [
         "Mariana Jílková",
@@ -7224,6 +7389,9 @@ const censusLinksData = {
     {
       "id": "cl_1447",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Králová roz. Körnerová",
       "variantNames": [
         "Marie Körnerová",
@@ -7297,7 +7465,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_384",
+          "id": "mat_400",
           "type": "Matrika zemřelých (1937)",
           "recordKind": "death",
           "year": 1937,
@@ -7314,6 +7482,9 @@ const censusLinksData = {
     {
       "id": "cl_0529",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Soklová roz. Macková",
       "variantNames": [
         "Mariana Soklová",
@@ -7370,7 +7541,7 @@ const censusLinksData = {
         "Jarolím Sokl (*1886)"
       ],
       "linkedFamilyLinks": {
-        "fatherId": "cl_0691",
+        "fatherId": "p_franz_schubert_1785",
         "motherId": null,
         "spouseId": "cl_0528",
         "childIds": [
@@ -7389,7 +7560,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_467",
+          "id": "mat_480",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1938,
@@ -7406,6 +7577,9 @@ const censusLinksData = {
     {
       "id": "cl_1396",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Petr Jílek",
       "variantNames": [
         "Petr Jílek"
@@ -7476,6 +7650,9 @@ const censusLinksData = {
     {
       "id": "cl_0868",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Petr Linhart",
       "variantNames": [
         "Petr Linhart"
@@ -7562,7 +7739,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_533",
+          "id": "mat_546",
           "type": "Matrika oddaných (Zá II 10)",
           "recordKind": "marriage",
           "year": 1941,
@@ -7579,6 +7756,9 @@ const censusLinksData = {
     {
       "id": "cl_1833",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Richard Vénos st.",
       "variantNames": [
         "Richard Venos",
@@ -7658,6 +7838,9 @@ const censusLinksData = {
     {
       "id": "cl_2371",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Rudolf Poisel",
       "variantNames": [
         "Rudolf Poisel"
@@ -7726,7 +7909,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_449",
+          "id": "mat_462",
           "type": "Matrika narozených (1873)",
           "recordKind": "birth",
           "year": 1873,
@@ -7739,7 +7922,7 @@ const censusLinksData = {
           "scanTitle": "Matrika narozených (1873) – Rudolf Poisel (Benkov čp. 13)"
         },
         {
-          "id": "mat_450",
+          "id": "mat_463",
           "type": "Matriční / archivní záznam",
           "recordKind": "parish_event",
           "year": 1898,
@@ -7756,6 +7939,9 @@ const censusLinksData = {
     {
       "id": "cl_1471",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Teresie Indrová ml.",
       "variantNames": [
         "Terezie Indrová",
@@ -7824,7 +8010,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_495",
+          "id": "mat_508",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1941,
@@ -7841,6 +8027,9 @@ const censusLinksData = {
     {
       "id": "cl_1469",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Teresie Indrová st. roz. Poláchová",
       "variantNames": [
         "Terezie Indrová",
@@ -7914,7 +8103,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_569",
+          "id": "mat_582",
           "type": "Matrika – rodné příjmení (Zá II 10)",
           "recordKind": "parish_note",
           "year": 1941,
@@ -7931,6 +8120,9 @@ const censusLinksData = {
     {
       "id": "cl_0828",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Terezie Dvořáková roz. Fuchsová",
       "variantNames": [
         "Terezie Fuchsová",
@@ -8007,7 +8199,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_502",
+          "id": "mat_515",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1945,
@@ -8024,6 +8216,9 @@ const censusLinksData = {
     {
       "id": "cl_1492",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Terezie Geclová roz. Minářová",
       "variantNames": [
         "Terezie Minářová",
@@ -8096,7 +8291,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_496",
+          "id": "mat_509",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1948,
@@ -8113,6 +8308,9 @@ const censusLinksData = {
     {
       "id": "cl_2047",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Terezie Hrubá",
       "variantNames": [
         "Terezie Hrubí",
@@ -8203,7 +8401,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_381",
+          "id": "mat_397",
           "type": "Matriční / archivní záznam",
           "recordKind": "parish_event",
           "year": 1873,
@@ -8220,6 +8418,9 @@ const censusLinksData = {
     {
       "id": "cl_1390",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Terezie Jašková",
       "variantNames": [
         "Terezie Kouřilová",
@@ -8294,6 +8495,9 @@ const censusLinksData = {
     {
       "id": "cl_1932",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Terezie Poislová roz. Stašilová",
       "variantNames": [
         "Terezie Poislovi",
@@ -8379,7 +8583,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_357",
+          "id": "mat_373",
           "type": "Matriční / archivní záznam",
           "recordKind": "parish_event",
           "year": 1867,
@@ -8396,6 +8600,9 @@ const censusLinksData = {
     {
       "id": "cl_1219",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Terezie Vitásková",
       "variantNames": [
         "Terezie Vitásková",
@@ -8475,6 +8682,9 @@ const censusLinksData = {
     {
       "id": "cl_0797",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Vilém Šafář st.",
       "variantNames": [
         "Vilém Šafář",
@@ -8563,7 +8773,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_500",
+          "id": "mat_513",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1938,
@@ -8580,6 +8790,9 @@ const censusLinksData = {
     {
       "id": "cl_2210",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Adolf Schön st.",
       "variantNames": [
         "Adolf Schön ml.",
@@ -8657,6 +8870,9 @@ const censusLinksData = {
     {
       "id": "cl_2798",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Agnes Dvořak",
       "variantNames": [
         "Agnes Dworak",
@@ -8724,6 +8940,9 @@ const censusLinksData = {
     {
       "id": "cl_2575",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Albin Körner",
       "variantNames": [
         "Albin Körner"
@@ -8790,6 +9009,9 @@ const censusLinksData = {
     {
       "id": "cl_0301",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Alois Blažek",
       "variantNames": [
         "Alois Blažek"
@@ -8875,6 +9097,9 @@ const censusLinksData = {
     {
       "id": "cl_2321",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Alois Körner",
       "variantNames": [
         "Alois Körner"
@@ -8934,7 +9159,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_445",
+          "id": "mat_458",
           "type": "Matrika narozených (1860)",
           "recordKind": "birth",
           "year": 1860,
@@ -8951,6 +9176,9 @@ const censusLinksData = {
     {
       "id": "cl_0696",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Alois Minář",
       "variantNames": [
         "Alois Minář"
@@ -9018,6 +9246,9 @@ const censusLinksData = {
     {
       "id": "cl_2630",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Alois Poisel",
       "variantNames": [
         "Alois Poisel"
@@ -9081,6 +9312,9 @@ const censusLinksData = {
     {
       "id": "cl_2192",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Aloisia Hönigová (Hönig)",
       "variantNames": [
         "Aloisia Hönig",
@@ -9155,6 +9389,9 @@ const censusLinksData = {
     {
       "id": "cl_2281",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Aloisia Sládková (Sladek)",
       "variantNames": [
         "Aloisia Sladek",
@@ -9235,6 +9472,9 @@ const censusLinksData = {
     {
       "id": "cl_0165",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Aloisie Dvořáková",
       "variantNames": [
         "Aloisia Dvořáková",
@@ -9293,6 +9533,9 @@ const censusLinksData = {
     {
       "id": "cl_1313",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Aloisie Helarová",
       "variantNames": [
         "Aloisie Hellarová",
@@ -9364,6 +9607,9 @@ const censusLinksData = {
     {
       "id": "cl_1982",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Aloisie Kožoušková",
       "variantNames": [
         "Aloisie Kožoušková"
@@ -9424,6 +9670,9 @@ const censusLinksData = {
     {
       "id": "cl_2813",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Amalia Brodmann",
       "variantNames": [
         "Amalia Brodmann",
@@ -9498,6 +9747,9 @@ const censusLinksData = {
     {
       "id": "cl_2171",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Amalia Hönigová (Hönig)",
       "variantNames": [
         "Amalia Hönig",
@@ -9565,6 +9817,9 @@ const censusLinksData = {
     {
       "id": "cl_2720",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Amalia Poisel",
       "variantNames": [
         "Amalia Poisel",
@@ -9635,6 +9890,9 @@ const censusLinksData = {
     {
       "id": "cl_2814",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Amalia Weiser",
       "variantNames": [
         "Amalia Brodmann",
@@ -9712,6 +9970,9 @@ const censusLinksData = {
     {
       "id": "cl_2745",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Amalia Wondra",
       "variantNames": [
         "Amalia Wondra",
@@ -9782,6 +10043,9 @@ const censusLinksData = {
     {
       "id": "cl_1246",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Amalie Hrubá",
       "variantNames": [
         "Amálie Stejskalová",
@@ -9852,6 +10116,9 @@ const censusLinksData = {
     {
       "id": "cl_0672",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Amálie Hýblová roz. Minářová",
       "variantNames": [
         "Amálie Hýblová",
@@ -9931,7 +10198,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_473",
+          "id": "mat_486",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1940,
@@ -9948,6 +10215,9 @@ const censusLinksData = {
     {
       "id": "cl_2094",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Amálie Jílková",
       "variantNames": [
         "Amália Jílková",
@@ -10022,6 +10292,9 @@ const censusLinksData = {
     {
       "id": "cl_1107",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Amalie Vitásková",
       "variantNames": [
         "Amalie Vitásková",
@@ -10087,7 +10360,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_291",
+          "id": "mat_307",
           "type": "Matrika narozených (1860)",
           "recordKind": "birth",
           "year": 1860,
@@ -10104,6 +10377,9 @@ const censusLinksData = {
     {
       "id": "cl_1081",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Amálie Vlčková roz. Jílková",
       "variantNames": [
         "Amálie Vlčková",
@@ -10174,7 +10450,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_550",
+          "id": "mat_563",
           "type": "Matrika – rodné příjmení (Zá II 10)",
           "recordKind": "parish_note",
           "year": 1948,
@@ -10191,6 +10467,9 @@ const censusLinksData = {
     {
       "id": "cl_1715",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anastasie Sadilová",
       "variantNames": [
         "Anastasia Sadilová",
@@ -10274,6 +10553,9 @@ const censusLinksData = {
     {
       "id": "cl_1425",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anežka Doleželová roz. Šindlerová",
       "variantNames": [
         "Anežka Šindlerová",
@@ -10338,7 +10620,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_506",
+          "id": "mat_519",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1939,
@@ -10355,6 +10637,9 @@ const censusLinksData = {
     {
       "id": "cl_0488",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Berková",
       "variantNames": [
         "Anna Berková"
@@ -10426,6 +10711,9 @@ const censusLinksData = {
     {
       "id": "cl_0031",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Boxanová",
       "variantNames": [
         "Anna Boxanová"
@@ -10504,6 +10792,9 @@ const censusLinksData = {
     {
       "id": "cl_1108",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Boxanová",
       "variantNames": [
         "Anna Boxanová"
@@ -10578,6 +10869,9 @@ const censusLinksData = {
     {
       "id": "cl_0731",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Dvořáková",
       "variantNames": [
         "Anna Dvořáková",
@@ -10643,7 +10937,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_509",
+          "id": "mat_522",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1944,
@@ -10660,6 +10954,9 @@ const censusLinksData = {
     {
       "id": "cl_0706",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Dvořáková",
       "variantNames": [
         "Anna Dvořáková"
@@ -10721,6 +11018,9 @@ const censusLinksData = {
     {
       "id": "cl_0143",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Dvořáková",
       "variantNames": [
         "Anna Dvořáková ml.",
@@ -10789,6 +11089,9 @@ const censusLinksData = {
     {
       "id": "cl_0126",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Dvořáková st.",
       "variantNames": [
         "Anna Dvořáková",
@@ -10848,7 +11151,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_120",
+          "id": "mat_140",
           "type": "Matrika zemřelých (1847)",
           "recordKind": "death",
           "year": 1847,
@@ -10865,6 +11168,9 @@ const censusLinksData = {
     {
       "id": "cl_0947",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Horníčková ml.",
       "variantNames": [
         "Anna Horníčková",
@@ -10930,6 +11236,9 @@ const censusLinksData = {
     {
       "id": "cl_2142",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Horníčková st.",
       "variantNames": [
         "Anna Horníčková",
@@ -11021,6 +11330,9 @@ const censusLinksData = {
     {
       "id": "cl_0664",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Hrubá",
       "variantNames": [
         "Anna Marie Vlčková",
@@ -11084,7 +11396,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_471",
+          "id": "mat_484",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1940,
@@ -11101,6 +11413,9 @@ const censusLinksData = {
     {
       "id": "cl_2322",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Körnerová (Körner)",
       "variantNames": [
         "Anna Körnerová",
@@ -11166,7 +11481,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_444",
+          "id": "mat_457",
           "type": "Matrika narozených (1853)",
           "recordKind": "birth",
           "year": 1853,
@@ -11183,6 +11498,9 @@ const censusLinksData = {
     {
       "id": "cl_0181",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Podhorná",
       "variantNames": [
         "Anna Podhorná"
@@ -11254,6 +11572,9 @@ const censusLinksData = {
     {
       "id": "cl_2361",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Poiselová (Poisel)",
       "variantNames": [
         "Anna Poiselová",
@@ -11320,7 +11641,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_448",
+          "id": "mat_461",
           "type": "Matriční / archivní záznam",
           "recordKind": "parish_event",
           "year": 1863,
@@ -11337,6 +11658,9 @@ const censusLinksData = {
     {
       "id": "cl_0857",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Pospíšilová",
       "variantNames": [
         "Anna Götzelová",
@@ -11407,6 +11731,9 @@ const censusLinksData = {
     {
       "id": "cl_1067",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Riedlová",
       "variantNames": [
         "Anna Riedlová",
@@ -11485,7 +11812,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_277",
+          "id": "mat_293",
           "type": "Matrika narozených (1861)",
           "recordKind": "birth",
           "year": 1861,
@@ -11498,7 +11825,7 @@ const censusLinksData = {
           "scanTitle": "Matrika narozených (1861) – Anna Riedlová (Dlouhomilov čp. 49)"
         },
         {
-          "id": "mat_540",
+          "id": "mat_553",
           "type": "Matrika oddaných (Zá II 7)",
           "recordKind": "marriage",
           "year": 1907,
@@ -11511,7 +11838,7 @@ const censusLinksData = {
           "scanTitle": ""
         },
         {
-          "id": "mat_481",
+          "id": "mat_494",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1939,
@@ -11528,6 +11855,9 @@ const censusLinksData = {
     {
       "id": "cl_1870",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Taláčková",
       "variantNames": [
         "Anna Taláčková"
@@ -11601,6 +11931,9 @@ const censusLinksData = {
     {
       "id": "cl_1570",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Vepříková",
       "variantNames": [
         "Anna Wepřková",
@@ -11671,6 +12004,9 @@ const censusLinksData = {
     {
       "id": "cl_1760",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Antonie Leštinská",
       "variantNames": [
         "Antonie Leštinská"
@@ -11741,6 +12077,9 @@ const censusLinksData = {
     {
       "id": "cl_0009",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Antonín Katzer",
       "variantNames": [
         "Antonín Katzer"
@@ -11802,6 +12141,9 @@ const censusLinksData = {
     {
       "id": "cl_1412",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Antonín Konečný",
       "variantNames": [
         "Antonín Konečný"
@@ -11863,6 +12205,9 @@ const censusLinksData = {
     {
       "id": "cl_1881",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Antonín Léhar",
       "variantNames": [
         "Antonín Lehar",
@@ -11933,6 +12278,9 @@ const censusLinksData = {
     {
       "id": "cl_1701",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Antonín Rýznar",
       "variantNames": [
         "Antonín Ryznar",
@@ -12005,6 +12353,9 @@ const censusLinksData = {
     {
       "id": "cl_0528",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Antonín Sokl",
       "variantNames": [
         "Antonín Sokl"
@@ -12075,6 +12426,9 @@ const censusLinksData = {
     {
       "id": "cl_1680",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Arnoštka Srdová roz. Jílková",
       "variantNames": [
         "Arnoštka Jílková",
@@ -12155,7 +12509,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_524",
+          "id": "mat_537",
           "type": "Matrika oddaných (Zá II 7)",
           "recordKind": "marriage",
           "year": 1908,
@@ -12168,7 +12522,7 @@ const censusLinksData = {
           "scanTitle": ""
         },
         {
-          "id": "mat_485",
+          "id": "mat_498",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1948,
@@ -12185,6 +12539,9 @@ const censusLinksData = {
     {
       "id": "cl_1096",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Benjamin Podhorný",
       "variantNames": [
         "Benjamin Podhorný"
@@ -12247,7 +12604,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_286",
+          "id": "mat_302",
           "type": "Matrika narozených (1865)",
           "recordKind": "birth",
           "year": 1865,
@@ -12264,6 +12621,9 @@ const censusLinksData = {
     {
       "id": "cl_0607",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Bohumil Dvořák",
       "variantNames": [
         "Bohumil Dvořák"
@@ -12329,6 +12689,9 @@ const censusLinksData = {
     {
       "id": "cl_1167",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Bohumil Sokl",
       "variantNames": [
         "Bohumil Sokl"
@@ -12386,6 +12749,9 @@ const censusLinksData = {
     {
       "id": "cl_0804",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Božena Körnerová",
       "variantNames": [
         "Božena Šafářová",
@@ -12450,7 +12816,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_175",
+          "id": "mat_194",
           "type": "Matrika oddaných (1908)",
           "recordKind": "marriage",
           "year": 1908,
@@ -12467,6 +12833,9 @@ const censusLinksData = {
     {
       "id": "cl_1407",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Božena Pavlova (Pavlů)",
       "variantNames": [
         "Božena Pavlů",
@@ -12532,6 +12901,9 @@ const censusLinksData = {
     {
       "id": "cl_0682",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Eduard Hrubý",
       "variantNames": [
         "Eduard Hrubý"
@@ -12602,7 +12974,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_143",
+          "id": "mat_162",
           "type": "Domovský / matriční záznam příchodu (1865)",
           "recordKind": "migration_record",
           "year": 1865,
@@ -12615,7 +12987,7 @@ const censusLinksData = {
           "scanTitle": "Domovský / matriční záznam příchodu (1865) – Eduard Hrubý (Dlouhomilov čp. 20)"
         },
         {
-          "id": "mat_145",
+          "id": "mat_164",
           "type": "Domovský / matriční záznam příchodu (1919)",
           "recordKind": "migration_record",
           "year": 1919,
@@ -12628,7 +13000,7 @@ const censusLinksData = {
           "scanTitle": "Domovský / matriční záznam příchodu (1919) – Eduard Hrubý (Dlouhomilov čp. 20)"
         },
         {
-          "id": "mat_474",
+          "id": "mat_487",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1940,
@@ -12645,6 +13017,9 @@ const censusLinksData = {
     {
       "id": "cl_2260",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Emilie Schmidová (Schmid)",
       "variantNames": [
         "Emilia Schmid",
@@ -12716,6 +13091,9 @@ const censusLinksData = {
     {
       "id": "cl_1872",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Emilie Švestáková",
       "variantNames": [
         "Emilie Taláčková",
@@ -12783,6 +13161,9 @@ const censusLinksData = {
     {
       "id": "cl_2273",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Fabian Sládek (Sladek)",
       "variantNames": [
         "Fabian Sládek",
@@ -12852,7 +13233,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_438",
+          "id": "mat_451",
           "type": "Matrika narozených (1830)",
           "recordKind": "birth",
           "year": 1830,
@@ -12869,6 +13250,9 @@ const censusLinksData = {
     {
       "id": "cl_1747",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Filoména Horníčková",
       "variantNames": [
         "Filumena Horníčková",
@@ -12952,6 +13336,9 @@ const censusLinksData = {
     {
       "id": "cl_1962",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Dvořák ml.",
       "variantNames": [
         "František Dvořák",
@@ -13012,7 +13399,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_516",
+          "id": "mat_529",
           "type": "Matrika oddaných (Zá II 10)",
           "recordKind": "marriage",
           "year": 1948,
@@ -13029,6 +13416,9 @@ const censusLinksData = {
     {
       "id": "cl_1961",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Dvořák st.",
       "variantNames": [
         "František Dvořák",
@@ -13098,7 +13488,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_363",
+          "id": "mat_379",
           "type": "Matrika zemřelých (1934)",
           "recordKind": "death",
           "year": 1934,
@@ -13115,6 +13505,9 @@ const censusLinksData = {
     {
       "id": "cl_0978",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Gecl",
       "variantNames": [
         "František Gecl",
@@ -13178,7 +13571,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_255",
+          "id": "mat_271",
           "type": "Matrika narozených (1888)",
           "recordKind": "birth",
           "year": 1888,
@@ -13195,6 +13588,9 @@ const censusLinksData = {
     {
       "id": "cl_1249",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Hrubý",
       "variantNames": [
         "František Hrubý"
@@ -13264,6 +13660,9 @@ const censusLinksData = {
     {
       "id": "cl_1375",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Jílek ml.",
       "variantNames": [
         "František Jílek",
@@ -13323,6 +13722,9 @@ const censusLinksData = {
     {
       "id": "cl_1378",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Jílek st.",
       "variantNames": [
         "František Jílek",
@@ -13398,6 +13800,9 @@ const censusLinksData = {
     {
       "id": "cl_1460",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Kašpar",
       "variantNames": [
         "František Kašpar"
@@ -13462,6 +13867,9 @@ const censusLinksData = {
     {
       "id": "cl_1980",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Kožoušek ml.",
       "variantNames": [
         "František Kožoušek",
@@ -13525,6 +13933,9 @@ const censusLinksData = {
     {
       "id": "cl_1891",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Léhar st.",
       "variantNames": [
         "František Lehar",
@@ -13594,7 +14005,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_351",
+          "id": "mat_367",
           "type": "Matrika zemřelých (1924)",
           "recordKind": "death",
           "year": 1924,
@@ -13611,6 +14022,9 @@ const censusLinksData = {
     {
       "id": "cl_1100",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Podhorný",
       "variantNames": [
         "František Podhorný"
@@ -13672,6 +14086,9 @@ const censusLinksData = {
     {
       "id": "cl_1938",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Riedl",
       "variantNames": [
         "František Riedl"
@@ -13731,6 +14148,9 @@ const censusLinksData = {
     {
       "id": "cl_1692",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Riedl (Franz Riedl)",
       "variantNames": [
         "František Riedl",
@@ -13793,7 +14213,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_335",
+          "id": "mat_351",
           "type": "Matriční / archivní záznam",
           "recordKind": "parish_event",
           "year": 1886,
@@ -13810,6 +14230,9 @@ const censusLinksData = {
     {
       "id": "cl_1624",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Urbánek",
       "variantNames": [
         "František Urbánek"
@@ -13875,7 +14298,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_325",
+          "id": "mat_341",
           "type": "Matriční / archivní záznam",
           "recordKind": "parish_event",
           "year": 1871,
@@ -13892,6 +14315,9 @@ const censusLinksData = {
     {
       "id": "cl_0374",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Vénos",
       "variantNames": [
         "František Venos",
@@ -13967,6 +14393,9 @@ const censusLinksData = {
     {
       "id": "cl_1571",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Vepřík ml.",
       "variantNames": [
         "František Wepřek",
@@ -14040,6 +14469,9 @@ const censusLinksData = {
     {
       "id": "cl_1569",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Vepřík st.",
       "variantNames": [
         "František Wepřek",
@@ -14109,6 +14541,9 @@ const censusLinksData = {
     {
       "id": "cl_0568",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Žilka",
       "variantNames": [
         "František Jílek",
@@ -14182,7 +14617,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_136",
+          "id": "mat_155",
           "type": "Matrika oddaných (1909)",
           "recordKind": "marriage",
           "year": 1909,
@@ -14195,7 +14630,7 @@ const censusLinksData = {
           "scanTitle": "Matrika oddaných (1909) – František Žilka (Dlouhomilov čp. 13)"
         },
         {
-          "id": "mat_138",
+          "id": "mat_157",
           "type": "Domovský / matriční záznam příchodu (1915)",
           "recordKind": "migration_record",
           "year": 1915,
@@ -14212,6 +14647,9 @@ const censusLinksData = {
     {
       "id": "cl_1974",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Františka Elefantová roz. Herzigová",
       "variantNames": [
         "Františka Elefantová",
@@ -14281,7 +14719,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_503",
+          "id": "mat_516",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1934,
@@ -14298,6 +14736,9 @@ const censusLinksData = {
     {
       "id": "cl_2753",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Franz Wondra",
       "variantNames": [
         "Franz Wondra",
@@ -14368,6 +14809,9 @@ const censusLinksData = {
     {
       "id": "cl_2259",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Gustav Schmid",
       "variantNames": [
         "Gustav Schmid"
@@ -14435,7 +14879,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_436",
+          "id": "mat_449",
           "type": "Matrika narozených (1862)",
           "recordKind": "birth",
           "year": 1862,
@@ -14452,6 +14896,9 @@ const censusLinksData = {
     {
       "id": "cl_2276",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Gustav Sládek st. (Sladek)",
       "variantNames": [
         "Gustav Sládek",
@@ -14530,7 +14977,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_440",
+          "id": "mat_453",
           "type": "Matrika narozených (1863)",
           "recordKind": "birth",
           "year": 1863,
@@ -14547,6 +14994,9 @@ const censusLinksData = {
     {
       "id": "cl_1796",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Hedvika Šafářová st.",
       "variantNames": [
         "Hedvika Weineltová",
@@ -14631,6 +15081,9 @@ const censusLinksData = {
     {
       "id": "cl_2055",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Helena Körnerová roz. Poláková",
       "variantNames": [
         "Helena Körnerová"
@@ -14698,7 +15151,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_572",
+          "id": "mat_585",
           "type": "Matrika – rodné příjmení (Zá II 10)",
           "recordKind": "parish_note",
           "year": 1937,
@@ -14715,6 +15168,9 @@ const censusLinksData = {
     {
       "id": "cl_2592",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Helene Urban",
       "variantNames": [
         "Helene Urban",
@@ -14788,6 +15244,9 @@ const censusLinksData = {
     {
       "id": "cl_1892",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Hynek Horníček",
       "variantNames": [
         "Ignác Horníček",
@@ -14876,6 +15335,9 @@ const censusLinksData = {
     {
       "id": "cl_1142",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Hynek Ptáček",
       "variantNames": [
         "Ignác Pláček",
@@ -14939,6 +15401,9 @@ const censusLinksData = {
     {
       "id": "cl_1430",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Hynek Šindler",
       "variantNames": [
         "Hynek Šindlar",
@@ -15011,7 +15476,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_493",
+          "id": "mat_506",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1941,
@@ -15028,6 +15493,9 @@ const censusLinksData = {
     {
       "id": "cl_0735",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Isidor Kouřil",
       "variantNames": [
         "Isidor Kouřil",
@@ -15103,6 +15571,9 @@ const censusLinksData = {
     {
       "id": "cl_0483",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Isidor Krestin",
       "variantNames": [
         "Izidor Krestin",
@@ -15170,6 +15641,9 @@ const censusLinksData = {
     {
       "id": "cl_1864",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Blažek",
       "variantNames": [
         "Jan Blažek"
@@ -15247,6 +15721,9 @@ const censusLinksData = {
     {
       "id": "cl_0221",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Dvořák",
       "variantNames": [
         "Jan Dvořák"
@@ -15331,6 +15808,9 @@ const censusLinksData = {
     {
       "id": "cl_0335",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Dvořák",
       "variantNames": [
         "Jan Dvořák"
@@ -15393,6 +15873,9 @@ const censusLinksData = {
     {
       "id": "cl_0859",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Gecl (Götzl / Götzel)",
       "variantNames": [
         "Jan Götzel",
@@ -15462,7 +15945,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_407",
+          "id": "mat_423",
           "type": "Matrika zemřelých (1939)",
           "recordKind": "death",
           "year": 1939,
@@ -15479,6 +15962,9 @@ const censusLinksData = {
     {
       "id": "cl_1366",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Horníček",
       "variantNames": [
         "Jan Horníček"
@@ -15554,6 +16040,9 @@ const censusLinksData = {
     {
       "id": "cl_1751",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Horníček",
       "variantNames": [
         "Jan Horníček"
@@ -15626,6 +16115,9 @@ const censusLinksData = {
     {
       "id": "cl_0671",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Hýbl",
       "variantNames": [
         "Jan Hýbl",
@@ -15708,7 +16200,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_142",
+          "id": "mat_161",
           "type": "Domovský / matriční záznam příchodu (1888)",
           "recordKind": "migration_record",
           "year": 1888,
@@ -15721,7 +16213,7 @@ const censusLinksData = {
           "scanTitle": "Domovský / matriční záznam příchodu (1888) – Jan Hýbl (Dlouhomilov čp. 19)"
         },
         {
-          "id": "mat_472",
+          "id": "mat_485",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1938,
@@ -15738,6 +16230,9 @@ const censusLinksData = {
     {
       "id": "cl_0089",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Jílek",
       "variantNames": [
         "Johann Pilch",
@@ -15797,6 +16292,9 @@ const censusLinksData = {
     {
       "id": "cl_0892",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Jílek",
       "variantNames": [
         "Jan Jílek"
@@ -15862,6 +16360,9 @@ const censusLinksData = {
     {
       "id": "cl_0296",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Jílek",
       "variantNames": [
         "Jan Jílek",
@@ -15932,6 +16433,9 @@ const censusLinksData = {
     {
       "id": "cl_0358",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Lehar",
       "variantNames": [
         "Jan Lehar",
@@ -16009,7 +16513,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_528",
+          "id": "mat_541",
           "type": "Matrika oddaných (Zá II 7)",
           "recordKind": "marriage",
           "year": 1923,
@@ -16026,6 +16530,9 @@ const censusLinksData = {
     {
       "id": "cl_1403",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Pavlů st.",
       "variantNames": [
         "Jan Pavlů",
@@ -16106,6 +16613,9 @@ const censusLinksData = {
     {
       "id": "cl_0180",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Podhorný",
       "variantNames": [
         "Jan Podhorný"
@@ -16174,6 +16684,9 @@ const censusLinksData = {
     {
       "id": "cl_0182",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Podhorný",
       "variantNames": [
         "Jan Podhorný",
@@ -16245,6 +16758,9 @@ const censusLinksData = {
     {
       "id": "cl_0619",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Skoumal",
       "variantNames": [
         "Jan Skoumal"
@@ -16302,7 +16818,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_139",
+          "id": "mat_158",
           "type": "Domovský / matriční záznam příchodu (1884)",
           "recordKind": "migration_record",
           "year": 1884,
@@ -16315,7 +16831,7 @@ const censusLinksData = {
           "scanTitle": "Domovský / matriční záznam příchodu (1884) – Jan Skoumal (Dlouhomilov čp. 15)"
         },
         {
-          "id": "mat_469",
+          "id": "mat_482",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1937,
@@ -16332,6 +16848,9 @@ const censusLinksData = {
     {
       "id": "cl_0998",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Sokl",
       "variantNames": [
         "Jan Sokl"
@@ -16395,7 +16914,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_261",
+          "id": "mat_277",
           "type": "Matrika narozených (1854)",
           "recordKind": "birth",
           "year": 1854,
@@ -16412,6 +16931,9 @@ const censusLinksData = {
     {
       "id": "cl_1057",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Venos",
       "variantNames": [
         "Jan Venos",
@@ -16477,6 +16999,9 @@ const censusLinksData = {
     {
       "id": "cl_1832",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Vénos",
       "variantNames": [
         "Jan Venos",
@@ -16542,6 +17067,9 @@ const censusLinksData = {
     {
       "id": "cl_0340",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jana Dvořáková",
       "variantNames": [
         "Johanna Dvořáková",
@@ -16603,6 +17131,9 @@ const censusLinksData = {
     {
       "id": "cl_0482",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Johana Krestýnová",
       "variantNames": [
         "Johana Berková",
@@ -16680,6 +17211,9 @@ const censusLinksData = {
     {
       "id": "cl_2191",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Johann Hönig",
       "variantNames": [
         "Johann Hönig"
@@ -16749,7 +17283,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_421",
+          "id": "mat_437",
           "type": "Matriční / archivní záznam",
           "recordKind": "parish_event",
           "year": 1889,
@@ -16766,6 +17300,9 @@ const censusLinksData = {
     {
       "id": "cl_2594",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Johann Urban",
       "variantNames": [
         "Johann Urban"
@@ -16824,6 +17361,9 @@ const censusLinksData = {
     {
       "id": "cl_1109",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Boxan st.",
       "variantNames": [
         "Josef Boxan",
@@ -16896,6 +17436,9 @@ const censusLinksData = {
     {
       "id": "cl_0336",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Dvořák",
       "variantNames": [
         "Josef Dvořák"
@@ -16967,6 +17510,9 @@ const censusLinksData = {
     {
       "id": "cl_0608",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Dvořák",
       "variantNames": [
         "Josef Dvořák"
@@ -17027,6 +17573,9 @@ const censusLinksData = {
     {
       "id": "cl_2170",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Hönig st.",
       "variantNames": [
         "Josef Hönig",
@@ -17093,6 +17642,9 @@ const censusLinksData = {
     {
       "id": "cl_1814",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Chlebníček",
       "variantNames": [
         "Josef Chlebníček"
@@ -17158,6 +17710,9 @@ const censusLinksData = {
     {
       "id": "cl_2792",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Körner",
       "variantNames": [
         "Josef Körner"
@@ -17226,6 +17781,9 @@ const censusLinksData = {
     {
       "id": "cl_0206",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Minář",
       "variantNames": [
         "Josef Minář"
@@ -17284,6 +17842,9 @@ const censusLinksData = {
     {
       "id": "cl_1078",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Podhorný",
       "variantNames": [
         "Josef Podhorný"
@@ -17345,6 +17906,9 @@ const censusLinksData = {
     {
       "id": "cl_2719",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Poisel st.",
       "variantNames": [
         "Josef Poisel",
@@ -17414,6 +17978,9 @@ const censusLinksData = {
     {
       "id": "cl_0930",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Pospíšil",
       "variantNames": [
         "Josef Pospíšil"
@@ -17477,6 +18044,9 @@ const censusLinksData = {
     {
       "id": "cl_1141",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Ptáčík",
       "variantNames": [
         "Josef Pláček",
@@ -17540,6 +18110,9 @@ const censusLinksData = {
     {
       "id": "cl_0785",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Sládek",
       "variantNames": [
         "Josef Sládek"
@@ -17615,7 +18188,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_157",
+          "id": "mat_176",
           "type": "Matrika narozených (1883)",
           "recordKind": "birth",
           "year": 1883,
@@ -17628,7 +18201,7 @@ const censusLinksData = {
           "scanTitle": "Matrika narozených (1883) – Josef Sládek (Dlouhomilov čp. 26)"
         },
         {
-          "id": "mat_160",
+          "id": "mat_179",
           "type": "Matrika oddaných (1909)",
           "recordKind": "marriage",
           "year": 1909,
@@ -17645,6 +18218,9 @@ const censusLinksData = {
     {
       "id": "cl_0164",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josefa Dvořáková",
       "variantNames": [
         "Josefa Dvořáková"
@@ -17701,7 +18277,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_479",
+          "id": "mat_492",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1934,
@@ -17718,6 +18294,9 @@ const censusLinksData = {
     {
       "id": "cl_1941",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josefa Indrová roz. Riedlová",
       "variantNames": [
         "Josefa Riedlová",
@@ -17790,7 +18369,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_541",
+          "id": "mat_554",
           "type": "Matrika oddaných (Zá II 7)",
           "recordKind": "marriage",
           "year": 1908,
@@ -17807,6 +18386,9 @@ const censusLinksData = {
     {
       "id": "cl_1400",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josefa Kubíčková roz. Ptáčková",
       "variantNames": [
         "Josefa Kubíčková"
@@ -17872,7 +18454,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_492",
+          "id": "mat_505",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1948,
@@ -17889,6 +18471,9 @@ const censusLinksData = {
     {
       "id": "cl_1882",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josefa Léharová",
       "variantNames": [
         "Josefa Leharová",
@@ -17960,6 +18545,9 @@ const censusLinksData = {
     {
       "id": "cl_1404",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josefa Pavlova (Pavlů) roz. Minářová",
       "variantNames": [
         "Josefa Pavlů",
@@ -18041,7 +18629,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_314",
+          "id": "mat_330",
           "type": "Matriční / archivní záznam",
           "recordKind": "parish_event",
           "year": 1885,
@@ -18054,7 +18642,7 @@ const censusLinksData = {
           "scanTitle": "Matriční / archivní záznam – Josefa Pavlů (Dlouhomilov čp. 70)"
         },
         {
-          "id": "mat_564",
+          "id": "mat_577",
           "type": "Matrika – rodné příjmení (Zá II 10)",
           "recordKind": "parish_note",
           "year": 1945,
@@ -18071,6 +18659,9 @@ const censusLinksData = {
     {
       "id": "cl_2631",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josefa Poisel",
       "variantNames": [
         "Josefa Poisel",
@@ -18135,6 +18726,9 @@ const censusLinksData = {
     {
       "id": "cl_0409",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josefa Sedláková",
       "variantNames": [
         "Josefa roz. Braná",
@@ -18206,7 +18800,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_292",
+          "id": "mat_308",
           "type": "Matrika narozených (1882)",
           "recordKind": "birth",
           "year": 1882,
@@ -18223,6 +18817,9 @@ const censusLinksData = {
     {
       "id": "cl_2493",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josefa Schinzel",
       "variantNames": [
         "Josefa Schinzel",
@@ -18293,6 +18890,9 @@ const censusLinksData = {
     {
       "id": "cl_2181",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josefa Schmiedová (Schmied)",
       "variantNames": [
         "Josefa Schmid",
@@ -18364,6 +18964,9 @@ const censusLinksData = {
     {
       "id": "cl_0620",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josefa Skoumalová",
       "variantNames": [
         "Josefa Skoumalová"
@@ -18419,7 +19022,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_140",
+          "id": "mat_159",
           "type": "Domovský / matriční záznam příchodu (1884)",
           "recordKind": "migration_record",
           "year": 1884,
@@ -18436,6 +19039,9 @@ const censusLinksData = {
     {
       "id": "cl_0789",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josefa Šindlerová",
       "variantNames": [
         "Josefa Šindlerová"
@@ -18499,7 +19105,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_155",
+          "id": "mat_174",
           "type": "Matrika narozených (1829)",
           "recordKind": "birth",
           "year": 1829,
@@ -18516,6 +19122,9 @@ const censusLinksData = {
     {
       "id": "cl_1625",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josefa Urbánková",
       "variantNames": [
         "Josefa Urbánková"
@@ -18581,6 +19190,9 @@ const censusLinksData = {
     {
       "id": "cl_0494",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josefa Závodná roz. Soklová",
       "variantNames": [
         "Josefa Soklová",
@@ -18647,6 +19259,9 @@ const censusLinksData = {
     {
       "id": "cl_0316",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Karel Berka",
       "variantNames": [
         "Karel Berka",
@@ -18719,6 +19334,9 @@ const censusLinksData = {
     {
       "id": "cl_1331",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Karel Jílek",
       "variantNames": [
         "Karel Jílek"
@@ -18783,6 +19401,9 @@ const censusLinksData = {
     {
       "id": "cl_1608",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Karel Katzer",
       "variantNames": [
         "Karel Katzer"
@@ -18842,6 +19463,9 @@ const censusLinksData = {
     {
       "id": "cl_1200",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Karel Vitásek st.",
       "variantNames": [
         "Karel Vitásek",
@@ -18907,6 +19531,9 @@ const censusLinksData = {
     {
       "id": "cl_2062",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Karolina Kopancová roz. Boxanová",
       "variantNames": [
         "Karolina Boxanová",
@@ -18983,6 +19610,9 @@ const censusLinksData = {
     {
       "id": "cl_1029",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Klement Podhorný",
       "variantNames": [
         "Klement Podhorný",
@@ -19058,7 +19688,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_281",
+          "id": "mat_297",
           "type": "Matrika narozených (1863)",
           "recordKind": "birth",
           "year": 1863,
@@ -19071,7 +19701,7 @@ const censusLinksData = {
           "scanTitle": "Matrika narozených (1863) – Klement Podhorný (Dlouhomilov čp. 50)"
         },
         {
-          "id": "mat_482",
+          "id": "mat_495",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1941,
@@ -19088,6 +19718,9 @@ const censusLinksData = {
     {
       "id": "cl_1936",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Konrád Riedl",
       "variantNames": [
         "Konrád Riedl"
@@ -19157,6 +19790,9 @@ const censusLinksData = {
     {
       "id": "cl_1221",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Ludmila Johnová",
       "variantNames": [
         "Ludmila Vitásková",
@@ -19227,6 +19863,9 @@ const censusLinksData = {
     {
       "id": "cl_0842",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Magdalena Krátká",
       "variantNames": [
         "Magdalena Krátká"
@@ -19288,7 +19927,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_476",
+          "id": "mat_489",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1939,
@@ -19305,6 +19944,9 @@ const censusLinksData = {
     {
       "id": "cl_2015",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Magdalena Pospíšilová roz. Pavlů",
       "variantNames": [
         "Magdalena Pospíšilovi",
@@ -19383,7 +20025,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_370",
+          "id": "mat_386",
           "type": "Matriční / archivní záznam",
           "recordKind": "parish_event",
           "year": 1881,
@@ -19396,7 +20038,7 @@ const censusLinksData = {
           "scanTitle": "Matriční / archivní záznam – Magdalena Pospíšilovi (Dlouhomilov čp. 100)"
         },
         {
-          "id": "mat_504",
+          "id": "mat_517",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1934,
@@ -19413,6 +20055,9 @@ const censusLinksData = {
     {
       "id": "cl_0527",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Dvořáková",
       "variantNames": [
         "Mariana Dvořáková",
@@ -19475,6 +20120,9 @@ const censusLinksData = {
     {
       "id": "cl_0893",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Jílková",
       "variantNames": [
         "Mariana Jílková",
@@ -19543,6 +20191,9 @@ const censusLinksData = {
     {
       "id": "cl_0391",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Jílková",
       "variantNames": [
         "Marie Jílková"
@@ -19614,6 +20265,9 @@ const censusLinksData = {
     {
       "id": "cl_1459",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Kašparová",
       "variantNames": [
         "Marie Körnerová",
@@ -19679,7 +20333,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_494",
+          "id": "mat_507",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1940,
@@ -19696,6 +20350,9 @@ const censusLinksData = {
     {
       "id": "cl_0897",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Körnerová roz. Kořínková",
       "variantNames": [
         "Mariana Körnerová",
@@ -19767,7 +20424,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_559",
+          "id": "mat_572",
           "type": "Matrika – rodné příjmení (Zá II 7)",
           "recordKind": "parish_note",
           "year": 1908,
@@ -19784,6 +20441,9 @@ const censusLinksData = {
     {
       "id": "cl_1457",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Körnerová roz. Poláchová",
       "variantNames": [
         "Mariana Körnerová",
@@ -19849,7 +20509,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_568",
+          "id": "mat_581",
           "type": "Matrika – rodné příjmení (Zá II 10)",
           "recordKind": "parish_note",
           "year": 1940,
@@ -19866,6 +20526,9 @@ const censusLinksData = {
     {
       "id": "cl_1314",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Leharová (Léharová)",
       "variantNames": [
         "Marie Hellarová",
@@ -19927,6 +20590,9 @@ const censusLinksData = {
     {
       "id": "cl_1503",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Minářová",
       "variantNames": [
         "Marie Minářová"
@@ -20000,6 +20666,9 @@ const censusLinksData = {
     {
       "id": "cl_0973",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Štonová",
       "variantNames": [
         "Mariana Stonová",
@@ -20070,6 +20739,9 @@ const censusLinksData = {
     {
       "id": "cl_0825",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Wachlerová",
       "variantNames": [
         "Mariana Wachlerová",
@@ -20140,7 +20812,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_183",
+          "id": "mat_202",
           "type": "Matrika zemřelých (1916)",
           "recordKind": "death",
           "year": 1916,
@@ -20157,6 +20829,9 @@ const censusLinksData = {
     {
       "id": "cl_2663",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Zenzinger",
       "variantNames": [
         "Maria Zenzinger",
@@ -20218,6 +20893,9 @@ const censusLinksData = {
     {
       "id": "cl_2508",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Otto Körner",
       "variantNames": [
         "Otto Körner"
@@ -20277,6 +20955,9 @@ const censusLinksData = {
     {
       "id": "cl_2300",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Otto Poisel",
       "variantNames": [
         "Otto Poisel"
@@ -20348,7 +21029,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_443",
+          "id": "mat_456",
           "type": "Matrika narozených (1872)",
           "recordKind": "birth",
           "year": 1872,
@@ -20365,6 +21046,9 @@ const censusLinksData = {
     {
       "id": "cl_0475",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Petr Dvořák",
       "variantNames": [
         "Petr Dvořák"
@@ -20432,7 +21116,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_508",
+          "id": "mat_521",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1948,
@@ -20449,6 +21133,9 @@ const censusLinksData = {
     {
       "id": "cl_0443",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Petr Dvořák",
       "variantNames": [
         "Petr Dvořák"
@@ -20523,6 +21210,9 @@ const censusLinksData = {
     {
       "id": "cl_2419",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Robert Brodmann",
       "variantNames": [
         "Robert Brodmann",
@@ -20589,7 +21279,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_454",
+          "id": "mat_467",
           "type": "Matriční / archivní záznam",
           "recordKind": "parish_event",
           "year": 1853,
@@ -20606,6 +21296,9 @@ const censusLinksData = {
     {
       "id": "cl_2178",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Rudolf Schmied",
       "variantNames": [
         "Rudolf Schmied",
@@ -20673,7 +21366,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_417",
+          "id": "mat_433",
           "type": "Matrika narozených (1859)",
           "recordKind": "birth",
           "year": 1859,
@@ -20690,6 +21383,9 @@ const censusLinksData = {
     {
       "id": "cl_0505",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Sidonie Braná",
       "variantNames": [
         "Sidonie Braná",
@@ -20760,6 +21456,9 @@ const censusLinksData = {
     {
       "id": "cl_1112",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Sidonie Kupková roz. Ptáčková",
       "variantNames": [
         "Sidonie Kupková"
@@ -20830,7 +21529,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_498",
+          "id": "mat_511",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1938,
@@ -20847,6 +21546,9 @@ const censusLinksData = {
     {
       "id": "cl_0641",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Teresie Horníčková",
       "variantNames": [
         "Terezie Horníčková",
@@ -20911,6 +21613,9 @@ const censusLinksData = {
     {
       "id": "cl_0385",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Teresie Jílková",
       "variantNames": [
         "Terezie Jílková",
@@ -20988,6 +21693,9 @@ const censusLinksData = {
     {
       "id": "cl_1702",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Teresie Rýznarová",
       "variantNames": [
         "Terezie Ryznarová",
@@ -21059,6 +21767,9 @@ const censusLinksData = {
     {
       "id": "cl_1006",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Terezie Holoušová",
       "variantNames": [
         "Terezie Soklová",
@@ -21127,7 +21838,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_265",
+          "id": "mat_281",
           "type": "Matrika narozených (1890)",
           "recordKind": "birth",
           "year": 1890,
@@ -21144,6 +21855,9 @@ const censusLinksData = {
     {
       "id": "cl_0902",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Terezie Pospíšilová ml.",
       "variantNames": [
         "Terezie Pospíšilová",
@@ -21205,6 +21919,9 @@ const censusLinksData = {
     {
       "id": "cl_0901",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Terezie Pospíšilová st.",
       "variantNames": [
         "Terezie Pospíšilová",
@@ -21274,6 +21991,9 @@ const censusLinksData = {
     {
       "id": "cl_1937",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Terezie Ridlová (Riedlová) roz. Niklová",
       "variantNames": [
         "Teresie Riedlová",
@@ -21348,6 +22068,9 @@ const censusLinksData = {
     {
       "id": "cl_1706",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Terezie Ryznarová (roz. Kubíková)",
       "variantNames": [
         "Terezie Ryznarová",
@@ -21420,7 +22143,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_337",
+          "id": "mat_353",
           "type": "Matriční / archivní záznam",
           "recordKind": "parish_event",
           "year": 1890,
@@ -21437,6 +22160,9 @@ const censusLinksData = {
     {
       "id": "cl_2616",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Theresia Schmid",
       "variantNames": [
         "Theresia Schmid",
@@ -21518,6 +22244,9 @@ const censusLinksData = {
     {
       "id": "cl_0447",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Valburga Luksová",
       "variantNames": [
         "Walburga Dvořáková",
@@ -21586,7 +22315,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_519",
+          "id": "mat_532",
           "type": "Matrika oddaných (Zá II 7)",
           "recordKind": "marriage",
           "year": 1907,
@@ -21603,6 +22332,9 @@ const censusLinksData = {
     {
       "id": "cl_1464",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Vítězslav Sadil",
       "variantNames": [
         "Siegfried Sadil",
@@ -21675,7 +22407,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_510",
+          "id": "mat_523",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1949,
@@ -21692,6 +22424,9 @@ const censusLinksData = {
     {
       "id": "cl_2878",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Adolf Körner",
       "variantNames": [
         "Adolf Körner"
@@ -21746,6 +22481,9 @@ const censusLinksData = {
     {
       "id": "cl_0457",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Adolf Minář",
       "variantNames": [
         "Adolf Minář ml.",
@@ -21810,6 +22548,9 @@ const censusLinksData = {
     {
       "id": "cl_2599",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Adolf Urban",
       "variantNames": [
         "Adolf Urban"
@@ -21865,6 +22606,9 @@ const censusLinksData = {
     {
       "id": "cl_1138",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Albert Ptáček",
       "variantNames": [
         "Albert Pláček",
@@ -21943,6 +22687,9 @@ const censusLinksData = {
     {
       "id": "cl_2803",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Albin Federmann",
       "variantNames": [
         "Albin Federmann"
@@ -21998,6 +22745,9 @@ const censusLinksData = {
     {
       "id": "cl_2794",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Albin Körner",
       "variantNames": [
         "Albin Körner"
@@ -22053,6 +22803,9 @@ const censusLinksData = {
     {
       "id": "cl_1364",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Alois Blažek",
       "variantNames": [
         "Alois Blažek"
@@ -22112,6 +22865,9 @@ const censusLinksData = {
     {
       "id": "cl_1110",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Alois Boxan",
       "variantNames": [
         "Alois Boxan",
@@ -22179,7 +22935,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_342",
+          "id": "mat_358",
           "type": "Matriční / archivní záznam",
           "recordKind": "parish_event",
           "year": 1909,
@@ -22196,6 +22952,9 @@ const censusLinksData = {
     {
       "id": "cl_1756",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Alois Horníček (Hornitschek)",
       "variantNames": [
         "Alois Horníček",
@@ -22255,6 +23014,9 @@ const censusLinksData = {
     {
       "id": "cl_1391",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Alois Jašek",
       "variantNames": [
         "Alois Jašek"
@@ -22316,7 +23078,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_491",
+          "id": "mat_504",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1934,
@@ -22333,6 +23095,9 @@ const censusLinksData = {
     {
       "id": "cl_0277",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Alois Jílek",
       "variantNames": [
         "Alois Jílek"
@@ -22391,6 +23156,9 @@ const censusLinksData = {
     {
       "id": "cl_1382",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Alois Jílek",
       "variantNames": [
         "Alois Jílek"
@@ -22445,6 +23213,9 @@ const censusLinksData = {
     {
       "id": "cl_2856",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Alois Knýř",
       "variantNames": [
         "Alois Knýř",
@@ -22502,6 +23273,9 @@ const censusLinksData = {
     {
       "id": "cl_0449",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Alois Nejedlý",
       "variantNames": [
         "Alois Nejedlý"
@@ -22569,7 +23343,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_512",
+          "id": "mat_525",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1940,
@@ -22586,6 +23360,9 @@ const censusLinksData = {
     {
       "id": "cl_1077",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Alois Podhorný",
       "variantNames": [
         "Alois Podhorný"
@@ -22644,6 +23421,9 @@ const censusLinksData = {
     {
       "id": "cl_1709",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Alois Ryznar ml.",
       "variantNames": [
         "Alois Ryznar ml.",
@@ -22699,7 +23479,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_539",
+          "id": "mat_552",
           "type": "Matrika oddaných (Zá II 10)",
           "recordKind": "marriage",
           "year": 1930,
@@ -22716,6 +23496,9 @@ const censusLinksData = {
     {
       "id": "cl_0492",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Alois Sokl",
       "variantNames": [
         "Alois Sokl"
@@ -22779,6 +23562,9 @@ const censusLinksData = {
     {
       "id": "cl_0774",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Alois Šafář",
       "variantNames": [
         "Alois Šafář"
@@ -22838,6 +23624,9 @@ const censusLinksData = {
     {
       "id": "cl_1525",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Alois Vitásek ml.",
       "variantNames": [
         "Alois Vitásek ml.",
@@ -22894,6 +23683,9 @@ const censusLinksData = {
     {
       "id": "cl_1353",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Alois Závodný",
       "variantNames": [
         "Alois Závodný"
@@ -22958,6 +23750,9 @@ const censusLinksData = {
     {
       "id": "cl_2793",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Aloisia Körner",
       "variantNames": [
         "Aloisia Körner",
@@ -23024,6 +23819,9 @@ const censusLinksData = {
     {
       "id": "cl_2537",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Aloisia Topitsch",
       "variantNames": [
         "Aloisia Topitsch",
@@ -23098,6 +23896,9 @@ const censusLinksData = {
     {
       "id": "cl_2540",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Aloisia Topitsch",
       "variantNames": [
         "Aloisia Topitsch ml.",
@@ -23158,6 +23959,9 @@ const censusLinksData = {
     {
       "id": "cl_0058",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Aloisie Blažková",
       "variantNames": [
         "Aloisie Blažková"
@@ -23217,6 +24021,9 @@ const censusLinksData = {
     {
       "id": "cl_0626",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Aloisie Jílková",
       "variantNames": [
         "Aloisie Jílková"
@@ -23277,6 +24084,9 @@ const censusLinksData = {
     {
       "id": "cl_0359",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Aloisie Leharová",
       "variantNames": [
         "Aloisie Léharová",
@@ -23349,6 +24159,9 @@ const censusLinksData = {
     {
       "id": "cl_1723",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Aloisie Sadilová",
       "variantNames": [
         "Aloisie Sadilová"
@@ -23403,6 +24216,9 @@ const censusLinksData = {
     {
       "id": "cl_2759",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Amalia Körnerová (Körner)",
       "variantNames": [
         "Amalia Körner",
@@ -23470,6 +24286,9 @@ const censusLinksData = {
     {
       "id": "cl_2640",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Amalia Wenus",
       "variantNames": [
         "Amalia Wenus",
@@ -23544,6 +24363,9 @@ const censusLinksData = {
     {
       "id": "cl_0879",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Amálie Federmanová",
       "variantNames": [
         "Amálie Federmannová",
@@ -23614,6 +24436,9 @@ const censusLinksData = {
     {
       "id": "cl_0683",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Amálie Hrubá",
       "variantNames": [
         "Amálie Hrubá",
@@ -23682,6 +24507,9 @@ const censusLinksData = {
     {
       "id": "cl_0242",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Amálie Léharová",
       "variantNames": [
         "Amalia Léharová",
@@ -23740,6 +24568,9 @@ const censusLinksData = {
     {
       "id": "cl_1242",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Amálie Stejskalová",
       "variantNames": [
         "Amálie Stejskalová",
@@ -23807,6 +24638,9 @@ const censusLinksData = {
     {
       "id": "cl_0342",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anežka Dvořáková",
       "variantNames": [
         "Anežka Dvořáková"
@@ -23861,6 +24695,9 @@ const censusLinksData = {
     {
       "id": "cl_0674",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anežka Nosková roz. Hyblová",
       "variantNames": [
         "Anežka Hyblová",
@@ -23931,7 +24768,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_404",
+          "id": "mat_420",
           "type": "Matrika zemřelých (1919)",
           "recordKind": "death",
           "year": 1919,
@@ -23944,7 +24781,7 @@ const censusLinksData = {
           "scanTitle": "Matrika zemřelých (1919) – Anežka roz. Hyblová (Dlouhomilov čp. 114)"
         },
         {
-          "id": "mat_518",
+          "id": "mat_531",
           "type": "Matrika oddaných (Zá II 7)",
           "recordKind": "marriage",
           "year": 1919,
@@ -23961,6 +24798,9 @@ const censusLinksData = {
     {
       "id": "cl_2597",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Angela Urban",
       "variantNames": [
         "Angela Urban",
@@ -24018,6 +24858,9 @@ const censusLinksData = {
     {
       "id": "cl_0315",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Berková",
       "variantNames": [
         "Anna Berková"
@@ -24093,6 +24936,9 @@ const censusLinksData = {
     {
       "id": "cl_2009",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Berková",
       "variantNames": [
         "Anna Berková ml.",
@@ -24154,6 +25000,9 @@ const censusLinksData = {
     {
       "id": "cl_1363",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Blažková",
       "variantNames": [
         "Anna Blažková"
@@ -24231,7 +25080,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_341",
+          "id": "mat_357",
           "type": "Matriční / archivní záznam",
           "recordKind": "parish_event",
           "year": 1895,
@@ -24248,6 +25097,9 @@ const censusLinksData = {
     {
       "id": "cl_0303",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Blažková",
       "variantNames": [
         "Anna Blažková"
@@ -24305,6 +25157,9 @@ const censusLinksData = {
     {
       "id": "cl_1633",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Boxanová",
       "variantNames": [
         "Anna Boxanová"
@@ -24374,6 +25229,9 @@ const censusLinksData = {
     {
       "id": "cl_0169",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Boxanová st.",
       "variantNames": [
         "Anna Boxanová",
@@ -24443,6 +25301,9 @@ const censusLinksData = {
     {
       "id": "cl_1449",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Dvořáková",
       "variantNames": [
         "Anna Dvořáková"
@@ -24512,6 +25373,9 @@ const censusLinksData = {
     {
       "id": "cl_0338",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Dvořáková",
       "variantNames": [
         "Anna Dvořáková"
@@ -24570,6 +25434,9 @@ const censusLinksData = {
     {
       "id": "cl_0943",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Dvořáková",
       "variantNames": [
         "Anna Dvořáková"
@@ -24627,6 +25494,9 @@ const censusLinksData = {
     {
       "id": "cl_0166",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Dvořáková ml.",
       "variantNames": [
         "Anna Dvořáková",
@@ -24684,6 +25554,9 @@ const censusLinksData = {
     {
       "id": "cl_0160",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Dvořáková roz. Trávníčková",
       "variantNames": [
         "Anna Dvořáková"
@@ -24756,7 +25629,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_562",
+          "id": "mat_575",
           "type": "Matrika – rodné příjmení (Zá II 10)",
           "recordKind": "parish_note",
           "year": 1934,
@@ -24773,6 +25646,9 @@ const censusLinksData = {
     {
       "id": "cl_0860",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Geclová",
       "variantNames": [
         "Anna Götzelová",
@@ -24835,6 +25711,9 @@ const censusLinksData = {
     {
       "id": "cl_0974",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Geclová",
       "variantNames": [
         "Anna Stonová",
@@ -24902,6 +25781,9 @@ const censusLinksData = {
     {
       "id": "cl_1367",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Horníčková",
       "variantNames": [
         "Anna Horníčková"
@@ -24972,6 +25854,9 @@ const censusLinksData = {
     {
       "id": "cl_0294",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Churavá",
       "variantNames": [
         "Anna Churavá"
@@ -25030,6 +25915,9 @@ const censusLinksData = {
     {
       "id": "cl_1062",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Kaurová",
       "variantNames": [
         "Anna Kaurová",
@@ -25096,7 +25984,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_279",
+          "id": "mat_295",
           "type": "Matrika narozených (1887)",
           "recordKind": "birth",
           "year": 1887,
@@ -25113,6 +26001,9 @@ const censusLinksData = {
     {
       "id": "cl_2857",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Knýřová",
       "variantNames": [
         "Anna Knýřová",
@@ -25170,6 +26061,9 @@ const censusLinksData = {
     {
       "id": "cl_1909",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Konečných",
       "variantNames": [
         "Anna Konečná",
@@ -25229,6 +26123,9 @@ const censusLinksData = {
     {
       "id": "cl_2054",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Králová",
       "variantNames": [
         "Anna Králová"
@@ -25283,6 +26180,9 @@ const censusLinksData = {
     {
       "id": "cl_1115",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Kupková",
       "variantNames": [
         "Anna Kupková"
@@ -25341,6 +26241,9 @@ const censusLinksData = {
     {
       "id": "cl_0965",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Léharová",
       "variantNames": [
         "Anna Léharová"
@@ -25399,6 +26302,9 @@ const censusLinksData = {
     {
       "id": "cl_0935",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Matějčková",
       "variantNames": [
         "Anna Motyková",
@@ -25460,6 +26366,9 @@ const censusLinksData = {
     {
       "id": "cl_0309",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Minářová",
       "variantNames": [
         "Anna Minářová"
@@ -25525,6 +26434,9 @@ const censusLinksData = {
     {
       "id": "cl_0193",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Minářová roz. Dašková",
       "variantNames": [
         "Anna Minářová"
@@ -25595,7 +26507,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_575",
+          "id": "mat_588",
           "type": "Matrika – rodné příjmení (Zá II 10)",
           "recordKind": "parish_note",
           "year": 1949,
@@ -25612,6 +26524,9 @@ const censusLinksData = {
     {
       "id": "cl_1098",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Podhorná roz. Kunertová",
       "variantNames": [
         "Anna Podhorná"
@@ -25672,7 +26587,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_287",
+          "id": "mat_303",
           "type": "Matrika narozených (1865)",
           "recordKind": "birth",
           "year": 1865,
@@ -25685,7 +26600,7 @@ const censusLinksData = {
           "scanTitle": "Matrika narozených (1865) – Anna Podhorná (Dlouhomilov čp. 51)"
         },
         {
-          "id": "mat_484",
+          "id": "mat_497",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1937,
@@ -25702,6 +26617,9 @@ const censusLinksData = {
     {
       "id": "cl_1795",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Ptáčková",
       "variantNames": [
         "Anna Ptáčková"
@@ -25760,6 +26678,9 @@ const censusLinksData = {
     {
       "id": "cl_2267",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Schmidová (Schmid)",
       "variantNames": [
         "Anna Schmid",
@@ -25816,6 +26737,9 @@ const censusLinksData = {
     {
       "id": "cl_0531",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Soklová",
       "variantNames": [
         "Anna Soklová"
@@ -25875,6 +26799,9 @@ const censusLinksData = {
     {
       "id": "cl_0639",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Unzeitigová",
       "variantNames": [
         "Anna Unzeitigová"
@@ -25933,6 +26860,9 @@ const censusLinksData = {
     {
       "id": "cl_1831",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Venosová",
       "variantNames": [
         "Anna Venosová",
@@ -26000,6 +26930,9 @@ const censusLinksData = {
     {
       "id": "cl_1699",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Vénosová",
       "variantNames": [
         "Anna Wínosová",
@@ -26062,6 +26995,9 @@ const censusLinksData = {
     {
       "id": "cl_0827",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Wachlerová",
       "variantNames": [
         "Anna Wachlerová"
@@ -26118,6 +27054,9 @@ const censusLinksData = {
     {
       "id": "cl_1117",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Závodných",
       "variantNames": [
         "Anna Závodná",
@@ -26179,6 +27118,9 @@ const censusLinksData = {
     {
       "id": "cl_1490",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Antonín Gecl",
       "variantNames": [
         "Antonín Götzel",
@@ -26240,6 +27182,9 @@ const censusLinksData = {
     {
       "id": "cl_1673",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Antonín Hampl",
       "variantNames": [
         "Antonín Hampl"
@@ -26294,6 +27239,9 @@ const censusLinksData = {
     {
       "id": "cl_0642",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Antonín Kožoušek",
       "variantNames": [
         "Antonín Kožoušek"
@@ -26365,6 +27313,9 @@ const censusLinksData = {
     {
       "id": "cl_0536",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Antonín Krejčí",
       "variantNames": [
         "Antonín Krejčí"
@@ -26443,6 +27394,9 @@ const censusLinksData = {
     {
       "id": "cl_1710",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Antonín Ryznar",
       "variantNames": [
         "Antonín Ryznar",
@@ -26499,6 +27453,9 @@ const censusLinksData = {
     {
       "id": "cl_1704",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Antonín Ryznar ml.",
       "variantNames": [
         "Antonín Ryznar",
@@ -26560,6 +27517,9 @@ const censusLinksData = {
     {
       "id": "cl_1245",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Antonín Stejskal",
       "variantNames": [
         "Antonín Stejskal"
@@ -26615,6 +27575,9 @@ const censusLinksData = {
     {
       "id": "cl_1235",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Antonín Stejskal st.",
       "variantNames": [
         "Antonín Stejskal",
@@ -26680,6 +27643,9 @@ const censusLinksData = {
     {
       "id": "cl_0966",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Arnošt Léhar",
       "variantNames": [
         "Arnošt Léhar"
@@ -26738,6 +27704,9 @@ const censusLinksData = {
     {
       "id": "cl_2315",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Arnošt Navrátil (Navratil Ernst)",
       "variantNames": [
         "Ernst Nawratil ml.",
@@ -26796,6 +27765,9 @@ const censusLinksData = {
     {
       "id": "cl_2802",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Barbara Federmann",
       "variantNames": [
         "Barbara Federmann"
@@ -26858,6 +27830,9 @@ const censusLinksData = {
     {
       "id": "cl_0537",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Barbora Krejčová",
       "variantNames": [
         "Barbora Krejčová"
@@ -26936,6 +27911,9 @@ const censusLinksData = {
     {
       "id": "cl_1519",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Barbora Vitásková roz. Stejskalová",
       "variantNames": [
         "Barbora Vitásková"
@@ -26994,7 +27972,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_570",
+          "id": "mat_583",
           "type": "Matrika – rodné příjmení (Zá II 10)",
           "recordKind": "parish_note",
           "year": 1937,
@@ -27011,6 +27989,9 @@ const censusLinksData = {
     {
       "id": "cl_0149",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Bernardina Dvořáková",
       "variantNames": [
         "Bernardina Dvořáková"
@@ -27065,6 +28046,9 @@ const censusLinksData = {
     {
       "id": "cl_2619",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Berta Schenk st.",
       "variantNames": [
         "Berta Schmid",
@@ -27129,6 +28113,9 @@ const censusLinksData = {
     {
       "id": "cl_2590",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Cäzilia Körner",
       "variantNames": [
         "Cäcilia Körner",
@@ -27187,6 +28174,9 @@ const censusLinksData = {
     {
       "id": "cl_0018",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Celie Taláčková roz. Langrová",
       "variantNames": [
         "Cecílie Taláčková",
@@ -27252,7 +28242,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_571",
+          "id": "mat_584",
           "type": "Matrika – rodné příjmení (Zá II 10)",
           "recordKind": "parish_note",
           "year": 1934,
@@ -27269,6 +28259,9 @@ const censusLinksData = {
     {
       "id": "cl_2667",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Eduard Körner",
       "variantNames": [
         "Eduard Körner"
@@ -27349,6 +28342,9 @@ const censusLinksData = {
     {
       "id": "cl_1401",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Eduard Kubíček",
       "variantNames": [
         "Eduard Kubíček"
@@ -27405,6 +28401,9 @@ const censusLinksData = {
     {
       "id": "cl_1244",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Eduard Stejskal",
       "variantNames": [
         "Eduard Stejskal"
@@ -27460,6 +28459,9 @@ const censusLinksData = {
     {
       "id": "cl_1606",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Eleonora Katzerová",
       "variantNames": [
         "Eleonora Katzerová"
@@ -27526,6 +28528,9 @@ const censusLinksData = {
     {
       "id": "cl_0587",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Eliška Hrochová",
       "variantNames": [
         "Eliška Hrochová"
@@ -27584,6 +28589,9 @@ const censusLinksData = {
     {
       "id": "cl_0081",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Eliška Ptáčková",
       "variantNames": [
         "Eliška Ptáčková"
@@ -27643,6 +28651,9 @@ const censusLinksData = {
     {
       "id": "cl_1199",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Emil Vitásek",
       "variantNames": [
         "Emil Vitásek"
@@ -27705,6 +28716,9 @@ const censusLinksData = {
     {
       "id": "cl_0215",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Emílie Dvořáková",
       "variantNames": [
         "Emilie Dvořáková",
@@ -27765,6 +28779,9 @@ const censusLinksData = {
     {
       "id": "cl_0826",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Emilie Kouřilová",
       "variantNames": [
         "Emilie Kouřilová",
@@ -27829,7 +28846,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_179",
+          "id": "mat_198",
           "type": "Matrika narozených (1872)",
           "recordKind": "birth",
           "year": 1872,
@@ -27846,6 +28863,9 @@ const censusLinksData = {
     {
       "id": "cl_0631",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Emilie Kroupová",
       "variantNames": [
         "Emilie Lipenská",
@@ -27906,6 +28926,9 @@ const censusLinksData = {
     {
       "id": "cl_0586",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Emilie Lypenská roz. Hrochová",
       "variantNames": [
         "Emilie Hrochová",
@@ -27967,6 +28990,9 @@ const censusLinksData = {
     {
       "id": "cl_0699",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Emilie Minářová",
       "variantNames": [
         "Emilie Minářová"
@@ -28036,6 +29062,9 @@ const censusLinksData = {
     {
       "id": "cl_1291",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Emilie Ničová roz. Braná",
       "variantNames": [
         "Emilie Ničová"
@@ -28114,7 +29143,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_576",
+          "id": "mat_589",
           "type": "Matrika – rodné příjmení (Zá II 10)",
           "recordKind": "parish_note",
           "year": 1938,
@@ -28131,6 +29160,9 @@ const censusLinksData = {
     {
       "id": "cl_1190",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Emilie Pospíšilová",
       "variantNames": [
         "Emilie Pospíšilová"
@@ -28190,6 +29222,9 @@ const censusLinksData = {
     {
       "id": "cl_0020",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Emilie Taláčková",
       "variantNames": [
         "Emílie Taláčková",
@@ -28252,6 +29287,9 @@ const censusLinksData = {
     {
       "id": "cl_1191",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Emilie Vošalíková",
       "variantNames": [
         "Emilie Pospíšilová ml.",
@@ -28309,6 +29347,9 @@ const censusLinksData = {
     {
       "id": "cl_1116",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Emilie Závodných",
       "variantNames": [
         "Emilie Závodná",
@@ -28370,6 +29411,9 @@ const censusLinksData = {
     {
       "id": "cl_0339",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Filomena Dvořáková",
       "variantNames": [
         "Filumena Dvořáková",
@@ -28431,6 +29475,9 @@ const censusLinksData = {
     {
       "id": "cl_0557",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Filomena Konečná",
       "variantNames": [
         "Filomena Matějčková",
@@ -28496,6 +29543,9 @@ const censusLinksData = {
     {
       "id": "cl_0253",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Filomena Lukasová",
       "variantNames": [
         "Filomena Lukasová",
@@ -28558,7 +29608,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_67",
+          "id": "mat_92",
           "type": "Matrika zemřelých (1923)",
           "recordKind": "death",
           "year": 1923,
@@ -28575,6 +29625,9 @@ const censusLinksData = {
     {
       "id": "cl_2056",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Boxan",
       "variantNames": [
         "František Boxan"
@@ -28646,6 +29699,9 @@ const censusLinksData = {
     {
       "id": "cl_1635",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Boxan ml.",
       "variantNames": [
         "František Boxan ml.",
@@ -28706,6 +29762,9 @@ const censusLinksData = {
     {
       "id": "cl_0603",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Dvořák",
       "variantNames": [
         "František Dvořák"
@@ -28769,6 +29828,9 @@ const censusLinksData = {
     {
       "id": "cl_0176",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Dvořák",
       "variantNames": [
         "František Dvořák"
@@ -28823,6 +29885,9 @@ const censusLinksData = {
     {
       "id": "cl_0944",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Dvořák ml.",
       "variantNames": [
         "František Dvořák ml.",
@@ -28879,7 +29944,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_477",
+          "id": "mat_490",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1935,
@@ -28896,6 +29961,9 @@ const censusLinksData = {
     {
       "id": "cl_1810",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Horáček",
       "variantNames": [
         "František Horáček"
@@ -28961,6 +30029,9 @@ const censusLinksData = {
     {
       "id": "cl_1546",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Horníček",
       "variantNames": [
         "František Horníček"
@@ -29028,6 +30099,9 @@ const censusLinksData = {
     {
       "id": "cl_0673",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Hýbl",
       "variantNames": [
         "František Hýbl",
@@ -29090,6 +30164,9 @@ const censusLinksData = {
     {
       "id": "cl_1340",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Jílek",
       "variantNames": [
         "František Jílek"
@@ -29146,7 +30223,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_520",
+          "id": "mat_533",
           "type": "Matrika oddaných (Zá II 7)",
           "recordKind": "marriage",
           "year": 1922,
@@ -29163,6 +30240,9 @@ const censusLinksData = {
     {
       "id": "cl_1225",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František John",
       "variantNames": [
         "František John"
@@ -29227,7 +30307,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_305",
+          "id": "mat_321",
           "type": "Matriční / archivní záznam",
           "recordKind": "parish_event",
           "year": 1898,
@@ -29240,7 +30320,7 @@ const censusLinksData = {
           "scanTitle": "Matriční / archivní záznam – František John (Dlouhomilov čp. 58)"
         },
         {
-          "id": "mat_488",
+          "id": "mat_501",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1941,
@@ -29257,6 +30337,9 @@ const censusLinksData = {
     {
       "id": "cl_1446",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Körner",
       "variantNames": [
         "František Körner"
@@ -29332,6 +30415,9 @@ const censusLinksData = {
     {
       "id": "cl_1385",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Kouřil",
       "variantNames": [
         "František Kouřil"
@@ -29398,6 +30484,9 @@ const censusLinksData = {
     {
       "id": "cl_0646",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Kožoušek",
       "variantNames": [
         "František Kožoušek"
@@ -29474,6 +30563,9 @@ const censusLinksData = {
     {
       "id": "cl_0234",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Krejčí",
       "variantNames": [
         "František Krejčí"
@@ -29544,6 +30636,9 @@ const censusLinksData = {
     {
       "id": "cl_0308",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Minář",
       "variantNames": [
         "František Minář"
@@ -29608,6 +30703,9 @@ const censusLinksData = {
     {
       "id": "cl_2316",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Navrátil (Navratil Franz)",
       "variantNames": [
         "Franz Nawratil",
@@ -29666,6 +30764,9 @@ const censusLinksData = {
     {
       "id": "cl_1290",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Nič st.",
       "variantNames": [
         "František Nič",
@@ -29747,6 +30848,9 @@ const censusLinksData = {
     {
       "id": "cl_0291",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Ptáček",
       "variantNames": [
         "František Ptáček"
@@ -29804,7 +30908,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_89",
+          "id": "mat_114",
           "type": "Matrika narozených (1891)",
           "recordKind": "birth",
           "year": 1891,
@@ -29821,6 +30925,9 @@ const censusLinksData = {
     {
       "id": "cl_1714",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Sadil",
       "variantNames": [
         "František Sadil"
@@ -29895,6 +31002,9 @@ const censusLinksData = {
     {
       "id": "cl_0855",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Sládek",
       "variantNames": [
         "František Sládek"
@@ -29950,6 +31060,9 @@ const censusLinksData = {
     {
       "id": "cl_0490",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Sokl",
       "variantNames": [
         "František Sokl"
@@ -30025,6 +31138,9 @@ const censusLinksData = {
     {
       "id": "cl_0106",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Šafář",
       "variantNames": [
         "František Šafář"
@@ -30100,6 +31216,9 @@ const censusLinksData = {
     {
       "id": "cl_0798",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Šafář",
       "variantNames": [
         "František Šafář"
@@ -30155,6 +31274,9 @@ const censusLinksData = {
     {
       "id": "cl_1416",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Vénos",
       "variantNames": [
         "František Venos",
@@ -30225,6 +31347,9 @@ const censusLinksData = {
     {
       "id": "cl_0658",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Vlček",
       "variantNames": [
         "František Vlček"
@@ -30293,6 +31418,9 @@ const censusLinksData = {
     {
       "id": "cl_1354",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Závodný",
       "variantNames": [
         "František Závodný"
@@ -30351,7 +31479,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_490",
+          "id": "mat_503",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1939,
@@ -30368,6 +31496,9 @@ const censusLinksData = {
     {
       "id": "cl_0061",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Františka Blažková",
       "variantNames": [
         "Františka Blažková"
@@ -30428,6 +31559,9 @@ const censusLinksData = {
     {
       "id": "cl_1572",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Františka Boxanová",
       "variantNames": [
         "Františka Boxanová"
@@ -30499,6 +31633,9 @@ const censusLinksData = {
     {
       "id": "cl_0701",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Františka Dvořáková",
       "variantNames": [
         "Františka Dvořáková"
@@ -30567,6 +31704,9 @@ const censusLinksData = {
     {
       "id": "cl_1976",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Františka Elefantová",
       "variantNames": [
         "Františka Elefantová",
@@ -30628,6 +31768,9 @@ const censusLinksData = {
     {
       "id": "cl_1338",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Františka Churavá roz. Jílková",
       "variantNames": [
         "Františka Jílková",
@@ -30692,7 +31835,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_311",
+          "id": "mat_327",
           "type": "Domovský / matriční záznam příchodu (1919)",
           "recordKind": "migration_record",
           "year": 1919,
@@ -30709,6 +31852,9 @@ const censusLinksData = {
     {
       "id": "cl_0236",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Františka Krejčí",
       "variantNames": [
         "Františka Krejčová",
@@ -30769,6 +31915,9 @@ const censusLinksData = {
     {
       "id": "cl_1151",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Františka Kupková",
       "variantNames": [
         "Františka Kupková"
@@ -30828,6 +31977,9 @@ const censusLinksData = {
     {
       "id": "cl_0329",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Františka Minářová",
       "variantNames": [
         "Františka Kožoušková",
@@ -30899,6 +32051,9 @@ const censusLinksData = {
     {
       "id": "cl_0328",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Františka Minářová",
       "variantNames": [
         "Františka Minářová"
@@ -30958,6 +32113,9 @@ const censusLinksData = {
     {
       "id": "cl_2030",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Františka Vitásková roz. Horáčková",
       "variantNames": [
         "Františka Vitásková",
@@ -31020,6 +32178,9 @@ const censusLinksData = {
     {
       "id": "cl_2326",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Franz Kauer st.",
       "variantNames": [
         "Franz Kauer",
@@ -31082,6 +32243,9 @@ const censusLinksData = {
     {
       "id": "cl_2615",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Franz Schmid",
       "variantNames": [
         "Franz Schmid",
@@ -31154,6 +32318,9 @@ const censusLinksData = {
     {
       "id": "cl_2744",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Franz Wondra",
       "variantNames": [
         "Franz Wondra"
@@ -31218,6 +32385,9 @@ const censusLinksData = {
     {
       "id": "cl_2306",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Frieda Poiselová (Poisel)",
       "variantNames": [
         "Frieda Poisel",
@@ -31276,6 +32446,9 @@ const censusLinksData = {
     {
       "id": "cl_2363",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Gisela Poiselová (Poisel)",
       "variantNames": [
         "Gisella Poisel",
@@ -31333,6 +32506,9 @@ const censusLinksData = {
     {
       "id": "cl_0194",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Gustav Minář",
       "variantNames": [
         "Gustav Minář"
@@ -31388,6 +32564,9 @@ const censusLinksData = {
     {
       "id": "cl_2261",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Gustav Schmid",
       "variantNames": [
         "Gustav Schmid ml.",
@@ -31445,6 +32624,9 @@ const censusLinksData = {
     {
       "id": "cl_2282",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Gustav Sládek ml. (Sladek)",
       "variantNames": [
         "Gustav Sladek ml.",
@@ -31503,6 +32685,9 @@ const censusLinksData = {
     {
       "id": "cl_1507",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Hermina Minářová",
       "variantNames": [
         "Hermina Minářová",
@@ -31560,6 +32745,9 @@ const censusLinksData = {
     {
       "id": "cl_2815",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Hermine Brodmannová (Brodmann)",
       "variantNames": [
         "Hermine Brodmann",
@@ -31618,6 +32806,9 @@ const censusLinksData = {
     {
       "id": "cl_0293",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Hynek Churavý",
       "variantNames": [
         "Ignác Churavý",
@@ -31687,6 +32878,9 @@ const censusLinksData = {
     {
       "id": "cl_0524",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Ignác Dvořák",
       "variantNames": [
         "Ignác Dvořák",
@@ -31754,6 +32948,9 @@ const censusLinksData = {
     {
       "id": "cl_1262",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Ignác Horáček",
       "variantNames": [
         "Ignác Horáček",
@@ -31824,6 +33021,9 @@ const censusLinksData = {
     {
       "id": "cl_0225",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Ignác Churavý",
       "variantNames": [
         "Ignác Churavý",
@@ -31885,6 +33085,9 @@ const censusLinksData = {
     {
       "id": "cl_0406",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Isidor Braný",
       "variantNames": [
         "Isidor Braný",
@@ -31945,6 +33148,9 @@ const censusLinksData = {
     {
       "id": "cl_0921",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Isidor Drtil",
       "variantNames": [
         "Isidor Drtil"
@@ -32007,6 +33213,9 @@ const censusLinksData = {
     {
       "id": "cl_1516",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Isidor Drtil",
       "variantNames": [
         "Isidor Drtil",
@@ -32069,6 +33278,9 @@ const censusLinksData = {
     {
       "id": "cl_0109",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Isidor Jílek",
       "variantNames": [
         "Isidor Jílek"
@@ -32124,6 +33336,9 @@ const censusLinksData = {
     {
       "id": "cl_0733",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Isidor Kouřil",
       "variantNames": [
         "Isidor Kouřil"
@@ -32189,6 +33404,9 @@ const censusLinksData = {
     {
       "id": "cl_0459",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Isidor Krestýn",
       "variantNames": [
         "Izidor Kristin",
@@ -32259,6 +33477,9 @@ const censusLinksData = {
     {
       "id": "cl_1411",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Isidor Pavlů",
       "variantNames": [
         "Isidor Pavlů"
@@ -32317,6 +33538,9 @@ const censusLinksData = {
     {
       "id": "cl_0445",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Dvořák",
       "variantNames": [
         "Jan Dvořák"
@@ -32375,6 +33599,9 @@ const censusLinksData = {
     {
       "id": "cl_0346",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Dvořák",
       "variantNames": [
         "Jan Dvořák ml.",
@@ -32436,6 +33663,9 @@ const censusLinksData = {
     {
       "id": "cl_1489",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Gecl",
       "variantNames": [
         "Jan Götzel",
@@ -32507,6 +33737,9 @@ const censusLinksData = {
     {
       "id": "cl_1322",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Helar",
       "variantNames": [
         "Jan Helar"
@@ -32562,6 +33795,9 @@ const censusLinksData = {
     {
       "id": "cl_0283",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Hrubý",
       "variantNames": [
         "Jan Hrubý"
@@ -32621,6 +33857,9 @@ const censusLinksData = {
     {
       "id": "cl_1333",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Jílek",
       "variantNames": [
         "Jan Jílek"
@@ -32689,6 +33928,9 @@ const censusLinksData = {
     {
       "id": "cl_0386",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Jílek",
       "variantNames": [
         "Jan Jílek"
@@ -32748,6 +33990,9 @@ const censusLinksData = {
     {
       "id": "cl_0273",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Jílek",
       "variantNames": [
         "Jan Jílek"
@@ -32806,6 +34051,9 @@ const censusLinksData = {
     {
       "id": "cl_0229",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Kamler",
       "variantNames": [
         "Jan Kamler"
@@ -32861,7 +34109,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_475",
+          "id": "mat_488",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1940,
@@ -32878,6 +34126,9 @@ const censusLinksData = {
     {
       "id": "cl_1114",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Kupka ml.",
       "variantNames": [
         "Jan Kupka ml.",
@@ -32938,6 +34189,9 @@ const censusLinksData = {
     {
       "id": "cl_1111",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Kupka st.",
       "variantNames": [
         "Jan Kupka",
@@ -33006,7 +34260,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_499",
+          "id": "mat_512",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1940,
@@ -33023,6 +34277,9 @@ const censusLinksData = {
     {
       "id": "cl_0963",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Léhar",
       "variantNames": [
         "Jan Léhar"
@@ -33093,7 +34350,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_250",
+          "id": "mat_266",
           "type": "Matrika narozených (1860)",
           "recordKind": "birth",
           "year": 1860,
@@ -33110,6 +34367,9 @@ const censusLinksData = {
     {
       "id": "cl_1474",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Leštinský",
       "variantNames": [
         "Jan Leštinský"
@@ -33174,6 +34434,9 @@ const censusLinksData = {
     {
       "id": "cl_0937",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Motyka",
       "variantNames": [
         "Jan Motyka"
@@ -33228,7 +34491,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_246",
+          "id": "mat_262",
           "type": "Matrika narozených (1898)",
           "recordKind": "birth",
           "year": 1898,
@@ -33245,6 +34508,9 @@ const censusLinksData = {
     {
       "id": "cl_1896",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Nosek ml.",
       "variantNames": [
         "Jan Nosek ml.",
@@ -33309,7 +34575,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_403",
+          "id": "mat_419",
           "type": "Matrika zemřelých (1919)",
           "recordKind": "death",
           "year": 1919,
@@ -33322,7 +34588,7 @@ const censusLinksData = {
           "scanTitle": "Matrika zemřelých (1919) – Jan Nosek (Dlouhomilov čp. 114)"
         },
         {
-          "id": "mat_544",
+          "id": "mat_557",
           "type": "Matrika oddaných (Zá II 7)",
           "recordKind": "marriage",
           "year": 1919,
@@ -33339,6 +34605,9 @@ const censusLinksData = {
     {
       "id": "cl_1894",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Nosek st.",
       "variantNames": [
         "Jan Nosek",
@@ -33417,7 +34686,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_402",
+          "id": "mat_418",
           "type": "Matrika zemřelých (1906)",
           "recordKind": "death",
           "year": 1906,
@@ -33434,6 +34703,9 @@ const censusLinksData = {
     {
       "id": "cl_1409",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Pavlů ml.",
       "variantNames": [
         "Jan Pavlů ml.",
@@ -33492,7 +34764,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_513",
+          "id": "mat_526",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1944,
@@ -33509,6 +34781,9 @@ const censusLinksData = {
     {
       "id": "cl_2016",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Pospíšil ml.",
       "variantNames": [
         "Jan Pospíšil",
@@ -33569,6 +34844,9 @@ const censusLinksData = {
     {
       "id": "cl_1329",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Rýznar",
       "variantNames": [
         "Jan Ryznar",
@@ -33629,6 +34907,9 @@ const censusLinksData = {
     {
       "id": "cl_1169",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Sokl",
       "variantNames": [
         "Jan Sokl"
@@ -33693,6 +34974,9 @@ const censusLinksData = {
     {
       "id": "cl_1166",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Sokl ml.",
       "variantNames": [
         "Jan Sokl",
@@ -33753,6 +35037,9 @@ const censusLinksData = {
     {
       "id": "cl_0794",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Šafář",
       "variantNames": [
         "Jan Šafář"
@@ -33830,6 +35117,9 @@ const censusLinksData = {
     {
       "id": "cl_0398",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Šindler",
       "variantNames": [
         "Jan Šindler"
@@ -33885,6 +35175,9 @@ const censusLinksData = {
     {
       "id": "cl_1054",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Venos ml.",
       "variantNames": [
         "Jan Venos",
@@ -33943,6 +35236,9 @@ const censusLinksData = {
     {
       "id": "cl_2036",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Vitásek",
       "variantNames": [
         "Jan Vitásek"
@@ -34004,6 +35300,9 @@ const censusLinksData = {
     {
       "id": "cl_0668",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Vlček",
       "variantNames": [
         "Jan Vlček"
@@ -34071,6 +35370,9 @@ const censusLinksData = {
     {
       "id": "cl_0707",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Vlček",
       "variantNames": [
         "Jan Vlček"
@@ -34130,6 +35432,9 @@ const censusLinksData = {
     {
       "id": "cl_0530",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jarolím Sokl",
       "variantNames": [
         "Jarolím Sokl"
@@ -34186,6 +35491,9 @@ const censusLinksData = {
     {
       "id": "cl_0145",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jaromír Dvořák",
       "variantNames": [
         "Jaromír Dvořák"
@@ -34241,6 +35549,9 @@ const censusLinksData = {
     {
       "id": "cl_0431",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jaroslav Konečný",
       "variantNames": [
         "Jaroslav Konečný"
@@ -34299,6 +35610,9 @@ const censusLinksData = {
     {
       "id": "cl_1405",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jaroslav Pavlů",
       "variantNames": [
         "Jaroslav Pavlů"
@@ -34357,7 +35671,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_483",
+          "id": "mat_496",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1945,
@@ -34374,6 +35688,9 @@ const censusLinksData = {
     {
       "id": "cl_0161",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jiljí Dvořák",
       "variantNames": [
         "Jiljí Dvořák"
@@ -34432,6 +35749,9 @@ const censusLinksData = {
     {
       "id": "cl_0643",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Johana Kožoušková",
       "variantNames": [
         "Johana Kožoušková"
@@ -34503,6 +35823,9 @@ const censusLinksData = {
     {
       "id": "cl_1139",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Johana Ptáčková",
       "variantNames": [
         "Johanna Pláčková",
@@ -34579,6 +35902,9 @@ const censusLinksData = {
     {
       "id": "cl_2830",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Johana Šindlerová",
       "variantNames": [
         "Johanna Šindlerová",
@@ -34636,6 +35962,9 @@ const censusLinksData = {
     {
       "id": "cl_2432",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Johann Brodmann",
       "variantNames": [
         "Johann Brodmann"
@@ -34701,6 +36030,9 @@ const censusLinksData = {
     {
       "id": "cl_2323",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Johann Kauer",
       "variantNames": [
         "Johann Kauer"
@@ -34766,6 +36098,9 @@ const censusLinksData = {
     {
       "id": "cl_2397",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Johann Körner st.",
       "variantNames": [
         "Johann Körner",
@@ -34843,7 +36178,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_451",
+          "id": "mat_464",
           "type": "Matrika narozených (1858)",
           "recordKind": "birth",
           "year": 1858,
@@ -34860,6 +36195,9 @@ const censusLinksData = {
     {
       "id": "cl_2558",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Johann Poisel",
       "variantNames": [
         "Johann Poisel"
@@ -34915,6 +36253,9 @@ const censusLinksData = {
     {
       "id": "cl_2492",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Johann Schinzel",
       "variantNames": [
         "Johann Schinzel"
@@ -34978,6 +36319,9 @@ const censusLinksData = {
     {
       "id": "cl_2179",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Johann Schmid",
       "variantNames": [
         "Johann Schmid",
@@ -35040,6 +36384,9 @@ const censusLinksData = {
     {
       "id": "cl_2184",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Johann Schmied",
       "variantNames": [
         "Johann Schmid",
@@ -35098,6 +36445,9 @@ const censusLinksData = {
     {
       "id": "cl_0010",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Johanna Katzerová",
       "variantNames": [
         "Johanna Katzerová"
@@ -35157,6 +36507,9 @@ const censusLinksData = {
     {
       "id": "cl_2818",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Brodmann",
       "variantNames": [
         "Josef Brodmann"
@@ -35211,6 +36564,9 @@ const censusLinksData = {
     {
       "id": "cl_0847",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Člupný",
       "variantNames": [
         "Josef Člupný"
@@ -35263,7 +36619,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_190",
+          "id": "mat_209",
           "type": "Matrika narozených (1900)",
           "recordKind": "birth",
           "year": 1900,
@@ -35280,6 +36636,9 @@ const censusLinksData = {
     {
       "id": "cl_0173",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Dvořák",
       "variantNames": [
         "Josef Dvořák"
@@ -35334,6 +36693,9 @@ const censusLinksData = {
     {
       "id": "cl_2801",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Federmann",
       "variantNames": [
         "Josef Federmann"
@@ -35396,6 +36758,9 @@ const censusLinksData = {
     {
       "id": "cl_2174",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Hönig ml. (jng.)",
       "variantNames": [
         "Josef Hönig ml.",
@@ -35453,6 +36818,9 @@ const censusLinksData = {
     {
       "id": "cl_1746",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Horníček",
       "variantNames": [
         "Josef Horníček"
@@ -35527,6 +36895,9 @@ const censusLinksData = {
     {
       "id": "cl_2095",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Jílek",
       "variantNames": [
         "Josef Jílek",
@@ -35588,6 +36959,9 @@ const censusLinksData = {
     {
       "id": "cl_2635",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Kauer",
       "variantNames": [
         "Josef Kauer"
@@ -35650,6 +37024,9 @@ const censusLinksData = {
     {
       "id": "cl_2586",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Körner",
       "variantNames": [
         "Josef Körner"
@@ -35709,6 +37086,9 @@ const censusLinksData = {
     {
       "id": "cl_2758",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Körner",
       "variantNames": [
         "Josef Körner"
@@ -35770,6 +37150,9 @@ const censusLinksData = {
     {
       "id": "cl_2220",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Körner",
       "variantNames": [
         "Josef Körner"
@@ -35855,6 +37238,9 @@ const censusLinksData = {
     {
       "id": "cl_2917",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Kouřil",
       "variantNames": [
         "Josef Kouřil"
@@ -35921,6 +37307,9 @@ const censusLinksData = {
     {
       "id": "cl_1984",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Kožoušek",
       "variantNames": [
         "Josef Kožoušek"
@@ -35975,6 +37364,9 @@ const censusLinksData = {
     {
       "id": "cl_0840",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Krátký",
       "variantNames": [
         "Josef Krátký"
@@ -36048,6 +37440,9 @@ const censusLinksData = {
     {
       "id": "cl_0486",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Krestin",
       "variantNames": [
         "Josef Klement Krestin",
@@ -36106,6 +37501,9 @@ const censusLinksData = {
     {
       "id": "cl_0967",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Léhar",
       "variantNames": [
         "Josef Léhar"
@@ -36164,6 +37562,9 @@ const censusLinksData = {
     {
       "id": "cl_0630",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Lypenský (Lipenský)",
       "variantNames": [
         "Josef Lipenský ml.",
@@ -36226,6 +37627,9 @@ const censusLinksData = {
     {
       "id": "cl_1505",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Minář",
       "variantNames": [
         "Josef Minář"
@@ -36281,6 +37685,9 @@ const censusLinksData = {
     {
       "id": "cl_2888",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Poisel ml.",
       "variantNames": [
         "Josef Poisel",
@@ -36338,6 +37745,9 @@ const censusLinksData = {
     {
       "id": "cl_2726",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Poisel ml.",
       "variantNames": [
         "Josef Poisel ml.",
@@ -36395,6 +37805,9 @@ const censusLinksData = {
     {
       "id": "cl_2470",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Schinzel ml.",
       "variantNames": [
         "Josef Schinzel ml.",
@@ -36456,6 +37869,9 @@ const censusLinksData = {
     {
       "id": "cl_2331",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Schinzel st.",
       "variantNames": [
         "Josef Schinzel",
@@ -36531,6 +37947,9 @@ const censusLinksData = {
     {
       "id": "cl_2591",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Urban",
       "variantNames": [
         "Josef Urban"
@@ -36598,6 +38017,9 @@ const censusLinksData = {
     {
       "id": "cl_2351",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Urban",
       "variantNames": [
         "Josef Urban"
@@ -36662,6 +38084,9 @@ const censusLinksData = {
     {
       "id": "cl_1632",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Urbánek",
       "variantNames": [
         "Josef Urbánek"
@@ -36716,6 +38141,9 @@ const censusLinksData = {
     {
       "id": "cl_2661",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Zenzinger",
       "variantNames": [
         "Josef Zenzinger"
@@ -36775,6 +38203,9 @@ const censusLinksData = {
     {
       "id": "cl_0056",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josefa Blažková",
       "variantNames": [
         "Josefa Blažková"
@@ -36833,6 +38264,9 @@ const censusLinksData = {
     {
       "id": "cl_0467",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josefa Dvořáková",
       "variantNames": [
         "Josefa Dvořáková",
@@ -36890,7 +38324,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_396",
+          "id": "mat_412",
           "type": "Matrika zemřelých (1945)",
           "recordKind": "death",
           "year": 1945,
@@ -36907,6 +38341,9 @@ const censusLinksData = {
     {
       "id": "cl_0437",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josefa Dvořáková roz. Hejčí",
       "variantNames": [
         "Josefa Dvořáková"
@@ -36964,7 +38401,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_566",
+          "id": "mat_579",
           "type": "Matrika – rodné příjmení (Zá II 10)",
           "recordKind": "parish_note",
           "year": 1935,
@@ -36981,6 +38418,9 @@ const censusLinksData = {
     {
       "id": "cl_0175",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josefa Dvořáková roz. Vitásková",
       "variantNames": [
         "Josefa Dvořáková"
@@ -37042,7 +38482,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_561",
+          "id": "mat_574",
           "type": "Matrika – rodné příjmení (Zá II 10)",
           "recordKind": "parish_note",
           "year": 1933,
@@ -37059,6 +38499,9 @@ const censusLinksData = {
     {
       "id": "cl_1758",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josefa Horníčková",
       "variantNames": [
         "Josefa Horníčková"
@@ -37113,6 +38556,9 @@ const censusLinksData = {
     {
       "id": "cl_0088",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josefa Jílková",
       "variantNames": [
         "Josefa Pilchová",
@@ -37189,6 +38635,9 @@ const censusLinksData = {
     {
       "id": "cl_0275",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josefa Jílková",
       "variantNames": [
         "Josefa Jílková"
@@ -37263,6 +38712,9 @@ const censusLinksData = {
     {
       "id": "cl_1376",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josefa Jílková",
       "variantNames": [
         "Josefa Jílková"
@@ -37318,6 +38770,9 @@ const censusLinksData = {
     {
       "id": "cl_1614",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josefa Katcerová st.",
       "variantNames": [
         "Josefa Katzerová",
@@ -37384,6 +38839,9 @@ const censusLinksData = {
     {
       "id": "cl_2638",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josefa Kauer",
       "variantNames": [
         "Josefa Kauer",
@@ -37446,6 +38904,9 @@ const censusLinksData = {
     {
       "id": "cl_2730",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josefa Knebelová (Knebel)",
       "variantNames": [
         "Josefa Knebel",
@@ -37516,6 +38977,9 @@ const censusLinksData = {
     {
       "id": "cl_2918",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josefa Kouřilová",
       "variantNames": [
         "Josefa Kouřilová"
@@ -37582,6 +39046,9 @@ const censusLinksData = {
     {
       "id": "cl_1386",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josefa Kouřilová",
       "variantNames": [
         "Josefa Kouřilová"
@@ -37648,6 +39115,9 @@ const censusLinksData = {
     {
       "id": "cl_0734",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josefa Kouřilová",
       "variantNames": [
         "Josefa Kouřilová"
@@ -37713,6 +39183,9 @@ const censusLinksData = {
     {
       "id": "cl_0871",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josefa Linhartová ml.",
       "variantNames": [
         "Josefa Linhartová ml.",
@@ -37772,6 +39245,9 @@ const censusLinksData = {
     {
       "id": "cl_0869",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josefa Linhartová roz. Voráčková",
       "variantNames": [
         "Josefa Linhartová"
@@ -37847,7 +39323,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_558",
+          "id": "mat_571",
           "type": "Matrika – rodné příjmení (Zá II 10)",
           "recordKind": "parish_note",
           "year": 1934,
@@ -37864,6 +39340,9 @@ const censusLinksData = {
     {
       "id": "cl_1584",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josefa Ptáčková",
       "variantNames": [
         "Josefa Ptáčková"
@@ -37929,6 +39408,9 @@ const censusLinksData = {
     {
       "id": "cl_2019",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josefa Rollerová roz. Pospíšilová",
       "variantNames": [
         "Josefa Pospíšilová",
@@ -37986,6 +39468,9 @@ const censusLinksData = {
     {
       "id": "cl_2528",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josefa Schmidová (Schmid)",
       "variantNames": [
         "Josefa Schmid",
@@ -38052,6 +39537,9 @@ const censusLinksData = {
     {
       "id": "cl_0491",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josefa Soklová",
       "variantNames": [
         "Josefa Soklová"
@@ -38127,6 +39615,9 @@ const censusLinksData = {
     {
       "id": "cl_0772",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josefa Šafářová",
       "variantNames": [
         "Josefa Šafářová"
@@ -38194,6 +39685,9 @@ const censusLinksData = {
     {
       "id": "cl_0795",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josefa Šafářová roz. Fišnarová (Šišmarová)",
       "variantNames": [
         "Josefa Šafářová"
@@ -38268,7 +39762,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_555",
+          "id": "mat_568",
           "type": "Matrika – rodné příjmení (Zá II 10)",
           "recordKind": "parish_note",
           "year": 1938,
@@ -38285,6 +39779,9 @@ const censusLinksData = {
     {
       "id": "cl_0618",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Karel Berka",
       "variantNames": [
         "Karel Berka"
@@ -38349,6 +39846,9 @@ const censusLinksData = {
     {
       "id": "cl_0265",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Karel Dvořák",
       "variantNames": [
         "Karel Dvořák",
@@ -38406,7 +39906,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_82",
+          "id": "mat_107",
           "type": "Matrika narozených (1888)",
           "recordKind": "birth",
           "year": 1888,
@@ -38419,7 +39919,7 @@ const censusLinksData = {
           "scanTitle": "Matrika narozených (1888) – Karel Dvořák (Dlouhomilov čp. 24)"
         },
         {
-          "id": "mat_83",
+          "id": "mat_108",
           "type": "Matrika oddaných (1920)",
           "recordKind": "marriage",
           "year": 1920,
@@ -38432,7 +39932,7 @@ const censusLinksData = {
           "scanTitle": "Matrika oddaných (1920) – Karel Dvořák (Dlouhomilov čp. 24)"
         },
         {
-          "id": "mat_85",
+          "id": "mat_110",
           "type": "Matrika zemřelých (1934)",
           "recordKind": "death",
           "year": 1934,
@@ -38449,6 +39949,9 @@ const censusLinksData = {
     {
       "id": "cl_0260",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Karel Dvořák",
       "variantNames": [
         "Karel Dvořák"
@@ -38508,7 +40011,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_80",
+          "id": "mat_105",
           "type": "Matrika oddaných (1878)",
           "recordKind": "marriage",
           "year": 1878,
@@ -38525,6 +40028,9 @@ const censusLinksData = {
     {
       "id": "cl_1677",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Karel Jílek",
       "variantNames": [
         "Karel Jílek"
@@ -38597,6 +40103,9 @@ const censusLinksData = {
     {
       "id": "cl_0624",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Karel Jílek",
       "variantNames": [
         "Karel Jílek"
@@ -38662,6 +40171,9 @@ const censusLinksData = {
     {
       "id": "cl_1481",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Karel Jílek",
       "variantNames": [
         "Karel Jílek",
@@ -38721,6 +40233,9 @@ const censusLinksData = {
     {
       "id": "cl_1371",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Karel Krátký",
       "variantNames": [
         "Karel Krátký"
@@ -38783,6 +40298,9 @@ const censusLinksData = {
     {
       "id": "cl_0252",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Karel Lukas",
       "variantNames": [
         "Karel Lukas",
@@ -38844,7 +40362,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_66",
+          "id": "mat_91",
           "type": "Matrika zemřelých (1923)",
           "recordKind": "death",
           "year": 1923,
@@ -38861,6 +40379,9 @@ const censusLinksData = {
     {
       "id": "cl_0547",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Karel Matějíček",
       "variantNames": [
         "Karel Matějíček",
@@ -38926,7 +40447,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_134",
+          "id": "mat_153",
           "type": "Matrika oddaných (1864)",
           "recordKind": "marriage",
           "year": 1864,
@@ -38943,6 +40464,9 @@ const censusLinksData = {
     {
       "id": "cl_0553",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Karel Matějíček",
       "variantNames": [
         "Karel Matějček",
@@ -39001,6 +40525,9 @@ const censusLinksData = {
     {
       "id": "cl_0783",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Karel Šafář",
       "variantNames": [
         "Karel Šafář"
@@ -39068,6 +40595,9 @@ const censusLinksData = {
     {
       "id": "cl_1830",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Karel Venos",
       "variantNames": [
         "Karel Venos",
@@ -39135,6 +40665,9 @@ const censusLinksData = {
     {
       "id": "cl_1197",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Karel Vitásek",
       "variantNames": [
         "Karel Vitásek"
@@ -39204,6 +40737,9 @@ const censusLinksData = {
     {
       "id": "cl_1084",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Konrád Körner",
       "variantNames": [
         "Konrád Körner"
@@ -39262,6 +40798,9 @@ const censusLinksData = {
     {
       "id": "cl_0324",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Konstantina Minářová",
       "variantNames": [
         "Konstantina Minářová"
@@ -39329,6 +40868,9 @@ const censusLinksData = {
     {
       "id": "cl_0922",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Kristina Drtilová",
       "variantNames": [
         "Kristina Drtilová"
@@ -39394,6 +40936,9 @@ const censusLinksData = {
     {
       "id": "cl_0923",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Kristina Drtilová ml.",
       "variantNames": [
         "Kristina Drtilová ml.",
@@ -39454,6 +40999,9 @@ const censusLinksData = {
     {
       "id": "cl_1058",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Kristina Venosová",
       "variantNames": [
         "Kristina Venosová (Wenos)",
@@ -39513,6 +41061,9 @@ const censusLinksData = {
     {
       "id": "cl_2632",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Leo Poisel",
       "variantNames": [
         "Leo Poisel"
@@ -39568,6 +41119,9 @@ const censusLinksData = {
     {
       "id": "cl_2527",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Leopold Schmid",
       "variantNames": [
         "Leopold Schmid"
@@ -39632,6 +41186,9 @@ const censusLinksData = {
     {
       "id": "cl_0446",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Ludmila Dvořáková",
       "variantNames": [
         "Ludmila Dvořáková"
@@ -39690,6 +41247,9 @@ const censusLinksData = {
     {
       "id": "cl_0262",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Ludmila Dvořáková ml.",
       "variantNames": [
         "Ludmila Dvořáková",
@@ -39747,6 +41307,9 @@ const censusLinksData = {
     {
       "id": "cl_0261",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Ludmila Dvořáková roz. Kouřilová",
       "variantNames": [
         "Ludmila Dvořáková"
@@ -39805,7 +41368,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_554",
+          "id": "mat_567",
           "type": "Matrika – rodné příjmení (Zá II 10)",
           "recordKind": "parish_note",
           "year": 1934,
@@ -39822,6 +41385,9 @@ const censusLinksData = {
     {
       "id": "cl_1823",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Ludmila Chlebníčková ml.",
       "variantNames": [
         "Ludmila Chlebníčková ml.",
@@ -39879,6 +41445,9 @@ const censusLinksData = {
     {
       "id": "cl_1821",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Ludmila Chlebníčková st.",
       "variantNames": [
         "Ludmila Chlebníčková",
@@ -39948,6 +41517,9 @@ const censusLinksData = {
     {
       "id": "cl_0451",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Ludmila Minářová",
       "variantNames": [
         "Ludmila Nejedlá ml.",
@@ -40013,6 +41585,9 @@ const censusLinksData = {
     {
       "id": "cl_0450",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Ludmila Nejedlá",
       "variantNames": [
         "Ludmila Nejedlá"
@@ -40083,6 +41658,9 @@ const censusLinksData = {
     {
       "id": "cl_0148",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Ludmila Podhorná (roz. Dvořáková)",
       "variantNames": [
         "Ludmila Dvořáková",
@@ -40139,6 +41717,9 @@ const censusLinksData = {
     {
       "id": "cl_0290",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Ludmila Ptáčková",
       "variantNames": [
         "Ludmila Ptáčková"
@@ -40198,6 +41779,9 @@ const censusLinksData = {
     {
       "id": "cl_0220",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Magdalena Dvořáková",
       "variantNames": [
         "Magdalena Dvořáková"
@@ -40268,6 +41852,9 @@ const censusLinksData = {
     {
       "id": "cl_0337",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Magdalena Dvořáková",
       "variantNames": [
         "Magdalena Dvořáková"
@@ -40326,6 +41913,9 @@ const censusLinksData = {
     {
       "id": "cl_0533",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Magdaléna Dvořáková",
       "variantNames": [
         "Magdalena Dvořáková",
@@ -40384,6 +41974,9 @@ const censusLinksData = {
     {
       "id": "cl_1815",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Magdaléna Chlebníčková",
       "variantNames": [
         "Magdalena Chlebníčková",
@@ -40447,6 +42040,9 @@ const censusLinksData = {
     {
       "id": "cl_1000",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Magdaléna Soklová",
       "variantNames": [
         "Magdalena Soklová",
@@ -40504,6 +42100,9 @@ const censusLinksData = {
     {
       "id": "cl_1053",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Magdalena Venosová",
       "variantNames": [
         "Magdalena Venosová",
@@ -40567,6 +42166,9 @@ const censusLinksData = {
     {
       "id": "cl_0803",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Maria Anna Šafářová",
       "variantNames": [
         "Maria Šafářová",
@@ -40623,6 +42225,9 @@ const censusLinksData = {
     {
       "id": "cl_2375",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Maria Brodmannová (Brodmann)",
       "variantNames": [
         "Maria Brodmann",
@@ -40683,6 +42288,9 @@ const censusLinksData = {
     {
       "id": "cl_2209",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Maria Dworzaková (Dworzak)",
       "variantNames": [
         "Maria Dworak",
@@ -40745,6 +42353,9 @@ const censusLinksData = {
     {
       "id": "cl_2195",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Maria Hönigová (Hönig)",
       "variantNames": [
         "Maria Hönig",
@@ -40803,6 +42414,9 @@ const censusLinksData = {
     {
       "id": "cl_1495",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Mariana Geclová roz. Wernerová",
       "variantNames": [
         "Mariana Götzelová",
@@ -40872,7 +42486,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_560",
+          "id": "mat_573",
           "type": "Matrika – rodné příjmení (Zá II 10)",
           "recordKind": "parish_note",
           "year": 1942,
@@ -40889,6 +42503,9 @@ const censusLinksData = {
     {
       "id": "cl_0263",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Mariana Kouřilová",
       "variantNames": [
         "Mariana Kouřilová"
@@ -40944,6 +42561,9 @@ const censusLinksData = {
     {
       "id": "cl_1372",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Mariana Krátká",
       "variantNames": [
         "Mariana Krátká",
@@ -41008,6 +42628,9 @@ const censusLinksData = {
     {
       "id": "cl_0057",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Blažková",
       "variantNames": [
         "Marie Blažková"
@@ -41067,6 +42690,9 @@ const censusLinksData = {
     {
       "id": "cl_0982",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Boxanová",
       "variantNames": [
         "Marie Geclová",
@@ -41124,7 +42750,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_260",
+          "id": "mat_276",
           "type": "Domovský / matriční záznam příchodu (1920)",
           "recordKind": "migration_record",
           "year": 1920,
@@ -41141,6 +42767,9 @@ const censusLinksData = {
     {
       "id": "cl_2057",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Boxanová",
       "variantNames": [
         "Marie Boxanová"
@@ -41200,6 +42829,9 @@ const censusLinksData = {
     {
       "id": "cl_1393",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Budinová roz. Jašková",
       "variantNames": [
         "Marie Jašková",
@@ -41257,6 +42889,9 @@ const censusLinksData = {
     {
       "id": "cl_0144",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Dvořáková",
       "variantNames": [
         "Marie Anna Dvořáková",
@@ -41313,6 +42948,9 @@ const censusLinksData = {
     {
       "id": "cl_0946",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Horníčková",
       "variantNames": [
         "Marie Anna Horníčková",
@@ -41374,6 +43012,9 @@ const censusLinksData = {
     {
       "id": "cl_1379",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Jílková",
       "variantNames": [
         "Mariana Krátká",
@@ -41446,6 +43087,9 @@ const censusLinksData = {
     {
       "id": "cl_0108",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Jílková",
       "variantNames": [
         "Marie Jílková",
@@ -41508,6 +43152,9 @@ const censusLinksData = {
     {
       "id": "cl_1380",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Jílková",
       "variantNames": [
         "Marie Jílková"
@@ -41562,6 +43209,9 @@ const censusLinksData = {
     {
       "id": "cl_0602",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Kožoušková",
       "variantNames": [
         "Marie Kožoušková"
@@ -41620,6 +43270,9 @@ const censusLinksData = {
     {
       "id": "cl_1981",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Kožoušková",
       "variantNames": [
         "Marie Kožoušková"
@@ -41678,6 +43331,9 @@ const censusLinksData = {
     {
       "id": "cl_0484",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Krestýnová",
       "variantNames": [
         "Marie Krestinová",
@@ -41736,6 +43392,9 @@ const censusLinksData = {
     {
       "id": "cl_1594",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Kupková",
       "variantNames": [
         "Marie Kupková"
@@ -41808,6 +43467,9 @@ const censusLinksData = {
     {
       "id": "cl_0632",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Lipenská",
       "variantNames": [
         "Marie Lipenská"
@@ -41866,6 +43528,9 @@ const censusLinksData = {
     {
       "id": "cl_0548",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Matějíková",
       "variantNames": [
         "Marie Matějčková",
@@ -41933,6 +43598,9 @@ const censusLinksData = {
     {
       "id": "cl_0207",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Minářová",
       "variantNames": [
         "Marie Minářová"
@@ -41988,6 +43656,9 @@ const censusLinksData = {
     {
       "id": "cl_1080",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Podhorná",
       "variantNames": [
         "Marie Podhorná"
@@ -42042,6 +43713,9 @@ const censusLinksData = {
     {
       "id": "cl_0534",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Sadilová",
       "variantNames": [
         "Marie Sadilová"
@@ -42112,6 +43786,9 @@ const censusLinksData = {
     {
       "id": "cl_0535",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Sadilová",
       "variantNames": [
         "Marie Sadilová ml.",
@@ -42173,6 +43850,9 @@ const censusLinksData = {
     {
       "id": "cl_0787",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Sládková",
       "variantNames": [
         "Marie Sládková"
@@ -42226,7 +43906,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_159",
+          "id": "mat_178",
           "type": "Matrika narozených (1893)",
           "recordKind": "birth",
           "year": 1893,
@@ -42243,6 +43923,9 @@ const censusLinksData = {
     {
       "id": "cl_0864",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Šindlerová",
       "variantNames": [
         "Mariana Šindlerová",
@@ -42318,6 +44001,9 @@ const censusLinksData = {
     {
       "id": "cl_0272",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Taláčková",
       "variantNames": [
         "Marie Taláčková"
@@ -42376,6 +44062,9 @@ const censusLinksData = {
     {
       "id": "cl_0377",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Vénosová",
       "variantNames": [
         "Marie Venosová",
@@ -42437,6 +44126,9 @@ const censusLinksData = {
     {
       "id": "cl_2032",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Vitásková",
       "variantNames": [
         "Marie Anna Vitásková",
@@ -42492,6 +44184,9 @@ const censusLinksData = {
     {
       "id": "cl_0080",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Mathilda Ptáčková roz. Všetečková",
       "variantNames": [
         "Matilda Ptáčková",
@@ -42556,6 +44251,9 @@ const censusLinksData = {
     {
       "id": "cl_0627",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Matylda Lipenská",
       "variantNames": [
         "Matilda Lipenská",
@@ -42627,6 +44325,9 @@ const censusLinksData = {
     {
       "id": "cl_0934",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Otilie Motyková",
       "variantNames": [
         "Otilie Motyková"
@@ -42689,7 +44390,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_241",
+          "id": "mat_257",
           "type": "Matrika narozených (1868)",
           "recordKind": "birth",
           "year": 1868,
@@ -42706,6 +44407,9 @@ const censusLinksData = {
     {
       "id": "cl_0846",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Petr Člupný",
       "variantNames": [
         "Petr Člupný"
@@ -42774,7 +44478,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_187",
+          "id": "mat_206",
           "type": "Matrika narozených (1867)",
           "recordKind": "birth",
           "year": 1867,
@@ -42787,7 +44491,7 @@ const censusLinksData = {
           "scanTitle": "Matrika narozených (1867) – Petr Člupný (Dlouhomilov čp. 30)"
         },
         {
-          "id": "mat_189",
+          "id": "mat_208",
           "type": "Domovský / matriční záznam příchodu (1898)",
           "recordKind": "migration_record",
           "year": 1898,
@@ -42804,6 +44508,9 @@ const censusLinksData = {
     {
       "id": "cl_0552",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Petr Jílek",
       "variantNames": [
         "Petr Jílek",
@@ -42864,6 +44571,9 @@ const censusLinksData = {
     {
       "id": "cl_0870",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Petr Linhart ml.",
       "variantNames": [
         "Petr Linhart ml.",
@@ -42923,6 +44633,9 @@ const censusLinksData = {
     {
       "id": "cl_2208",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Richard Dworzak",
       "variantNames": [
         "Richard Dworak",
@@ -42986,6 +44699,9 @@ const censusLinksData = {
     {
       "id": "cl_0894",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Richard Körner",
       "variantNames": [
         "Richard Körner"
@@ -43046,7 +44762,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_527",
+          "id": "mat_540",
           "type": "Matrika oddaných (Zá II 7)",
           "recordKind": "marriage",
           "year": 1908,
@@ -43063,6 +44779,9 @@ const censusLinksData = {
     {
       "id": "cl_2642",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Richard Körner",
       "variantNames": [
         "Richard Körner"
@@ -43119,6 +44838,9 @@ const censusLinksData = {
     {
       "id": "cl_0644",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Richard Kožoušek",
       "variantNames": [
         "Richard Kožoušek"
@@ -43174,6 +44896,9 @@ const censusLinksData = {
     {
       "id": "cl_1971",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Robert Dvořák",
       "variantNames": [
         "Robert Dvořák"
@@ -43228,6 +44953,9 @@ const censusLinksData = {
     {
       "id": "cl_1218",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Robert Vitásek",
       "variantNames": [
         "Robert Vitásek"
@@ -43294,6 +45022,9 @@ const censusLinksData = {
     {
       "id": "cl_0411",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Rudolf Braný",
       "variantNames": [
         "Rudolf Braný"
@@ -43353,6 +45084,9 @@ const censusLinksData = {
     {
       "id": "cl_0878",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Rudolf Federman",
       "variantNames": [
         "Rudolf Federmann",
@@ -43420,6 +45154,9 @@ const censusLinksData = {
     {
       "id": "cl_0650",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Rudolf Kožoušek",
       "variantNames": [
         "Rudolf Kožoušek"
@@ -43491,6 +45228,9 @@ const censusLinksData = {
     {
       "id": "cl_1198",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Růžena Vitásková",
       "variantNames": [
         "Rosalie Vitásková",
@@ -43557,6 +45297,9 @@ const censusLinksData = {
     {
       "id": "cl_1493",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Stanislav Gecl",
       "variantNames": [
         "Stanislav Gecl"
@@ -43610,7 +45353,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_538",
+          "id": "mat_551",
           "type": "Matrika oddaných (Zá II 7)",
           "recordKind": "marriage",
           "year": 1924,
@@ -43627,6 +45370,9 @@ const censusLinksData = {
     {
       "id": "cl_2018",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Štěpánka Pospíšilová",
       "variantNames": [
         "Štefanie Pospíšilová",
@@ -43684,6 +45430,9 @@ const censusLinksData = {
     {
       "id": "cl_1526",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Teodor Vitásek",
       "variantNames": [
         "Theodor Vitásek",
@@ -43741,6 +45490,9 @@ const censusLinksData = {
     {
       "id": "cl_0585",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Teresie Hrochová",
       "variantNames": [
         "Theresia Hroch",
@@ -43802,6 +45554,9 @@ const censusLinksData = {
     {
       "id": "cl_2051",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Teresie Hrubých",
       "variantNames": [
         "Teresie Marie Hrubá",
@@ -43863,6 +45618,9 @@ const censusLinksData = {
     {
       "id": "cl_1328",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Teresie Rýznarová",
       "variantNames": [
         "Terezie Ryznarová",
@@ -43923,6 +45681,9 @@ const censusLinksData = {
     {
       "id": "cl_2824",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Teresie Sládková",
       "variantNames": [
         "Terezie Sládková",
@@ -43983,6 +45744,9 @@ const censusLinksData = {
     {
       "id": "cl_1523",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Teresie Vitásková",
       "variantNames": [
         "Terezie Vitásková",
@@ -44048,6 +45812,9 @@ const censusLinksData = {
     {
       "id": "cl_1524",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Teresie Vitásková",
       "variantNames": [
         "Terezie Vitásková",
@@ -44106,6 +45873,9 @@ const censusLinksData = {
     {
       "id": "cl_0032",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Terezie Boxanová",
       "variantNames": [
         "Terezie Boxanová",
@@ -44167,6 +45937,9 @@ const censusLinksData = {
     {
       "id": "cl_0172",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Terezie Boxanová",
       "variantNames": [
         "Terezie Boxanová"
@@ -44226,6 +45999,9 @@ const censusLinksData = {
     {
       "id": "cl_2860",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Terezie Dvořáková",
       "variantNames": [
         "Terezie Dvořáková",
@@ -44292,6 +46068,9 @@ const censusLinksData = {
     {
       "id": "cl_0621",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Terezie Jílková",
       "variantNames": [
         "Terezie Jílková"
@@ -44359,6 +46138,9 @@ const censusLinksData = {
     {
       "id": "cl_1004",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Terezie Soklová",
       "variantNames": [
         "Terezie Soklová",
@@ -44422,7 +46204,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_262",
+          "id": "mat_278",
           "type": "Matrika narozených (1854)",
           "recordKind": "birth",
           "year": 1854,
@@ -44435,7 +46217,7 @@ const censusLinksData = {
           "scanTitle": "Matrika narozených (1854) – Terezie Soklová (Dlouhomilov čp. 45)"
         },
         {
-          "id": "mat_263",
+          "id": "mat_279",
           "type": "Matrika narozených (1882)",
           "recordKind": "birth",
           "year": 1882,
@@ -44452,6 +46234,9 @@ const censusLinksData = {
     {
       "id": "cl_0837",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Terezie Závodná",
       "variantNames": [
         "Terezie Závodná"
@@ -44513,6 +46298,9 @@ const censusLinksData = {
     {
       "id": "cl_2200",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Theresia Schönová (Schön)",
       "variantNames": [
         "Theresia Schön",
@@ -44581,6 +46369,9 @@ const censusLinksData = {
     {
       "id": "cl_2398",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Theresie Körnerová (Körner)",
       "variantNames": [
         "Theresia Körner",
@@ -44660,6 +46451,9 @@ const censusLinksData = {
     {
       "id": "cl_2641",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Viktor Körner",
       "variantNames": [
         "Viktor Körner"
@@ -44716,6 +46510,9 @@ const censusLinksData = {
     {
       "id": "cl_0404",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Vincenc Braný",
       "variantNames": [
         "Vincenc Braný"
@@ -44797,6 +46594,9 @@ const censusLinksData = {
     {
       "id": "cl_0700",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Vincenc Dvořák",
       "variantNames": [
         "Vincenc Dvořák"
@@ -44865,6 +46665,9 @@ const censusLinksData = {
     {
       "id": "cl_0289",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Vojtěch Ptáček st.",
       "variantNames": [
         "Vojtěch Ptáček",
@@ -44942,6 +46745,9 @@ const censusLinksData = {
     {
       "id": "cl_1983",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Žofie Kožoušková",
       "variantNames": [
         "Žofie Kožoušková"
@@ -44997,6 +46803,9 @@ const censusLinksData = {
     {
       "id": "cl_1451",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Adolf Dvořák",
       "variantNames": [
         "Adolf Dvořák"
@@ -45049,6 +46858,9 @@ const censusLinksData = {
     {
       "id": "cl_1970",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Adolf Dvořák",
       "variantNames": [
         "Adolf Dvořák"
@@ -45101,6 +46913,9 @@ const censusLinksData = {
     {
       "id": "cl_2198",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Adolf Hönig",
       "variantNames": [
         "Adolf Hönig"
@@ -45153,6 +46968,9 @@ const censusLinksData = {
     {
       "id": "cl_1394",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Adolf Jašek",
       "variantNames": [
         "Adolf Jašek"
@@ -45205,6 +47023,9 @@ const censusLinksData = {
     {
       "id": "cl_2442",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Adolf Jillek",
       "variantNames": [
         "Adolf Jillek"
@@ -45257,6 +47078,9 @@ const censusLinksData = {
     {
       "id": "cl_2731",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Adolf Knöbel",
       "variantNames": [
         "Adolf Knebel",
@@ -45310,6 +47134,9 @@ const censusLinksData = {
     {
       "id": "cl_1387",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Adolf Kouřil",
       "variantNames": [
         "Adolf Kouřil"
@@ -45362,6 +47189,9 @@ const censusLinksData = {
     {
       "id": "cl_0732",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Adolf Luks",
       "variantNames": [
         "Adolf Luks"
@@ -45421,7 +47251,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_148",
+          "id": "mat_167",
           "type": "Domovský / matriční záznam příchodu (1907)",
           "recordKind": "migration_record",
           "year": 1907,
@@ -45438,6 +47268,9 @@ const censusLinksData = {
     {
       "id": "cl_2360",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Adolf Poisel",
       "variantNames": [
         "Adolf Poisel"
@@ -45496,6 +47329,9 @@ const censusLinksData = {
     {
       "id": "cl_1718",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Adolf Sadil",
       "variantNames": [
         "Adolf Sadil"
@@ -45548,6 +47384,9 @@ const censusLinksData = {
     {
       "id": "cl_2153",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Adolf Schinzel",
       "variantNames": [
         "Adolf Schinzel"
@@ -45600,6 +47439,9 @@ const censusLinksData = {
     {
       "id": "cl_2199",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Adolf Schön",
       "variantNames": [
         "Adolf Schön"
@@ -45662,6 +47504,9 @@ const censusLinksData = {
     {
       "id": "cl_2212",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Adolf Schön ml.",
       "variantNames": [
         "Adolf Schön",
@@ -45715,6 +47560,9 @@ const censusLinksData = {
     {
       "id": "cl_0775",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Adolf Šafář",
       "variantNames": [
         "Adolf Šafář"
@@ -45777,6 +47625,9 @@ const censusLinksData = {
     {
       "id": "cl_1678",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Agáta Jílková roz. Snašilová",
       "variantNames": [
         "Agáta Jílková"
@@ -45841,7 +47692,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_565",
+          "id": "mat_578",
           "type": "Matrika – rodné příjmení (Zá II 10)",
           "recordKind": "parish_note",
           "year": 1948,
@@ -45858,6 +47709,9 @@ const censusLinksData = {
     {
       "id": "cl_2890",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Agáta Poislová",
       "variantNames": [
         "Agáta Poislová"
@@ -45910,6 +47764,9 @@ const censusLinksData = {
     {
       "id": "cl_2576",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Albertine Körner",
       "variantNames": [
         "Albertina Körnerová (Körner)",
@@ -45967,6 +47824,9 @@ const censusLinksData = {
     {
       "id": "cl_1556",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Albína Dvořáková",
       "variantNames": [
         "Albína Dvořáková"
@@ -46019,6 +47879,9 @@ const censusLinksData = {
     {
       "id": "cl_2423",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Alfred Brodmann",
       "variantNames": [
         "Alfred Brodman",
@@ -46072,6 +47935,9 @@ const censusLinksData = {
     {
       "id": "cl_2011",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Alois Berka",
       "variantNames": [
         "Alois Berka ml.",
@@ -46127,6 +47993,9 @@ const censusLinksData = {
     {
       "id": "cl_0062",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Alois Blažek",
       "variantNames": [
         "Alois Blažek"
@@ -46181,6 +48050,9 @@ const censusLinksData = {
     {
       "id": "cl_0170",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Alois Boxan",
       "variantNames": [
         "Alois Boxan"
@@ -46235,6 +48107,9 @@ const censusLinksData = {
     {
       "id": "cl_1725",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Alois Boxan st.",
       "variantNames": [
         "Alois Boxan",
@@ -46293,6 +48168,9 @@ const censusLinksData = {
     {
       "id": "cl_0851",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Alois Člupný",
       "variantNames": [
         "Alois Člupný"
@@ -46344,7 +48222,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_192",
+          "id": "mat_211",
           "type": "Matrika narozených (1909)",
           "recordKind": "birth",
           "year": 1909,
@@ -46361,6 +48239,9 @@ const censusLinksData = {
     {
       "id": "cl_0702",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Alois Dvořák",
       "variantNames": [
         "Alois Dvořák"
@@ -46415,6 +48296,9 @@ const censusLinksData = {
     {
       "id": "cl_0474",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Alois Dvořák",
       "variantNames": [
         "Alois Dvořák"
@@ -46469,6 +48353,9 @@ const censusLinksData = {
     {
       "id": "cl_1036",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Alois Dvořák",
       "variantNames": [
         "Alois Dvořák"
@@ -46521,6 +48408,9 @@ const censusLinksData = {
     {
       "id": "cl_1346",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Alois Dvořák st.",
       "variantNames": [
         "Alois Dvořák",
@@ -46585,6 +48475,9 @@ const censusLinksData = {
     {
       "id": "cl_1060",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Alois Hybl",
       "variantNames": [
         "Alois Hýbl",
@@ -46640,6 +48533,9 @@ const censusLinksData = {
     {
       "id": "cl_0223",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Alois Churavý",
       "variantNames": [
         "Alois Churavý"
@@ -46694,6 +48590,9 @@ const censusLinksData = {
     {
       "id": "cl_1392",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Alois Jašek",
       "variantNames": [
         "Alois Jašek ml.",
@@ -46747,6 +48646,9 @@ const censusLinksData = {
     {
       "id": "cl_1270",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Alois Kantor",
       "variantNames": [
         "Alois Kantor"
@@ -46799,6 +48701,9 @@ const censusLinksData = {
     {
       "id": "cl_0556",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Alois Konečný",
       "variantNames": [
         "Alois Konečný"
@@ -46857,6 +48762,9 @@ const censusLinksData = {
     {
       "id": "cl_1908",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Alois Konečný",
       "variantNames": [
         "Alois Konečný"
@@ -46909,6 +48817,9 @@ const censusLinksData = {
     {
       "id": "cl_2406",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Alois Körner",
       "variantNames": [
         "Alois Körner"
@@ -46961,6 +48872,9 @@ const censusLinksData = {
     {
       "id": "cl_2234",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Alois Körner",
       "variantNames": [
         "Alois Körner"
@@ -47013,6 +48927,9 @@ const censusLinksData = {
     {
       "id": "cl_2058",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Alois Král",
       "variantNames": [
         "Alois Král"
@@ -47065,6 +48982,9 @@ const censusLinksData = {
     {
       "id": "cl_1539",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Alois Peter",
       "variantNames": [
         "Alois Peter"
@@ -47125,6 +49045,9 @@ const censusLinksData = {
     {
       "id": "cl_2895",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Alois Poisel",
       "variantNames": [
         "Alois Poisel"
@@ -47177,6 +49100,9 @@ const censusLinksData = {
     {
       "id": "cl_2484",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Alois Ryšavý",
       "variantNames": [
         "Alois Ryšavý"
@@ -47238,6 +49164,9 @@ const censusLinksData = {
     {
       "id": "cl_1327",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Alois Ryznar",
       "variantNames": [
         "Alois Ryznar"
@@ -47291,7 +49220,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_536",
+          "id": "mat_549",
           "type": "Matrika oddaných (Zá II 7)",
           "recordKind": "marriage",
           "year": 1908,
@@ -47308,6 +49237,9 @@ const censusLinksData = {
     {
       "id": "cl_2820",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Alois Sládek",
       "variantNames": [
         "Alois Sládek"
@@ -47368,6 +49300,9 @@ const censusLinksData = {
     {
       "id": "cl_0376",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Alois Vénos",
       "variantNames": [
         "Alois Venos",
@@ -47423,6 +49358,9 @@ const censusLinksData = {
     {
       "id": "cl_1211",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Alois Vitásek",
       "variantNames": [
         "Alois Vitásek"
@@ -47475,6 +49413,9 @@ const censusLinksData = {
     {
       "id": "cl_1361",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Alois Závodný ml.",
       "variantNames": [
         "Alois Závodný",
@@ -47528,6 +49469,9 @@ const censusLinksData = {
     {
       "id": "cl_2329",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Aloisia Kauer",
       "variantNames": [
         "Aloisia Kauer"
@@ -47580,6 +49524,9 @@ const censusLinksData = {
     {
       "id": "cl_2506",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Aloisia Körner",
       "variantNames": [
         "Aloisia Körner"
@@ -47638,6 +49585,9 @@ const censusLinksData = {
     {
       "id": "cl_2525",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Aloisia Körner",
       "variantNames": [
         "Aloisia Körnerová (Körner)",
@@ -47695,6 +49645,9 @@ const censusLinksData = {
     {
       "id": "cl_2579",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Aloisia Weiser",
       "variantNames": [
         "Aloisia Weiser"
@@ -47751,6 +49704,9 @@ const censusLinksData = {
     {
       "id": "cl_1452",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Aloisie Dvořáková",
       "variantNames": [
         "Aloisie Dvořáková"
@@ -47805,6 +49761,9 @@ const censusLinksData = {
     {
       "id": "cl_0349",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Aloisie Krestinová",
       "variantNames": [
         "Aloisie Vlčková",
@@ -47856,6 +49815,9 @@ const censusLinksData = {
     {
       "id": "cl_2485",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Aloisie Ryšavá (Ryšavý Aloisia)",
       "variantNames": [
         "Aloisia Ryšavá (Ryšavý)",
@@ -47919,6 +49881,9 @@ const censusLinksData = {
     {
       "id": "cl_1001",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Aloisie Soklová",
       "variantNames": [
         "Aloisie Soklová"
@@ -47971,6 +49936,9 @@ const censusLinksData = {
     {
       "id": "cl_0501",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Aloisie Šafářová",
       "variantNames": [
         "Aloisie Šafářová"
@@ -48025,6 +49993,9 @@ const censusLinksData = {
     {
       "id": "cl_0815",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Aloisie Šafářová (vl. příjmením Fuchsová)",
       "variantNames": [
         "Aloisie Šafářová",
@@ -48077,7 +50048,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_521",
+          "id": "mat_534",
           "type": "Matrika oddaných (Zá II 7)",
           "recordKind": "marriage",
           "year": 1923,
@@ -48094,6 +50065,9 @@ const censusLinksData = {
     {
       "id": "cl_1365",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Aloisie Závodná",
       "variantNames": [
         "Aloisie Závodných",
@@ -48151,6 +50125,9 @@ const censusLinksData = {
     {
       "id": "cl_2666",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Amalia Körner",
       "variantNames": [
         "Amalia Körner"
@@ -48209,6 +50186,9 @@ const censusLinksData = {
     {
       "id": "cl_2763",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Amalia Körner ml.",
       "variantNames": [
         "Amalia Körner",
@@ -48262,6 +50242,9 @@ const censusLinksData = {
     {
       "id": "cl_2624",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Amalia Poisel",
       "variantNames": [
         "Amalia Poisel"
@@ -48315,6 +50298,9 @@ const censusLinksData = {
     {
       "id": "cl_2336",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Amalia Schinzel",
       "variantNames": [
         "Amalia Schinzel"
@@ -48369,6 +50355,9 @@ const censusLinksData = {
     {
       "id": "cl_2643",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Amalia Venos ml.",
       "variantNames": [
         "Amalia Wenus",
@@ -48422,6 +50411,9 @@ const censusLinksData = {
     {
       "id": "cl_1771",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Amálie Boxanová roz. Kubíčková",
       "variantNames": [
         "Amálie Boxanovi",
@@ -48489,7 +50481,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_344",
+          "id": "mat_360",
           "type": "Matriční / archivní záznam",
           "recordKind": "parish_event",
           "year": 1906,
@@ -48502,7 +50494,7 @@ const censusLinksData = {
           "scanTitle": "Matriční / archivní záznam – Amálie Boxanovi (Dlouhomilov čp. 90)"
         },
         {
-          "id": "mat_517",
+          "id": "mat_530",
           "type": "Matrika oddaných (Zá II 7)",
           "recordKind": "marriage",
           "year": 1907,
@@ -48519,6 +50511,9 @@ const censusLinksData = {
     {
       "id": "cl_0412",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Amalie Braná",
       "variantNames": [
         "Amálie Braná",
@@ -48574,6 +50569,9 @@ const censusLinksData = {
     {
       "id": "cl_0321",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Amálie Minářová",
       "variantNames": [
         "Amálie Minářová"
@@ -48626,6 +50624,9 @@ const censusLinksData = {
     {
       "id": "cl_0227",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Amalie Motyková roz. Dvořáková",
       "variantNames": [
         "Amalie Motyková"
@@ -48678,7 +50679,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_556",
+          "id": "mat_569",
           "type": "Matrika – rodné příjmení (Zá II 7)",
           "recordKind": "parish_note",
           "year": 1907,
@@ -48695,6 +50696,9 @@ const censusLinksData = {
     {
       "id": "cl_2022",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Amálie Pospíšilová",
       "variantNames": [
         "Amálie Pospíšilová"
@@ -48747,6 +50751,9 @@ const censusLinksData = {
     {
       "id": "cl_0788",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Amálie Sládková",
       "variantNames": [
         "Amalie Sládková ml.",
@@ -48798,7 +50805,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_164",
+          "id": "mat_183",
           "type": "Matrika oddaných (1919)",
           "recordKind": "marriage",
           "year": 1919,
@@ -48815,6 +50822,9 @@ const censusLinksData = {
     {
       "id": "cl_0818",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Amalie Šafářová",
       "variantNames": [
         "Amálie Šafářová",
@@ -48868,7 +50878,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_176",
+          "id": "mat_195",
           "type": "Matrika narozených (1909)",
           "recordKind": "birth",
           "year": 1909,
@@ -48885,6 +50895,9 @@ const censusLinksData = {
     {
       "id": "cl_2572",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Andreas Körner",
       "variantNames": [
         "Andreas Körner"
@@ -48941,6 +50954,9 @@ const censusLinksData = {
     {
       "id": "cl_1650",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anežka Boxanová",
       "variantNames": [
         "Anežka Boxanová"
@@ -48993,6 +51009,9 @@ const censusLinksData = {
     {
       "id": "cl_0345",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anežka Dvořáková",
       "variantNames": [
         "Anežka Dvořáková"
@@ -49047,6 +51066,9 @@ const censusLinksData = {
     {
       "id": "cl_0953",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anežka Horníčková",
       "variantNames": [
         "Anežka Horníčková"
@@ -49101,6 +51123,9 @@ const censusLinksData = {
     {
       "id": "cl_1413",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anežka Konečná",
       "variantNames": [
         "Anežka Konečných",
@@ -49154,6 +51179,9 @@ const censusLinksData = {
     {
       "id": "cl_1377",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anežka Krátká",
       "variantNames": [
         "Anežka Krátká"
@@ -49206,6 +51234,9 @@ const censusLinksData = {
     {
       "id": "cl_1402",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anežka Kubíčková",
       "variantNames": [
         "Anežka Kubíčková"
@@ -49258,6 +51289,9 @@ const censusLinksData = {
     {
       "id": "cl_0200",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anežka Minářová",
       "variantNames": [
         "Anežka Minářová"
@@ -49330,6 +51364,9 @@ const censusLinksData = {
     {
       "id": "cl_0320",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anežka Minářová",
       "variantNames": [
         "Anežka Minářová"
@@ -49382,6 +51419,9 @@ const censusLinksData = {
     {
       "id": "cl_1713",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anežka Ryznarová",
       "variantNames": [
         "Anežka Rýznarová",
@@ -49435,6 +51475,9 @@ const censusLinksData = {
     {
       "id": "cl_0532",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anežka Soklová",
       "variantNames": [
         "Anežka Soklová"
@@ -49487,6 +51530,9 @@ const censusLinksData = {
     {
       "id": "cl_0885",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anežka Srdová",
       "variantNames": [
         "Anežka Srdová"
@@ -49541,6 +51587,9 @@ const censusLinksData = {
     {
       "id": "cl_0686",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anežka Urbášková",
       "variantNames": [
         "Anežka Hrubá",
@@ -49594,6 +51643,9 @@ const censusLinksData = {
     {
       "id": "cl_1738",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anežka Věnosová",
       "variantNames": [
         "Anežka Vénosová",
@@ -49649,7 +51701,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_542",
+          "id": "mat_555",
           "type": "Matrika oddaných (Zá II 10)",
           "recordKind": "marriage",
           "year": 1937,
@@ -49666,6 +51718,9 @@ const censusLinksData = {
     {
       "id": "cl_1676",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Balcárková",
       "variantNames": [
         "Anna Balcárková"
@@ -49718,6 +51773,9 @@ const censusLinksData = {
     {
       "id": "cl_1282",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Braná",
       "variantNames": [
         "Anna Braná"
@@ -49770,7 +51828,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_549",
+          "id": "mat_562",
           "type": "Matrika oddaných (Zá II 7)",
           "recordKind": "marriage",
           "year": 1907,
@@ -49787,6 +51845,9 @@ const censusLinksData = {
     {
       "id": "cl_0478",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Braná",
       "variantNames": [
         "Anna Braná"
@@ -49841,6 +51902,9 @@ const censusLinksData = {
     {
       "id": "cl_0444",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Dvořáková",
       "variantNames": [
         "Anna Dvořáková"
@@ -49905,6 +51969,9 @@ const censusLinksData = {
     {
       "id": "cl_0812",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Dvořáková",
       "variantNames": [
         "Anna Dvořáková"
@@ -49959,6 +52026,9 @@ const censusLinksData = {
     {
       "id": "cl_0811",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Dvořáková",
       "variantNames": [
         "Anna Dvořáková"
@@ -50013,6 +52083,9 @@ const censusLinksData = {
     {
       "id": "cl_1037",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Dvořáková",
       "variantNames": [
         "Anna Dvořáková"
@@ -50065,6 +52138,9 @@ const censusLinksData = {
     {
       "id": "cl_1994",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Elefantová",
       "variantNames": [
         "Anna Elefantová"
@@ -50117,6 +52193,9 @@ const censusLinksData = {
     {
       "id": "cl_0880",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Federmanová",
       "variantNames": [
         "Anna Federmannová",
@@ -50172,6 +52251,9 @@ const censusLinksData = {
     {
       "id": "cl_0979",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Geclová ml.",
       "variantNames": [
         "Anna Götzelová",
@@ -50225,7 +52307,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_530",
+          "id": "mat_543",
           "type": "Matrika oddaných (Zá II 7)",
           "recordKind": "marriage",
           "year": 1908,
@@ -50242,6 +52324,9 @@ const censusLinksData = {
     {
       "id": "cl_1320",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Helarová",
       "variantNames": [
         "Anna Helarová"
@@ -50294,6 +52379,9 @@ const censusLinksData = {
     {
       "id": "cl_0976",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Hlásná",
       "variantNames": [
         "Anna Hlásná"
@@ -50345,6 +52433,9 @@ const censusLinksData = {
     {
       "id": "cl_1533",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Horníčková",
       "variantNames": [
         "Anna Horníčková"
@@ -50397,6 +52488,9 @@ const censusLinksData = {
     {
       "id": "cl_1988",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Horníčková",
       "variantNames": [
         "Anna Horníčková"
@@ -50451,6 +52545,9 @@ const censusLinksData = {
     {
       "id": "cl_1091",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Hroch ml.",
       "variantNames": [
         "Anna Hrochová",
@@ -50505,6 +52602,9 @@ const censusLinksData = {
     {
       "id": "cl_1887",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Chlebníčková",
       "variantNames": [
         "Anna Chlebníčková"
@@ -50558,6 +52658,9 @@ const censusLinksData = {
     {
       "id": "cl_0222",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Churavá",
       "variantNames": [
         "Anna Churavá"
@@ -50622,6 +52725,9 @@ const censusLinksData = {
     {
       "id": "cl_0297",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Jílková",
       "variantNames": [
         "Anna Jílková"
@@ -50681,7 +52787,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_88",
+          "id": "mat_113",
           "type": "Matrika narozených (1873)",
           "recordKind": "birth",
           "year": 1873,
@@ -50698,6 +52804,9 @@ const censusLinksData = {
     {
       "id": "cl_1374",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Jílková",
       "variantNames": [
         "Anna Jílková"
@@ -50760,6 +52869,9 @@ const censusLinksData = {
     {
       "id": "cl_0403",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Jílková",
       "variantNames": [
         "Anna Jílková"
@@ -50813,6 +52925,9 @@ const censusLinksData = {
     {
       "id": "cl_0279",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Jílková",
       "variantNames": [
         "Anna Jílková"
@@ -50865,6 +52980,9 @@ const censusLinksData = {
     {
       "id": "cl_0594",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Jílková",
       "variantNames": [
         "Anna Jílková"
@@ -50917,6 +53035,9 @@ const censusLinksData = {
     {
       "id": "cl_0299",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Jílková ml.",
       "variantNames": [
         "Anna Jílková",
@@ -50970,7 +53091,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_90",
+          "id": "mat_115",
           "type": "Matrika narozených (1906)",
           "recordKind": "birth",
           "year": 1906,
@@ -50987,6 +53108,9 @@ const censusLinksData = {
     {
       "id": "cl_2444",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Jillek",
       "variantNames": [
         "Anna Jillek"
@@ -51039,6 +53163,9 @@ const censusLinksData = {
     {
       "id": "cl_1461",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Kašparová",
       "variantNames": [
         "Anna Kašparová"
@@ -51091,6 +53218,9 @@ const censusLinksData = {
     {
       "id": "cl_0910",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Katzerová",
       "variantNames": [
         "Anna Katzerová"
@@ -51142,7 +53272,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_211",
+          "id": "mat_227",
           "type": "Matrika narozených (1885)",
           "recordKind": "birth",
           "year": 1885,
@@ -51159,6 +53289,9 @@ const censusLinksData = {
     {
       "id": "cl_2855",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Knírová",
       "variantNames": [
         "Anna Knýřová",
@@ -51222,6 +53355,9 @@ const censusLinksData = {
     {
       "id": "cl_1911",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Konečných",
       "variantNames": [
         "Anna Konečná",
@@ -51289,6 +53425,9 @@ const censusLinksData = {
     {
       "id": "cl_2581",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Körner",
       "variantNames": [
         "Anna Körner"
@@ -51340,6 +53479,9 @@ const censusLinksData = {
     {
       "id": "cl_2561",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Körner",
       "variantNames": [
         "Anna Körner"
@@ -51400,6 +53542,9 @@ const censusLinksData = {
     {
       "id": "cl_0751",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Kouřilová",
       "variantNames": [
         "Anna Kouřilová"
@@ -51467,7 +53612,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_153",
+          "id": "mat_172",
           "type": "Matrika oddaných (1904)",
           "recordKind": "marriage",
           "year": 1904,
@@ -51484,6 +53629,9 @@ const censusLinksData = {
     {
       "id": "cl_1389",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Kouřilová",
       "variantNames": [
         "Anna Kouřilová"
@@ -51536,6 +53684,9 @@ const censusLinksData = {
     {
       "id": "cl_0737",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Kouřilová",
       "variantNames": [
         "Anna Kouřilová"
@@ -51588,6 +53739,9 @@ const censusLinksData = {
     {
       "id": "cl_1661",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Kožoušková",
       "variantNames": [
         "Anna Kožoušková"
@@ -51653,6 +53807,9 @@ const censusLinksData = {
     {
       "id": "cl_1662",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Kožoušková ml.",
       "variantNames": [
         "Anna Kožoušková",
@@ -51708,6 +53865,9 @@ const censusLinksData = {
     {
       "id": "cl_0235",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Krejčí",
       "variantNames": [
         "Anna Krejčová",
@@ -51773,6 +53933,9 @@ const censusLinksData = {
     {
       "id": "cl_0544",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Krejčová",
       "variantNames": [
         "Anna Krejčová"
@@ -51827,6 +53990,9 @@ const censusLinksData = {
     {
       "id": "cl_1883",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Leharová",
       "variantNames": [
         "Anna Leharová"
@@ -51879,6 +54045,9 @@ const censusLinksData = {
     {
       "id": "cl_1045",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Lešenarová",
       "variantNames": [
         "Anna Lešnarová",
@@ -51946,6 +54115,9 @@ const censusLinksData = {
     {
       "id": "cl_0873",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Linhartová",
       "variantNames": [
         "Anna Linhartová"
@@ -51998,6 +54170,9 @@ const censusLinksData = {
     {
       "id": "cl_1424",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Maria Šindlarová",
       "variantNames": [
         "Anna Šindlerová",
@@ -52051,6 +54226,9 @@ const censusLinksData = {
     {
       "id": "cl_2128",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Minářová",
       "variantNames": [
         "Anna Minářová"
@@ -52106,7 +54284,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_405",
+          "id": "mat_421",
           "type": "Matrika zemřelých (1914)",
           "recordKind": "death",
           "year": 1914,
@@ -52123,6 +54301,9 @@ const censusLinksData = {
     {
       "id": "cl_0195",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Minářová",
       "variantNames": [
         "Anna Minářová"
@@ -52175,6 +54356,9 @@ const censusLinksData = {
     {
       "id": "cl_0325",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Minářová",
       "variantNames": [
         "Anna Minářová"
@@ -52229,6 +54413,9 @@ const censusLinksData = {
     {
       "id": "cl_1506",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Minářová",
       "variantNames": [
         "Anna Minářová"
@@ -52281,6 +54468,9 @@ const censusLinksData = {
     {
       "id": "cl_0514",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Minářová",
       "variantNames": [
         "Anna Minářová"
@@ -52335,6 +54525,9 @@ const censusLinksData = {
     {
       "id": "cl_2318",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Navrátilová (Navratil)",
       "variantNames": [
         "Anna Navratilová (Navratil)",
@@ -52396,6 +54589,9 @@ const censusLinksData = {
     {
       "id": "cl_0926",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Pavlová",
       "variantNames": [
         "Anna Pavlová"
@@ -52449,6 +54645,9 @@ const censusLinksData = {
     {
       "id": "cl_2071",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Pelcová",
       "variantNames": [
         "Anna Pelcová"
@@ -52505,6 +54704,9 @@ const censusLinksData = {
     {
       "id": "cl_2072",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Pelcová",
       "variantNames": [
         "Anna Pelcová ml.",
@@ -52558,6 +54760,9 @@ const censusLinksData = {
     {
       "id": "cl_0890",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Poislová roz. Šafářová",
       "variantNames": [
         "Anna Poislová"
@@ -52615,7 +54820,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_526",
+          "id": "mat_539",
           "type": "Matrika oddaných (Zá II 7)",
           "recordKind": "marriage",
           "year": 1923,
@@ -52632,6 +54837,9 @@ const censusLinksData = {
     {
       "id": "cl_0903",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Pospíšilová",
       "variantNames": [
         "Anna Pospíšilová"
@@ -52684,6 +54892,9 @@ const censusLinksData = {
     {
       "id": "cl_0292",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Ptáčková",
       "variantNames": [
         "Anna Ptáčková"
@@ -52736,6 +54947,9 @@ const censusLinksData = {
     {
       "id": "cl_1326",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Ryznarová",
       "variantNames": [
         "Anna Ryznarová"
@@ -52788,7 +55002,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_535",
+          "id": "mat_548",
           "type": "Matrika oddaných (Zá II 7)",
           "recordKind": "marriage",
           "year": 1907,
@@ -52805,6 +55019,9 @@ const censusLinksData = {
     {
       "id": "cl_1465",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Sadilová",
       "variantNames": [
         "Anna Sadilová"
@@ -52863,6 +55080,9 @@ const censusLinksData = {
     {
       "id": "cl_2583",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Schwan",
       "variantNames": [
         "Anna Schwanová (Schwan)",
@@ -52922,6 +55142,9 @@ const censusLinksData = {
     {
       "id": "cl_2858",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Sládková",
       "variantNames": [
         "Anna Sládková"
@@ -52977,6 +55200,9 @@ const censusLinksData = {
     {
       "id": "cl_2294",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Sládková (Sladek)",
       "variantNames": [
         "Anna Sladeková (Sladek)",
@@ -53034,6 +55260,9 @@ const censusLinksData = {
     {
       "id": "cl_1165",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Soklová",
       "variantNames": [
         "Anna Soklová"
@@ -53096,6 +55325,9 @@ const censusLinksData = {
     {
       "id": "cl_1168",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Soklová ml.",
       "variantNames": [
         "Anna Soklová",
@@ -53149,6 +55381,9 @@ const censusLinksData = {
     {
       "id": "cl_1871",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Taláčková ml.",
       "variantNames": [
         "Anna Taláčková",
@@ -53202,6 +55437,9 @@ const censusLinksData = {
     {
       "id": "cl_2539",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Topitsch",
       "variantNames": [
         "Anna Topitsch"
@@ -53255,6 +55493,9 @@ const censusLinksData = {
     {
       "id": "cl_1682",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Vénosová",
       "variantNames": [
         "Anna Vénosová"
@@ -53315,6 +55556,9 @@ const censusLinksData = {
     {
       "id": "cl_1581",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Vinklerová",
       "variantNames": [
         "Anna Winklerová",
@@ -53369,6 +55613,9 @@ const censusLinksData = {
     {
       "id": "cl_1201",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Anna Vitásková",
       "variantNames": [
         "Anna Vitásková"
@@ -53421,6 +55668,9 @@ const censusLinksData = {
     {
       "id": "cl_2754",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Antonia Wondra",
       "variantNames": [
         "Antonia Wondrová (Wondra)",
@@ -53482,6 +55732,9 @@ const censusLinksData = {
     {
       "id": "cl_2898",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Antonie Braná",
       "variantNames": [
         "Antonie Braná"
@@ -53533,6 +55786,9 @@ const censusLinksData = {
     {
       "id": "cl_0436",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Antonín Dvořák",
       "variantNames": [
         "Antonín Dvořák"
@@ -53589,6 +55845,9 @@ const censusLinksData = {
     {
       "id": "cl_1321",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Antonín Helar",
       "variantNames": [
         "Antonín Helar ml.",
@@ -53642,6 +55901,9 @@ const censusLinksData = {
     {
       "id": "cl_0282",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Antonín Hrubý",
       "variantNames": [
         "Antonín Hrubý"
@@ -53696,6 +55958,9 @@ const censusLinksData = {
     {
       "id": "cl_1824",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Antonín Chlebníček",
       "variantNames": [
         "Antonín Chlebníček"
@@ -53748,6 +56013,9 @@ const censusLinksData = {
     {
       "id": "cl_1615",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Antonín Katcer ml.",
       "variantNames": [
         "Antonín Katzer",
@@ -53801,6 +56069,9 @@ const censusLinksData = {
     {
       "id": "cl_1605",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Antonín Katzer",
       "variantNames": [
         "Antonín Katzer"
@@ -53863,6 +56134,9 @@ const censusLinksData = {
     {
       "id": "cl_0257",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Antonín Koš",
       "variantNames": [
         "Antonín Koš"
@@ -53921,6 +56195,9 @@ const censusLinksData = {
     {
       "id": "cl_0648",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Antonín Kožoušek",
       "variantNames": [
         "Antonín Kožoušek"
@@ -53983,6 +56260,9 @@ const censusLinksData = {
     {
       "id": "cl_0653",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Antonín Kožoušek ml.",
       "variantNames": [
         "Antonín Kožoušek",
@@ -54036,6 +56316,9 @@ const censusLinksData = {
     {
       "id": "cl_1399",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Antonín Kubíček",
       "variantNames": [
         "Antonín Kubíček"
@@ -54096,6 +56379,9 @@ const censusLinksData = {
     {
       "id": "cl_1408",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Antonín Kubíček",
       "variantNames": [
         "Antonín Kubíček ml.",
@@ -54149,6 +56435,9 @@ const censusLinksData = {
     {
       "id": "cl_1599",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Antonín Kupka",
       "variantNames": [
         "Antonín Kupka"
@@ -54217,6 +56506,9 @@ const censusLinksData = {
     {
       "id": "cl_1596",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Antonín Kupka",
       "variantNames": [
         "Antonín Kupka"
@@ -54269,6 +56561,9 @@ const censusLinksData = {
     {
       "id": "cl_1017",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Antonín Riedl",
       "variantNames": [
         "Antonín Riedl"
@@ -54321,6 +56616,9 @@ const censusLinksData = {
     {
       "id": "cl_1325",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Antonín Ryznar",
       "variantNames": [
         "Antonín Ryznar"
@@ -54374,6 +56672,9 @@ const censusLinksData = {
     {
       "id": "cl_2828",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Antonín Šindler",
       "variantNames": [
         "Antonín Šindler"
@@ -54426,7 +56727,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_505",
+          "id": "mat_518",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1939,
@@ -54443,6 +56744,9 @@ const censusLinksData = {
     {
       "id": "cl_1120",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Antonín Vitásek",
       "variantNames": [
         "Antonín Vitásek"
@@ -54505,6 +56809,9 @@ const censusLinksData = {
     {
       "id": "cl_1215",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Antonín Vitásek",
       "variantNames": [
         "Antonín Vitásek"
@@ -54557,6 +56864,9 @@ const censusLinksData = {
     {
       "id": "cl_0487",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Arnošt Krestýn",
       "variantNames": [
         "Arnošt Krestin",
@@ -54610,6 +56920,9 @@ const censusLinksData = {
     {
       "id": "cl_0035",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Arnošt Merta ml.",
       "variantNames": [
         "Arnošt Merta ml."
@@ -54662,6 +56975,9 @@ const censusLinksData = {
     {
       "id": "cl_0866",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Arnošt Šindler",
       "variantNames": [
         "Arnošt Šindler"
@@ -54716,6 +57032,9 @@ const censusLinksData = {
     {
       "id": "cl_1873",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Arnošt Taláček",
       "variantNames": [
         "Arnošt Taláček"
@@ -54768,6 +57087,9 @@ const censusLinksData = {
     {
       "id": "cl_0455",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Arnoštka Dvořáková",
       "variantNames": [
         "Arnoštka Dvořáková"
@@ -54822,6 +57144,9 @@ const censusLinksData = {
     {
       "id": "cl_2686",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Augusta Federmann",
       "variantNames": [
         "Augusta Federmann"
@@ -54874,6 +57199,9 @@ const censusLinksData = {
     {
       "id": "cl_2620",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Augusta Schmied",
       "variantNames": [
         "Augusta Schmid",
@@ -54927,6 +57255,9 @@ const censusLinksData = {
     {
       "id": "cl_2274",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Barbara Sladek",
       "variantNames": [
         "Barbara Sladek"
@@ -54985,6 +57316,9 @@ const censusLinksData = {
     {
       "id": "cl_2821",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Barbora Sládková",
       "variantNames": [
         "Barbora Sládková"
@@ -55045,6 +57379,9 @@ const censusLinksData = {
     {
       "id": "cl_1654",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Barbora Švábová",
       "variantNames": [
         "Barbora Švábová"
@@ -55096,6 +57433,9 @@ const censusLinksData = {
     {
       "id": "cl_1734",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Barbora Věnosová roz. Haltmarová",
       "variantNames": [
         "Barbora Vénosová",
@@ -55165,6 +57505,9 @@ const censusLinksData = {
     {
       "id": "cl_0060",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Bedřiška Blažková",
       "variantNames": [
         "Bedřiška Blažková"
@@ -55219,6 +57562,9 @@ const censusLinksData = {
     {
       "id": "cl_0767",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Berta Dvořáková",
       "variantNames": [
         "Berta Dvořáková"
@@ -55284,6 +57630,9 @@ const censusLinksData = {
     {
       "id": "cl_1083",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Berta Körnerová",
       "variantNames": [
         "Berta Körnerová"
@@ -55336,6 +57685,9 @@ const censusLinksData = {
     {
       "id": "cl_2304",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Berta Poiselová (Poisel)",
       "variantNames": [
         "Bertha Poisel",
@@ -55397,6 +57749,9 @@ const censusLinksData = {
     {
       "id": "cl_2725",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Berta Poiselová (Poisel)",
       "variantNames": [
         "Bertha Poisel",
@@ -55450,6 +57805,9 @@ const censusLinksData = {
     {
       "id": "cl_2305",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Berta Poiselová ml. (Poisel)",
       "variantNames": [
         "Bertha Poisel ml.",
@@ -55503,6 +57861,9 @@ const censusLinksData = {
     {
       "id": "cl_2629",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Berta Schenk ml.",
       "variantNames": [
         "Berta Schenková (Schenk)",
@@ -55556,6 +57917,9 @@ const censusLinksData = {
     {
       "id": "cl_2211",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Berta Schönová (Schön)",
       "variantNames": [
         "Berta Schönová (Schön)"
@@ -55622,6 +57986,9 @@ const censusLinksData = {
     {
       "id": "cl_2213",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Berta Schönová ml. (Schön)",
       "variantNames": [
         "Berta Schönová (Schön)",
@@ -55675,6 +58042,9 @@ const censusLinksData = {
     {
       "id": "cl_2623",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Bertha Poisel",
       "variantNames": [
         "Berta Poisel",
@@ -55729,6 +58099,9 @@ const censusLinksData = {
     {
       "id": "cl_2201",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Bertha Schön",
       "variantNames": [
         "Berta Schön",
@@ -55782,6 +58155,9 @@ const censusLinksData = {
     {
       "id": "cl_2747",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Bertha Wondra",
       "variantNames": [
         "Berta Wondra",
@@ -55835,6 +58211,9 @@ const censusLinksData = {
     {
       "id": "cl_1129",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Blažena Bergrová",
       "variantNames": [
         "Blažena Bergerová",
@@ -55888,6 +58267,9 @@ const censusLinksData = {
     {
       "id": "cl_0987",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Bohuslava Geclová",
       "variantNames": [
         "Bohuslava Geclová"
@@ -55940,6 +58322,9 @@ const censusLinksData = {
     {
       "id": "cl_2008",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Božena Berková",
       "variantNames": [
         "Božena Berková"
@@ -55994,6 +58379,9 @@ const censusLinksData = {
     {
       "id": "cl_1496",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Božena Geclová",
       "variantNames": [
         "Božena Geclová"
@@ -56046,6 +58434,9 @@ const censusLinksData = {
     {
       "id": "cl_0956",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Božena Horníčková",
       "variantNames": [
         "Božena Horníčková"
@@ -56100,6 +58491,9 @@ const censusLinksData = {
     {
       "id": "cl_1048",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Božena Lešenarová",
       "variantNames": [
         "Božena Lešnarová",
@@ -56155,6 +58549,9 @@ const censusLinksData = {
     {
       "id": "cl_1296",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Božena Ničová",
       "variantNames": [
         "Božena Ničová"
@@ -56207,6 +58604,9 @@ const censusLinksData = {
     {
       "id": "cl_1022",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Božena Obrátilová",
       "variantNames": [
         "Božena Obrátilová"
@@ -56257,7 +58657,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_270",
+          "id": "mat_286",
           "type": "Matrika narozených (1868)",
           "recordKind": "birth",
           "year": 1868,
@@ -56274,6 +58674,9 @@ const censusLinksData = {
     {
       "id": "cl_0116",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Božena Šafářová",
       "variantNames": [
         "Božena Šafářová"
@@ -56326,6 +58729,9 @@ const censusLinksData = {
     {
       "id": "cl_1836",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Brigita Linhartová",
       "variantNames": [
         "Brigita Linhartová"
@@ -56388,6 +58794,9 @@ const censusLinksData = {
     {
       "id": "cl_1838",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Brigita Linhartová ml.",
       "variantNames": [
         "Brigita Linhartová",
@@ -56443,6 +58852,9 @@ const censusLinksData = {
     {
       "id": "cl_2320",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Cäcilia Körner",
       "variantNames": [
         "Cäzilia Körner",
@@ -56495,6 +58907,9 @@ const censusLinksData = {
     {
       "id": "cl_0843",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Cecilie Krátká",
       "variantNames": [
         "Cecílie Krátká",
@@ -56550,6 +58965,9 @@ const censusLinksData = {
     {
       "id": "cl_1973",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Cecilie Krátká",
       "variantNames": [
         "Cecilie Krátkých",
@@ -56603,6 +59021,9 @@ const censusLinksData = {
     {
       "id": "cl_0588",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Cyrila Žilková",
       "variantNames": [
         "Cyrila Maturová",
@@ -56667,7 +59088,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_137",
+          "id": "mat_156",
           "type": "Matrika oddaných (1909)",
           "recordKind": "marriage",
           "year": 1909,
@@ -56684,6 +59105,9 @@ const censusLinksData = {
     {
       "id": "cl_2464",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Eduard Heidenreich",
       "variantNames": [
         "Eduard Heidenreich"
@@ -56744,6 +59168,9 @@ const censusLinksData = {
     {
       "id": "cl_2665",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Eduard Körner",
       "variantNames": [
         "Eduard Körner"
@@ -56802,6 +59229,9 @@ const censusLinksData = {
     {
       "id": "cl_2567",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Eduard Topitsch",
       "variantNames": [
         "Eduard Topitsch"
@@ -56854,6 +59284,9 @@ const censusLinksData = {
     {
       "id": "cl_2602",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Eduard Urban",
       "variantNames": [
         "Eduard Urban"
@@ -56918,6 +59351,9 @@ const censusLinksData = {
     {
       "id": "cl_2750",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Eduard Wondra",
       "variantNames": [
         "Eduard Wondra"
@@ -56970,6 +59406,9 @@ const censusLinksData = {
     {
       "id": "cl_1324",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Emerencia Ryznarová",
       "variantNames": [
         "Emerenciana Ryznarová",
@@ -57036,6 +59475,9 @@ const censusLinksData = {
     {
       "id": "cl_0952",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Emerencie Horníčková",
       "variantNames": [
         "Emerencia Horníčková",
@@ -57091,6 +59533,9 @@ const censusLinksData = {
     {
       "id": "cl_1939",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Emil Riedl",
       "variantNames": [
         "Emil Riedl"
@@ -57143,6 +59588,9 @@ const censusLinksData = {
     {
       "id": "cl_2266",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Emil Schmid",
       "variantNames": [
         "Emil Schmid"
@@ -57195,6 +59643,9 @@ const censusLinksData = {
     {
       "id": "cl_2194",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Emilia Hönig",
       "variantNames": [
         "Emilia Hönig"
@@ -57247,6 +59698,9 @@ const censusLinksData = {
     {
       "id": "cl_0408",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Emilie Braná",
       "variantNames": [
         "Emilie Braná"
@@ -57301,6 +59755,9 @@ const censusLinksData = {
     {
       "id": "cl_1028",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Emilie Dvořáková",
       "variantNames": [
         "Emilie Dvořáková"
@@ -57353,6 +59810,9 @@ const censusLinksData = {
     {
       "id": "cl_0554",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Emilie Dvořáková",
       "variantNames": [
         "Emilie Dvořáková"
@@ -57407,6 +59867,9 @@ const censusLinksData = {
     {
       "id": "cl_1042",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Emilie Dvořáková",
       "variantNames": [
         "Emilie Dvořáková"
@@ -57459,6 +59922,9 @@ const censusLinksData = {
     {
       "id": "cl_2379",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Emilie Heidenreichová (Heidenreich)",
       "variantNames": [
         "Emilia Heidenreichová (Heidenreich)",
@@ -57513,6 +59979,9 @@ const censusLinksData = {
     {
       "id": "cl_0949",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Emilie Horníčková",
       "variantNames": [
         "Emilie Horníčková"
@@ -57567,6 +60036,9 @@ const censusLinksData = {
     {
       "id": "cl_0614",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Emilie Hrubá ml.",
       "variantNames": [
         "Emilie Hrubých",
@@ -57622,6 +60094,9 @@ const censusLinksData = {
     {
       "id": "cl_0569",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Emilie Jílková",
       "variantNames": [
         "Emilie Jílková"
@@ -57674,6 +60149,9 @@ const censusLinksData = {
     {
       "id": "cl_2096",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Emilie Jílková",
       "variantNames": [
         "Emilie Jílková"
@@ -57726,6 +60204,9 @@ const censusLinksData = {
     {
       "id": "cl_2670",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Emilie Körner",
       "variantNames": [
         "Emilia Körnerová (Körner)",
@@ -57801,6 +60282,9 @@ const censusLinksData = {
     {
       "id": "cl_2186",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Emilie Körner st.",
       "variantNames": [
         "Emilie Körnerová (Körner)",
@@ -57864,6 +60348,9 @@ const censusLinksData = {
     {
       "id": "cl_1979",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Emilie Kožoušková",
       "variantNames": [
         "Emilie Kožoušková"
@@ -57918,6 +60405,9 @@ const censusLinksData = {
     {
       "id": "cl_1113",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Emilie Kupková",
       "variantNames": [
         "Emilie Kupková"
@@ -57971,6 +60461,9 @@ const censusLinksData = {
     {
       "id": "cl_2120",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Emilie Nosková",
       "variantNames": [
         "Emilie Nosková"
@@ -58023,6 +60516,9 @@ const censusLinksData = {
     {
       "id": "cl_1433",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Emilie Šindlerová ml.",
       "variantNames": [
         "Emilie Šindlerová",
@@ -58075,7 +60571,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_537",
+          "id": "mat_550",
           "type": "Matrika oddaných (Zá II 10)",
           "recordKind": "marriage",
           "year": 1934,
@@ -58092,6 +60588,9 @@ const censusLinksData = {
     {
       "id": "cl_1432",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Emilie Šindlerová st. roz. Jílková",
       "variantNames": [
         "Emilie Šindlerová",
@@ -58152,7 +60651,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_567",
+          "id": "mat_580",
           "type": "Matrika – rodné příjmení (Zá II 10)",
           "recordKind": "parish_note",
           "year": 1934,
@@ -58169,6 +60668,9 @@ const censusLinksData = {
     {
       "id": "cl_0708",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Emilie Vlčková",
       "variantNames": [
         "Emilie Vlčková"
@@ -58221,6 +60723,9 @@ const censusLinksData = {
     {
       "id": "cl_1073",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Emilie Vlčková",
       "variantNames": [
         "Emilie Vlčková"
@@ -58273,6 +60778,9 @@ const censusLinksData = {
     {
       "id": "cl_0839",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Emilie Závodná",
       "variantNames": [
         "Emilie Závodná"
@@ -58325,6 +60833,9 @@ const censusLinksData = {
     {
       "id": "cl_2735",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Emma Knebelová (Knebel)",
       "variantNames": [
         "Emma Knöbel",
@@ -58378,6 +60889,9 @@ const censusLinksData = {
     {
       "id": "cl_2727",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Emma Poisel",
       "variantNames": [
         "Emma Poiselová (Poisel)",
@@ -58431,6 +60945,9 @@ const censusLinksData = {
     {
       "id": "cl_2202",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Emma Schönová (Schön)",
       "variantNames": [
         "Emma Schön",
@@ -58484,6 +61001,9 @@ const censusLinksData = {
     {
       "id": "cl_2225",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Ernst Körner",
       "variantNames": [
         "Ernst Körner"
@@ -58536,6 +61056,9 @@ const censusLinksData = {
     {
       "id": "cl_2313",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Ernst Navratil",
       "variantNames": [
         "Ernst Nawratil",
@@ -58597,6 +61120,9 @@ const censusLinksData = {
     {
       "id": "cl_1757",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Fabián Horníček",
       "variantNames": [
         "Fabián Horníček"
@@ -58649,6 +61175,9 @@ const censusLinksData = {
     {
       "id": "cl_1578",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Ferdinand Doležel",
       "variantNames": [
         "Ferdinand Doležel"
@@ -58700,7 +61229,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_523",
+          "id": "mat_536",
           "type": "Matrika oddaných (Zá II 7)",
           "recordKind": "marriage",
           "year": 1907,
@@ -58717,6 +61246,9 @@ const censusLinksData = {
     {
       "id": "cl_2648",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Ferdinand Körner",
       "variantNames": [
         "Ferdinand Körner"
@@ -58769,6 +61301,9 @@ const censusLinksData = {
     {
       "id": "cl_0777",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Ferdinand Šafář",
       "variantNames": [
         "Ferdinand Šafář"
@@ -58821,6 +61356,9 @@ const censusLinksData = {
     {
       "id": "cl_2104",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Filomena Dvořáková roz. Kouřilová",
       "variantNames": [
         "Filoména Dvořáková",
@@ -58880,7 +61418,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_507",
+          "id": "mat_520",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1942,
@@ -58897,6 +61435,9 @@ const censusLinksData = {
     {
       "id": "cl_1917",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Filoména Indrová ml.",
       "variantNames": [
         "Filoména Indrová",
@@ -58950,6 +61491,9 @@ const censusLinksData = {
     {
       "id": "cl_1914",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Filoména Indrová st. roz. Mertová",
       "variantNames": [
         "Filoména Indrovi",
@@ -59019,7 +61563,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_353",
+          "id": "mat_369",
           "type": "Matriční / archivní záznam",
           "recordKind": "parish_event",
           "year": 1904,
@@ -59032,7 +61576,7 @@ const censusLinksData = {
           "scanTitle": "Matriční / archivní záznam – Filoména Indrovi (Dlouhomilov čp. 93)"
         },
         {
-          "id": "mat_501",
+          "id": "mat_514",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1938,
@@ -59049,6 +61593,9 @@ const censusLinksData = {
     {
       "id": "cl_1336",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Filomena Jílková",
       "variantNames": [
         "Filomena Jílková"
@@ -59115,6 +61662,9 @@ const censusLinksData = {
     {
       "id": "cl_1945",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Filoména Jílková",
       "variantNames": [
         "Filumena Jílková",
@@ -59169,6 +61719,9 @@ const censusLinksData = {
     {
       "id": "cl_2530",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Filomena Schmid",
       "variantNames": [
         "Filomena Schmid"
@@ -59221,6 +61774,9 @@ const censusLinksData = {
     {
       "id": "cl_0168",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Boxan",
       "variantNames": [
         "František Boxan"
@@ -59282,6 +61838,9 @@ const censusLinksData = {
     {
       "id": "cl_0405",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Braný",
       "variantNames": [
         "František Braný"
@@ -59336,6 +61895,9 @@ const censusLinksData = {
     {
       "id": "cl_0850",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Člupný",
       "variantNames": [
         "František Člupný"
@@ -59387,7 +61949,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_191",
+          "id": "mat_210",
           "type": "Matrika narozených (1906)",
           "recordKind": "birth",
           "year": 1906,
@@ -59404,6 +61966,9 @@ const censusLinksData = {
     {
       "id": "cl_0472",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Dvořák",
       "variantNames": [
         "František Dvořák"
@@ -59466,6 +62031,9 @@ const censusLinksData = {
     {
       "id": "cl_0517",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Dvořák",
       "variantNames": [
         "František Dvořák"
@@ -59526,6 +62094,9 @@ const censusLinksData = {
     {
       "id": "cl_0162",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Dvořák",
       "variantNames": [
         "František Dvořák"
@@ -59578,6 +62149,9 @@ const censusLinksData = {
     {
       "id": "cl_1847",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Dvořák ml.",
       "variantNames": [
         "František Dvořák",
@@ -59633,6 +62207,9 @@ const censusLinksData = {
     {
       "id": "cl_1655",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Geduš",
       "variantNames": [
         "František Gedoš",
@@ -59692,6 +62269,9 @@ const censusLinksData = {
     {
       "id": "cl_1530",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Horníček",
       "variantNames": [
         "František Horníček"
@@ -59744,6 +62324,9 @@ const censusLinksData = {
     {
       "id": "cl_1750",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Horníček",
       "variantNames": [
         "František Horníček"
@@ -59796,6 +62379,9 @@ const censusLinksData = {
     {
       "id": "cl_0951",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Horníček",
       "variantNames": [
         "František Horníček"
@@ -59850,6 +62436,9 @@ const censusLinksData = {
     {
       "id": "cl_0677",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Hrubý",
       "variantNames": [
         "František Hrubý"
@@ -59910,6 +62499,9 @@ const censusLinksData = {
     {
       "id": "cl_1092",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Hrubý",
       "variantNames": [
         "František Hrubý"
@@ -59969,6 +62561,9 @@ const censusLinksData = {
     {
       "id": "cl_1822",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Chlebníček",
       "variantNames": [
         "František Chlebníček ml.",
@@ -60022,6 +62617,9 @@ const censusLinksData = {
     {
       "id": "cl_1949",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Indra ml.",
       "variantNames": [
         "František Indra",
@@ -60075,6 +62673,9 @@ const censusLinksData = {
     {
       "id": "cl_1948",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Indra st.",
       "variantNames": [
         "František Indra st.",
@@ -60137,7 +62738,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_515",
+          "id": "mat_528",
           "type": "Matrika oddaných (Zá II 7)",
           "recordKind": "marriage",
           "year": 1908,
@@ -60154,6 +62755,9 @@ const censusLinksData = {
     {
       "id": "cl_2083",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Jašek",
       "variantNames": [
         "František Jašek"
@@ -60206,6 +62810,9 @@ const censusLinksData = {
     {
       "id": "cl_1226",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František John",
       "variantNames": [
         "František John ml.",
@@ -60259,6 +62866,9 @@ const censusLinksData = {
     {
       "id": "cl_2874",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Körner",
       "variantNames": [
         "František Körner"
@@ -60323,6 +62933,9 @@ const censusLinksData = {
     {
       "id": "cl_2876",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Körner",
       "variantNames": [
         "František Körner"
@@ -60375,6 +62988,9 @@ const censusLinksData = {
     {
       "id": "cl_1977",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Kožoušek st.",
       "variantNames": [
         "František Kožoušek",
@@ -60444,6 +63060,9 @@ const censusLinksData = {
     {
       "id": "cl_0874",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Linhart",
       "variantNames": [
         "František Linhart"
@@ -60495,7 +63114,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_525",
+          "id": "mat_538",
           "type": "Matrika oddaných (Zá II 10)",
           "recordKind": "marriage",
           "year": 1934,
@@ -60512,6 +63131,9 @@ const censusLinksData = {
     {
       "id": "cl_0508",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Minář",
       "variantNames": [
         "František Minář"
@@ -60582,6 +63204,9 @@ const censusLinksData = {
     {
       "id": "cl_1500",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Minář",
       "variantNames": [
         "František Minář"
@@ -60634,6 +63259,9 @@ const censusLinksData = {
     {
       "id": "cl_0327",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Minář",
       "variantNames": [
         "František Minář ml.",
@@ -60689,6 +63317,9 @@ const censusLinksData = {
     {
       "id": "cl_0510",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Minář",
       "variantNames": [
         "František Minář"
@@ -60743,6 +63374,9 @@ const censusLinksData = {
     {
       "id": "cl_1298",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Nič ml.",
       "variantNames": [
         "František Nič",
@@ -60796,6 +63430,9 @@ const censusLinksData = {
     {
       "id": "cl_0183",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Podhorný",
       "variantNames": [
         "František Podhorný"
@@ -60850,6 +63487,9 @@ const censusLinksData = {
     {
       "id": "cl_2020",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Pospíšil",
       "variantNames": [
         "František Pospíšil"
@@ -60902,6 +63542,9 @@ const censusLinksData = {
     {
       "id": "cl_0493",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Sokl ml.",
       "variantNames": [
         "František Sokl",
@@ -60957,6 +63600,9 @@ const censusLinksData = {
     {
       "id": "cl_1626",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Urbánek",
       "variantNames": [
         "František Urbánek"
@@ -61009,6 +63655,9 @@ const censusLinksData = {
     {
       "id": "cl_0380",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Vénos",
       "variantNames": [
         "František Vénos"
@@ -61061,6 +63710,9 @@ const censusLinksData = {
     {
       "id": "cl_1736",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Věnos",
       "variantNames": [
         "František Vénos",
@@ -61116,6 +63768,9 @@ const censusLinksData = {
     {
       "id": "cl_1770",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Vepřík nejml.",
       "variantNames": [
         "František Vepřek",
@@ -61169,6 +63824,9 @@ const censusLinksData = {
     {
       "id": "cl_0589",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "František Žilka",
       "variantNames": [
         "František Jílek",
@@ -61222,6 +63880,9 @@ const censusLinksData = {
     {
       "id": "cl_2865",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Františka Dvořáková",
       "variantNames": [
         "Františka Dvořáková"
@@ -61275,6 +63936,9 @@ const censusLinksData = {
     {
       "id": "cl_0100",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Františka Jílková",
       "variantNames": [
         "Františka Jílková"
@@ -61327,6 +63991,9 @@ const censusLinksData = {
     {
       "id": "cl_1842",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Františka Körnerová",
       "variantNames": [
         "Františka Körnerová"
@@ -61379,7 +64046,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_548",
+          "id": "mat_561",
           "type": "Matrika oddaných (Zá II 7)",
           "recordKind": "marriage",
           "year": 1913,
@@ -61396,6 +64063,9 @@ const censusLinksData = {
     {
       "id": "cl_0655",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Františka Kožoušková",
       "variantNames": [
         "Františka Kožoušková"
@@ -61448,6 +64118,9 @@ const censusLinksData = {
     {
       "id": "cl_1761",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Františka Leštinská",
       "variantNames": [
         "Františka Leštinská"
@@ -61500,6 +64173,9 @@ const censusLinksData = {
     {
       "id": "cl_1284",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Františka Minářová",
       "variantNames": [
         "Františka Minářová"
@@ -61552,6 +64228,9 @@ const censusLinksData = {
     {
       "id": "cl_0936",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Františka Motyková",
       "variantNames": [
         "Františka Motyková"
@@ -61604,6 +64283,9 @@ const censusLinksData = {
     {
       "id": "cl_0904",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Františka Pospíšilová",
       "variantNames": [
         "Františka Pospíšilová"
@@ -61660,6 +64342,9 @@ const censusLinksData = {
     {
       "id": "cl_0905",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Františka Pospíšilová ml.",
       "variantNames": [
         "Františka Pospíšilová",
@@ -61713,6 +64398,9 @@ const censusLinksData = {
     {
       "id": "cl_0113",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Františka Šafářová",
       "variantNames": [
         "Františka Šafářová"
@@ -61765,6 +64453,9 @@ const censusLinksData = {
     {
       "id": "cl_1184",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Františka Tiefenbachová",
       "variantNames": [
         "Františka Tiefenbachová"
@@ -61817,6 +64508,9 @@ const censusLinksData = {
     {
       "id": "cl_2347",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Franz Kauer ml.",
       "variantNames": [
         "Franz Josef Kauer",
@@ -61870,6 +64564,9 @@ const censusLinksData = {
     {
       "id": "cl_2243",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Franz Schön ml.",
       "variantNames": [
         "Franz Schön",
@@ -61923,6 +64620,9 @@ const censusLinksData = {
     {
       "id": "cl_2440",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Franziska Jillek",
       "variantNames": [
         "Franziska Jillek"
@@ -61999,6 +64699,9 @@ const censusLinksData = {
     {
       "id": "cl_2233",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Friedrich Körner",
       "variantNames": [
         "Friedrich Körner"
@@ -62051,6 +64754,9 @@ const censusLinksData = {
     {
       "id": "cl_2732",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Gisela Knöbel",
       "variantNames": [
         "Gisela Knebel",
@@ -62104,6 +64810,9 @@ const censusLinksData = {
     {
       "id": "cl_2737",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Gisela Körner",
       "variantNames": [
         "Gisela Körnerová (Körner)",
@@ -62157,6 +64866,9 @@ const censusLinksData = {
     {
       "id": "cl_2495",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Gisela Schinzel",
       "variantNames": [
         "Gisela Schinzel"
@@ -62211,6 +64923,9 @@ const censusLinksData = {
     {
       "id": "cl_1554",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Gustav Dvořák",
       "variantNames": [
         "Gustav Dvořák"
@@ -62263,6 +64978,9 @@ const censusLinksData = {
     {
       "id": "cl_1531",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Gustav Horníček",
       "variantNames": [
         "Gustav Horníček"
@@ -62315,6 +65033,9 @@ const censusLinksData = {
     {
       "id": "cl_2560",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Gustav Körner",
       "variantNames": [
         "Gustav Körner"
@@ -62375,6 +65096,9 @@ const censusLinksData = {
     {
       "id": "cl_1475",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Gustav Leštinský",
       "variantNames": [
         "Gustav Leštinský"
@@ -62429,6 +65153,9 @@ const censusLinksData = {
     {
       "id": "cl_1256",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Gustav Ryznar",
       "variantNames": [
         "Gustav Ryznar"
@@ -62483,6 +65210,9 @@ const censusLinksData = {
     {
       "id": "cl_1732",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Gustav Sadil ml.",
       "variantNames": [
         "Gustav Sadil",
@@ -62536,6 +65266,9 @@ const censusLinksData = {
     {
       "id": "cl_1243",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Gustav Stejskal",
       "variantNames": [
         "Gustav Stejskal"
@@ -62588,6 +65321,9 @@ const censusLinksData = {
     {
       "id": "cl_2829",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Gustav Šindler",
       "variantNames": [
         "Gustav Šindler"
@@ -62640,6 +65376,9 @@ const censusLinksData = {
     {
       "id": "cl_2339",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Hedvika Kauerová (Kauer Hedwig)",
       "variantNames": [
         "Hedwig Kauer",
@@ -62699,6 +65438,9 @@ const censusLinksData = {
     {
       "id": "cl_1801",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Hedvika Šafářová ml.",
       "variantNames": [
         "Hedvika Šafářová",
@@ -62752,6 +65494,9 @@ const censusLinksData = {
     {
       "id": "cl_1423",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Helena Jílková",
       "variantNames": [
         "Helena Jílková"
@@ -62808,6 +65553,9 @@ const censusLinksData = {
     {
       "id": "cl_2301",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Henriette Poisel",
       "variantNames": [
         "Henriette Poisel"
@@ -62860,6 +65608,9 @@ const censusLinksData = {
     {
       "id": "cl_1663",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Hermina Kožoušková",
       "variantNames": [
         "Hermína Kožoušková",
@@ -62915,6 +65666,9 @@ const censusLinksData = {
     {
       "id": "cl_1602",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Hubert Kupka",
       "variantNames": [
         "Hubert Kupka"
@@ -62967,6 +65721,9 @@ const censusLinksData = {
     {
       "id": "cl_2507",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Hugo Körner",
       "variantNames": [
         "Hugo Körner"
@@ -63019,6 +65776,9 @@ const censusLinksData = {
     {
       "id": "cl_2405",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Hugo Körner",
       "variantNames": [
         "Hugo Körner"
@@ -63071,6 +65831,9 @@ const censusLinksData = {
     {
       "id": "cl_0274",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Hynek Jílek",
       "variantNames": [
         "Ignác Jílek",
@@ -63142,6 +65905,9 @@ const censusLinksData = {
     {
       "id": "cl_2755",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Ida Wondra",
       "variantNames": [
         "Ida Wondrová (Wondra)",
@@ -63195,6 +65961,9 @@ const censusLinksData = {
     {
       "id": "cl_0135",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Ignác Dvořák",
       "variantNames": [
         "Ignác Dvořák"
@@ -63249,6 +66018,9 @@ const censusLinksData = {
     {
       "id": "cl_1264",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Ignác Horáček ml.",
       "variantNames": [
         "Hynek Horáček",
@@ -63303,7 +66075,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_534",
+          "id": "mat_547",
           "type": "Matrika oddaných (Zá II 7)",
           "recordKind": "marriage",
           "year": 1913,
@@ -63320,6 +66092,9 @@ const censusLinksData = {
     {
       "id": "cl_1323",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Ignác Ryznar",
       "variantNames": [
         "Hynek Ryznar",
@@ -63386,6 +66161,9 @@ const censusLinksData = {
     {
       "id": "cl_0163",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Isidor Dvořák",
       "variantNames": [
         "Isidor Dvořák"
@@ -63438,6 +66216,9 @@ const censusLinksData = {
     {
       "id": "cl_1817",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Isidor Horáček",
       "variantNames": [
         "Isidor Horáček"
@@ -63490,6 +66271,9 @@ const censusLinksData = {
     {
       "id": "cl_0224",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Isidor Churavý",
       "variantNames": [
         "Isidor Churavý"
@@ -63544,6 +66328,9 @@ const censusLinksData = {
     {
       "id": "cl_0752",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Isidor Kouřil",
       "variantNames": [
         "Isidor Kouřil"
@@ -63596,6 +66383,9 @@ const censusLinksData = {
     {
       "id": "cl_1285",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Isidor Minář ml.",
       "variantNames": [
         "Isidor Minář",
@@ -63649,6 +66439,9 @@ const censusLinksData = {
     {
       "id": "cl_0908",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Isidor Poisel",
       "variantNames": [
         "Isidor Poisel"
@@ -63701,6 +66494,9 @@ const censusLinksData = {
     {
       "id": "cl_1182",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Isidor Tiefenbach",
       "variantNames": [
         "Isidor Tiefenbach"
@@ -63753,6 +66549,9 @@ const censusLinksData = {
     {
       "id": "cl_1126",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Berger",
       "variantNames": [
         "Jan Berger"
@@ -63810,7 +66609,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_295",
+          "id": "mat_311",
           "type": "Matriční / archivní záznam",
           "recordKind": "parish_event",
           "year": 1905,
@@ -63827,6 +66626,9 @@ const censusLinksData = {
     {
       "id": "cl_1785",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Blažek",
       "variantNames": [
         "Jan Blažek"
@@ -63881,6 +66683,9 @@ const censusLinksData = {
     {
       "id": "cl_2897",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Braný",
       "variantNames": [
         "Jan Braný"
@@ -63933,6 +66738,9 @@ const censusLinksData = {
     {
       "id": "cl_0849",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Člupný",
       "variantNames": [
         "Jan Člupný"
@@ -63986,6 +66794,9 @@ const censusLinksData = {
     {
       "id": "cl_0333",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Dvořák",
       "variantNames": [
         "Jan Dvořák"
@@ -64057,6 +66868,9 @@ const censusLinksData = {
     {
       "id": "cl_1893",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Horníček",
       "variantNames": [
         "Jan Horníček"
@@ -64114,6 +66928,9 @@ const censusLinksData = {
     {
       "id": "cl_0584",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Hroch",
       "variantNames": [
         "Johann Hroch",
@@ -64169,6 +66986,9 @@ const censusLinksData = {
     {
       "id": "cl_1095",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Hrubý",
       "variantNames": [
         "Jan Bernard Hrubý",
@@ -64223,6 +67043,9 @@ const censusLinksData = {
     {
       "id": "cl_1916",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Indra ml.",
       "variantNames": [
         "Jan Indra",
@@ -64276,6 +67099,9 @@ const censusLinksData = {
     {
       "id": "cl_1942",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Jílek",
       "variantNames": [
         "Jan Jílek"
@@ -64338,6 +67164,9 @@ const censusLinksData = {
     {
       "id": "cl_1339",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Jílek",
       "variantNames": [
         "Jan Jílek ml.",
@@ -64391,6 +67220,9 @@ const censusLinksData = {
     {
       "id": "cl_1841",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Körner",
       "variantNames": [
         "Jan Körner"
@@ -64444,6 +67276,9 @@ const censusLinksData = {
     {
       "id": "cl_2053",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Král",
       "variantNames": [
         "Jan Král"
@@ -64502,6 +67337,9 @@ const censusLinksData = {
     {
       "id": "cl_0919",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Lehar",
       "variantNames": [
         "Jan Léhar",
@@ -64557,6 +67395,9 @@ const censusLinksData = {
     {
       "id": "cl_0969",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Léhar ml.",
       "variantNames": [
         "Jan Léhar",
@@ -64610,6 +67451,9 @@ const censusLinksData = {
     {
       "id": "cl_1316",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Leštinský",
       "variantNames": [
         "Jan Leštinský"
@@ -64669,6 +67513,9 @@ const censusLinksData = {
     {
       "id": "cl_0633",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Lipenský",
       "variantNames": [
         "Jan Lipenský"
@@ -64722,6 +67569,9 @@ const censusLinksData = {
     {
       "id": "cl_0001",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Merta",
       "variantNames": [
         "Johann (Jan) Merta",
@@ -64801,6 +67651,9 @@ const censusLinksData = {
     {
       "id": "cl_0004",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Merta ml.",
       "variantNames": [
         "Johann (Jan) Merta ml.",
@@ -64854,6 +67707,9 @@ const censusLinksData = {
     {
       "id": "cl_0698",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Minář",
       "variantNames": [
         "Jan Minář"
@@ -64908,6 +67764,9 @@ const censusLinksData = {
     {
       "id": "cl_0201",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Minář",
       "variantNames": [
         "Jan Minář"
@@ -64960,6 +67819,9 @@ const censusLinksData = {
     {
       "id": "cl_2319",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Navrátil (Navratil Johann)",
       "variantNames": [
         "Johann Navratil",
@@ -65013,6 +67875,9 @@ const censusLinksData = {
     {
       "id": "cl_1653",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Nezbeda",
       "variantNames": [
         "Jan Nezbeda"
@@ -65064,6 +67929,9 @@ const censusLinksData = {
     {
       "id": "cl_1101",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Podhorný",
       "variantNames": [
         "Jan Podhorný"
@@ -65115,7 +67983,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_288",
+          "id": "mat_304",
           "type": "Matrika narozených (1893)",
           "recordKind": "birth",
           "year": 1893,
@@ -65132,6 +68000,9 @@ const censusLinksData = {
     {
       "id": "cl_0439",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Podhorný",
       "variantNames": [
         "Jan Podhorný"
@@ -65193,6 +68064,9 @@ const censusLinksData = {
     {
       "id": "cl_2879",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Pospíšil",
       "variantNames": [
         "Jan Pospíšil"
@@ -65253,6 +68127,9 @@ const censusLinksData = {
     {
       "id": "cl_0856",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Pospíšil",
       "variantNames": [
         "Jan Pospíšil"
@@ -65311,6 +68188,9 @@ const censusLinksData = {
     {
       "id": "cl_0858",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Pospíšil",
       "variantNames": [
         "Jan Pospíšil"
@@ -65363,6 +68243,9 @@ const censusLinksData = {
     {
       "id": "cl_1086",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Ryznar",
       "variantNames": [
         "Jan Ryznar",
@@ -65432,7 +68315,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_283",
+          "id": "mat_299",
           "type": "Matrika narozených (1878)",
           "recordKind": "birth",
           "year": 1878,
@@ -65445,7 +68328,7 @@ const censusLinksData = {
           "scanTitle": "Matrika narozených (1878) – Jan Ryznar (Dlouhomilov čp. 50)"
         },
         {
-          "id": "mat_285",
+          "id": "mat_301",
           "type": "Domovský / matriční záznam příchodu (1904)",
           "recordKind": "migration_record",
           "year": 1904,
@@ -65462,6 +68345,9 @@ const censusLinksData = {
     {
       "id": "cl_1088",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Ryznar ml.",
       "variantNames": [
         "Jan Rýznar",
@@ -65517,6 +68403,9 @@ const censusLinksData = {
     {
       "id": "cl_0496",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Sokl",
       "variantNames": [
         "Jan Sokl"
@@ -65571,6 +68460,9 @@ const censusLinksData = {
     {
       "id": "cl_0972",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Ston",
       "variantNames": [
         "Jan Ston"
@@ -65627,6 +68519,9 @@ const censusLinksData = {
     {
       "id": "cl_0497",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Šafář",
       "variantNames": [
         "Jan Šafář"
@@ -65688,6 +68583,9 @@ const censusLinksData = {
     {
       "id": "cl_1798",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Šafář",
       "variantNames": [
         "Jan Šafář"
@@ -65740,6 +68638,9 @@ const censusLinksData = {
     {
       "id": "cl_0017",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Taláček",
       "variantNames": [
         "Jan Taláček"
@@ -65800,6 +68701,9 @@ const censusLinksData = {
     {
       "id": "cl_1183",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Tiefenbach",
       "variantNames": [
         "Jan Tiefenbach"
@@ -65852,6 +68756,9 @@ const censusLinksData = {
     {
       "id": "cl_1683",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Vénos",
       "variantNames": [
         "Jan Vénos"
@@ -65904,6 +68811,9 @@ const censusLinksData = {
     {
       "id": "cl_1520",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Vitásek",
       "variantNames": [
         "Jan Vitásek"
@@ -65956,6 +68866,9 @@ const censusLinksData = {
     {
       "id": "cl_0038",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jan Vladimír Merta",
       "variantNames": [
         "Jan Vladimír Merta"
@@ -66008,6 +68921,9 @@ const censusLinksData = {
     {
       "id": "cl_1043",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jarmila Dvořáková",
       "variantNames": [
         "Jarmila Dvořáková"
@@ -66060,6 +68976,9 @@ const censusLinksData = {
     {
       "id": "cl_0558",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jarmila Konečná",
       "variantNames": [
         "Jarmila Konečných",
@@ -66113,6 +69032,9 @@ const censusLinksData = {
     {
       "id": "cl_0753",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jarmila Kouřilová",
       "variantNames": [
         "Jarmila Kouřilová"
@@ -66165,6 +69087,9 @@ const censusLinksData = {
     {
       "id": "cl_0675",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jaroslav Hýbl",
       "variantNames": [
         "Jaroslav Hybl",
@@ -66220,6 +69145,9 @@ const censusLinksData = {
     {
       "id": "cl_0596",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jaroslav Jílek",
       "variantNames": [
         "Jaroslav Jílek"
@@ -66272,6 +69200,9 @@ const censusLinksData = {
     {
       "id": "cl_0509",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jaroslav Minář",
       "variantNames": [
         "Jaroslav Minář"
@@ -66323,6 +69254,9 @@ const censusLinksData = {
     {
       "id": "cl_0204",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jaroslav Minář",
       "variantNames": [
         "Jaroslav Minář"
@@ -66375,6 +69309,9 @@ const censusLinksData = {
     {
       "id": "cl_1079",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jaroslav Podhorný",
       "variantNames": [
         "Jaroslav Podhorný"
@@ -66427,6 +69364,9 @@ const censusLinksData = {
     {
       "id": "cl_0883",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jaroslav Srda",
       "variantNames": [
         "Jaroslav Srda"
@@ -66481,6 +69421,9 @@ const censusLinksData = {
     {
       "id": "cl_1737",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jaroslava Věnosová",
       "variantNames": [
         "Jaroslava Vénosová",
@@ -66535,7 +69478,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_543",
+          "id": "mat_556",
           "type": "Matrika oddaných (Zá II 10)",
           "recordKind": "marriage",
           "year": 1934,
@@ -66552,6 +69495,9 @@ const censusLinksData = {
     {
       "id": "cl_1877",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jindřich Taláček",
       "variantNames": [
         "Jindřich Taláček"
@@ -66604,6 +69550,9 @@ const censusLinksData = {
     {
       "id": "cl_1786",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jindřiška Blažková",
       "variantNames": [
         "Jindřiška Blažková"
@@ -66658,6 +69607,9 @@ const censusLinksData = {
     {
       "id": "cl_0875",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jiří Linhart",
       "variantNames": [
         "Jiří Linhart"
@@ -66710,6 +69662,9 @@ const censusLinksData = {
     {
       "id": "cl_0202",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jiří Minář",
       "variantNames": [
         "Jiří Minář"
@@ -66762,6 +69717,9 @@ const censusLinksData = {
     {
       "id": "cl_1251",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Jitka Hrubá",
       "variantNames": [
         "Jitka Hrubých",
@@ -66815,6 +69773,9 @@ const censusLinksData = {
     {
       "id": "cl_0654",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Johana Kožoušková ml.",
       "variantNames": [
         "Johana Kožoušková",
@@ -66868,6 +69829,9 @@ const censusLinksData = {
     {
       "id": "cl_0802",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Johana Šafářová",
       "variantNames": [
         "Johanna Šafářová",
@@ -66921,6 +69885,9 @@ const censusLinksData = {
     {
       "id": "cl_2529",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Johann Hermann Schmid",
       "variantNames": [
         "Johann Schmid",
@@ -66974,6 +69941,9 @@ const censusLinksData = {
     {
       "id": "cl_2645",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Johann Körner",
       "variantNames": [
         "Johann Körner"
@@ -67032,6 +70002,9 @@ const censusLinksData = {
     {
       "id": "cl_2399",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Johann Körner",
       "variantNames": [
         "Johann Körner ml.",
@@ -67085,6 +70058,9 @@ const censusLinksData = {
     {
       "id": "cl_2713",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Johann Merkel",
       "variantNames": [
         "Johann Merkel"
@@ -67145,6 +70121,9 @@ const censusLinksData = {
     {
       "id": "cl_2721",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Johann Poisel",
       "variantNames": [
         "Johann Poisel"
@@ -67203,6 +70182,9 @@ const censusLinksData = {
     {
       "id": "cl_2639",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Johann Venos",
       "variantNames": [
         "Johann Wenus",
@@ -67266,6 +70248,9 @@ const censusLinksData = {
     {
       "id": "cl_0264",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Johanna Vlčková",
       "variantNames": [
         "Johanna Vlčková"
@@ -67318,6 +70303,9 @@ const censusLinksData = {
     {
       "id": "cl_0059",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Blažek",
       "variantNames": [
         "Josef Blažek"
@@ -67372,6 +70360,9 @@ const censusLinksData = {
     {
       "id": "cl_1787",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Blažek",
       "variantNames": [
         "Josef Blažek"
@@ -67426,6 +70417,9 @@ const censusLinksData = {
     {
       "id": "cl_1636",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Boxan",
       "variantNames": [
         "Josef Boxan"
@@ -67480,6 +70474,9 @@ const censusLinksData = {
     {
       "id": "cl_1772",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Boxan ml.",
       "variantNames": [
         "Josef Boxan",
@@ -67535,6 +70532,9 @@ const censusLinksData = {
     {
       "id": "cl_1551",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Dvořák",
       "variantNames": [
         "Josef Dvořák"
@@ -67609,6 +70609,9 @@ const censusLinksData = {
     {
       "id": "cl_1448",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Dvořák",
       "variantNames": [
         "Josef Dvořák"
@@ -67673,6 +70676,9 @@ const censusLinksData = {
     {
       "id": "cl_1453",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Dvořák",
       "variantNames": [
         "Josef Dvořák"
@@ -67727,6 +70733,9 @@ const censusLinksData = {
     {
       "id": "cl_1846",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Dvořák",
       "variantNames": [
         "Josef Dvořák"
@@ -67781,6 +70790,9 @@ const censusLinksData = {
     {
       "id": "cl_0945",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Dvořák",
       "variantNames": [
         "Josef Dvořák"
@@ -67833,6 +70845,9 @@ const censusLinksData = {
     {
       "id": "cl_1038",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Dvořák",
       "variantNames": [
         "Josef Dvořák"
@@ -67885,6 +70900,9 @@ const censusLinksData = {
     {
       "id": "cl_2684",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Federmann",
       "variantNames": [
         "Josef Federmann"
@@ -67940,6 +70958,9 @@ const censusLinksData = {
     {
       "id": "cl_1532",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Horníček",
       "variantNames": [
         "Josef Horníček"
@@ -67992,6 +71013,9 @@ const censusLinksData = {
     {
       "id": "cl_0582",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Hroch ml.",
       "variantNames": [
         "Josef Hroch ml."
@@ -68046,6 +71070,9 @@ const censusLinksData = {
     {
       "id": "cl_0612",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Hrubý",
       "variantNames": [
         "Josef Hrubý"
@@ -68112,7 +71139,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_408",
+          "id": "mat_424",
           "type": "Matrika oddaných (1905)",
           "recordKind": "marriage",
           "year": 1905,
@@ -68129,6 +71156,9 @@ const censusLinksData = {
     {
       "id": "cl_1476",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Indra",
       "variantNames": [
         "Josef Indra"
@@ -68181,6 +71211,9 @@ const censusLinksData = {
     {
       "id": "cl_2084",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Jašek ml.",
       "variantNames": [
         "Josef Jašek",
@@ -68234,6 +71267,9 @@ const censusLinksData = {
     {
       "id": "cl_0564",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Jílek",
       "variantNames": [
         "Josef Jílek"
@@ -68286,6 +71322,9 @@ const censusLinksData = {
     {
       "id": "cl_0388",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Jílek",
       "variantNames": [
         "Josef Jílek"
@@ -68338,6 +71377,9 @@ const censusLinksData = {
     {
       "id": "cl_0101",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Jílek",
       "variantNames": [
         "Josef Jílek"
@@ -68390,6 +71432,9 @@ const censusLinksData = {
     {
       "id": "cl_0276",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Jílek",
       "variantNames": [
         "Josef Jílek"
@@ -68442,6 +71487,9 @@ const censusLinksData = {
     {
       "id": "cl_0595",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Jílek",
       "variantNames": [
         "Josef Jílek"
@@ -68494,6 +71542,9 @@ const censusLinksData = {
     {
       "id": "cl_2863",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Knýř",
       "variantNames": [
         "Josef Knír",
@@ -68547,6 +71598,9 @@ const censusLinksData = {
     {
       "id": "cl_1913",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Konečný",
       "variantNames": [
         "Josef Konečný"
@@ -68599,6 +71653,9 @@ const censusLinksData = {
     {
       "id": "cl_2674",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Körner",
       "variantNames": [
         "Josef Körner"
@@ -68651,6 +71708,9 @@ const censusLinksData = {
     {
       "id": "cl_2222",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Körner ml.",
       "variantNames": [
         "Josef Körner ml."
@@ -68703,6 +71763,9 @@ const censusLinksData = {
     {
       "id": "cl_0259",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Koš",
       "variantNames": [
         "Josef Koš"
@@ -68757,6 +71820,9 @@ const censusLinksData = {
     {
       "id": "cl_0920",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Lehar",
       "variantNames": [
         "Josef Léhar",
@@ -68812,6 +71878,9 @@ const censusLinksData = {
     {
       "id": "cl_1050",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Lešenar",
       "variantNames": [
         "Josef Lešnar",
@@ -68867,6 +71936,9 @@ const censusLinksData = {
     {
       "id": "cl_1837",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Linhart",
       "variantNames": [
         "Josef Linhart"
@@ -68921,6 +71993,9 @@ const censusLinksData = {
     {
       "id": "cl_0036",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Merta",
       "variantNames": [
         "Josef Merta"
@@ -68973,6 +72048,9 @@ const censusLinksData = {
     {
       "id": "cl_0326",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Minář",
       "variantNames": [
         "Josef Minář"
@@ -69027,6 +72105,9 @@ const censusLinksData = {
     {
       "id": "cl_1292",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Nič",
       "variantNames": [
         "Josef František Nič",
@@ -69081,6 +72162,9 @@ const censusLinksData = {
     {
       "id": "cl_1897",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Nosek",
       "variantNames": [
         "Josef Nosek"
@@ -69135,6 +72219,9 @@ const censusLinksData = {
     {
       "id": "cl_2028",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Pavlů",
       "variantNames": [
         "Josef Pawlů",
@@ -69194,6 +72281,9 @@ const censusLinksData = {
     {
       "id": "cl_0889",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Poisel",
       "variantNames": [
         "Josef Poisel"
@@ -69252,6 +72342,9 @@ const censusLinksData = {
     {
       "id": "cl_2017",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Pospíšil",
       "variantNames": [
         "Josef Pospíšil"
@@ -69304,6 +72397,9 @@ const censusLinksData = {
     {
       "id": "cl_1254",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Ryznar",
       "variantNames": [
         "Josef Ryznar"
@@ -69363,6 +72459,9 @@ const censusLinksData = {
     {
       "id": "cl_2262",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Schmid",
       "variantNames": [
         "Josef Schmid"
@@ -69414,6 +72513,9 @@ const censusLinksData = {
     {
       "id": "cl_2893",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Strašil",
       "variantNames": [
         "Josef Strašil"
@@ -69470,6 +72572,9 @@ const censusLinksData = {
     {
       "id": "cl_0808",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Šafář",
       "variantNames": [
         "Josef Šafář"
@@ -69522,6 +72627,9 @@ const censusLinksData = {
     {
       "id": "cl_1179",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Tiefenbach",
       "variantNames": [
         "Josef Tiefenbach"
@@ -69586,6 +72694,9 @@ const censusLinksData = {
     {
       "id": "cl_2593",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Urban ml.",
       "variantNames": [
         "Josef Urban",
@@ -69639,6 +72750,9 @@ const censusLinksData = {
     {
       "id": "cl_1125",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Venos",
       "variantNames": [
         "Josef Venus",
@@ -69694,6 +72808,9 @@ const censusLinksData = {
     {
       "id": "cl_1834",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Venos",
       "variantNames": [
         "Josef Wínos",
@@ -69747,6 +72864,9 @@ const censusLinksData = {
     {
       "id": "cl_2578",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Weiser",
       "variantNames": [
         "Josef Weiser"
@@ -69803,6 +72923,9 @@ const censusLinksData = {
     {
       "id": "cl_2498",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Weiser",
       "variantNames": [
         "Josef Weiser"
@@ -69857,6 +72980,9 @@ const censusLinksData = {
     {
       "id": "cl_2580",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Weiser ml.",
       "variantNames": [
         "Josef Weiser",
@@ -69910,6 +73036,9 @@ const censusLinksData = {
     {
       "id": "cl_2696",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josef Wiesner",
       "variantNames": [
         "Josef Wiesner"
@@ -69970,6 +73099,9 @@ const censusLinksData = {
     {
       "id": "cl_1759",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josefa Boxanová",
       "variantNames": [
         "Josefa Boxanová"
@@ -70022,6 +73154,9 @@ const censusLinksData = {
     {
       "id": "cl_1280",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josefa Burišková",
       "variantNames": [
         "Josefa Burišková"
@@ -70073,6 +73208,9 @@ const censusLinksData = {
     {
       "id": "cl_0810",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josefa Dvořáková",
       "variantNames": [
         "Josefa Dvořáková"
@@ -70133,6 +73271,9 @@ const censusLinksData = {
     {
       "id": "cl_1034",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josefa Dvořáková",
       "variantNames": [
         "Josefa Dvořáková"
@@ -70207,6 +73348,9 @@ const censusLinksData = {
     {
       "id": "cl_0515",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josefa Dvořáková",
       "variantNames": [
         "Josefa Dvořáková"
@@ -70265,6 +73409,9 @@ const censusLinksData = {
     {
       "id": "cl_1995",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josefa Dvořáková",
       "variantNames": [
         "Josefa Dvořáková ml.",
@@ -70320,6 +73467,9 @@ const censusLinksData = {
     {
       "id": "cl_0344",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josefa Dvořáková roz. Urbanová",
       "variantNames": [
         "Josefa Dvořákovi",
@@ -70391,7 +73541,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_310",
+          "id": "mat_326",
           "type": "Matriční / archivní záznam",
           "recordKind": "parish_event",
           "year": 1909,
@@ -70408,6 +73558,9 @@ const censusLinksData = {
     {
       "id": "cl_2683",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josefa Federmann",
       "variantNames": [
         "Josefa Federmann"
@@ -70478,6 +73631,9 @@ const censusLinksData = {
     {
       "id": "cl_1818",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josefa Horáčková",
       "variantNames": [
         "Josefa Horáčková"
@@ -70530,6 +73686,9 @@ const censusLinksData = {
     {
       "id": "cl_0948",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josefa Horníčková",
       "variantNames": [
         "Josefa Horníčková"
@@ -70584,6 +73743,9 @@ const censusLinksData = {
     {
       "id": "cl_0666",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josefa Hrubých",
       "variantNames": [
         "Josefa Hrubá",
@@ -70637,6 +73799,9 @@ const censusLinksData = {
     {
       "id": "cl_0097",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josefa Jílková",
       "variantNames": [
         "Josefa Jílková"
@@ -70695,6 +73860,9 @@ const censusLinksData = {
     {
       "id": "cl_0278",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josefa Jílková",
       "variantNames": [
         "Josefa Jílková"
@@ -70747,6 +73915,9 @@ const censusLinksData = {
     {
       "id": "cl_1912",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josefa Konečných",
       "variantNames": [
         "Josefa Konečná",
@@ -70800,6 +73971,9 @@ const censusLinksData = {
     {
       "id": "cl_2646",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josefa Körner",
       "variantNames": [
         "Josefa Körner"
@@ -70858,6 +74032,9 @@ const censusLinksData = {
     {
       "id": "cl_2501",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josefa Körner",
       "variantNames": [
         "Josefa Körnerová (Körner)",
@@ -70912,6 +74089,9 @@ const censusLinksData = {
     {
       "id": "cl_2922",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josefa Kouřilová",
       "variantNames": [
         "Josefa Kouřilová"
@@ -70964,6 +74144,9 @@ const censusLinksData = {
     {
       "id": "cl_0736",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josefa Kouřilová",
       "variantNames": [
         "Josefa Kouřilová"
@@ -71016,6 +74199,9 @@ const censusLinksData = {
     {
       "id": "cl_2205",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josefa Lenzinger",
       "variantNames": [
         "Josefa Lenzinger"
@@ -71070,6 +74256,9 @@ const censusLinksData = {
     {
       "id": "cl_0026",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josefa Mertová",
       "variantNames": [
         "Josefa Mertová"
@@ -71144,6 +74333,9 @@ const censusLinksData = {
     {
       "id": "cl_0037",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josefa Mertová",
       "variantNames": [
         "Josefa Mertová"
@@ -71196,6 +74388,9 @@ const censusLinksData = {
     {
       "id": "cl_2118",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josefa Nosková",
       "variantNames": [
         "Josefa Nosková"
@@ -71268,6 +74463,9 @@ const censusLinksData = {
     {
       "id": "cl_1406",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josefa Pavlová ml.",
       "variantNames": [
         "Josefa Pavlů",
@@ -71321,6 +74519,9 @@ const censusLinksData = {
     {
       "id": "cl_2723",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josefa Poisel",
       "variantNames": [
         "Josefa Poisel"
@@ -71373,6 +74574,9 @@ const censusLinksData = {
     {
       "id": "cl_0288",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josefa Ptáčková",
       "variantNames": [
         "Josefa Ptáčková"
@@ -71437,6 +74641,9 @@ const censusLinksData = {
     {
       "id": "cl_1722",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josefa Sadilová",
       "variantNames": [
         "Josefa Sadilová"
@@ -71489,6 +74696,9 @@ const censusLinksData = {
     {
       "id": "cl_2332",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josefa Schinzel",
       "variantNames": [
         "Josefa Schinzel"
@@ -71557,6 +74767,9 @@ const censusLinksData = {
     {
       "id": "cl_2334",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josefa Schinzel ml.",
       "variantNames": [
         "Josefa Schinzel ml."
@@ -71610,6 +74823,9 @@ const censusLinksData = {
     {
       "id": "cl_2469",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josefa Schinzelová (Schinzel)",
       "variantNames": [
         "Josefa Schinzel",
@@ -71674,6 +74890,9 @@ const censusLinksData = {
     {
       "id": "cl_2154",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josefa Schinzelová (Schinzel)",
       "variantNames": [
         "Josefa Schinzel",
@@ -71727,6 +74946,9 @@ const censusLinksData = {
     {
       "id": "cl_0791",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josefa Sládková",
       "variantNames": [
         "Josefa Sládková"
@@ -71779,6 +75001,9 @@ const censusLinksData = {
     {
       "id": "cl_0800",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josefa Šafářová",
       "variantNames": [
         "Josefa Šafářová"
@@ -71831,6 +75056,9 @@ const censusLinksData = {
     {
       "id": "cl_0499",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josefa Šafářová",
       "variantNames": [
         "Josefa Šafářová"
@@ -71884,6 +75112,9 @@ const censusLinksData = {
     {
       "id": "cl_0867",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josefa Šindlerová ml.",
       "variantNames": [
         "Josefa Šindlerová",
@@ -71937,6 +75168,9 @@ const censusLinksData = {
     {
       "id": "cl_1222",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josefa Vitásková",
       "variantNames": [
         "Josefa Vitásková"
@@ -71989,6 +75223,9 @@ const censusLinksData = {
     {
       "id": "cl_1209",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josefa Vitásková roz. Ondráčková",
       "variantNames": [
         "Josefa Vitásková"
@@ -72046,7 +75283,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_487",
+          "id": "mat_500",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1945,
@@ -72063,6 +75300,9 @@ const censusLinksData = {
     {
       "id": "cl_1212",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josefa Vitásková roz. Stryková",
       "variantNames": [
         "Josefa Vitáskovi",
@@ -72127,7 +75367,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_302",
+          "id": "mat_318",
           "type": "Matriční / archivní záznam",
           "recordKind": "parish_event",
           "year": 1901,
@@ -72144,6 +75384,9 @@ const censusLinksData = {
     {
       "id": "cl_0348",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josefa Vlčková",
       "variantNames": [
         "Josefa Vlčková"
@@ -72202,6 +75445,9 @@ const censusLinksData = {
     {
       "id": "cl_2662",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josefa Zenzinger",
       "variantNames": [
         "Josefa Zenzinger"
@@ -72258,6 +75504,9 @@ const censusLinksData = {
     {
       "id": "cl_2601",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Josefa Zenzinger",
       "variantNames": [
         "Josefa Zenzingerová (Zenzinger)",
@@ -72319,6 +75568,9 @@ const censusLinksData = {
     {
       "id": "cl_0687",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Julie Hrubá",
       "variantNames": [
         "Julia Amalia Hrubá",
@@ -72372,6 +75624,9 @@ const censusLinksData = {
     {
       "id": "cl_2541",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Julius Heidenreich",
       "variantNames": [
         "Julius Heidenreich"
@@ -72430,6 +75685,9 @@ const censusLinksData = {
     {
       "id": "cl_0454",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Karel Dvořák",
       "variantNames": [
         "Karel Dvořák"
@@ -72484,6 +75742,9 @@ const censusLinksData = {
     {
       "id": "cl_0343",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Karel Dvořák",
       "variantNames": [
         "Karel Dvořák"
@@ -72536,6 +75797,9 @@ const censusLinksData = {
     {
       "id": "cl_1975",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Karel Elefant",
       "variantNames": [
         "Karel Elefant"
@@ -72590,6 +75854,9 @@ const censusLinksData = {
     {
       "id": "cl_1310",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Karel Hellar",
       "variantNames": [
         "Karel Heller",
@@ -72643,6 +75910,9 @@ const censusLinksData = {
     {
       "id": "cl_2050",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Karel Hrubý",
       "variantNames": [
         "Karel Hrubý"
@@ -72697,6 +75967,9 @@ const censusLinksData = {
     {
       "id": "cl_1381",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Karel Jílek",
       "variantNames": [
         "Karel Jílek"
@@ -72749,6 +76022,9 @@ const censusLinksData = {
     {
       "id": "cl_0755",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Karel Kouřil",
       "variantNames": [
         "Karel Kouřil"
@@ -72801,6 +76077,9 @@ const censusLinksData = {
     {
       "id": "cl_1373",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Karel Krátký",
       "variantNames": [
         "Karel Krátký"
@@ -72853,6 +76132,9 @@ const censusLinksData = {
     {
       "id": "cl_1719",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Karel Sadil",
       "variantNames": [
         "Karel Sadil"
@@ -72905,6 +76187,9 @@ const censusLinksData = {
     {
       "id": "cl_0786",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Karel Sládek",
       "variantNames": [
         "Karel Sládek"
@@ -72957,6 +76242,9 @@ const censusLinksData = {
     {
       "id": "cl_0114",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Karel Šafář",
       "variantNames": [
         "Karel Šafář"
@@ -73008,7 +76296,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_103",
+          "id": "mat_125",
           "type": "Matrika oddaných (1936)",
           "recordKind": "marriage",
           "year": 1936,
@@ -73025,6 +76313,9 @@ const censusLinksData = {
     {
       "id": "cl_1803",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Karel Šafář",
       "variantNames": [
         "Karel Šafář"
@@ -73077,6 +76368,9 @@ const censusLinksData = {
     {
       "id": "cl_1735",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Karel Věnos",
       "variantNames": [
         "Karel Vénos",
@@ -73132,6 +76426,9 @@ const censusLinksData = {
     {
       "id": "cl_1210",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Karel Vitásek ml.",
       "variantNames": [
         "Karel Vitásek",
@@ -73185,6 +76482,9 @@ const censusLinksData = {
     {
       "id": "cl_0836",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Karel Závodný",
       "variantNames": [
         "Karel Závodný"
@@ -73243,6 +76543,9 @@ const censusLinksData = {
     {
       "id": "cl_2183",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Karl Schmid",
       "variantNames": [
         "Karl Schmid"
@@ -73295,6 +76598,9 @@ const censusLinksData = {
     {
       "id": "cl_2012",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Karolina Jílková",
       "variantNames": [
         "Karolína Jílková",
@@ -73350,6 +76656,9 @@ const censusLinksData = {
     {
       "id": "cl_2063",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Karolina Kopancová ml.",
       "variantNames": [
         "Karolína Kopancová",
@@ -73403,6 +76712,9 @@ const censusLinksData = {
     {
       "id": "cl_2676",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Karolina Körner",
       "variantNames": [
         "Karolina Körnerová (Körner)",
@@ -73456,6 +76768,9 @@ const censusLinksData = {
     {
       "id": "cl_0407",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Kristina Braná",
       "variantNames": [
         "Kristína Braná",
@@ -73511,6 +76826,9 @@ const censusLinksData = {
     {
       "id": "cl_0959",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Kristina Dvořáková",
       "variantNames": [
         "Krystyna Dvořáková",
@@ -73574,6 +76892,9 @@ const censusLinksData = {
     {
       "id": "cl_0950",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Kristina Horníčková",
       "variantNames": [
         "Kristina Horníčková"
@@ -73628,6 +76949,9 @@ const censusLinksData = {
     {
       "id": "cl_1293",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Kristina Ničová",
       "variantNames": [
         "Kristýna Ničová",
@@ -73682,6 +77006,9 @@ const censusLinksData = {
     {
       "id": "cl_0970",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Květoslava Léharová",
       "variantNames": [
         "Květoslava Léharová"
@@ -73734,6 +77061,9 @@ const censusLinksData = {
     {
       "id": "cl_0178",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Ladislav Dvořák",
       "variantNames": [
         "Ladislav Dvořák"
@@ -73785,7 +77115,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_532",
+          "id": "mat_545",
           "type": "Matrika oddaných (Zá II 10)",
           "recordKind": "marriage",
           "year": 1933,
@@ -73802,6 +77132,9 @@ const censusLinksData = {
     {
       "id": "cl_0286",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Ladislav Jílek",
       "variantNames": [
         "Ladislav Jílek"
@@ -73856,6 +77189,9 @@ const censusLinksData = {
     {
       "id": "cl_1097",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Libor Podhorný",
       "variantNames": [
         "Libor Podhorný"
@@ -73913,6 +77249,9 @@ const censusLinksData = {
     {
       "id": "cl_1733",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Liduška Sadilová",
       "variantNames": [
         "Ludmila Sadilová",
@@ -73966,6 +77305,9 @@ const censusLinksData = {
     {
       "id": "cl_1867",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Ludmila Blažková",
       "variantNames": [
         "Ludmila Blažková"
@@ -74018,6 +77360,9 @@ const censusLinksData = {
     {
       "id": "cl_0506",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Ludmila Braných",
       "variantNames": [
         "Ludmila Braná",
@@ -74073,6 +77418,9 @@ const censusLinksData = {
     {
       "id": "cl_1534",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Ludmila Horníčková",
       "variantNames": [
         "Ludmila Horníčková"
@@ -74125,6 +77473,9 @@ const censusLinksData = {
     {
       "id": "cl_1889",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Ludmila Chlebníčková",
       "variantNames": [
         "Ludmila Chlebníčková"
@@ -74178,6 +77529,9 @@ const censusLinksData = {
     {
       "id": "cl_0545",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Ludmila Krejčová",
       "variantNames": [
         "Ludmila Krejčová"
@@ -74232,6 +77586,9 @@ const censusLinksData = {
     {
       "id": "cl_0513",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Ludmila Minářová",
       "variantNames": [
         "Ludmila Minářová"
@@ -74286,6 +77643,9 @@ const censusLinksData = {
     {
       "id": "cl_2129",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Ludmila Minářová st.",
       "variantNames": [
         "Ludmila Minářová",
@@ -74339,6 +77699,9 @@ const censusLinksData = {
     {
       "id": "cl_1410",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Ludmila Pavlová",
       "variantNames": [
         "Ludmila Pavlová"
@@ -74393,6 +77756,9 @@ const censusLinksData = {
     {
       "id": "cl_1089",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Ludmila Ryznarová ml.",
       "variantNames": [
         "Ludmila Rýznarová",
@@ -74448,6 +77814,9 @@ const censusLinksData = {
     {
       "id": "cl_1730",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Ludmila Sadilová (roz. Bartošová)",
       "variantNames": [
         "Ludmila Sadilovi",
@@ -74522,7 +77891,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_339",
+          "id": "mat_355",
           "type": "Matriční / archivní záznam",
           "recordKind": "parish_event",
           "year": 1908,
@@ -74539,6 +77908,9 @@ const censusLinksData = {
     {
       "id": "cl_0724",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Ludmila Vlčková roz. Ptáčková",
       "variantNames": [
         "Ludmila Vlčková"
@@ -74594,7 +77966,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_470",
+          "id": "mat_483",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1935,
@@ -74611,6 +77983,9 @@ const censusLinksData = {
     {
       "id": "cl_1362",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Ludmila Závodných",
       "variantNames": [
         "Ludmila Závodná",
@@ -74663,6 +78038,9 @@ const censusLinksData = {
     {
       "id": "cl_1863",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Magdalena Blažková",
       "variantNames": [
         "Magdalena Blažková"
@@ -74727,6 +78105,9 @@ const censusLinksData = {
     {
       "id": "cl_0137",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Magdalena Dvořáková",
       "variantNames": [
         "Magdalena Dvořáková"
@@ -74781,6 +78162,9 @@ const censusLinksData = {
     {
       "id": "cl_1558",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Magdalena Foitová roz. Kuntscharová",
       "variantNames": [
         "Magdalena Foitová"
@@ -74837,7 +78221,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_563",
+          "id": "mat_576",
           "type": "Matrika – rodné příjmení (Zá II 10)",
           "recordKind": "parish_note",
           "year": 1939,
@@ -74854,6 +78238,9 @@ const censusLinksData = {
     {
       "id": "cl_1886",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Magdalena Chlebníčková",
       "variantNames": [
         "Magdalena Chlebníčková"
@@ -74918,6 +78305,9 @@ const censusLinksData = {
     {
       "id": "cl_0543",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Magdalena Krejčová",
       "variantNames": [
         "Magdalena Krejčová"
@@ -74972,6 +78362,9 @@ const censusLinksData = {
     {
       "id": "cl_1236",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Magdalena Stejskalová",
       "variantNames": [
         "Magdalena Stejskalová"
@@ -75032,6 +78425,9 @@ const censusLinksData = {
     {
       "id": "cl_1547",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Mahdalena Horníčková",
       "variantNames": [
         "Magdaléna Horníčková",
@@ -75085,6 +78481,9 @@ const censusLinksData = {
     {
       "id": "cl_0115",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Margaréta (Markéta) Šafářová",
       "variantNames": [
         "Markéta Šafářová",
@@ -75138,6 +78537,9 @@ const censusLinksData = {
     {
       "id": "cl_2215",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Margarete Schönová (Schön)",
       "variantNames": [
         "Margaretha Schönová (Schön)",
@@ -75191,6 +78593,9 @@ const censusLinksData = {
     {
       "id": "cl_2733",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Maria Knöbel",
       "variantNames": [
         "Maria Knebel",
@@ -75244,6 +78649,9 @@ const censusLinksData = {
     {
       "id": "cl_2563",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Maria Körner",
       "variantNames": [
         "Maria Körner"
@@ -75296,6 +78704,9 @@ const censusLinksData = {
     {
       "id": "cl_1843",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Maria Körner",
       "variantNames": [
         "Marie Körnerová",
@@ -75349,6 +78760,9 @@ const censusLinksData = {
     {
       "id": "cl_2230",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Maria Körnerová (Körner)",
       "variantNames": [
         "Maria Körner",
@@ -75428,6 +78842,9 @@ const censusLinksData = {
     {
       "id": "cl_2404",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Maria Körnerová (Körner)",
       "variantNames": [
         "Maria Körner",
@@ -75481,6 +78898,9 @@ const censusLinksData = {
     {
       "id": "cl_2675",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Maria Körnerová (Körner)",
       "variantNames": [
         "Maria Körner",
@@ -75536,6 +78956,9 @@ const censusLinksData = {
     {
       "id": "cl_2494",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Maria Schinzel",
       "variantNames": [
         "Maria Schinzel"
@@ -75588,6 +79011,9 @@ const censusLinksData = {
     {
       "id": "cl_2284",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Maria Sladeková (Sladek)",
       "variantNames": [
         "Maria Sladek",
@@ -75641,6 +79067,9 @@ const censusLinksData = {
     {
       "id": "cl_1839",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Mariana Körnerová roz. Maixnerová",
       "variantNames": [
         "Marie Körnerová",
@@ -75708,7 +79137,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_577",
+          "id": "mat_590",
           "type": "Matrika – rodné příjmení (Zá II 7)",
           "recordKind": "parish_note",
           "year": 1913,
@@ -75725,6 +79154,9 @@ const censusLinksData = {
     {
       "id": "cl_0841",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Mariána Krátká roz. Maloušková",
       "variantNames": [
         "Mariana Krátká",
@@ -75791,7 +79223,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_557",
+          "id": "mat_570",
           "type": "Matrika – rodné příjmení (Zá II 10)",
           "recordKind": "parish_note",
           "year": 1939,
@@ -75808,6 +79240,9 @@ const censusLinksData = {
     {
       "id": "cl_0002",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Mariana Mertová",
       "variantNames": [
         "Maria Anna Mertová",
@@ -75887,6 +79322,9 @@ const censusLinksData = {
     {
       "id": "cl_0695",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Mariana Minářová",
       "variantNames": [
         "Mariana Minářová"
@@ -75955,6 +79393,9 @@ const censusLinksData = {
     {
       "id": "cl_1255",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Mariána Ryznarová",
       "variantNames": [
         "Mariana Ryznarová",
@@ -76016,6 +79457,9 @@ const censusLinksData = {
     {
       "id": "cl_2826",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Mariana Šindlerová roz. Šafářová",
       "variantNames": [
         "Mariana Šindlerová"
@@ -76077,7 +79521,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_573",
+          "id": "mat_586",
           "type": "Matrika – rodné příjmení (Zá II 10)",
           "recordKind": "parish_note",
           "year": 1939,
@@ -76094,6 +79538,9 @@ const censusLinksData = {
     {
       "id": "cl_1202",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Mariána Umlaufová",
       "variantNames": [
         "Mariana Umlaufová",
@@ -76146,6 +79593,9 @@ const censusLinksData = {
     {
       "id": "cl_2013",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Berková",
       "variantNames": [
         "Marie Berková"
@@ -76200,6 +79650,9 @@ const censusLinksData = {
     {
       "id": "cl_1649",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Boxanová",
       "variantNames": [
         "Marie Boxanová"
@@ -76252,6 +79705,9 @@ const censusLinksData = {
     {
       "id": "cl_0628",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Buryšková",
       "variantNames": [
         "Marie Burišková",
@@ -76311,6 +79767,9 @@ const censusLinksData = {
     {
       "id": "cl_0138",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Dvořáková",
       "variantNames": [
         "Mariana Dvořáková",
@@ -76366,6 +79825,9 @@ const censusLinksData = {
     {
       "id": "cl_1552",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Dvořáková",
       "variantNames": [
         "Marie Dvořáková"
@@ -76440,6 +79902,9 @@ const censusLinksData = {
     {
       "id": "cl_1347",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Dvořáková",
       "variantNames": [
         "Marie Dvořáková"
@@ -76503,6 +79968,9 @@ const censusLinksData = {
     {
       "id": "cl_1963",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Dvořáková",
       "variantNames": [
         "Marie Terezie Dvořáková",
@@ -76556,6 +80024,9 @@ const censusLinksData = {
     {
       "id": "cl_1040",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Dvořáková",
       "variantNames": [
         "Marie Dvořáková"
@@ -76608,6 +80079,9 @@ const censusLinksData = {
     {
       "id": "cl_1658",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Gedušová",
       "variantNames": [
         "Marie Gedošová",
@@ -76661,6 +80135,9 @@ const censusLinksData = {
     {
       "id": "cl_1829",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Horáčková",
       "variantNames": [
         "Marie Horáčková"
@@ -76714,6 +80191,9 @@ const censusLinksData = {
     {
       "id": "cl_1763",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Horníčková",
       "variantNames": [
         "Marie Horníčková"
@@ -76766,6 +80246,9 @@ const censusLinksData = {
     {
       "id": "cl_0583",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Hrochová",
       "variantNames": [
         "Maria Hroch",
@@ -76821,6 +80304,9 @@ const censusLinksData = {
     {
       "id": "cl_2049",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Hrubá",
       "variantNames": [
         "Marie Anna Hrubá",
@@ -76876,6 +80362,9 @@ const censusLinksData = {
     {
       "id": "cl_1915",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Indrová",
       "variantNames": [
         "Marie Indrová"
@@ -76928,6 +80417,9 @@ const censusLinksData = {
     {
       "id": "cl_0625",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Jílková",
       "variantNames": [
         "Marie Jílková"
@@ -76987,6 +80479,9 @@ const censusLinksData = {
     {
       "id": "cl_0105",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Jílková",
       "variantNames": [
         "Marie Jílková"
@@ -77041,6 +80536,9 @@ const censusLinksData = {
     {
       "id": "cl_2449",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Jílková (Jilkova)",
       "variantNames": [
         "Maria Jillek",
@@ -77102,6 +80600,9 @@ const censusLinksData = {
     {
       "id": "cl_1229",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Johnová",
       "variantNames": [
         "Marie Johnová"
@@ -77154,6 +80655,9 @@ const censusLinksData = {
     {
       "id": "cl_1269",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Kantorová st.",
       "variantNames": [
         "Marie Kantorová",
@@ -77213,6 +80717,9 @@ const censusLinksData = {
     {
       "id": "cl_0886",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Knírová",
       "variantNames": [
         "Mariana Knýřová",
@@ -77276,6 +80783,9 @@ const censusLinksData = {
     {
       "id": "cl_2920",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Kouřilová",
       "variantNames": [
         "Mariana Kouřilová",
@@ -77329,6 +80839,9 @@ const censusLinksData = {
     {
       "id": "cl_0541",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Krejčová",
       "variantNames": [
         "Marie Krejčová"
@@ -77383,6 +80896,9 @@ const censusLinksData = {
     {
       "id": "cl_1595",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Kupková",
       "variantNames": [
         "Marie Kupková ml.",
@@ -77436,6 +80952,9 @@ const censusLinksData = {
     {
       "id": "cl_0872",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Linhartová",
       "variantNames": [
         "Marie Linhartová"
@@ -77490,6 +81009,9 @@ const censusLinksData = {
     {
       "id": "cl_0709",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Magdalena Vlčková",
       "variantNames": [
         "Marie Magdalena Vlčková"
@@ -77542,6 +81064,9 @@ const censusLinksData = {
     {
       "id": "cl_0684",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Mechtilda Hrubá",
       "variantNames": [
         "Marie Hrubá",
@@ -77595,6 +81120,9 @@ const censusLinksData = {
     {
       "id": "cl_2714",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Merkel",
       "variantNames": [
         "Maria Merkelová (Merkel)",
@@ -77656,6 +81184,9 @@ const censusLinksData = {
     {
       "id": "cl_1504",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Minářová",
       "variantNames": [
         "Marie Minářová ml.",
@@ -77709,6 +81240,9 @@ const censusLinksData = {
     {
       "id": "cl_0203",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Minářová",
       "variantNames": [
         "Marie Minářová"
@@ -77761,6 +81295,9 @@ const censusLinksData = {
     {
       "id": "cl_0771",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Moserová",
       "variantNames": [
         "Marie Maierová",
@@ -77813,6 +81350,9 @@ const censusLinksData = {
     {
       "id": "cl_0452",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Nejedlá",
       "variantNames": [
         "Marie Nejedlá"
@@ -77867,6 +81407,9 @@ const censusLinksData = {
     {
       "id": "cl_1294",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Ničová st.",
       "variantNames": [
         "Marie Ničová",
@@ -77919,7 +81462,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_547",
+          "id": "mat_560",
           "type": "Matrika oddaných (Zá II 10)",
           "recordKind": "marriage",
           "year": 1938,
@@ -77936,6 +81479,9 @@ const censusLinksData = {
     {
       "id": "cl_2029",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Pavlová",
       "variantNames": [
         "Marie Pawlů",
@@ -77995,6 +81541,9 @@ const censusLinksData = {
     {
       "id": "cl_0909",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Poislová ml.",
       "variantNames": [
         "Marie Poislová",
@@ -78047,7 +81596,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_529",
+          "id": "mat_542",
           "type": "Matrika oddaných (Zá II 10)",
           "recordKind": "marriage",
           "year": 1936,
@@ -78064,6 +81613,9 @@ const censusLinksData = {
     {
       "id": "cl_1154",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Ptáčková",
       "variantNames": [
         "Marie Ptáčková"
@@ -78116,6 +81668,9 @@ const censusLinksData = {
     {
       "id": "cl_1018",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Riedlová",
       "variantNames": [
         "Marie Riedlová"
@@ -78168,6 +81723,9 @@ const censusLinksData = {
     {
       "id": "cl_1940",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Riedlová",
       "variantNames": [
         "Marie Riedlová"
@@ -78220,6 +81778,9 @@ const censusLinksData = {
     {
       "id": "cl_1696",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Riedlová (Marie Riedl)",
       "variantNames": [
         "Marie Riedlová",
@@ -78277,6 +81838,9 @@ const censusLinksData = {
     {
       "id": "cl_2526",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Rotter",
       "variantNames": [
         "Maria Rotterová (Rotter)",
@@ -78330,6 +81894,9 @@ const censusLinksData = {
     {
       "id": "cl_1708",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Rýznarová",
       "variantNames": [
         "Marie Ryznarová",
@@ -78383,6 +81950,9 @@ const censusLinksData = {
     {
       "id": "cl_2214",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Schönová (Schön)",
       "variantNames": [
         "Maria Schönová (Schön)",
@@ -78436,6 +82006,9 @@ const censusLinksData = {
     {
       "id": "cl_0670",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Skoumalová",
       "variantNames": [
         "Marie Skoumalová"
@@ -78488,6 +82061,9 @@ const censusLinksData = {
     {
       "id": "cl_0790",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Sládková (roz. Borůvková)",
       "variantNames": [
         "Marie Borůvková",
@@ -78557,7 +82133,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_158",
+          "id": "mat_177",
           "type": "Matrika narozených (1884)",
           "recordKind": "birth",
           "year": 1884,
@@ -78570,7 +82146,7 @@ const censusLinksData = {
           "scanTitle": "Matrika narozených (1884) – Marie Borůvková (Dlouhomilov čp. 26)"
         },
         {
-          "id": "mat_161",
+          "id": "mat_180",
           "type": "Matrika oddaných (1909)",
           "recordKind": "marriage",
           "year": 1909,
@@ -78587,6 +82163,9 @@ const censusLinksData = {
     {
       "id": "cl_0495",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Soklová",
       "variantNames": [
         "Marie Anna Soklová",
@@ -78642,6 +82221,9 @@ const censusLinksData = {
     {
       "id": "cl_1238",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Stejskalová",
       "variantNames": [
         "Marie Stejskalová"
@@ -78694,6 +82276,9 @@ const censusLinksData = {
     {
       "id": "cl_0816",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Šafářová",
       "variantNames": [
         "Marie Šafářová"
@@ -78747,7 +82332,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_174",
+          "id": "mat_193",
           "type": "Matrika narozených (1905)",
           "recordKind": "birth",
           "year": 1905,
@@ -78760,7 +82345,7 @@ const censusLinksData = {
           "scanTitle": "Matrika narozených (1905) – Marie Šafářová (Dlouhomilov čp. 27)"
         },
         {
-          "id": "mat_522",
+          "id": "mat_535",
           "type": "Matrika oddaných (Zá II 7)",
           "recordKind": "marriage",
           "year": 1924,
@@ -78777,6 +82362,9 @@ const censusLinksData = {
     {
       "id": "cl_0498",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Šafářová",
       "variantNames": [
         "Marie Šafářová"
@@ -78838,6 +82426,9 @@ const censusLinksData = {
     {
       "id": "cl_1802",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Šafářová",
       "variantNames": [
         "Marie Šafářová"
@@ -78890,6 +82481,9 @@ const censusLinksData = {
     {
       "id": "cl_0112",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Šafářová ml.",
       "variantNames": [
         "Marie Šafářová ml."
@@ -78942,6 +82536,9 @@ const censusLinksData = {
     {
       "id": "cl_0111",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Šafářová roz. Jílková",
       "variantNames": [
         "Marie Šafářová"
@@ -79011,7 +82608,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_551",
+          "id": "mat_564",
           "type": "Matrika – rodné příjmení (Zá II 10)",
           "recordKind": "parish_note",
           "year": 1936,
@@ -79028,6 +82625,9 @@ const censusLinksData = {
     {
       "id": "cl_0465",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Štenclová",
       "variantNames": [
         "Mariana Štenclová",
@@ -79087,6 +82687,9 @@ const censusLinksData = {
     {
       "id": "cl_1180",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Tiefenbachová",
       "variantNames": [
         "Marie Tiefenbachová"
@@ -79151,6 +82754,9 @@ const censusLinksData = {
     {
       "id": "cl_1185",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Tiefenbachová",
       "variantNames": [
         "Marie Tiefenbachová"
@@ -79203,6 +82809,9 @@ const censusLinksData = {
     {
       "id": "cl_1700",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Marie Vinklerová",
       "variantNames": [
         "Marie Winklerová",
@@ -79261,6 +82870,9 @@ const censusLinksData = {
     {
       "id": "cl_2105",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Martin Churavý",
       "variantNames": [
         "Martin Churavý"
@@ -79313,6 +82925,9 @@ const censusLinksData = {
     {
       "id": "cl_1021",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Matěj Vaněk",
       "variantNames": [
         "Matěj Vaněk"
@@ -79368,7 +82983,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_269",
+          "id": "mat_285",
           "type": "Matrika narozených (1868)",
           "recordKind": "birth",
           "year": 1868,
@@ -79381,7 +82996,7 @@ const censusLinksData = {
           "scanTitle": "Matrika narozených (1868) – Matěj Vaněk (Dlouhomilov čp. 47)"
         },
         {
-          "id": "mat_271",
+          "id": "mat_287",
           "type": "Domovský / matriční záznam příchodu (1907)",
           "recordKind": "migration_record",
           "year": 1907,
@@ -79398,6 +83013,9 @@ const censusLinksData = {
     {
       "id": "cl_0629",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Matylda Lipenská",
       "variantNames": [
         "Matilda Lipenská ml.",
@@ -79453,6 +83071,9 @@ const censusLinksData = {
     {
       "id": "cl_2010",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Milada Berková",
       "variantNames": [
         "Milada Berková"
@@ -79507,6 +83128,9 @@ const censusLinksData = {
     {
       "id": "cl_1466",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Miloslav Sadil",
       "variantNames": [
         "Miloslav Sadil"
@@ -79559,6 +83183,9 @@ const censusLinksData = {
     {
       "id": "cl_0466",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Moric Štencl",
       "variantNames": [
         "Mořic Štencl",
@@ -79614,6 +83241,9 @@ const censusLinksData = {
     {
       "id": "cl_2265",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Natalie Schmidová (Schmid)",
       "variantNames": [
         "Natalia Schmid",
@@ -79667,6 +83297,9 @@ const censusLinksData = {
     {
       "id": "cl_0302",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Notburga Blažková",
       "variantNames": [
         "Notburga Blažková"
@@ -79743,6 +83376,9 @@ const censusLinksData = {
     {
       "id": "cl_1074",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Notburga Blažková",
       "variantNames": [
         "Notburka Jílková",
@@ -79809,6 +83445,9 @@ const censusLinksData = {
     {
       "id": "cl_0177",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Oldřich Dvořák",
       "variantNames": [
         "Oldřich Dvořák"
@@ -79860,7 +83499,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_531",
+          "id": "mat_544",
           "type": "Matrika oddaných (Zá II 10)",
           "recordKind": "marriage",
           "year": 1930,
@@ -79877,6 +83516,9 @@ const censusLinksData = {
     {
       "id": "cl_1047",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Oldřich Lešenar",
       "variantNames": [
         "Oldřich Lešnar",
@@ -79932,6 +83574,9 @@ const censusLinksData = {
     {
       "id": "cl_2422",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Olga Brodman",
       "variantNames": [
         "Olga Brodmann",
@@ -79985,6 +83630,9 @@ const censusLinksData = {
     {
       "id": "cl_2562",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Oskar Körner",
       "variantNames": [
         "Oskar Körner"
@@ -80037,6 +83685,9 @@ const censusLinksData = {
     {
       "id": "cl_0845",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Otilie Churavých",
       "variantNames": [
         "Otilie Churavá",
@@ -80092,6 +83743,9 @@ const censusLinksData = {
     {
       "id": "cl_0801",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Otilie Šafářová",
       "variantNames": [
         "Otilie Šafářová"
@@ -80144,6 +83798,9 @@ const censusLinksData = {
     {
       "id": "cl_2688",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Ottilia Federmann",
       "variantNames": [
         "Otilia Federmann",
@@ -80197,6 +83854,9 @@ const censusLinksData = {
     {
       "id": "cl_2685",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Otto Federmann",
       "variantNames": [
         "Otto Federmann"
@@ -80249,6 +83909,9 @@ const censusLinksData = {
     {
       "id": "cl_2410",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Otto Körner",
       "variantNames": [
         "Otto Körner"
@@ -80303,7 +83966,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_452",
+          "id": "mat_465",
           "type": "Matrika narozených (1879)",
           "recordKind": "birth",
           "year": 1879,
@@ -80320,6 +83983,9 @@ const censusLinksData = {
     {
       "id": "cl_2223",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Otto Körner",
       "variantNames": [
         "Otto Körner"
@@ -80372,6 +84038,9 @@ const censusLinksData = {
     {
       "id": "cl_2577",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Otto Körner",
       "variantNames": [
         "Otto Körner"
@@ -80424,6 +84093,9 @@ const censusLinksData = {
     {
       "id": "cl_2285",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Otto Sladek",
       "variantNames": [
         "Otto Sladek"
@@ -80476,6 +84148,9 @@ const censusLinksData = {
     {
       "id": "cl_2499",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Otto Weiser",
       "variantNames": [
         "Otto Weiser"
@@ -80530,6 +84205,9 @@ const censusLinksData = {
     {
       "id": "cl_0882",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Pavel Srda",
       "variantNames": [
         "Pavel Srda"
@@ -80591,7 +84269,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_545",
+          "id": "mat_558",
           "type": "Matrika oddaných (Zá II 7)",
           "recordKind": "marriage",
           "year": 1908,
@@ -80608,6 +84286,9 @@ const censusLinksData = {
     {
       "id": "cl_0347",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Pavel Vlček",
       "variantNames": [
         "Pavel Vlček"
@@ -80666,6 +84347,9 @@ const censusLinksData = {
     {
       "id": "cl_0078",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Pavlína Jašková",
       "variantNames": [
         "Pavlína Jašková"
@@ -80719,7 +84403,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_389",
+          "id": "mat_405",
           "type": "Matrika oddaných (1922)",
           "recordKind": "marriage",
           "year": 1922,
@@ -80736,6 +84420,9 @@ const censusLinksData = {
     {
       "id": "cl_0516",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Petr Dvořák",
       "variantNames": [
         "Petr Dvořák"
@@ -80788,6 +84475,9 @@ const censusLinksData = {
     {
       "id": "cl_0350",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Petr Kunčar",
       "variantNames": [
         "Petr Kunčar"
@@ -80846,6 +84536,9 @@ const censusLinksData = {
     {
       "id": "cl_1835",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Petr Linhart",
       "variantNames": [
         "Petr Linhart"
@@ -80908,6 +84601,9 @@ const censusLinksData = {
     {
       "id": "cl_1844",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Regina Dvořáková",
       "variantNames": [
         "Regina Dvořáková"
@@ -80973,6 +84669,9 @@ const censusLinksData = {
     {
       "id": "cl_1845",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Regina Dvořáková ml.",
       "variantNames": [
         "Regina Dvořáková",
@@ -81028,6 +84727,9 @@ const censusLinksData = {
     {
       "id": "cl_0980",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Richard Doležel",
       "variantNames": [
         "Richard Doležel"
@@ -81079,6 +84781,9 @@ const censusLinksData = {
     {
       "id": "cl_1679",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Richard Jílek",
       "variantNames": [
         "Richard Jílek"
@@ -81132,6 +84837,9 @@ const censusLinksData = {
     {
       "id": "cl_0895",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Richard Kerner",
       "variantNames": [
         "Richard Körner",
@@ -81184,6 +84892,9 @@ const censusLinksData = {
     {
       "id": "cl_2736",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Richard Körner",
       "variantNames": [
         "Richard Körner"
@@ -81236,6 +84947,9 @@ const censusLinksData = {
     {
       "id": "cl_2760",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Richard Körner",
       "variantNames": [
         "Richard Körner"
@@ -81288,6 +85002,9 @@ const censusLinksData = {
     {
       "id": "cl_2403",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Richard Körner",
       "variantNames": [
         "Richard Körner"
@@ -81340,6 +85057,9 @@ const censusLinksData = {
     {
       "id": "cl_1597",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Richard Kupka",
       "variantNames": [
         "Richard Kupka"
@@ -81392,6 +85112,9 @@ const censusLinksData = {
     {
       "id": "cl_2938",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Richard Minář",
       "variantNames": [
         "Richard Minář"
@@ -81444,6 +85167,9 @@ const censusLinksData = {
     {
       "id": "cl_1118",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Richard Sedlák",
       "variantNames": [
         "Richard Sedlák"
@@ -81500,7 +85226,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_293",
+          "id": "mat_309",
           "type": "Matrika narozených (1882)",
           "recordKind": "birth",
           "year": 1882,
@@ -81513,7 +85239,7 @@ const censusLinksData = {
           "scanTitle": "Matrika narozených (1882) – Richard Sedlák (Dlouhomilov čp. 52)"
         },
         {
-          "id": "mat_294",
+          "id": "mat_310",
           "type": "Domovský / matriční záznam příchodu (1909)",
           "recordKind": "migration_record",
           "year": 1909,
@@ -81530,6 +85256,9 @@ const censusLinksData = {
     {
       "id": "cl_1431",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Richard Šindler",
       "variantNames": [
         "Richard Šindlar",
@@ -81583,6 +85312,9 @@ const censusLinksData = {
     {
       "id": "cl_1684",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Richard Vénos ml.",
       "variantNames": [
         "Richard Vénos",
@@ -81636,6 +85368,9 @@ const censusLinksData = {
     {
       "id": "cl_2698",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Richard Wiesner",
       "variantNames": [
         "Richard Wiesner"
@@ -81688,6 +85423,9 @@ const censusLinksData = {
     {
       "id": "cl_2325",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Robert Kauer",
       "variantNames": [
         "Robert Kauer"
@@ -81740,6 +85478,9 @@ const censusLinksData = {
     {
       "id": "cl_2204",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Robert Lenzinger",
       "variantNames": [
         "Robert Lenzinger"
@@ -81793,6 +85534,9 @@ const censusLinksData = {
     {
       "id": "cl_2600",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Robert Zenzinger",
       "variantNames": [
         "Robert Zenzinger"
@@ -81853,6 +85597,9 @@ const censusLinksData = {
     {
       "id": "cl_2207",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Rosa Dworžak",
       "variantNames": [
         "Rosa Dworak",
@@ -81913,6 +85660,9 @@ const censusLinksData = {
     {
       "id": "cl_2465",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Rosa Heidenreichová (Heidenreich)",
       "variantNames": [
         "Rosa Heidenreichová (Heidenreich)"
@@ -81973,6 +85723,9 @@ const censusLinksData = {
     {
       "id": "cl_2611",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Rosa Urban",
       "variantNames": [
         "Rosa Urbanová (Urban)",
@@ -82031,6 +85784,9 @@ const censusLinksData = {
     {
       "id": "cl_2780",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Rosalia Siegel",
       "variantNames": [
         "Rosalia Siegel"
@@ -82086,6 +85842,9 @@ const censusLinksData = {
     {
       "id": "cl_0900",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Rudolf Eib",
       "variantNames": [
         "Rudolf Eib"
@@ -82138,6 +85897,9 @@ const censusLinksData = {
     {
       "id": "cl_0955",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Rudolf Horníček",
       "variantNames": [
         "Rudolf Horníček"
@@ -82192,6 +85954,9 @@ const censusLinksData = {
     {
       "id": "cl_0287",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Rudolf Jílek",
       "variantNames": [
         "Rudolf Jílek"
@@ -82246,6 +86011,9 @@ const censusLinksData = {
     {
       "id": "cl_2497",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Rudolf Weiser",
       "variantNames": [
         "Rudolf Weiser"
@@ -82300,6 +86068,9 @@ const censusLinksData = {
     {
       "id": "cl_2746",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Rudolf Wondra",
       "variantNames": [
         "Rudolf Wondra"
@@ -82352,6 +86123,9 @@ const censusLinksData = {
     {
       "id": "cl_1482",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Růžena Jílková",
       "variantNames": [
         "Rosalie Jílková",
@@ -82407,6 +86181,9 @@ const censusLinksData = {
     {
       "id": "cl_1804",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Růžena Šafářová",
       "variantNames": [
         "Růžena Šafářová"
@@ -82459,6 +86236,9 @@ const censusLinksData = {
     {
       "id": "cl_1890",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Sidonie Chlebníčková",
       "variantNames": [
         "Sidonie Chlebníčková"
@@ -82512,6 +86292,9 @@ const censusLinksData = {
     {
       "id": "cl_0258",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Sidonie Košová",
       "variantNames": [
         "Sidonie Košová"
@@ -82570,6 +86353,9 @@ const censusLinksData = {
     {
       "id": "cl_0402",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Silvestr Horáček",
       "variantNames": [
         "Silvestr Horáček"
@@ -82623,6 +86409,9 @@ const censusLinksData = {
     {
       "id": "cl_0613",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Stanislav Hrubý",
       "variantNames": [
         "Stanislav Hrubý"
@@ -82677,6 +86466,9 @@ const censusLinksData = {
     {
       "id": "cl_1616",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Stanislav Katcer",
       "variantNames": [
         "Stanislav Katzer",
@@ -82730,6 +86522,9 @@ const censusLinksData = {
     {
       "id": "cl_0876",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Stanislav Linhart",
       "variantNames": [
         "Stanislav Linhart"
@@ -82782,6 +86577,9 @@ const censusLinksData = {
     {
       "id": "cl_1297",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Stanislav Nič",
       "variantNames": [
         "Stanislav Nič"
@@ -82834,6 +86632,9 @@ const censusLinksData = {
     {
       "id": "cl_0799",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Stanislav Šafář",
       "variantNames": [
         "Stanislav Šafář"
@@ -82886,6 +86687,9 @@ const censusLinksData = {
     {
       "id": "cl_2172",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Stephan (Steffan) Urban",
       "variantNames": [
         "Stephan Urban",
@@ -82938,7 +86742,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_415",
+          "id": "mat_431",
           "type": "Matrika narozených (1833)",
           "recordKind": "birth",
           "year": 1833,
@@ -82955,6 +86759,9 @@ const censusLinksData = {
     {
       "id": "cl_0477",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Teofil Braný",
       "variantNames": [
         "Theofil Braný",
@@ -83010,6 +86817,9 @@ const censusLinksData = {
     {
       "id": "cl_1247",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Teresie Krejčích",
       "variantNames": [
         "Terezie Krejčová",
@@ -83062,6 +86872,9 @@ const censusLinksData = {
     {
       "id": "cl_1228",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Teresie Špačková",
       "variantNames": [
         "Terezie Špačková",
@@ -83114,6 +86927,9 @@ const censusLinksData = {
     {
       "id": "cl_1127",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Terezie Bergrová",
       "variantNames": [
         "Teresie Bergerová",
@@ -83173,6 +86989,9 @@ const censusLinksData = {
     {
       "id": "cl_1128",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Terezie Bergrová st.",
       "variantNames": [
         "Teresie Bergerová",
@@ -83230,6 +87049,9 @@ const censusLinksData = {
     {
       "id": "cl_0476",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Terezie Braná",
       "variantNames": [
         "Terezie Braná"
@@ -83290,6 +87112,9 @@ const censusLinksData = {
     {
       "id": "cl_0692",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Terezie Elefantová",
       "variantNames": [
         "Terezie Elefantová"
@@ -83344,6 +87169,9 @@ const censusLinksData = {
     {
       "id": "cl_1544",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Terezie Horníčková",
       "variantNames": [
         "Teresie Horníčková",
@@ -83409,6 +87237,9 @@ const censusLinksData = {
     {
       "id": "cl_1332",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Terezie Jílková",
       "variantNames": [
         "Terezie Jílková"
@@ -83467,6 +87298,9 @@ const censusLinksData = {
     {
       "id": "cl_0779",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Terezie Jílková",
       "variantNames": [
         "Terezie Jílková"
@@ -83521,6 +87355,9 @@ const censusLinksData = {
     {
       "id": "cl_0351",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Terezie Kunčarová",
       "variantNames": [
         "Terezie Kunčarová"
@@ -83579,6 +87416,9 @@ const censusLinksData = {
     {
       "id": "cl_0971",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Terezie Léharová",
       "variantNames": [
         "Terezie Léharová"
@@ -83643,7 +87483,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_251",
+          "id": "mat_267",
           "type": "Matrika narozených (1865)",
           "recordKind": "birth",
           "year": 1865,
@@ -83660,6 +87500,9 @@ const censusLinksData = {
     {
       "id": "cl_1498",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Terezie Minářová",
       "variantNames": [
         "Terezie Minářová"
@@ -83722,6 +87565,9 @@ const censusLinksData = {
     {
       "id": "cl_2021",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Terezie Pospíšilová roz. Hrubá",
       "variantNames": [
         "Terezie Pospíšilovi",
@@ -83784,7 +87630,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_371",
+          "id": "mat_387",
           "type": "Matriční / archivní záznam",
           "recordKind": "parish_event",
           "year": 1908,
@@ -83801,6 +87647,9 @@ const censusLinksData = {
     {
       "id": "cl_1705",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Terezie Ryznarová",
       "variantNames": [
         "Terezie Ryznarová"
@@ -83855,6 +87704,9 @@ const censusLinksData = {
     {
       "id": "cl_1257",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Terezie Ryznarová",
       "variantNames": [
         "Terezie Ryznarová"
@@ -83909,6 +87761,9 @@ const censusLinksData = {
     {
       "id": "cl_1121",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Terezie Vitásková",
       "variantNames": [
         "Terezie Vitásková"
@@ -83971,6 +87826,9 @@ const censusLinksData = {
     {
       "id": "cl_1224",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Terezie Vitásková ml.",
       "variantNames": [
         "Terezie Vitásková",
@@ -84024,6 +87882,9 @@ const censusLinksData = {
     {
       "id": "cl_2324",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Theresia Kauer",
       "variantNames": [
         "Theresia Kauer"
@@ -84086,6 +87947,9 @@ const censusLinksData = {
     {
       "id": "cl_1898",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Václav Nosek",
       "variantNames": [
         "Václav Nosek"
@@ -84140,6 +88004,9 @@ const censusLinksData = {
     {
       "id": "cl_0690",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Veronika Elefantová",
       "variantNames": [
         "Veronika Elefantová"
@@ -84200,6 +88067,9 @@ const censusLinksData = {
     {
       "id": "cl_1944",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Viktor Jílek",
       "variantNames": [
         "Viktor Jílek"
@@ -84254,6 +88124,9 @@ const censusLinksData = {
     {
       "id": "cl_2596",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Viktoria Urban",
       "variantNames": [
         "Viktoria Urban"
@@ -84305,6 +88178,9 @@ const censusLinksData = {
     {
       "id": "cl_1450",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Vilém Dvořák",
       "variantNames": [
         "Vilém Dvořák"
@@ -84359,6 +88235,9 @@ const censusLinksData = {
     {
       "id": "cl_0410",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Vincenc Braný",
       "variantNames": [
         "Vincenc Braný"
@@ -84413,6 +88292,9 @@ const censusLinksData = {
     {
       "id": "cl_0768",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Vlasta Dvořáková",
       "variantNames": [
         "Vlasta Dvořáková"
@@ -84467,6 +88349,9 @@ const censusLinksData = {
     {
       "id": "cl_0322",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Vlasta Minářová",
       "variantNames": [
         "Vlasta Minářová"
@@ -84519,6 +88404,9 @@ const censusLinksData = {
     {
       "id": "cl_1586",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Vojtěch Ptáček",
       "variantNames": [
         "Vojtěch (Albert) Ptáček",
@@ -84577,6 +88465,9 @@ const censusLinksData = {
     {
       "id": "cl_2582",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Wiktor Schwan",
       "variantNames": [
         "Viktor Schwan",
@@ -84636,6 +88527,9 @@ const censusLinksData = {
     {
       "id": "cl_2628",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Wilibald Schenk ml.",
       "variantNames": [
         "Wilibald Schenk",
@@ -84689,6 +88583,9 @@ const censusLinksData = {
     {
       "id": "cl_2627",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Wilibald Schenk st.",
       "variantNames": [
         "Wilibald Schenk",
@@ -84748,6 +88645,9 @@ const censusLinksData = {
     {
       "id": "cl_0561",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Zdeňka Soklová",
       "variantNames": [
         "Zdenka Soklová",
@@ -84803,6 +88703,9 @@ const censusLinksData = {
     {
       "id": "cl_2452",
       "isVerifiedProfile": false,
+      "isHistoricalPreCensus": false,
+      "era": "census",
+      "placeLabel": "",
       "name": "Žofie Jílková (Jilkova)",
       "variantNames": [
         "Sofie Jillek",
@@ -84852,11 +88755,1763 @@ const censusLinksData = {
         "cen_4363"
       ],
       "parishEvents": []
+    },
+    {
+      "id": "p_beneda_z_dubicka_1226",
+      "isVerifiedProfile": true,
+      "isHistoricalPreCensus": true,
+      "era": "medieval",
+      "placeLabel": "Dubicko / Benkov (1226–1269)",
+      "name": "Beneda z Dubicka",
+      "variantNames": [
+        "Beneda z Dubicka"
+      ],
+      "sex": null,
+      "birthYear": null,
+      "birthDate": "-",
+      "deathYear": "po 1269",
+      "lifeSpan": "doložen 1226–1269+",
+      "locality": "Benkov",
+      "houseNumber": "-",
+      "houseId": null,
+      "housesVisited": [],
+      "yearsObserved": [
+        1239,
+        1269
+      ],
+      "censusCount": 0,
+      "parishCount": 2,
+      "categoryKey": "vzdelanec",
+      "categoryLabel": "Zakladatel / Vrchnost / Správa",
+      "categoryIcon": "🏰",
+      "categoryBadgeClass": "bg-indigo-100 text-indigo-950 border-indigo-300",
+      "role": "Královský vrchní lovčí (magister venatorum) a kolonizační organizátor",
+      "certainty": "doc",
+      "matchReasons": [
+        "Nejstarší historická osobnost (people.js)"
+      ],
+      "father": "Ctibor (Stibor), doložen 1226–1235",
+      "mother": "Neznámá",
+      "spouse": "Neznámá",
+      "children": [
+        "Markvart (olomoucký kanovník, † před 1259)",
+        "Předbor (doložen 1276)",
+        "Vilém z Dubicka (1269–1287)",
+        "Mikuláš z Otaslavic a Dubicka (1279–1297)",
+        "Přešek z Dubicka (1287)"
+      ],
+      "linkedFamilyLinks": {
+        "fatherId": null,
+        "motherId": null,
+        "spouseId": null,
+        "childIds": [
+          "p_jan_tunkl_1437",
+          "p_ladislav_z_boskovic_1513",
+          "p_jira_blahacek_1623",
+          "p_mikulas_morava_1385",
+          "p_jirik_tunkl_1490"
+        ]
+      },
+      "linkedCensusIds": [],
+      "parishEvents": [
+        {
+          "id": "mat_1",
+          "type": "Listina / Diplomatář (1239)",
+          "recordKind": "land_record",
+          "year": 1239,
+          "date": "1226–1253 / 1239",
+          "place": "Moravské markrabství / Dubicko",
+          "description": "Poprvé doložen roku 1226 jako „Beneda filius Stibor“, od roku 1235 jako vrchní lovčí. Roku 1239 jmenován královským vytyčovačem hranic a přídělcem lesní půdy; roku 1253 vystupuje přímo s predikátem „Beneda de Dubiszco“ a glosou „quod vulgariter sonat Lowci“.",
+          "source": "Codex diplomaticus et epistolaris Moraviae (CDM II, s. 176, 273, 361–362; CDM III, s. 172).",
+          "archiveUrl": null,
+          "scanFile": null,
+          "scanTitle": "Listina / Diplomatář – Beneda z Dubicka (1239)"
+        },
+        {
+          "id": "mat_2",
+          "type": "Listina / Diplomatář (1269)",
+          "recordKind": "land_record",
+          "year": 1269,
+          "date": "1266–1269",
+          "place": "Olomouc / Dubicko / Benkov",
+          "description": "Dne 2. 6. 1266 věnuje ves Krčmaň u Olomouce za spásu syna kanovníka Markvarta; v olomoucké listině z roku 1269 svědčí spolu se synem Vilémem z Dubicka po boku Hrabiše z Úsova a Kojaty z Drnovic v okruhu kolonizátorů zábřežsko-dubického podhůří.",
+          "source": "CDM III, s. 267, 382–384; CDM IV, č. XXX, s. 36–38; RBM II, č. 518, 537, 672.",
+          "archiveUrl": null,
+          "scanFile": null,
+          "scanTitle": "Listina / Diplomatář – Beneda z Dubicka (1269)"
+        }
+      ]
+    },
+    {
+      "id": "p_dluhomil_zakladatel_1275",
+      "isVerifiedProfile": true,
+      "isHistoricalPreCensus": true,
+      "era": "medieval",
+      "placeLabel": "Dlouhomilov (lokace cca 1270–1295)",
+      "name": "Zeman Dlúhomil (lokátor vsi)",
+      "variantNames": [
+        "Zeman Dlúhomil"
+      ],
+      "sex": null,
+      "birthYear": null,
+      "birthDate": "-",
+      "deathYear": "cca 1295–1320",
+      "lifeSpan": "cca 1240–1320 (lokace 1270–1295)",
+      "locality": "Dlouhomilov",
+      "houseNumber": "-",
+      "houseId": null,
+      "housesVisited": [],
+      "yearsObserved": [
+        1275
+      ],
+      "censusCount": 0,
+      "parishCount": 1,
+      "categoryKey": "grunt",
+      "categoryLabel": "Zakladatel / Lokátor vsi",
+      "categoryIcon": "🏡",
+      "categoryBadgeClass": "bg-emerald-100 text-emerald-950 border-emerald-300",
+      "role": "Zakladatel lesní lánové vsi a prvního svobodného dvora Dlúhomilova",
+      "certainty": "doc",
+      "matchReasons": [
+        "Nejstarší historická osobnost (people.js)"
+      ],
+      "father": "Urozený rod ze střední Moravy (okruh pánů z Dubicka a Švábenic)",
+      "mother": "Neznámá",
+      "spouse": "Neznámá",
+      "children": [
+        "Dědici rozdělení před r. 1356 na 3 vladycké dvorce v Dlouhomilově"
+      ],
+      "linkedFamilyLinks": {
+        "fatherId": null,
+        "motherId": null,
+        "spouseId": null,
+        "childIds": []
+      },
+      "linkedCensusIds": [],
+      "parishEvents": [
+        {
+          "id": "mat_3",
+          "type": "Lokace / Dějiny (1275)",
+          "recordKind": "land_record",
+          "year": 1275,
+          "date": "1270–1277 (příp. 1286–1295)",
+          "place": "Dlouhomilov (povodí potoka Loučky)",
+          "description": "Vyměření záhumenicových lánů podél potoka Loučky a založení svobodného zemanského dvora („dvuor Dlúhomiluov“), z jehož jména vznikl název obce Dlúhomilov (později nářečně Dlóhomilov, německy až druhotně Lomigsdorf).",
+          "source": "Odborná historicko-jazykovědná rekonstrukce (CDM II–IV, XV; RBM II; ZDO I, č. 482, 484; Hosák–Šrámek I, s. 180).",
+          "archiveUrl": null,
+          "scanFile": "assets/comic/rekonstrukce_dluhomil_1275.jpg",
+          "scanTitle": "Historická rekonstrukce – Zeman Dlúhomil u založení vsi (kol. 1275)"
+        }
+      ]
+    },
+    {
+      "id": "p_arnold_z_dlouhomilova_1356",
+      "isVerifiedProfile": true,
+      "isHistoricalPreCensus": true,
+      "era": "medieval",
+      "placeLabel": "Dlouhomilov (ZDO 1356–1360)",
+      "name": "Arnold (Arnošt) z Dlouhomilova",
+      "variantNames": [
+        "Arnold  z Dlouhomilova"
+      ],
+      "sex": "M",
+      "birthYear": null,
+      "birthDate": "-",
+      "deathYear": null,
+      "lifeSpan": "doložen 1356–1360",
+      "locality": "Dlouhomilov",
+      "houseNumber": "-",
+      "houseId": null,
+      "housesVisited": [],
+      "yearsObserved": [
+        1356,
+        1360
+      ],
+      "censusCount": 0,
+      "parishCount": 2,
+      "categoryKey": "grunt",
+      "categoryLabel": "Vladyka / Držitel dvora",
+      "categoryIcon": "📜",
+      "categoryBadgeClass": "bg-emerald-100 text-emerald-950 border-emerald-300",
+      "role": "Vladyka, nabyvatel 1. dlouhomilovského dvora (1356–1360)",
+      "certainty": "doc",
+      "matchReasons": [
+        "Nejstarší historická osobnost (people.js)"
+      ],
+      "father": "Neznámý",
+      "mother": "Neznámá",
+      "spouse": "Neznámá",
+      "children": [],
+      "linkedFamilyLinks": {
+        "fatherId": null,
+        "motherId": null,
+        "spouseId": null,
+        "childIds": []
+      },
+      "linkedCensusIds": [],
+      "parishEvents": [
+        {
+          "id": "mat_5",
+          "type": "Zemské desky (1356)",
+          "recordKind": "land_record",
+          "year": 1356,
+          "date": "po 24. červnu 1356",
+          "place": "Olomouc / Dlouhomilov",
+          "description": "Koupě svobodného dvora, 6 lánů a krčmy v Dlouhomilově od Ondřeje za 60 hřiven grošů.",
+          "source": "Moravské zemské desky, ZDO I, č. 482 (s. 24, fol. XXV r).",
+          "archiveUrl": null,
+          "scanFile": null,
+          "scanTitle": "Zemské desky – Arnold (Arnošt) z Dlouhomilova (1356)"
+        },
+        {
+          "id": "mat_6",
+          "type": "Zemské desky (1360)",
+          "recordKind": "land_record",
+          "year": 1360,
+          "date": "1360",
+          "place": "Olomouc / Dlouhomilov",
+          "description": "Prodej 1,5 lánu v „Dylhomilow“ paní Čáslavě ze Šumvaldu a intabulace dvora s 5 poplatnými lány Bohunkovi z Kolšova.",
+          "source": "Moravské zemské desky, ZDO I, č. 742 a č. 744 (s. 37, fol. XLI r).",
+          "archiveUrl": null,
+          "scanFile": null,
+          "scanTitle": "Zemské desky – Arnold (Arnošt) z Dlouhomilova (1360)"
+        }
+      ]
+    },
+    {
+      "id": "p_ondrej_z_dlouhomilova_1356",
+      "isVerifiedProfile": true,
+      "isHistoricalPreCensus": true,
+      "era": "medieval",
+      "placeLabel": "Dlouhomilov (ZDO 1356)",
+      "name": "Ondřej z Dlouhomilova",
+      "variantNames": [
+        "Ondřej z Dlouhomilova"
+      ],
+      "sex": "M",
+      "birthYear": null,
+      "birthDate": "-",
+      "deathYear": null,
+      "lifeSpan": "doložen 1356",
+      "locality": "Dlouhomilov",
+      "houseNumber": "-",
+      "houseId": null,
+      "housesVisited": [],
+      "yearsObserved": [
+        1356
+      ],
+      "censusCount": 0,
+      "parishCount": 1,
+      "categoryKey": "grunt",
+      "categoryLabel": "Vladyka / Držitel dvora",
+      "categoryIcon": "📜",
+      "categoryBadgeClass": "bg-emerald-100 text-emerald-950 border-emerald-300",
+      "role": "Vladyka, držitel 1. svobodného dvora v nejstarší písemné zmínce o obci",
+      "certainty": "doc",
+      "matchReasons": [
+        "Nejstarší historická osobnost (people.js)"
+      ],
+      "father": "Neznámý",
+      "mother": "Neznámá",
+      "spouse": "Neznámá",
+      "children": [],
+      "linkedFamilyLinks": {
+        "fatherId": null,
+        "motherId": null,
+        "spouseId": null,
+        "childIds": []
+      },
+      "linkedCensusIds": [],
+      "parishEvents": [
+        {
+          "id": "mat_4",
+          "type": "Zemské desky (1356)",
+          "recordKind": "land_record",
+          "year": 1356,
+          "date": "po 24. červnu 1356",
+          "place": "Olomouc / Dlouhomilov",
+          "description": "První písemná zmínka o obci Dlouhomilov: Ondřej z Dlouhomilova prodává dědičně Arnoldovi z Dlouhomilova za 60 hřiven grošů 1 svobodný dvůr, 6 lánů a 1 krčmu (výčep a šenk). | Překlad: Ondřej z Dlouhomilova prodal Arnoldovi z Dlouhomilova za 60 hřiven grošů jeden dvůr, 6 lánů a jednu krčmu dědičně, tak jak je sám držel a užíval.",
+          "source": "Moravské zemské desky, Olomoucká cúda, ZDO I, č. 482 (s. 24, fol. XXV r).",
+          "archiveUrl": null,
+          "scanFile": null,
+          "scanTitle": "Zemské desky – Ondřej z Dlouhomilova (1356)"
+        }
+      ]
+    },
+    {
+      "id": "p_pesek_z_dlouhomilova_1356",
+      "isVerifiedProfile": true,
+      "isHistoricalPreCensus": true,
+      "era": "medieval",
+      "placeLabel": "Dlouhomilov (ZDO 1356)",
+      "name": "Pešek z Dlouhomilova",
+      "variantNames": [
+        "Pešek z Dlouhomilova"
+      ],
+      "sex": null,
+      "birthYear": null,
+      "birthDate": "-",
+      "deathYear": null,
+      "lifeSpan": "doložen 1356",
+      "locality": "Dlouhomilov",
+      "houseNumber": "-",
+      "houseId": null,
+      "housesVisited": [],
+      "yearsObserved": [
+        1356
+      ],
+      "censusCount": 0,
+      "parishCount": 1,
+      "categoryKey": "grunt",
+      "categoryLabel": "Vladyka / Držitel dvora & mlýna",
+      "categoryIcon": "⚙️",
+      "categoryBadgeClass": "bg-emerald-100 text-emerald-950 border-emerald-300",
+      "role": "Vladyka, držitel 2. dlouhomilovského dvora a vodního mlýna (1356)",
+      "certainty": "doc",
+      "matchReasons": [
+        "Nejstarší historická osobnost (people.js)"
+      ],
+      "father": "Neznámý",
+      "mother": "Neznámá",
+      "spouse": "Neznámá",
+      "children": [],
+      "linkedFamilyLinks": {
+        "fatherId": null,
+        "motherId": null,
+        "spouseId": null,
+        "childIds": []
+      },
+      "linkedCensusIds": [],
+      "parishEvents": [
+        {
+          "id": "mat_7",
+          "type": "Zemské desky (1356)",
+          "recordKind": "land_record",
+          "year": 1356,
+          "date": "po 24. červnu 1356",
+          "place": "Olomouc / Dlouhomilov",
+          "description": "Prodej 2. svobodného dvora v Dlouhomilově, 1 hřivny ročního platu a vodního mlýna za 60 hřiven grošů bratřím Bohunkovi a Dětmarovi z Kolšova (de Cogissow).",
+          "source": "Moravské zemské desky, ZDO I, č. 484 (s. 24).",
+          "archiveUrl": null,
+          "scanFile": null,
+          "scanTitle": "Zemské desky – Pešek z Dlouhomilova (1356)"
+        }
+      ]
+    },
+    {
+      "id": "p_bohunek_z_dlouhomilova_1356",
+      "isVerifiedProfile": true,
+      "isHistoricalPreCensus": true,
+      "era": "medieval",
+      "placeLabel": "Dlouhomilov / Kolšov (ZDO 1356–1368)",
+      "name": "Bohunek z Kolšova a Dlouhomilova",
+      "variantNames": [
+        "Bohunek z Kolšova a Dlouhomilova"
+      ],
+      "sex": null,
+      "birthYear": null,
+      "birthDate": "-",
+      "deathYear": null,
+      "lifeSpan": "doložen 1356–1368",
+      "locality": "Dlouhomilov",
+      "houseNumber": "-",
+      "houseId": null,
+      "housesVisited": [],
+      "yearsObserved": [
+        1358,
+        1368
+      ],
+      "censusCount": 0,
+      "parishCount": 2,
+      "categoryKey": "grunt",
+      "categoryLabel": "Vladyka / Sjednotitel dílu vsi",
+      "categoryIcon": "📜",
+      "categoryBadgeClass": "bg-emerald-100 text-emerald-950 border-emerald-300",
+      "role": "Vladyka z Kolšova a Dlouhomilova (1356–1368)",
+      "certainty": "doc",
+      "matchReasons": [
+        "Nejstarší historická osobnost (people.js)"
+      ],
+      "father": "Neznámý",
+      "mother": "Neznámá",
+      "spouse": "Gertruda (věno 100 hřiven zapsáno r. 1358, ZDO I, č. 493)",
+      "children": [],
+      "linkedFamilyLinks": {
+        "fatherId": null,
+        "motherId": null,
+        "spouseId": null,
+        "childIds": []
+      },
+      "linkedCensusIds": [],
+      "parishEvents": [
+        {
+          "id": "mat_8",
+          "type": "Zemské desky (1358)",
+          "recordKind": "land_record",
+          "year": 1358,
+          "date": "po 6. lednu 1358",
+          "place": "Olomouc / Dlouhomilov & Kolšov",
+          "description": "Zápis 100 hřiven věna manželce Gertrudě na dvoře se 2 poplatnými lány v Dlouhomilově a na lese v Kolšově (Coyssaw).",
+          "source": "Moravské zemské desky, ZDO I, č. 493 (s. 24, fol. XXVI r).",
+          "archiveUrl": null,
+          "scanFile": null,
+          "scanTitle": "Zemské desky – Bohunek z Kolšova a Dlouhomilova (1358)"
+        },
+        {
+          "id": "mat_9",
+          "type": "Zemské desky (1368)",
+          "recordKind": "land_record",
+          "year": 1368,
+          "date": "1368",
+          "place": "Olomouc / Dlouhomilov",
+          "description": "Výmaz spolku s bratrem Dětmarem z Kolšova (č. 1012) a následný prodej velkého souboru v Dlouhomilově (1 dvůr, 5 lánů, 2 krčmy, 9 chalup/curticulae, 1,5 čtvrtlánu, 5 zahrad, vodní mlýn a les) Vokovi ze Sovince a jeho bratřím.",
+          "source": "Moravské zemské desky, ZDO I, č. 1012 (s. 50) a č. 1124 (s. 55).",
+          "archiveUrl": null,
+          "scanFile": null,
+          "scanTitle": "Zemské desky – Bohunek z Kolšova a Dlouhomilova (1368)"
+        }
+      ]
+    },
+    {
+      "id": "p_caslava_z_dlouhomilova_1365",
+      "isVerifiedProfile": true,
+      "isHistoricalPreCensus": true,
+      "era": "medieval",
+      "placeLabel": "Dlouhomilov (ZDO 1360–1365)",
+      "name": "Vdova Čáslava z Dlouhomilova",
+      "variantNames": [
+        "Vdova Čáslava z Dlouhomilova"
+      ],
+      "sex": "F",
+      "birthYear": null,
+      "birthDate": "-",
+      "deathYear": null,
+      "lifeSpan": "doložena 1360–1365",
+      "locality": "Dlouhomilov",
+      "houseNumber": "-",
+      "houseId": null,
+      "housesVisited": [],
+      "yearsObserved": [
+        1365
+      ],
+      "censusCount": 0,
+      "parishCount": 1,
+      "categoryKey": "rodina",
+      "categoryLabel": "Šlechtična / Držitelka dvorce",
+      "categoryIcon": "👩",
+      "categoryBadgeClass": "bg-sky-100 text-sky-950 border-sky-300",
+      "role": "Nejstarší jménem doložená žena v Dlouhomilově, držitelka 3. dvorce",
+      "certainty": "doc",
+      "matchReasons": [
+        "Nejstarší historická osobnost (people.js)"
+      ],
+      "father": "Neznámý",
+      "mother": "Neznámá",
+      "spouse": "Neznámý vladyka v Dlouhomilově († před r. 1365)",
+      "children": [],
+      "linkedFamilyLinks": {
+        "fatherId": null,
+        "motherId": null,
+        "spouseId": null,
+        "childIds": []
+      },
+      "linkedCensusIds": [],
+      "parishEvents": [
+        {
+          "id": "mat_10",
+          "type": "Zemské desky (1365)",
+          "recordKind": "land_record",
+          "year": 1365,
+          "date": "1365",
+          "place": "Olomouc / Dlouhomilov",
+          "description": "Vdova Čáslava z Dlouhomilova vymazává své vdovské věno 40 hřiven na třetím dvoře a čtvrtlánu v Dlouhomilově a postupuje je Vilémovi a Jindřichu Pípeřovi ze Zábřeha.",
+          "source": "Moravské zemské desky, ZDO I, č. 859 a č. 860 (s. 42).",
+          "archiveUrl": null,
+          "scanFile": null,
+          "scanTitle": "Zemské desky – Vdova Čáslava z Dlouhomilova (1365)"
+        }
+      ]
+    },
+    {
+      "id": "p_mikulas_morava_1385",
+      "isVerifiedProfile": true,
+      "isHistoricalPreCensus": true,
+      "era": "medieval",
+      "placeLabel": "Brníčko • Benkov & Medelské (ZDO 1385)",
+      "name": "Mikuláš z Brníčka řečený Morava",
+      "variantNames": [
+        "Mikuláš z Brníčka řečený Morava"
+      ],
+      "sex": "M",
+      "birthYear": null,
+      "birthDate": "-",
+      "deathYear": null,
+      "lifeSpan": "doložen 1385",
+      "locality": "Benkov",
+      "houseNumber": "-",
+      "houseId": null,
+      "housesVisited": [],
+      "yearsObserved": [
+        1385
+      ],
+      "censusCount": 0,
+      "parishCount": 1,
+      "categoryKey": "vzdelanec",
+      "categoryLabel": "Pán panství Brníčko (Benkov & Medelské)",
+      "categoryIcon": "🏰",
+      "categoryBadgeClass": "bg-indigo-100 text-indigo-950 border-indigo-300",
+      "role": "Pán na hradě Brníčku (potomek Benedy z Dubicka), první zmínka Benkova a Medelského",
+      "certainty": "doc",
+      "matchReasons": [
+        "Nejstarší historická osobnost (people.js)"
+      ],
+      "father": "Z rodu Ctibora Moravy a Benedy z Dubicka (bratři Vojtěch a Mikeš z Otaslavic)",
+      "mother": "Neznámá",
+      "spouse": "Markéta (věno 24 kop grošů zapsáno r. 1385, ZDO IV, č. 543)",
+      "children": [],
+      "linkedFamilyLinks": {
+        "fatherId": "p_beneda_z_dubicka_1226",
+        "motherId": null,
+        "spouseId": null,
+        "childIds": []
+      },
+      "linkedCensusIds": [],
+      "parishEvents": [
+        {
+          "id": "mat_11",
+          "type": "Zemské desky (1385)",
+          "recordKind": "land_record",
+          "year": 1385,
+          "date": "1385",
+          "place": "Olomouc / Brníčko, Benkov & Medelské",
+          "description": "První písemná zmínka o Benkově (Benkow) a Medelském (Medilsk): Mikuláš z Brníčka řečený Morava zapisuje se souhlasem bratrů Vojtěcha a Mikše z Otaslavic věno 24 kop grošů manželce Markétě na Strupšíně, Nedvězí, Kamenné, Rohli, Obědném, Benkově a Medelském.",
+          "source": "Moravské zemské desky, ZDO IV, č. 543 (s. 166); srov. ZDO VI, č. 720 (1397).",
+          "archiveUrl": null,
+          "scanFile": null,
+          "scanTitle": "Zemské desky – Mikuláš z Brníčka řečený Morava (1385)"
+        }
+      ]
+    },
+    {
+      "id": "p_jan_tunkl_1437",
+      "isVerifiedProfile": true,
+      "isHistoricalPreCensus": true,
+      "era": "medieval",
+      "placeLabel": "Panství Brníčko • Dlouhomilov (1437–1466)",
+      "name": "Jan Tunkl starší z Brníčka",
+      "variantNames": [
+        "Jan Tunkl starší z Brníčka"
+      ],
+      "sex": "M",
+      "birthYear": null,
+      "birthDate": "-",
+      "deathYear": "po 1466",
+      "lifeSpan": "doložen 1437–1466",
+      "locality": "Dlouhomilov",
+      "houseNumber": "-",
+      "houseId": null,
+      "housesVisited": [],
+      "yearsObserved": [
+        1437,
+        1447
+      ],
+      "censusCount": 0,
+      "parishCount": 2,
+      "categoryKey": "vzdelanec",
+      "categoryLabel": "Majitel panství / Vrchnost",
+      "categoryIcon": "⚔️",
+      "categoryBadgeClass": "bg-indigo-100 text-indigo-950 border-indigo-300",
+      "role": "Pán na Brníčku a Zábřehu, scelitel obou polovin Dlouhomilova",
+      "certainty": "doc",
+      "matchReasons": [
+        "Nejstarší historická osobnost (people.js)"
+      ],
+      "father": "Z rodu Tunklů z Drahanovic a Eichholze",
+      "mother": "Neznámá",
+      "spouse": "Neznámá",
+      "children": [],
+      "linkedFamilyLinks": {
+        "fatherId": "p_beneda_z_dubicka_1226",
+        "motherId": null,
+        "spouseId": null,
+        "childIds": []
+      },
+      "linkedCensusIds": [],
+      "parishEvents": [
+        {
+          "id": "mat_12",
+          "type": "Zemské desky (1437)",
+          "recordKind": "land_record",
+          "year": 1437,
+          "date": "1437 & 1446",
+          "place": "Olomouc / Kolšov & Dlouhomilov",
+          "description": "Nabytí tvrze Kolšov se Studénkou, Sluhoňovem, Hrabišínem a kolšovskou polovinou Dlouhomilova (ZDO X, č. 311 a 449).",
+          "source": "Moravské zemské desky, ZDO X, č. 311 (s. 379), č. 348 (s. 381), č. 449 (s. 388).",
+          "archiveUrl": null,
+          "scanFile": null,
+          "scanTitle": "Zemské desky – Jan Tunkl starší z Brníčka (1437)"
+        },
+        {
+          "id": "mat_13",
+          "type": "Zemské desky (1447)",
+          "recordKind": "land_record",
+          "year": 1447,
+          "date": "1447",
+          "place": "Olomouc / Dlouhomilov",
+          "description": "Rukojmí po † Pročkovi z Vildenberka vkládají Janu Tunklovi z Brníčka druhou polovinu vsi Dlouhomilova se svobodným poplužním dvorem a rybníky — čímž byla celá ves poprvé scelena pod jediným panstvím.",
+          "source": "Moravské zemské desky, ZDO X, č. 566 (s. 396); návazné spory KP IV/2, č. 525, 543, 866.",
+          "archiveUrl": null,
+          "scanFile": null,
+          "scanTitle": "Zemské desky – Jan Tunkl starší z Brníčka (1447)"
+        }
+      ]
+    },
+    {
+      "id": "p_jirik_tunkl_1490",
+      "isVerifiedProfile": true,
+      "isHistoricalPreCensus": true,
+      "era": "medieval",
+      "placeLabel": "Dlouhomilov, Medelské & Benkov (ZDO 1490)",
+      "name": "Jiřík Tunkl starší z Brníčka a Zábřeha",
+      "variantNames": [
+        "Jiřík Tunkl starší z Brníčka a Zábřeha"
+      ],
+      "sex": "M",
+      "birthYear": null,
+      "birthDate": "-",
+      "deathYear": "1493",
+      "lifeSpan": "† 1492/1493",
+      "locality": "Dlouhomilov",
+      "houseNumber": "-",
+      "houseId": null,
+      "housesVisited": [],
+      "yearsObserved": [
+        1490
+      ],
+      "censusCount": 0,
+      "parishCount": 1,
+      "categoryKey": "vzdelanec",
+      "categoryLabel": "Majitel panství / Vrchnost",
+      "categoryIcon": "🐟",
+      "categoryBadgeClass": "bg-indigo-100 text-indigo-950 border-indigo-300",
+      "role": "Pán na Brníčku a Zábřehu, budovatel rybníků; nejstarší doklad zákupních rychet (1490)",
+      "certainty": "doc",
+      "matchReasons": [
+        "Nejstarší historická osobnost (people.js)"
+      ],
+      "father": "Z rodu Tunklů z Brníčka",
+      "mother": "Neznámá",
+      "spouse": "Neznámá",
+      "children": [
+        "Jindřich Tunkl z Brníčka (fojt Horní Lužice, prodal panství r. 1510)"
+      ],
+      "linkedFamilyLinks": {
+        "fatherId": "p_beneda_z_dubicka_1226",
+        "motherId": null,
+        "spouseId": null,
+        "childIds": []
+      },
+      "linkedCensusIds": [],
+      "parishEvents": [
+        {
+          "id": "mat_14",
+          "type": "Zemské desky (1490)",
+          "recordKind": "land_record",
+          "year": 1490,
+          "date": "1490",
+          "place": "Olomouc / Panství Brníčko",
+          "description": "Rodinný vklad hradu Brníčka pro Jiříka Tunkla staršího výslovně uvádí „ves Dlúhomilov“, „ves Medelské“, „ves Venkov“ a nejstarší písemný doklad „se všemi rychtami zákupními v těch vsech“.",
+          "source": "Moravské zemské desky, II. řada olomoucká, ZDO XIII, fol. 12v, č. 84 (MZD II, s. 55–56).",
+          "archiveUrl": null,
+          "scanFile": null,
+          "scanTitle": "Zemské desky – Jiřík Tunkl starší z Brníčka a Zábřeha (1490)"
+        }
+      ]
+    },
+    {
+      "id": "p_jan_stevik_1492",
+      "isVerifiedProfile": true,
+      "isHistoricalPreCensus": true,
+      "era": "medieval",
+      "placeLabel": "Dlouhomilov (Kniha půhonná 1492)",
+      "name": "Jan Števík, rataj z Dlouhomilova",
+      "variantNames": [
+        "Jan Števík"
+      ],
+      "sex": "M",
+      "birthYear": null,
+      "birthDate": "-",
+      "deathYear": null,
+      "lifeSpan": "doložen 1492",
+      "locality": "Dlouhomilov",
+      "houseNumber": "-",
+      "houseId": null,
+      "housesVisited": [],
+      "yearsObserved": [
+        1492
+      ],
+      "censusCount": 0,
+      "parishCount": 1,
+      "categoryKey": "celed",
+      "categoryLabel": "Poddaný / Dvorský rataj",
+      "categoryIcon": "🌾",
+      "categoryBadgeClass": "bg-amber-100 text-amber-950 border-amber-300",
+      "role": "Nejstarší jménem doložený poddaný a dvorský oráč (rataj) přímo z Dlouhomilova",
+      "certainty": "doc",
+      "matchReasons": [
+        "Nejstarší historická osobnost (people.js)"
+      ],
+      "father": "Neznámý",
+      "mother": "Neznámá",
+      "spouse": "Neznámá",
+      "children": [],
+      "linkedFamilyLinks": {
+        "fatherId": null,
+        "motherId": null,
+        "spouseId": null,
+        "childIds": []
+      },
+      "linkedCensusIds": [],
+      "parishEvents": [
+        {
+          "id": "mat_15",
+          "type": "Kniha půhonná (1492)",
+          "recordKind": "land_record",
+          "year": 1492,
+          "date": "zasedání po 18. květnu 1492",
+          "place": "Olomouc / Dlouhomilov",
+          "description": "Jiřík Tunkl st. pohání Znatu ze Zvole z 10 hřiven grošů za neoprávněné přijetí jeho dlouhomilovského rataje Jana Števíka s vlastním výhostním listem.",
+          "source": "Knihy půhonné a nálezové markrabství Moravského, KP VI (1483–1493), s. 294, č. 1775 (CMS online bookid=866).",
+          "archiveUrl": null,
+          "scanFile": null,
+          "scanTitle": "Kniha půhonná – Jan Števík, rataj z Dlouhomilova (1492)"
+        }
+      ]
+    },
+    {
+      "id": "p_duchek_pochop_1492",
+      "isVerifiedProfile": true,
+      "isHistoricalPreCensus": true,
+      "era": "medieval",
+      "placeLabel": "Dlouhomilov (Kniha půhonná 1492)",
+      "name": "Duchek, pochop (dráb) z Dlouhomilova",
+      "variantNames": [
+        "Duchek"
+      ],
+      "sex": null,
+      "birthYear": null,
+      "birthDate": "-",
+      "deathYear": null,
+      "lifeSpan": "doložen 1492–1493",
+      "locality": "Dlouhomilov",
+      "houseNumber": "-",
+      "houseId": null,
+      "housesVisited": [],
+      "yearsObserved": [
+        1492
+      ],
+      "censusCount": 0,
+      "parishCount": 1,
+      "categoryKey": "ostatni",
+      "categoryLabel": "Obecní / Panský služebník",
+      "categoryIcon": "⚖️",
+      "categoryBadgeClass": "bg-slate-100 text-slate-800 border-slate-300",
+      "role": "Nejstarší jménem doložený obecní/panský dráb (pochop) a držitel dědiny",
+      "certainty": "doc",
+      "matchReasons": [
+        "Nejstarší historická osobnost (people.js)"
+      ],
+      "father": "Neznámý",
+      "mother": "Neznámá",
+      "spouse": "Neznámá",
+      "children": [],
+      "linkedFamilyLinks": {
+        "fatherId": null,
+        "motherId": null,
+        "spouseId": null,
+        "childIds": []
+      },
+      "linkedCensusIds": [],
+      "parishEvents": [
+        {
+          "id": "mat_16",
+          "type": "Kniha půhonná (1492)",
+          "recordKind": "land_record",
+          "year": 1492,
+          "date": "1492 / před červnem 1493",
+          "place": "Dlouhomilov / mlýn u Šilperka (Štítů)",
+          "description": "Jindřich Tunkl žaluje Jana z Dalčic na Šilperku z 10 hřiven grošů za zadržení a propuštění uprchlého dlouhomilovského pochopa Duchka.",
+          "source": "Knihy půhonné a nálezové, KP VI (1483–1493), s. 324, č. 1962 (CMS online bookid=866).",
+          "archiveUrl": null,
+          "scanFile": "assets/archives/mza_a3_zdo/cms_kp6_p324_1492_duchek_pochop.jpg",
+          "scanTitle": "Kniha půhonná VI (1492/1493, s. 324, č. 1962) – útěk dlouhomilovského pochopa Duchka"
+        }
+      ]
+    },
+    {
+      "id": "p_ladislav_z_boskovic_1513",
+      "isVerifiedProfile": true,
+      "isHistoricalPreCensus": true,
+      "era": "medieval",
+      "placeLabel": "Panství Zábřeh • Dlouhomilov (ZDO 1513)",
+      "name": "Ladislav z Boskovic",
+      "variantNames": [
+        "Ladislav z Boskovic"
+      ],
+      "sex": "M",
+      "birthYear": null,
+      "birthDate": "-",
+      "deathYear": "1520",
+      "lifeSpan": "† 1520 (vklad 1513)",
+      "locality": "Dlouhomilov",
+      "houseNumber": "-",
+      "houseId": null,
+      "housesVisited": [],
+      "yearsObserved": [
+        1510,
+        1513
+      ],
+      "censusCount": 0,
+      "parishCount": 2,
+      "categoryKey": "vzdelanec",
+      "categoryLabel": "Majitel panství / Humanista",
+      "categoryIcon": "📜",
+      "categoryBadgeClass": "bg-indigo-100 text-indigo-950 border-indigo-300",
+      "role": "Moravský velmož a humanista, nabyvatel Zábřeha, Dlouhomilova s kaplí, Medelského a Benkova",
+      "certainty": "doc",
+      "matchReasons": [
+        "Nejstarší historická osobnost (people.js)"
+      ],
+      "father": "Z rodu pánů z Boskovic",
+      "mother": "Neznámá",
+      "spouse": "Neznámá",
+      "children": [
+        "Kryštof z Boskovic († 1549; děd Jana z Boskovic † 1. 8. 1589)"
+      ],
+      "linkedFamilyLinks": {
+        "fatherId": "p_beneda_z_dubicka_1226",
+        "motherId": null,
+        "spouseId": null,
+        "childIds": []
+      },
+      "linkedCensusIds": [],
+      "parishEvents": [
+        {
+          "id": "mat_17",
+          "type": "Zemské desky (1510)",
+          "recordKind": "land_record",
+          "year": 1510,
+          "date": "1510",
+          "place": "Olomouc / Zábřeh & Dlouhomilov",
+          "description": "Předchozí prodej Jindřicha Tunkla Mikuláši ml. Trčkovi z Lípy na stejném svazku Knihy XVII: nejstarší rukopisná desková zmínka o dlouhomilovské kapli („wes dluhomilow s kaplu“).",
+          "source": "MZA Brno, fond A 3, Kniha XVII Jana z Pernštejna (inv. č. 98), fol. 10r (sn. 10/32).",
+          "archiveUrl": null,
+          "scanFile": "assets/archives/mza_a3_zdo/mza_a3_zdo17_fol10_1510_dluhomilow.jpg",
+          "scanTitle": "Olomoucké zemské desky XVII (1510, fol. 10r) – „wes dluhomilow s kaplu, wes medelske, wes wenkow“"
+        },
+        {
+          "id": "mat_18",
+          "type": "Zemské desky (1513)",
+          "recordKind": "land_record",
+          "year": 1513,
+          "date": "24. června 1513",
+          "place": "Olomouc / Zábřeh & Dlouhomilov",
+          "description": "Mikuláš ml. Trčka z Lípy vkládá Ladislavovi z Boskovic hrad Zábřeh, hrad Brníčko zbořený, Dlouhomilov s kaplí, Medelské a Benkov.",
+          "source": "MZA Brno, fond A 3, Kniha XVII Jana z Pernštejna (inv. č. 98), fol. 21v–22r (sn. 22/32); MZD II, s. 182–183.",
+          "archiveUrl": null,
+          "scanFile": "assets/archives/mza_a3_zdo/mza_a3_zdo17_fol21v_1513_boskovice.jpg",
+          "scanTitle": "Olomoucké zemské desky XVII (1513, fol. 21v) – převod na Ladislava z Boskovic"
+        }
+      ]
+    },
+    {
+      "id": "p_fojt_mikulas_benkov_1585",
+      "isVerifiedProfile": true,
+      "isHistoricalPreCensus": true,
+      "era": "early_modern",
+      "placeLabel": "Benkov (Urbář 1585)",
+      "name": "Fojt Mikuláš z Benkova",
+      "variantNames": [
+        "Fojt Mikuláš z Benkova"
+      ],
+      "sex": null,
+      "birthYear": null,
+      "birthDate": "-",
+      "deathYear": null,
+      "lifeSpan": "doložen 1585",
+      "locality": "Benkov",
+      "houseNumber": "-",
+      "houseId": null,
+      "housesVisited": [],
+      "yearsObserved": [
+        1585
+      ],
+      "censusCount": 0,
+      "parishCount": 1,
+      "categoryKey": "grunt",
+      "categoryLabel": "Dědičný rychtář / Fojt",
+      "categoryIcon": "🏡",
+      "categoryBadgeClass": "bg-emerald-100 text-emerald-950 border-emerald-300",
+      "role": "Nejstarší jménem známý představitel a fojt (rychtář) Benkova v Urbáři 1585",
+      "certainty": "doc",
+      "matchReasons": [
+        "Nejstarší historická osobnost (people.js)"
+      ],
+      "father": "Neznámý",
+      "mother": "Neznámá",
+      "spouse": "Neznámá",
+      "children": [],
+      "linkedFamilyLinks": {
+        "fatherId": null,
+        "motherId": null,
+        "spouseId": null,
+        "childIds": []
+      },
+      "linkedCensusIds": [],
+      "parishEvents": [
+        {
+          "id": "mat_19",
+          "type": "Urbář (1585)",
+          "recordKind": "land_record",
+          "year": 1585,
+          "date": "1585",
+          "place": "Benkov (Venkov)",
+          "description": "Zapsán v čele 10 usedlých hospodářů Benkova jako dědičný fojt Mikuláš v nejstarším dochovaném urbáři zábřežského panství pořízeném za Jana z Boskovic († 1. 8. 1589).",
+          "source": "Urbář panství Zábřeh z roku 1585 (URB00015585, str. 47; ZAO Olomouc / MZD).",
+          "archiveUrl": null,
+          "scanFile": null,
+          "scanTitle": "Urbář – Fojt Mikuláš z Benkova (1585)"
+        }
+      ]
+    },
+    {
+      "id": "p_jira_blahacek_1623",
+      "isVerifiedProfile": true,
+      "isHistoricalPreCensus": true,
+      "era": "early_modern",
+      "placeLabel": "Dlouhomilov • čp. 7 (dědičná rychta)",
+      "name": "Jíra (Jiřík) Blaháček, dědičný rychtář",
+      "variantNames": [
+        "Jíra  Blaháček"
+      ],
+      "sex": "M",
+      "birthYear": null,
+      "birthDate": "-",
+      "deathYear": null,
+      "lifeSpan": "doložen 1623–1665",
+      "locality": "Dlouhomilov",
+      "houseNumber": "7",
+      "houseId": "cp7",
+      "housesVisited": [
+        "Dlouhomilov čp. 7"
+      ],
+      "yearsObserved": [
+        1623,
+        1657
+      ],
+      "censusCount": 0,
+      "parishCount": 2,
+      "categoryKey": "grunt",
+      "categoryLabel": "Dědičný rychtář / Hospodář",
+      "categoryIcon": "🏛️",
+      "categoryBadgeClass": "bg-emerald-100 text-emerald-950 border-emerald-300",
+      "role": "Dědičný rychtář na čp. 7 v průběhu celé třicetileté války (1623–1665)",
+      "certainty": "doc",
+      "matchReasons": [
+        "Nejstarší historická osobnost (people.js)"
+      ],
+      "father": "Z rodu Blaháčků (snad z Lesnice)",
+      "mother": "Neznámá",
+      "spouse": "Vdova po dědičném rychtáři Janu Berkovi (sňatek 1623)",
+      "children": [
+        "Dcera provdaná za rychtáře Jana Jílka (zeť, koupil rychtu 30. 10. 1665)"
+      ],
+      "linkedFamilyLinks": {
+        "fatherId": "p_beneda_z_dubicka_1226",
+        "motherId": null,
+        "spouseId": null,
+        "childIds": []
+      },
+      "linkedCensusIds": [],
+      "parishEvents": [
+        {
+          "id": "mat_21",
+          "type": "Gruntovní kniha (1623)",
+          "recordKind": "land_record",
+          "year": 1623,
+          "date": "24. června 1623 & 30. října 1665",
+          "place": "Dlouhomilov čp. 7 (staré č. 1)",
+          "description": "Koupě zákupní rychty po Janu Berkovi roku 1623 za 750 zl. (splátky 1623–1636) a její předání zeti Janu Jílkovi dne 30. října 1665.",
+          "source": "ZAO Opava – pobočka Olomouc, Gruntovní kniha inv. č. 164, fol. 1 (sn. 4).",
+          "archiveUrl": null,
+          "scanFile": "assets/archives/gruntovnice/zao_gk_inv164_sn004_cp7_rychta_1623.jpg",
+          "scanTitle": "Gruntovní kniha Dlouhomilov (inv. 164, fol. 1) – koupě a držba Jíry Blaháčka (1623–1665)"
+        },
+        {
+          "id": "mat_22",
+          "type": "Lánový rejstřík (1657)",
+          "recordKind": "land_record",
+          "year": 1657,
+          "date": "1656–1657 (cituje vizitace 1677)",
+          "place": "Dlouhomilov čp. 7",
+          "description": "V Lánovém rejstříku (MZA Brno D 1, fol. 76r) zapsán pod tvarem „vor Gira Blahařek(?)“ jako držitel dědičné rychty s 90 měřicemi půdy před Iliou Zaoralným.",
+          "source": "MZA Brno, fond D 1 – Lánové rejstříky, sign. 141, fol. 76r (sn. 78).",
+          "archiveUrl": null,
+          "scanFile": "assets/archives/mza_d1_d2/mza_d1_141_fol76r_lomigsdorf_1677.jpg",
+          "scanTitle": "Lánový rejstřík panství Zábřeh (MZA D 1, fol. 76r) – Dlouhomilov č. 1 Erbrichterey"
+        }
+      ]
+    },
+    {
+      "id": "p_jan_berka_rychtar_1623",
+      "isVerifiedProfile": true,
+      "isHistoricalPreCensus": true,
+      "era": "early_modern",
+      "placeLabel": "Dlouhomilov • čp. 7 (dědičná rychta)",
+      "name": "Jan Berka, dědičný rychtář",
+      "variantNames": [
+        "Jan Berka"
+      ],
+      "sex": "M",
+      "birthYear": null,
+      "birthDate": "-",
+      "deathYear": "1623",
+      "lifeSpan": "† před 1623",
+      "locality": "Dlouhomilov",
+      "houseNumber": "7",
+      "houseId": "cp7",
+      "housesVisited": [
+        "Dlouhomilov čp. 7"
+      ],
+      "yearsObserved": [
+        1623
+      ],
+      "censusCount": 0,
+      "parishCount": 1,
+      "categoryKey": "grunt",
+      "categoryLabel": "Dědičný rychtář / Hospodář",
+      "categoryIcon": "🏛️",
+      "categoryBadgeClass": "bg-emerald-100 text-emerald-950 border-emerald-300",
+      "role": "Nejstarší jménem známý dědičný rychtář dlouhomilovský na čp. 7 (před 1623)",
+      "certainty": "doc",
+      "matchReasons": [
+        "Nejstarší historická osobnost (people.js)"
+      ],
+      "father": "Neznámý",
+      "mother": "Neznámá",
+      "spouse": "Neznámá vdova po Janu Berkovi (provdala se před r. 1623 za Jíru Blaháčka)",
+      "children": [
+        "Matouš Berka (sirotčí nápadník r. 1623)",
+        "Káča Berková (sirotčí nápadnice r. 1623)"
+      ],
+      "linkedFamilyLinks": {
+        "fatherId": null,
+        "motherId": null,
+        "spouseId": null,
+        "childIds": []
+      },
+      "linkedCensusIds": [],
+      "parishEvents": [
+        {
+          "id": "mat_20",
+          "type": "Gruntovní kniha (1623)",
+          "recordKind": "land_record",
+          "year": 1623,
+          "date": "přelom 1622–1623",
+          "place": "Dlouhomilov čp. 7 (staré č. 1)",
+          "description": "První list nejstarší gruntovní knihy Dlouhomilova dokládá pozůstalost a sirotky (Matouš, Káča) po zemřelém rychtáři Janu Berkovi před převodem rychty na Jíru Blaháčka. | Překlad: Léta 1623 při sv. Janu dle závěti Jana Berky, rychtáře dlouhomilovského, koupil rychtu Jíra Blaháček z Lesnice(?), který se oženil s vdovou, za sumu 750 zlatých.",
+          "source": "ZAO Opava – pobočka Olomouc, fond Velkostatek Zábřeh (NAD 1549), Gruntovní kniha inv. č. 164, fol. 1 (sn. 4).",
+          "archiveUrl": null,
+          "scanFile": "assets/archives/gruntovnice/zao_gk_inv164_sn004_cp7_rychta_1623.jpg",
+          "scanTitle": "Gruntovní kniha Dlouhomilov (inv. 164, fol. 1 / sn. 4) – Rychta Jana Berky a Jíry Blaháčka 1623"
+        }
+      ]
+    },
+    {
+      "id": "p_jirik_boksan_1623",
+      "isVerifiedProfile": true,
+      "isHistoricalPreCensus": true,
+      "era": "early_modern",
+      "placeLabel": "Dlouhomilov • čp. 22",
+      "name": "Jiřík Bokšan (st. & ml.)",
+      "variantNames": [
+        "Jiřík Bokšan"
+      ],
+      "sex": "M",
+      "birthYear": null,
+      "birthDate": "-",
+      "deathYear": null,
+      "lifeSpan": "doložen před 1623 – 1651",
+      "locality": "Dlouhomilov",
+      "houseNumber": "22",
+      "houseId": "cp22",
+      "housesVisited": [
+        "Dlouhomilov čp. 22"
+      ],
+      "yearsObserved": [
+        1623
+      ],
+      "censusCount": 0,
+      "parishCount": 1,
+      "categoryKey": "grunt",
+      "categoryLabel": "Držitel gruntu / Hospodář",
+      "categoryIcon": "🏡",
+      "categoryBadgeClass": "bg-emerald-100 text-emerald-950 border-emerald-300",
+      "role": "Nejstarší jmenovití držitelé velkého selského gruntu čp. 22 (Bokšan / Boxan)",
+      "certainty": "doc",
+      "matchReasons": [
+        "Nejstarší historická osobnost (people.js)"
+      ],
+      "father": "Jiřík Bokšan st. (doložen před r. 1623; návaznost na rod Vokšan z urbáře 1585)",
+      "mother": "Neznámá",
+      "spouse": "Neznámá",
+      "children": [
+        "Jan Bokšan (koupil zpustlý grunt po † otci r. 1651; v Lánovém rejstříku 60 měřic)"
+      ],
+      "linkedFamilyLinks": {
+        "fatherId": null,
+        "motherId": null,
+        "spouseId": null,
+        "childIds": []
+      },
+      "linkedCensusIds": [],
+      "parishEvents": [
+        {
+          "id": "mat_23",
+          "type": "Gruntovní kniha (1623)",
+          "recordKind": "land_record",
+          "year": 1623,
+          "date": "1623 & 1651",
+          "place": "Dlouhomilov čp. 22",
+          "description": "Dva navazující zápisy na prvním dochovaném foliu usedlosti čp. 22: koupě Jíry Bokšana ml. po † Jiříku Bokšanovi roku 1623 (400 fl.) a obnova zpustlého gruntu synem Janem Bokšanem roku 1651.",
+          "source": "ZAO Opava – pobočka Olomouc, Gruntovní kniha inv. č. 164, fol. 77 (sn. 75).",
+          "archiveUrl": null,
+          "scanFile": "assets/archives/gruntovnice/zao_gk_inv164_sn075_cp22_boksan_1623_1651.jpg",
+          "scanTitle": "Gruntovní kniha Dlouhomilov (inv. 164, fol. 77 / sn. 75) – Grunt Bokšanů 1623 & 1651"
+        }
+      ]
+    },
+    {
+      "id": "p_jan_schon_rychtar_benkov_1653",
+      "isVerifiedProfile": true,
+      "isHistoricalPreCensus": true,
+      "era": "early_modern",
+      "placeLabel": "Benkov • rychta (1653–1677)",
+      "name": "Jan Schön starší, rychtář v Benkově",
+      "variantNames": [
+        "Jan Schön starší"
+      ],
+      "sex": "M",
+      "birthYear": null,
+      "birthDate": "-",
+      "deathYear": null,
+      "lifeSpan": "doložen 1653–1677",
+      "locality": "Benkov",
+      "houseNumber": "-",
+      "houseId": null,
+      "housesVisited": [],
+      "yearsObserved": [
+        1653,
+        1677
+      ],
+      "censusCount": 0,
+      "parishCount": 2,
+      "categoryKey": "grunt",
+      "categoryLabel": "Dědičný rychtář / Sedlák",
+      "categoryIcon": "🏡",
+      "categoryBadgeClass": "bg-emerald-100 text-emerald-950 border-emerald-300",
+      "role": "Nejstarší matričně doložený rychtář v Benkově (Dubicko 1653–1654, Lánový rejstřík 1677)",
+      "certainty": "doc",
+      "matchReasons": [
+        "Nejstarší historická osobnost (people.js)"
+      ],
+      "father": "Neznámý",
+      "mother": "Neznámá",
+      "spouse": "Neznámá",
+      "children": [
+        "Marina (provd. 15. 2. 1654 v Rohli za Matouše po neb. Lorencovi z Benkova)"
+      ],
+      "linkedFamilyLinks": {
+        "fatherId": null,
+        "motherId": null,
+        "spouseId": null,
+        "childIds": []
+      },
+      "linkedCensusIds": [],
+      "parishEvents": [
+        {
+          "id": "mat_24",
+          "type": "Matrika oddaných (1653)",
+          "recordKind": "marriage",
+          "year": 1653,
+          "date": "22. listopadu 1653 & 15. února 1654",
+          "place": "Dubicko / Benkov & Rohle",
+          "description": "Svědectví „Jana Sskůna Rychtáře z Benkowa“ (22. 11. 1653) a sňatek jeho vlastní dcery Mariny s Matoušem po neb. Lorencovi z Benkova (15. 2. 1654).",
+          "source": "ZAO Opava – pobočka Olomouc, farnost Dubicko, sign. Zá IV 1 (inv. č. 8376), sn. 160, pag. 312–313.",
+          "archiveUrl": "https://digi.archives.cz/da/permalink?xid=be97a52e-f13c-102f-8255-0050568c0263",
+          "scanFile": "assets/archives/zao_matriky_pred1786/zao_dubicko_zaIV1_p312_313_1653_1654_snatek.jpg",
+          "scanTitle": "Dubicko Zá IV 1 (pag. 312–313, 1653–1654) – Jan Schön (Sskůn), rychtář z Benkova"
+        },
+        {
+          "id": "mat_25",
+          "type": "Lánový rejstřík (1677)",
+          "recordKind": "land_record",
+          "year": 1677,
+          "date": "13. října 1677",
+          "place": "Benkov (Dorf Benke)",
+          "description": "Druhá lánová vizitace potvrzuje nepřerušenou držbu staršího i mladšího Hanße Schöna v Benkově (35 a 60 měřic orné půdy; beze změny již od 1656–1657).",
+          "source": "MZA Brno, fond D 1 – Lánové rejstříky, sign. 141, fol. 79r (sn. 81).",
+          "archiveUrl": null,
+          "scanFile": "assets/archives/mza_d1_d2/mza_d1_141_fol79r_benke_1677.jpg",
+          "scanTitle": "Lánový rejstřík (MZA D 1, fol. 79r, 1677) – Dorf Benke"
+        }
+      ]
+    },
+    {
+      "id": "p_pavel_dvorak_1750",
+      "isVerifiedProfile": true,
+      "isHistoricalPreCensus": true,
+      "era": "early_modern",
+      "placeLabel": "Dlouhomilov • čp. 29",
+      "name": "Pavel Dvořák (svědek 1654, držitel gruntu 1657–1679)",
+      "variantNames": [
+        "Pavel Dvořák"
+      ],
+      "sex": "M",
+      "birthYear": null,
+      "birthDate": "-",
+      "deathYear": null,
+      "lifeSpan": "doložen 1651–1679",
+      "locality": "Dlouhomilov",
+      "houseNumber": "29",
+      "houseId": "cp29",
+      "housesVisited": [
+        "Dlouhomilov čp. 29"
+      ],
+      "yearsObserved": [
+        1654,
+        1679
+      ],
+      "censusCount": 0,
+      "parishCount": 2,
+      "categoryKey": "grunt",
+      "categoryLabel": "Držitel gruntu / Hospodář",
+      "categoryIcon": "🏡",
+      "categoryBadgeClass": "bg-emerald-100 text-emerald-950 border-emerald-300",
+      "role": "Sedlák v Dlouhomilově doložený 1651–1679 (matrika Zábřeh/Dubicko, Lánový rejstřík & gruntovnice čp. 29)",
+      "certainty": "doc",
+      "matchReasons": [
+        "Nejstarší historická osobnost (people.js)"
+      ],
+      "father": "Neznámý",
+      "mother": "Neznámá",
+      "spouse": "Neznámá",
+      "children": [
+        "Jan (Hanß) Dvořák (doložen 27. 9. 1654 se svým otcem Pavlem v matrice Dubicko Zá IV 1, pag. 313; hospodář na 60 měřicích v Lánovém rejstříku 1677)"
+      ],
+      "linkedFamilyLinks": {
+        "fatherId": null,
+        "motherId": null,
+        "spouseId": null,
+        "childIds": []
+      },
+      "linkedCensusIds": [],
+      "parishEvents": [
+        {
+          "id": "mat_27",
+          "type": "Svědek na svatbě (1654)",
+          "recordKind": "land_record",
+          "year": 1654,
+          "date": "27. září 1654",
+          "place": "Dubicko / Dlouhomilov & Medelské",
+          "description": "Matrika oddaných farnosti Dubicko (sn. 160, pag. 313): Jiřík po neb. Jakubovi z Medelského bere si Anežku po neb. Janovi z Benkova („w Dubicžku“); jako svědkové zapsáni společně Pavel Dvořák z Dlouhomilova a jeho syn Hanß — přímý doklad otcovsko-synovské návaznosti doložené i v Lánovém rejstříku 1657/1677 na čp. 29. | Překlad: 27. září 1654: Poctivý mládenec Jiřík po nebožtíku Jakubovi z Medelského s poctivou děvečkou Anežkou po nebožtíku Janovi z Benkova. Oddáni v Dubicku. Svědkové: Pavel Dvořák z Dlouhomilova a Jan (Hanß), jeho syn odtudž.",
+          "source": "ZAO Opava – pobočka Olomouc, Sbírka matrik, farnost Dubicko, sign. Zá IV 1 (inv. č. 8376), sn. 160, pag. 313.",
+          "archiveUrl": "https://digi.archives.cz/da/permalink?xid=be97a52e-f13c-102f-8255-0050568c0263",
+          "scanFile": "assets/archives/zao_matriky_pred1786/zao_dubicko_zaIV1_p312_313_1653_1654_snatek.jpg",
+          "scanTitle": "Dubicko Zá IV 1 (pag. 313, 27. 9. 1654) – svědci Pavel Dvořák a syn Hanß; z Medelskýho"
+        },
+        {
+          "id": "mat_28",
+          "type": "Gruntovní kniha (1679)",
+          "recordKind": "land_record",
+          "year": 1679,
+          "date": "1679 & 13. května 1684",
+          "place": "Dlouhomilov čp. 29 (staré č. 12)",
+          "description": "Gruntovní kniha (inv. č. 164, fol. 194 / sn. 191, původní staré č. 12): oddíl „Grunt Pawla Dworžaka“, kde roku 1679 kupuje grunt po † Janu Dvořákovi jeho syn Pavel za 800 fl., a dne 13. 5. 1684 následuje koupě Jakuba Dvořáka. | Překlad: Grunt Pavla Dvořáka. Léta 1679. Při soudě, od rychtáře a konšelů prodán grunt po nebožtíku Janu Dvořákovi, Pavlovi synu jeho, za sumu 800 zl. […] Koupě Jakuba Dvořáka, léta Páně 1684 dne 13. května…",
+          "source": "Zemský archiv v Opavě – pobočka Olomouc, fond Velkostatek Zábřeh (NAD 1549), Gruntovní kniha inv. č. 164, sign. 428, fol. 194 (sn. 191).",
+          "archiveUrl": null,
+          "scanFile": "assets/archives/gruntovnice/Gruntovni_kniha_pro_vsi_Dluhomilov_a_Medelske_inv_c_164_sig_428_191.jpg",
+          "scanTitle": "Gruntovní kniha Dlouhomilov (inv. 164, fol. 194 / sn. 191) – Grunt Pavla Dvořáka (1679)"
+        }
+      ]
+    },
+    {
+      "id": "p_jirik_z_medelskeho_1654",
+      "isVerifiedProfile": true,
+      "isHistoricalPreCensus": true,
+      "era": "early_modern",
+      "placeLabel": "Medelské & Benkov (matrika 1654)",
+      "name": "Jiřík z Medelského & Anežka z Benkova",
+      "variantNames": [
+        "Jiřík z Medelského & Anežka z Benkova"
+      ],
+      "sex": "M",
+      "birthYear": null,
+      "birthDate": "-",
+      "deathYear": null,
+      "lifeSpan": "sňatek 27. 9. 1654",
+      "locality": "Medelské",
+      "houseNumber": "-",
+      "houseId": null,
+      "housesVisited": [],
+      "yearsObserved": [
+        1654
+      ],
+      "censusCount": 0,
+      "parishCount": 1,
+      "categoryKey": "grunt",
+      "categoryLabel": "Nejstarší matričně doložení obyvatelé",
+      "categoryIcon": "💍",
+      "categoryBadgeClass": "bg-emerald-100 text-emerald-950 border-emerald-300",
+      "role": "Nejstarší jmenovití obyvatelé Medelského a Benkova v oddací matrice (1654)",
+      "certainty": "doc",
+      "matchReasons": [
+        "Nejstarší historická osobnost (people.js)"
+      ],
+      "father": "Jakub Jůkor(?) z Medelského († před r. 1654)",
+      "mother": "Neznámá",
+      "spouse": "Anežka, dcera po neb. Janovi Geisslerovi(?) z Benkova (sňatek 27. 9. 1654)",
+      "children": [],
+      "linkedFamilyLinks": {
+        "fatherId": null,
+        "motherId": null,
+        "spouseId": null,
+        "childIds": []
+      },
+      "linkedCensusIds": [],
+      "parishEvents": [
+        {
+          "id": "mat_26",
+          "type": "Matrika oddaných (1654)",
+          "recordKind": "marriage",
+          "year": 1654,
+          "date": "27. září 1654",
+          "place": "Dubicko / Medelské & Benkov",
+          "description": "Sňatek Jiříka z Medelského a Anežky z Benkova; svědky jsou Pavel Dvořák a jeho syn Hanß z Dlouhomilova — přímý matriční doklad názvu „z Medelskýho“ i Dvořákovy rodové linie. | Překlad: 27. září 1654: Poctivý mládenec Jiřík po nebožtíku Jakubovi z Medelského s poctivou děvečkou Anežkou po nebožtíku Janovi z Benkova. Oddáni v Dubicku. Svědkové: Pavel Dvořák z Dlouhomilova a Jan (Hanß), jeho syn odtudž.",
+          "source": "ZAO Opava – pobočka Olomouc, Sbírka matrik, farnost Dubicko, sign. Zá IV 1 (inv. č. 8376), sn. 160, pag. 313.",
+          "archiveUrl": "https://digi.archives.cz/da/permalink?xid=be97a52e-f13c-102f-8255-0050568c0263",
+          "scanFile": "assets/archives/zao_matriky_pred1786/zao_dubicko_zaIV1_p312_313_1653_1654_snatek.jpg",
+          "scanTitle": "Dubicko Zá IV 1 (pag. 313, 27. 9. 1654) – Jiřík z Medelského & Anežka z Benkova; svědci Pavel a Hanß Dvořákovi"
+        }
+      ]
+    },
+    {
+      "id": "p_jan_jilek_1657",
+      "isVerifiedProfile": true,
+      "isHistoricalPreCensus": true,
+      "era": "early_modern",
+      "placeLabel": "Dlouhomilov • čp. 10",
+      "name": "Jan & Mikuláš Jílkovi (Gýlek)",
+      "variantNames": [
+        "Jan & Mikuláš Jílkovi"
+      ],
+      "sex": "M",
+      "birthYear": null,
+      "birthDate": "-",
+      "deathYear": null,
+      "lifeSpan": "doloženi 1656–1677",
+      "locality": "Dlouhomilov",
+      "houseNumber": "10",
+      "houseId": "cp10",
+      "housesVisited": [
+        "Dlouhomilov čp. 10"
+      ],
+      "yearsObserved": [
+        1677
+      ],
+      "censusCount": 0,
+      "parishCount": 1,
+      "categoryKey": "grunt",
+      "categoryLabel": "Držitelé gruntu / Kmenový rod",
+      "categoryIcon": "🏡",
+      "categoryBadgeClass": "bg-emerald-100 text-emerald-950 border-emerald-300",
+      "role": "Zakladatelé nejstarších doložených selských linií rodu Jílků (čp. 10)",
+      "certainty": "doc",
+      "matchReasons": [
+        "Nejstarší historická osobnost (people.js)"
+      ],
+      "father": "Neznámý",
+      "mother": "Neznámá",
+      "spouse": "Neznámá",
+      "children": [
+        "Matouš Jílek & Matěj Jílek (1749)",
+        "Větev Jílků a Šafářů na čp. 10 (1657–1921+)"
+      ],
+      "linkedFamilyLinks": {
+        "fatherId": null,
+        "motherId": null,
+        "spouseId": null,
+        "childIds": []
+      },
+      "linkedCensusIds": [],
+      "parishEvents": [
+        {
+          "id": "mat_29",
+          "type": "Lánový rejstřík (1677)",
+          "recordKind": "land_record",
+          "year": 1677,
+          "date": "1656–1657 & 13. října 1677",
+          "place": "Dlouhomilov čp. 10",
+          "description": "Druhá lánová vizitace zachycuje jak velký 60měřicový grunt Jiříka Jílka (č. 5), tak 40měřicový grunt Mikuláše Jílka po Janu Jílkovi (č. 7) — bez poustek, s 1 resp. 2 koňmi.",
+          "source": "MZA Brno, fond D 1 – Lánové rejstříky, sign. 141, fol. 76r (sn. 78).",
+          "archiveUrl": null,
+          "scanFile": "assets/archives/mza_d1_d2/mza_d1_141_fol76r_lomigsdorf_1677.jpg",
+          "scanTitle": "Lánový rejstřík panství Zábřeh (MZA D 1, fol. 76r, 1677) – Dlouhomilov (Jílkovi)"
+        }
+      ]
+    },
+    {
+      "id": "p_tobias_schon_benkov_1669",
+      "isVerifiedProfile": true,
+      "isHistoricalPreCensus": true,
+      "era": "early_modern",
+      "placeLabel": "Benkov • čp. 5",
+      "name": "Tobias Schön",
+      "variantNames": [
+        "Tobias Schön"
+      ],
+      "sex": "M",
+      "birthYear": null,
+      "birthDate": "-",
+      "deathYear": null,
+      "lifeSpan": "doložen 1669–1677",
+      "locality": "Benkov",
+      "houseNumber": "5",
+      "houseId": "benkov_cp5",
+      "housesVisited": [
+        "Benkov čp. 5"
+      ],
+      "yearsObserved": [
+        1677
+      ],
+      "censusCount": 0,
+      "parishCount": 1,
+      "categoryKey": "grunt",
+      "categoryLabel": "Zakladatel sedmigenerační linie",
+      "categoryIcon": "🏡",
+      "categoryBadgeClass": "bg-emerald-100 text-emerald-950 border-emerald-300",
+      "role": "Zakladatel 7 generací rodu Schönů na benkovském statku čp. 5 (1669–1946)",
+      "certainty": "doc",
+      "matchReasons": [
+        "Nejstarší historická osobnost (people.js)"
+      ],
+      "father": "Z benkovského rodu Schönů (Matrika Zábřeh od 1658 / Dubicko 1653)",
+      "mother": "Neznámá",
+      "spouse": "Judith roz. Schintzlová (z rodu benkovského usedlíka Tobiase Schintzela)",
+      "children": [
+        "Georg Schön (*1670, koupil statek Benkov čp. 5 dne 5. 2. 1696 za 175 hřiven)"
+      ],
+      "linkedFamilyLinks": {
+        "fatherId": null,
+        "motherId": null,
+        "spouseId": null,
+        "childIds": []
+      },
+      "linkedCensusIds": [],
+      "parishEvents": [
+        {
+          "id": "mat_30",
+          "type": "Lánový rejstřík (1677)",
+          "recordKind": "land_record",
+          "year": 1677,
+          "date": "1669/1671 & 13. října 1677",
+          "place": "Benkov čp. 5 (Dorf Benke)",
+          "description": "Zápis „Thobiaß Schön“ v oddíle Gärtler mit acker (10 měřic ve 3. třídě, 1 kůň, předchůdce Georg Puchman); zakladatel benkovské větve na čp. 5.",
+          "source": "MZA Brno, fond D 1 – Lánové rejstříky, sign. 141, fol. 79r (sn. 81); gruntovnice Benkov 1617–1879, fol. 210.",
+          "archiveUrl": null,
+          "scanFile": "assets/archives/mza_d1_d2/mza_d1_141_fol79r_benke_1677.jpg",
+          "scanTitle": "Lánový rejstřík (MZA D 1, fol. 79r, 1677) – Benkov (Thobiaß Schön)"
+        }
+      ]
+    },
+    {
+      "id": "p_ilia_zaoralny_1677",
+      "isVerifiedProfile": true,
+      "isHistoricalPreCensus": true,
+      "era": "early_modern",
+      "placeLabel": "Dlouhomilov • čp. 7 (dědičná rychta)",
+      "name": "Ilia Zaoralný, dědičný rychtář",
+      "variantNames": [
+        "Ilia Zaoralný"
+      ],
+      "sex": null,
+      "birthYear": null,
+      "birthDate": "-",
+      "deathYear": null,
+      "lifeSpan": "doložen 1677",
+      "locality": "Dlouhomilov",
+      "houseNumber": "7",
+      "houseId": "cp7",
+      "housesVisited": [
+        "Dlouhomilov čp. 7"
+      ],
+      "yearsObserved": [
+        1677
+      ],
+      "censusCount": 0,
+      "parishCount": 1,
+      "categoryKey": "grunt",
+      "categoryLabel": "Dědičný rychtář / Hospodář",
+      "categoryIcon": "🏛️",
+      "categoryBadgeClass": "bg-emerald-100 text-emerald-950 border-emerald-300",
+      "role": "Dědičný rychtář (Erbrichter) na čp. 7 v Lánovém rejstříku 1677 (90 měřic půdy)",
+      "certainty": "doc",
+      "matchReasons": [
+        "Nejstarší historická osobnost (people.js)"
+      ],
+      "father": "Neznámý",
+      "mother": "Neznámá",
+      "spouse": "Neznámá",
+      "children": [],
+      "linkedFamilyLinks": {
+        "fatherId": null,
+        "motherId": null,
+        "spouseId": null,
+        "childIds": []
+      },
+      "linkedCensusIds": [],
+      "parishEvents": [
+        {
+          "id": "mat_31",
+          "type": "Lánový rejstřík (1677)",
+          "recordKind": "land_record",
+          "year": 1677,
+          "date": "13. října 1677",
+          "place": "Dlouhomilov čp. 7",
+          "description": "Číslo 1 soupisu vsi Lomigsdorf („Erbrichterey“): Ilia Zaoralný (vor Gira Blahařek?), 1 kůň, 30 + 60 = 90 měřic orné půdy.",
+          "source": "MZA Brno, fond D 1 – Lánové rejstříky, sign. 141, fol. 76r (sn. 78).",
+          "archiveUrl": null,
+          "scanFile": "assets/archives/mza_d1_d2/mza_d1_141_fol76r_lomigsdorf_1677.jpg",
+          "scanTitle": "Lánový rejstřík panství Zábřeh (MZA D 1, fol. 76r, 1677) – rychtář Ilia Zaoralný"
+        }
+      ]
+    },
+    {
+      "id": "p_petr_dvorak_1741",
+      "isVerifiedProfile": true,
+      "isHistoricalPreCensus": true,
+      "era": "early_modern",
+      "placeLabel": "Dlouhomilov • čp. 22",
+      "name": "Petr Dvořák (doložka 1741 na čp. 22)",
+      "variantNames": [
+        "Petr Dvořák"
+      ],
+      "sex": "M",
+      "birthYear": null,
+      "birthDate": "-",
+      "deathYear": "po 1755",
+      "lifeSpan": "doložen 1733–1755",
+      "locality": "Dlouhomilov",
+      "houseNumber": "22",
+      "houseId": "cp22",
+      "housesVisited": [
+        "Dlouhomilov čp. 22"
+      ],
+      "yearsObserved": [
+        1741,
+        1755
+      ],
+      "censusCount": 0,
+      "parishCount": 2,
+      "categoryKey": "grunt",
+      "categoryLabel": "Držitel gruntu / Hospodář",
+      "categoryIcon": "🏡",
+      "categoryBadgeClass": "bg-emerald-100 text-emerald-950 border-emerald-300",
+      "role": "Sedlák a zakladatel větve Dvořáků na gruntě čp. 22 (od 30. 3. 1741)",
+      "certainty": "doc",
+      "matchReasons": [
+        "Nejstarší historická osobnost (people.js)"
+      ],
+      "father": "Z dlouhomilovského rodu Dvořáků (věřitel na čp. 22 již 1733–1740)",
+      "mother": "Neznámá",
+      "spouse": "Neznámá",
+      "children": [
+        "Pavel Dvořák st. (nabyvatel čp. 22 r. 1755, choť Barbora roz. Boxanová)",
+        "Václav Dvořák",
+        "František Dvořák"
+      ],
+      "linkedFamilyLinks": {
+        "fatherId": null,
+        "motherId": null,
+        "spouseId": null,
+        "childIds": []
+      },
+      "linkedCensusIds": [],
+      "parishEvents": [
+        {
+          "id": "mat_32",
+          "type": "Gruntovní kniha (1741)",
+          "recordKind": "land_record",
+          "year": 1741,
+          "date": "30. března 1741",
+          "place": "Dlouhomilov čp. 22",
+          "description": "Památná koupě gruntu čp. 22 od Jiříka Boxana za 400 fl. m. za rychtáře Martina Skaličky se svatební dohodou pro Petrových synů a Boxanovu dceru Barboru.",
+          "source": "ZAO Opava – pobočka Olomouc, Gruntovní kniha inv. č. 164, fol. 80–82 (sn. 78–80).",
+          "archiveUrl": null,
+          "scanFile": "assets/archives/gruntovnice/zao_gk_inv164_sn080_cp22_dvorak_1741_dolozka.jpg",
+          "scanTitle": "Gruntovní kniha Dlouhomilov (inv. 164, fol. 82 / sn. 80) – rodinná doložka Petra Dvořáka a Jiříka Boxana (1741)"
+        },
+        {
+          "id": "mat_33",
+          "type": "Gruntovní kniha (1755)",
+          "recordKind": "land_record",
+          "year": 1755,
+          "date": "18. ledna 1755",
+          "place": "Dlouhomilov čp. 22",
+          "description": "Předání gruntu čp. 22 synu Pavlu Dvořákovi st. (choť Barbora roz. Boxanová) za 400 fl. m. s výměnkem pro Petra Dvořáka a zmiňovanými syny Václavem a Františkem.",
+          "source": "ZAO Opava – pobočka Olomouc, Gruntovní kniha inv. č. 164, fol. 84–85 (sn. 82–83) & inv. 207, fol. 273.",
+          "archiveUrl": null,
+          "scanFile": "assets/archives/gruntovnice/zao_gk_inv164_sn082_cp22_pavel_dvorak_1755.jpg",
+          "scanTitle": "Gruntovní kniha Dlouhomilov (inv. 164, sn. 82) – převod na Pavla Dvořáka (1755)"
+        }
+      ]
+    },
+    {
+      "id": "p_florian_merta_1752",
+      "isVerifiedProfile": true,
+      "isHistoricalPreCensus": true,
+      "era": "early_modern",
+      "placeLabel": "Dlouhomilov • čp. 7 (dědičná rychta)",
+      "name": "Florián Merta, dědičný rychtář",
+      "variantNames": [
+        "Florián Merta"
+      ],
+      "sex": "M",
+      "birthYear": null,
+      "birthDate": "-",
+      "deathYear": null,
+      "lifeSpan": "doložen 1752–1789",
+      "locality": "Dlouhomilov",
+      "houseNumber": "7",
+      "houseId": "cp7",
+      "housesVisited": [
+        "Dlouhomilov čp. 7"
+      ],
+      "yearsObserved": [
+        1752
+      ],
+      "censusCount": 0,
+      "parishCount": 1,
+      "categoryKey": "grunt",
+      "categoryLabel": "Dědičný rychtář / Zakladatel linie",
+      "categoryIcon": "🏛️",
+      "categoryBadgeClass": "bg-emerald-100 text-emerald-950 border-emerald-300",
+      "role": "Dědičný rychtář na čp. 7, zakladatel dlouhomilovské éry rodu Mertů (1752)",
+      "certainty": "doc",
+      "matchReasons": [
+        "Nejstarší historická osobnost (people.js)"
+      ],
+      "father": "Z rodu Mertů (Jan Merta na rychtě r. 1706)",
+      "mother": "Neznámá",
+      "spouse": "Neznámá",
+      "children": [
+        "Barbara Mertinová (provd. 12. 2. 1787 na rychtě čp. 7 za Josepha Schuberta)"
+      ],
+      "linkedFamilyLinks": {
+        "fatherId": null,
+        "motherId": null,
+        "spouseId": null,
+        "childIds": []
+      },
+      "linkedCensusIds": [],
+      "parishEvents": [
+        {
+          "id": "mat_34",
+          "type": "Gruntovní kniha (1752)",
+          "recordKind": "land_record",
+          "year": 1752,
+          "date": "1. listopadu 1752 (splátky 1769–1789)",
+          "place": "Dlouhomilov čp. 7",
+          "description": "„Kup Floriana Merta“ — koupě dědičné rychty po † Martinu Skaličkovi za 750 zl. m. s výslovným odkazem na starou gruntovní knihu pod č. 1 („w starey Grůntownij Knige sub Nro 1“).",
+          "source": "ZAO Opava – pobočka Olomouc, fond Velkostatek Zábřeh (NAD 1549), Gruntovní kniha inv. č. 207, fol. 4 (sn. 4).",
+          "archiveUrl": null,
+          "scanFile": "assets/archives/gruntovnice/zao_gk_inv207_sn004_cp7_merta_1752.jpg",
+          "scanTitle": "Pozemková kniha Dlouhomilov (inv. 207, fol. 4 / sn. 4) – Kup Floriána Merty na rychtě čp. 7 (1752)"
+        }
+      ]
+    },
+    {
+      "id": "p_franz_schubert_1785",
+      "isVerifiedProfile": true,
+      "isHistoricalPreCensus": true,
+      "era": "early_modern",
+      "placeLabel": "Dlouhomilov • kostel & lokálie (1785–1787)",
+      "name": "P. Franz Schubert, první lokalista",
+      "variantNames": [
+        "P. Franz Schubert"
+      ],
+      "sex": "M",
+      "birthYear": null,
+      "birthDate": "-",
+      "deathYear": null,
+      "lifeSpan": "působil 1785–1787+",
+      "locality": "Dlouhomilov",
+      "houseNumber": "1",
+      "houseId": "cp1",
+      "housesVisited": [
+        "Dlouhomilov čp. 1"
+      ],
+      "yearsObserved": [
+        1786
+      ],
+      "censusCount": 0,
+      "parishCount": 1,
+      "categoryKey": "vzdelanec",
+      "categoryLabel": "Vzdělanec / Správa / Duchovní",
+      "categoryIcon": "🎓",
+      "categoryBadgeClass": "bg-indigo-100 text-indigo-950 border-indigo-300",
+      "role": "První stálý duchovní správce (lokalista) v Dlouhomilově a zakladatel matrik Zá II",
+      "certainty": "doc",
+      "matchReasons": [
+        "Nejstarší historická osobnost (people.js)"
+      ],
+      "father": "Neznámý",
+      "mother": "Neznámá",
+      "spouse": "Celibát (římskokatolický kněz); bratr Joseph Schubert oddán r. 1787 na rychtě čp. 7",
+      "children": [
+        "Marie Soklová roz. Macková (*1853)",
+        "Terezie Geclová roz. Minářová (*1873)"
+      ],
+      "linkedFamilyLinks": {
+        "fatherId": null,
+        "motherId": null,
+        "spouseId": null,
+        "childIds": [
+          "cl_0529",
+          "cl_1492"
+        ]
+      },
+      "linkedCensusIds": [],
+      "parishEvents": [
+        {
+          "id": "mat_35",
+          "type": "Farní správa (1786)",
+          "recordKind": "land_record",
+          "year": 1786,
+          "date": "leden 1786 – 1787+",
+          "place": "Dlouhomilov (farnost Zá II)",
+          "description": "Založení a vedení první samostatné oddací knihy nové lokálie („Trauungs-Buch von Lomigsdorff 1786–1787“, Zá II 4, pag. 1) včetně přípisu o sňatku vlastního bratra Josepha Schuberta na rychtě čp. 7 („frater meus germanus... a me copulatus“).",
+          "source": "ZAO Opava – pobočka Olomouc, Sbírka matrik, farnost Dlouhomilov, sign. Zá II 4 (inv. č. 8362), sn. 2, pag. 1.",
+          "archiveUrl": "https://digi.archives.cz/da/permalink?xid=be979dd6-f13c-102f-8255-0050568c0263",
+          "scanFile": "assets/archives/zao_matriky_pred1786/zao_dlouhomilov_zaII4_p1_1786_1787_snatky.jpg",
+          "scanTitle": "Dlouhomilov Zá II 4 (pag. 1, 1786–1787) – první zápisy lokalisty P. Franze Schuberta"
+        }
+      ]
     }
   ],
   "candidateSuggestions": [
     {
-      "id": "sug_207",
+      "id": "sug_206",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 76,
@@ -84872,7 +90527,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_303",
+      "id": "sug_301",
       "relationType": "candidate_marriage",
       "badgeLabel": "💍 Pravděpodobný sňatek (prob)",
       "score": 76,
@@ -84887,7 +90542,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_385",
+      "id": "sug_383",
       "relationType": "candidate_marriage",
       "badgeLabel": "💍 Pravděpodobný sňatek (prob)",
       "score": 76,
@@ -84902,7 +90557,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_433",
+      "id": "sug_431",
       "relationType": "candidate_marriage",
       "badgeLabel": "💍 Pravděpodobný sňatek (prob)",
       "score": 76,
@@ -84917,7 +90572,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_474",
+      "id": "sug_472",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 76,
@@ -84933,7 +90588,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_675",
+      "id": "sug_673",
       "relationType": "candidate_marriage",
       "badgeLabel": "💍 Pravděpodobný sňatek (prob)",
       "score": 76,
@@ -84948,7 +90603,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_688",
+      "id": "sug_686",
       "relationType": "candidate_marriage",
       "badgeLabel": "💍 Pravděpodobný sňatek (prob)",
       "score": 76,
@@ -84963,7 +90618,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_690",
+      "id": "sug_688",
       "relationType": "candidate_marriage",
       "badgeLabel": "💍 Pravděpodobný sňatek (prob)",
       "score": 76,
@@ -84978,7 +90633,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_691",
+      "id": "sug_689",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 76,
@@ -84994,7 +90649,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_711",
+      "id": "sug_709",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 76,
@@ -85010,7 +90665,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_736",
+      "id": "sug_734",
       "relationType": "candidate_marriage",
       "badgeLabel": "💍 Pravděpodobný sňatek (prob)",
       "score": 76,
@@ -85025,7 +90680,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_766",
+      "id": "sug_764",
       "relationType": "candidate_marriage",
       "badgeLabel": "💍 Pravděpodobný sňatek (prob)",
       "score": 76,
@@ -85040,7 +90695,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_768",
+      "id": "sug_766",
       "relationType": "candidate_marriage",
       "badgeLabel": "💍 Pravděpodobný sňatek (prob)",
       "score": 76,
@@ -85055,7 +90710,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_809",
+      "id": "sug_807",
       "relationType": "candidate_marriage",
       "badgeLabel": "💍 Pravděpodobný sňatek (prob)",
       "score": 76,
@@ -85070,7 +90725,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_887",
+      "id": "sug_885",
       "relationType": "candidate_marriage",
       "badgeLabel": "💍 Pravděpodobný sňatek (prob)",
       "score": 76,
@@ -85085,7 +90740,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_889",
+      "id": "sug_887",
       "relationType": "candidate_marriage",
       "badgeLabel": "💍 Pravděpodobný sňatek (prob)",
       "score": 76,
@@ -85100,7 +90755,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_891",
+      "id": "sug_889",
       "relationType": "candidate_marriage",
       "badgeLabel": "💍 Pravděpodobný sňatek (prob)",
       "score": 76,
@@ -85115,7 +90770,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1039",
+      "id": "sug_1037",
       "relationType": "candidate_merge",
       "badgeLabel": "⭐ Hraniční shoda (prob)",
       "score": 76,
@@ -85130,7 +90785,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1107",
+      "id": "sug_1105",
       "relationType": "candidate_merge",
       "badgeLabel": "⭐ Hraniční shoda (prob)",
       "score": 76,
@@ -85145,7 +90800,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1119",
+      "id": "sug_1117",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 76,
@@ -85161,7 +90816,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1137",
+      "id": "sug_1135",
       "relationType": "candidate_marriage",
       "badgeLabel": "💍 Pravděpodobný sňatek (prob)",
       "score": 76,
@@ -85176,7 +90831,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1141",
+      "id": "sug_1139",
       "relationType": "candidate_marriage",
       "badgeLabel": "💍 Pravděpodobný sňatek (prob)",
       "score": 76,
@@ -85191,7 +90846,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1162",
+      "id": "sug_1160",
       "relationType": "candidate_marriage",
       "badgeLabel": "💍 Pravděpodobný sňatek (prob)",
       "score": 76,
@@ -85206,7 +90861,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1186",
+      "id": "sug_1184",
       "relationType": "candidate_marriage",
       "badgeLabel": "💍 Pravděpodobný sňatek (prob)",
       "score": 76,
@@ -85221,7 +90876,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1190",
+      "id": "sug_1188",
       "relationType": "candidate_marriage",
       "badgeLabel": "💍 Pravděpodobný sňatek (prob)",
       "score": 76,
@@ -85236,7 +90891,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1193",
+      "id": "sug_1191",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 76,
@@ -85252,7 +90907,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1231",
+      "id": "sug_1229",
       "relationType": "candidate_marriage",
       "badgeLabel": "💍 Pravděpodobný sňatek (prob)",
       "score": 76,
@@ -85266,7 +90921,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1236",
+      "id": "sug_1234",
       "relationType": "candidate_marriage",
       "badgeLabel": "💍 Pravděpodobný sňatek (prob)",
       "score": 76,
@@ -85281,7 +90936,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1237",
+      "id": "sug_1235",
       "relationType": "candidate_marriage",
       "badgeLabel": "💍 Pravděpodobný sňatek (prob)",
       "score": 76,
@@ -85296,7 +90951,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1239",
+      "id": "sug_1237",
       "relationType": "candidate_marriage",
       "badgeLabel": "💍 Pravděpodobný sňatek (prob)",
       "score": 76,
@@ -85311,7 +90966,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1290",
+      "id": "sug_1288",
       "relationType": "candidate_marriage",
       "badgeLabel": "💍 Pravděpodobný sňatek (prob)",
       "score": 76,
@@ -85326,7 +90981,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1294",
+      "id": "sug_1292",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 76,
@@ -85342,7 +90997,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1295",
+      "id": "sug_1293",
       "relationType": "candidate_marriage",
       "badgeLabel": "💍 Pravděpodobný sňatek (prob)",
       "score": 76,
@@ -85357,7 +91012,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1324",
+      "id": "sug_1322",
       "relationType": "candidate_marriage",
       "badgeLabel": "💍 Pravděpodobný sňatek (prob)",
       "score": 76,
@@ -85371,7 +91026,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1327",
+      "id": "sug_1325",
       "relationType": "candidate_marriage",
       "badgeLabel": "💍 Pravděpodobný sňatek (prob)",
       "score": 76,
@@ -85385,7 +91040,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1334",
+      "id": "sug_1332",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 76,
@@ -85401,7 +91056,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1346",
+      "id": "sug_1344",
       "relationType": "candidate_marriage",
       "badgeLabel": "💍 Pravděpodobný sňatek (prob)",
       "score": 76,
@@ -85416,7 +91071,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1355",
+      "id": "sug_1353",
       "relationType": "candidate_marriage",
       "badgeLabel": "💍 Pravděpodobný sňatek (prob)",
       "score": 76,
@@ -85431,7 +91086,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1363",
+      "id": "sug_1361",
       "relationType": "candidate_marriage",
       "badgeLabel": "💍 Pravděpodobný sňatek (prob)",
       "score": 76,
@@ -85446,7 +91101,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1370",
+      "id": "sug_1368",
       "relationType": "candidate_marriage",
       "badgeLabel": "💍 Pravděpodobný sňatek (prob)",
       "score": 76,
@@ -85461,7 +91116,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1371",
+      "id": "sug_1369",
       "relationType": "candidate_marriage",
       "badgeLabel": "💍 Pravděpodobný sňatek (prob)",
       "score": 76,
@@ -85476,7 +91131,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1373",
+      "id": "sug_1371",
       "relationType": "candidate_marriage",
       "badgeLabel": "💍 Pravděpodobný sňatek (prob)",
       "score": 76,
@@ -85491,7 +91146,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1519",
+      "id": "sug_1517",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 76,
@@ -85507,7 +91162,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1543",
+      "id": "sug_1541",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 76,
@@ -85523,7 +91178,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1584",
+      "id": "sug_1582",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 76,
@@ -85539,7 +91194,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1596",
+      "id": "sug_1594",
       "relationType": "candidate_merge",
       "badgeLabel": "⭐ Hraniční shoda (prob)",
       "score": 76,
@@ -85554,7 +91209,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1636",
+      "id": "sug_1634",
       "relationType": "candidate_marriage",
       "badgeLabel": "💍 Pravděpodobný sňatek (prob)",
       "score": 76,
@@ -85569,7 +91224,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1637",
+      "id": "sug_1635",
       "relationType": "candidate_marriage",
       "badgeLabel": "💍 Pravděpodobný sňatek (prob)",
       "score": 76,
@@ -85584,7 +91239,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1638",
+      "id": "sug_1636",
       "relationType": "candidate_marriage",
       "badgeLabel": "💍 Pravděpodobný sňatek (prob)",
       "score": 76,
@@ -85599,7 +91254,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1647",
+      "id": "sug_1645",
       "relationType": "candidate_marriage",
       "badgeLabel": "💍 Pravděpodobný sňatek (prob)",
       "score": 76,
@@ -85614,7 +91269,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1816",
+      "id": "sug_1814",
       "relationType": "candidate_merge",
       "badgeLabel": "⭐ Hraniční shoda (prob)",
       "score": 76,
@@ -85629,7 +91284,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1844",
+      "id": "sug_1842",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 76,
@@ -85645,7 +91300,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1889",
+      "id": "sug_1885",
       "relationType": "candidate_marriage",
       "badgeLabel": "💍 Pravděpodobný sňatek (prob)",
       "score": 76,
@@ -85660,7 +91315,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1895",
+      "id": "sug_1891",
       "relationType": "candidate_marriage",
       "badgeLabel": "💍 Pravděpodobný sňatek (prob)",
       "score": 76,
@@ -85675,7 +91330,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1898",
+      "id": "sug_1894",
       "relationType": "candidate_marriage",
       "badgeLabel": "💍 Pravděpodobný sňatek (prob)",
       "score": 76,
@@ -85690,7 +91345,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1916",
+      "id": "sug_1912",
       "relationType": "candidate_marriage",
       "badgeLabel": "💍 Pravděpodobný sňatek (prob)",
       "score": 76,
@@ -85705,7 +91360,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1944",
+      "id": "sug_1940",
       "relationType": "candidate_marriage",
       "badgeLabel": "💍 Pravděpodobný sňatek (prob)",
       "score": 76,
@@ -85720,7 +91375,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1958",
+      "id": "sug_1948",
       "relationType": "candidate_marriage",
       "badgeLabel": "💍 Pravděpodobný sňatek (prob)",
       "score": 76,
@@ -85735,7 +91390,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1988",
+      "id": "sug_1978",
       "relationType": "candidate_merge",
       "badgeLabel": "⭐ Hraniční shoda (prob)",
       "score": 76,
@@ -85750,7 +91405,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_106",
+      "id": "sug_105",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 74,
@@ -85766,7 +91421,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_132",
+      "id": "sug_131",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 74,
@@ -85782,7 +91437,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_195",
+      "id": "sug_194",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 74,
@@ -85798,7 +91453,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_199",
+      "id": "sug_198",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 74,
@@ -85814,7 +91469,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_205",
+      "id": "sug_204",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 74,
@@ -85830,7 +91485,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_512",
+      "id": "sug_510",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 74,
@@ -85846,7 +91501,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_710",
+      "id": "sug_708",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 74,
@@ -85862,7 +91517,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_852",
+      "id": "sug_850",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 74,
@@ -85878,7 +91533,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_989",
+      "id": "sug_987",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 74,
@@ -85894,7 +91549,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1023",
+      "id": "sug_1021",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 74,
@@ -85910,7 +91565,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1061",
+      "id": "sug_1059",
       "relationType": "candidate_merge",
       "badgeLabel": "⭐ Hraniční shoda (prob)",
       "score": 74,
@@ -85927,7 +91582,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1144",
+      "id": "sug_1142",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 74,
@@ -85943,7 +91598,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1153",
+      "id": "sug_1151",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 74,
@@ -85959,7 +91614,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1232",
+      "id": "sug_1230",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 74,
@@ -85975,7 +91630,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1240",
+      "id": "sug_1238",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 74,
@@ -85991,7 +91646,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1245",
+      "id": "sug_1243",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 74,
@@ -86007,7 +91662,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1296",
+      "id": "sug_1294",
       "relationType": "candidate_merge",
       "badgeLabel": "⭐ Hraniční shoda (prob)",
       "score": 74,
@@ -86024,7 +91679,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1368",
+      "id": "sug_1366",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 74,
@@ -86040,7 +91695,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1380",
+      "id": "sug_1378",
       "relationType": "candidate_merge",
       "badgeLabel": "⭐ Hraniční shoda (prob)",
       "score": 74,
@@ -86057,7 +91712,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1484",
+      "id": "sug_1482",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 74,
@@ -86073,7 +91728,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1531",
+      "id": "sug_1529",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 74,
@@ -86089,7 +91744,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1557",
+      "id": "sug_1555",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 74,
@@ -86105,7 +91760,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1558",
+      "id": "sug_1556",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 74,
@@ -86121,7 +91776,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1563",
+      "id": "sug_1561",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 74,
@@ -86137,7 +91792,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1566",
+      "id": "sug_1564",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 74,
@@ -86153,7 +91808,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1617",
+      "id": "sug_1615",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 74,
@@ -86169,7 +91824,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1618",
+      "id": "sug_1616",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 74,
@@ -86185,7 +91840,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1625",
+      "id": "sug_1623",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 74,
@@ -86201,7 +91856,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1642",
+      "id": "sug_1640",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 74,
@@ -86217,7 +91872,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1676",
+      "id": "sug_1674",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 74,
@@ -86233,7 +91888,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1688",
+      "id": "sug_1686",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 74,
@@ -86249,7 +91904,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1693",
+      "id": "sug_1691",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 74,
@@ -86265,7 +91920,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1738",
+      "id": "sug_1736",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 74,
@@ -86281,7 +91936,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1796",
+      "id": "sug_1794",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 74,
@@ -86297,7 +91952,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1809",
+      "id": "sug_1807",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 74,
@@ -86313,7 +91968,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1862",
+      "id": "sug_1858",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 74,
@@ -86329,7 +91984,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1926",
+      "id": "sug_1922",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 74,
@@ -86345,7 +92000,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1973",
+      "id": "sug_1963",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 74,
@@ -86361,7 +92016,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1983",
+      "id": "sug_1973",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 74,
@@ -86377,7 +92032,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_825",
+      "id": "sug_823",
       "relationType": "candidate_merge",
       "badgeLabel": "⭐ Hraniční shoda (prob)",
       "score": 72,
@@ -86394,7 +92049,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1048",
+      "id": "sug_1046",
       "relationType": "candidate_merge",
       "badgeLabel": "⭐ Hraniční shoda (prob)",
       "score": 72,
@@ -86411,7 +92066,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1472",
+      "id": "sug_1470",
       "relationType": "candidate_merge",
       "badgeLabel": "⭐ Hraniční shoda (prob)",
       "score": 72,
@@ -86428,7 +92083,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1593",
+      "id": "sug_1591",
       "relationType": "candidate_merge",
       "badgeLabel": "⭐ Hraniční shoda (prob)",
       "score": 72,
@@ -86445,7 +92100,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1631",
+      "id": "sug_1629",
       "relationType": "candidate_merge",
       "badgeLabel": "⭐ Hraniční shoda (prob)",
       "score": 72,
@@ -86462,7 +92117,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1821",
+      "id": "sug_1819",
       "relationType": "candidate_merge",
       "badgeLabel": "⭐ Hraniční shoda (prob)",
       "score": 72,
@@ -86479,7 +92134,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_196",
+      "id": "sug_195",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 70,
@@ -86493,7 +92148,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_208",
+      "id": "sug_207",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 70,
@@ -86509,7 +92164,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_237",
+      "id": "sug_236",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 70,
@@ -86523,7 +92178,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_345",
+      "id": "sug_343",
       "relationType": "candidate_merge",
       "badgeLabel": "⭐ Hraniční shoda (prob)",
       "score": 70,
@@ -86538,7 +92193,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_412",
+      "id": "sug_410",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 70,
@@ -86554,7 +92209,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_465",
+      "id": "sug_463",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 70,
@@ -86568,7 +92223,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_645",
+      "id": "sug_643",
       "relationType": "candidate_merge",
       "badgeLabel": "⭐ Hraniční shoda (prob)",
       "score": 70,
@@ -86583,7 +92238,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_733",
+      "id": "sug_731",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 70,
@@ -86597,7 +92252,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_823",
+      "id": "sug_821",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 70,
@@ -86611,7 +92266,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1154",
+      "id": "sug_1152",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 70,
@@ -86625,7 +92280,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1158",
+      "id": "sug_1156",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 70,
@@ -86639,7 +92294,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1367",
+      "id": "sug_1365",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 70,
@@ -86653,7 +92308,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1404",
+      "id": "sug_1402",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 70,
@@ -86667,7 +92322,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1456",
+      "id": "sug_1454",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 70,
@@ -86683,7 +92338,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1485",
+      "id": "sug_1483",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 70,
@@ -86697,7 +92352,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1515",
+      "id": "sug_1513",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 70,
@@ -86711,7 +92366,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1621",
+      "id": "sug_1619",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 70,
@@ -86725,7 +92380,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1622",
+      "id": "sug_1620",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 70,
@@ -86739,7 +92394,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1634",
+      "id": "sug_1632",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 70,
@@ -86753,7 +92408,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1681",
+      "id": "sug_1679",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 70,
@@ -86767,7 +92422,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1683",
+      "id": "sug_1681",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 70,
@@ -86781,7 +92436,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1902",
+      "id": "sug_1898",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 70,
@@ -86795,7 +92450,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1906",
+      "id": "sug_1902",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 70,
@@ -86809,7 +92464,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1908",
+      "id": "sug_1904",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 70,
@@ -86823,7 +92478,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1943",
+      "id": "sug_1939",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 70,
@@ -86839,7 +92494,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_217",
+      "id": "sug_216",
       "relationType": "candidate_merge",
       "badgeLabel": "⭐ Hraniční shoda (prob)",
       "score": 68,
@@ -86855,7 +92510,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_227",
+      "id": "sug_226",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 68,
@@ -86871,7 +92526,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_398",
+      "id": "sug_396",
       "relationType": "candidate_marriage",
       "badgeLabel": "💍 Pravděpodobný sňatek (prob)",
       "score": 68,
@@ -86885,7 +92540,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_438",
+      "id": "sug_436",
       "relationType": "candidate_marriage",
       "badgeLabel": "💍 Pravděpodobný sňatek (prob)",
       "score": 68,
@@ -86899,7 +92554,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_449",
+      "id": "sug_447",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 68,
@@ -86915,7 +92570,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_506",
+      "id": "sug_504",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 68,
@@ -86931,7 +92586,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_804",
+      "id": "sug_802",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 68,
@@ -86946,7 +92601,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_966",
+      "id": "sug_964",
       "relationType": "candidate_merge",
       "badgeLabel": "⭐ Hraniční shoda (prob)",
       "score": 68,
@@ -86962,7 +92617,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_978",
+      "id": "sug_976",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 68,
@@ -86978,7 +92633,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1047",
+      "id": "sug_1045",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 68,
@@ -86994,7 +92649,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1095",
+      "id": "sug_1093",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 68,
@@ -87009,7 +92664,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1133",
+      "id": "sug_1131",
       "relationType": "candidate_marriage",
       "badgeLabel": "💍 Pravděpodobný sňatek (prob)",
       "score": 68,
@@ -87023,7 +92678,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1136",
+      "id": "sug_1134",
       "relationType": "candidate_marriage",
       "badgeLabel": "💍 Pravděpodobný sňatek (prob)",
       "score": 68,
@@ -87037,7 +92692,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1140",
+      "id": "sug_1138",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 68,
@@ -87052,7 +92707,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1155",
+      "id": "sug_1153",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 68,
@@ -87068,7 +92723,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1177",
+      "id": "sug_1175",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 68,
@@ -87084,7 +92739,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1219",
+      "id": "sug_1217",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 68,
@@ -87100,7 +92755,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1312",
+      "id": "sug_1310",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 68,
@@ -87115,7 +92770,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1351",
+      "id": "sug_1349",
       "relationType": "candidate_marriage",
       "badgeLabel": "💍 Pravděpodobný sňatek (prob)",
       "score": 68,
@@ -87129,7 +92784,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1433",
+      "id": "sug_1431",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 68,
@@ -87144,7 +92799,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1469",
+      "id": "sug_1467",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 68,
@@ -87160,7 +92815,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1571",
+      "id": "sug_1569",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 68,
@@ -87176,7 +92831,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1714",
+      "id": "sug_1712",
       "relationType": "candidate_merge",
       "badgeLabel": "⭐ Hraniční shoda (prob)",
       "score": 68,
@@ -87192,7 +92847,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1808",
+      "id": "sug_1806",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 68,
@@ -87208,7 +92863,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1918",
+      "id": "sug_1914",
       "relationType": "candidate_marriage",
       "badgeLabel": "💍 Pravděpodobný sňatek (prob)",
       "score": 68,
@@ -87222,7 +92877,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1992",
+      "id": "sug_1982",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 68,
@@ -87238,7 +92893,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1994",
+      "id": "sug_1984",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 68,
@@ -87254,7 +92909,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_51",
+      "id": "sug_50",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 66,
@@ -87269,7 +92924,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_105",
+      "id": "sug_104",
       "relationType": "candidate_merge",
       "badgeLabel": "⭐ Hraniční shoda (prob)",
       "score": 66,
@@ -87285,7 +92940,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_271",
+      "id": "sug_269",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 66,
@@ -87300,7 +92955,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_905",
+      "id": "sug_903",
       "relationType": "candidate_merge",
       "badgeLabel": "⭐ Hraniční shoda (prob)",
       "score": 66,
@@ -87316,7 +92971,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_986",
+      "id": "sug_984",
       "relationType": "candidate_merge",
       "badgeLabel": "⭐ Hraniční shoda (prob)",
       "score": 66,
@@ -87332,7 +92987,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_997",
+      "id": "sug_995",
       "relationType": "candidate_merge",
       "badgeLabel": "⭐ Hraniční shoda (prob)",
       "score": 66,
@@ -87348,7 +93003,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1007",
+      "id": "sug_1005",
       "relationType": "candidate_merge",
       "badgeLabel": "⭐ Hraniční shoda (prob)",
       "score": 66,
@@ -87364,7 +93019,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1194",
+      "id": "sug_1192",
       "relationType": "candidate_merge",
       "badgeLabel": "⭐ Hraniční shoda (prob)",
       "score": 66,
@@ -87379,7 +93034,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1207",
+      "id": "sug_1205",
       "relationType": "candidate_merge",
       "badgeLabel": "⭐ Hraniční shoda (prob)",
       "score": 66,
@@ -87394,7 +93049,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1242",
+      "id": "sug_1240",
       "relationType": "candidate_merge",
       "badgeLabel": "⭐ Hraniční shoda (prob)",
       "score": 66,
@@ -87410,7 +93065,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1268",
+      "id": "sug_1266",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 66,
@@ -87425,7 +93080,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1269",
+      "id": "sug_1267",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 66,
@@ -87440,7 +93095,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1282",
+      "id": "sug_1280",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 66,
@@ -87455,7 +93110,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1326",
+      "id": "sug_1324",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 66,
@@ -87470,7 +93125,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1415",
+      "id": "sug_1413",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 66,
@@ -87485,7 +93140,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1741",
+      "id": "sug_1739",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 66,
@@ -87500,7 +93155,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1842",
+      "id": "sug_1840",
       "relationType": "candidate_merge",
       "badgeLabel": "⭐ Hraniční shoda (prob)",
       "score": 66,
@@ -87516,7 +93171,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_687",
+      "id": "sug_685",
       "relationType": "candidate_merge",
       "badgeLabel": "⭐ Hraniční shoda (prob)",
       "score": 64,
@@ -87532,7 +93187,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_798",
+      "id": "sug_796",
       "relationType": "candidate_merge",
       "badgeLabel": "⭐ Hraniční shoda (prob)",
       "score": 64,
@@ -87548,7 +93203,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1183",
+      "id": "sug_1181",
       "relationType": "candidate_merge",
       "badgeLabel": "⭐ Hraniční shoda (prob)",
       "score": 64,
@@ -87563,7 +93218,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1559",
+      "id": "sug_1557",
       "relationType": "candidate_merge",
       "badgeLabel": "⭐ Hraniční shoda (prob)",
       "score": 64,
@@ -87579,7 +93234,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1565",
+      "id": "sug_1563",
       "relationType": "candidate_merge",
       "badgeLabel": "⭐ Hraniční shoda (prob)",
       "score": 64,
@@ -87595,7 +93250,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1695",
+      "id": "sug_1693",
       "relationType": "candidate_merge",
       "badgeLabel": "⭐ Hraniční shoda (prob)",
       "score": 64,
@@ -87610,7 +93265,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_116",
+      "id": "sug_115",
       "relationType": "candidate_merge",
       "badgeLabel": "⭐ Hraniční shoda (prob)",
       "score": 62,
@@ -87626,7 +93281,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_184",
+      "id": "sug_183",
       "relationType": "candidate_merge",
       "badgeLabel": "⭐ Hraniční shoda (prob)",
       "score": 62,
@@ -87642,7 +93297,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_468",
+      "id": "sug_466",
       "relationType": "candidate_merge",
       "badgeLabel": "⭐ Hraniční shoda (prob)",
       "score": 62,
@@ -87658,7 +93313,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_676",
+      "id": "sug_674",
       "relationType": "candidate_merge",
       "badgeLabel": "⭐ Hraniční shoda (prob)",
       "score": 62,
@@ -87674,7 +93329,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_979",
+      "id": "sug_977",
       "relationType": "candidate_merge",
       "badgeLabel": "⭐ Hraniční shoda (prob)",
       "score": 62,
@@ -87690,7 +93345,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1376",
+      "id": "sug_1374",
       "relationType": "candidate_merge",
       "badgeLabel": "⭐ Hraniční shoda (prob)",
       "score": 62,
@@ -87706,7 +93361,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1670",
+      "id": "sug_1668",
       "relationType": "candidate_merge",
       "badgeLabel": "⭐ Hraniční shoda (prob)",
       "score": 62,
@@ -87722,7 +93377,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1810",
+      "id": "sug_1808",
       "relationType": "candidate_merge",
       "badgeLabel": "⭐ Hraniční shoda (prob)",
       "score": 62,
@@ -87738,7 +93393,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1813",
+      "id": "sug_1811",
       "relationType": "candidate_merge",
       "badgeLabel": "⭐ Hraniční shoda (prob)",
       "score": 62,
@@ -87754,7 +93409,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1815",
+      "id": "sug_1813",
       "relationType": "candidate_merge",
       "badgeLabel": "⭐ Hraniční shoda (prob)",
       "score": 62,
@@ -87770,7 +93425,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1885",
+      "id": "sug_1881",
       "relationType": "candidate_merge",
       "badgeLabel": "⭐ Hraniční shoda (prob)",
       "score": 62,
@@ -87786,7 +93441,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1921",
+      "id": "sug_1917",
       "relationType": "candidate_merge",
       "badgeLabel": "⭐ Hraniční shoda (prob)",
       "score": 62,
@@ -87802,7 +93457,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_122",
+      "id": "sug_121",
       "relationType": "candidate_merge",
       "badgeLabel": "⭐ Hraniční shoda (prob)",
       "score": 60,
@@ -87817,7 +93472,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_238",
+      "id": "sug_237",
       "relationType": "candidate_merge",
       "badgeLabel": "⭐ Hraniční shoda (prob)",
       "score": 60,
@@ -87831,7 +93486,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_489",
+      "id": "sug_487",
       "relationType": "candidate_merge",
       "badgeLabel": "⭐ Hraniční shoda (prob)",
       "score": 60,
@@ -87845,7 +93500,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_491",
+      "id": "sug_489",
       "relationType": "candidate_merge",
       "badgeLabel": "⭐ Hraniční shoda (prob)",
       "score": 60,
@@ -87859,7 +93514,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_492",
+      "id": "sug_490",
       "relationType": "candidate_merge",
       "badgeLabel": "⭐ Hraniční shoda (prob)",
       "score": 60,
@@ -87873,7 +93528,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_847",
+      "id": "sug_845",
       "relationType": "candidate_merge",
       "badgeLabel": "⭐ Hraniční shoda (prob)",
       "score": 60,
@@ -87887,7 +93542,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1188",
+      "id": "sug_1186",
       "relationType": "candidate_merge",
       "badgeLabel": "⭐ Hraniční shoda (prob)",
       "score": 60,
@@ -87901,7 +93556,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1967",
+      "id": "sug_1957",
       "relationType": "candidate_merge",
       "badgeLabel": "⭐ Hraniční shoda (prob)",
       "score": 60,

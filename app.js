@@ -14,6 +14,7 @@ let currentArchiveDoc = null;
 let selectedCensusYear = 1921;
 let currentHeritageFilter = "all";
 let currentPeopleFilter = "all";
+let currentPeopleEraFilter = "all"; // "all" | "medieval" | "early_modern" | "census"
 let currentScanZoom = 1.0;
 let currentHistoricalLayerKey = "cadastre1834";
 let currentLmsSettlementFilter = "all";
@@ -237,15 +238,28 @@ function isMedelskeRegistryRecord(r) {
 
 // Pomocná funkce pro jednotné formátování označení domu (Dlouhomilov čp. X vs. Medelské čp. X)
 function formatHouseLabel(houseId, houseNumber) {
+  const hasNum = houseNumber !== undefined && houseNumber !== null && String(houseNumber).trim() !== "" && String(houseNumber).trim() !== "-";
   if (houseId && String(houseId).startsWith("medelske_cp")) {
-    const num = houseNumber || String(houseId).replace("medelske_cp", "");
+    const num = hasNum ? houseNumber : String(houseId).replace("medelske_cp", "");
     return window.currentLang === "de" ? `Dreihofen (Medelské) Nr. ${num}` : window.currentLang === "en" ? `Medelské No. ${num}` : `Medelské čp. ${num}`;
   }
   if (houseId && String(houseId).startsWith("benkov_cp")) {
-    const num = houseNumber || String(houseId).replace("benkov_cp", "");
+    const num = hasNum ? houseNumber : String(houseId).replace("benkov_cp", "");
     return window.currentLang === "de" ? `Benke (Benkov) Nr. ${num}` : window.currentLang === "en" ? `Benkov No. ${num}` : `Benkov čp. ${num}`;
   }
+  if (!hasNum) {
+    return window.currentLang === "de" ? "Lomigsdorf (Dlouhomilov)" : "Dlouhomilov";
+  }
   return window.currentLang === "de" ? `Nr. ${houseNumber}` : window.currentLang === "en" ? `No. ${houseNumber}` : `čp. ${houseNumber}`;
+}
+
+// Bezpečný štítek místa pro osobu (zohledňuje historické osobnosti bez moderního čp.)
+function formatPersonPlaceBadge(person) {
+  if (!person) return "Dlouhomilov";
+  if (person.placeLabel) return person.placeLabel;
+  const hasNum = person.houseNumber !== undefined && person.houseNumber !== null && String(person.houseNumber).trim() !== "" && String(person.houseNumber).trim() !== "-";
+  if (hasNum) return formatHouseLabel(person.houseId, person.houseNumber);
+  return person.locality || "Dlouhomilov";
 }
 
 // Přepínání rozbalovacího mobilního menu v hlavičce
@@ -366,6 +380,16 @@ function updateDynamicCounters() {
   if (typeof peopleData !== "undefined") {
     const cardsLabel = document.getElementById("view-mode-cards-label");
     if (cardsLabel) cardsLabel.textContent = `Biografické profily (${peopleData.length})`;
+    const eraAllEl = document.getElementById("era-count-all");
+    if (eraAllEl) eraAllEl.textContent = peopleData.length;
+    const eraMedEl = document.getElementById("era-count-medieval");
+    if (eraMedEl) eraMedEl.textContent = peopleData.filter(p => p.era === "medieval").length;
+    const eraEarlyEl = document.getElementById("era-count-early_modern");
+    if (eraEarlyEl) eraEarlyEl.textContent = peopleData.filter(p => p.era === "early_modern").length;
+    const eraCenEl = document.getElementById("era-count-census");
+    if (eraCenEl) eraCenEl.textContent = peopleData.filter(p => !p.era || p.era === "census").length;
+    const histUnifiedEl = document.getElementById("unified-hist-count");
+    if (histUnifiedEl) histUnifiedEl.textContent = peopleData.filter(p => p.isHistoricalPreCensus).length;
   }
 }
 
@@ -2013,8 +2037,13 @@ function getAllUnifiedPeople() {
       seenIds.add(p.id);
       const linked = getLinkedRecordsForPerson(p.id);
       const autoMeta = autoLinkedPeopleById.get(p.id);
+      const inferredLoc = p.locality || (p.houseId && String(p.houseId).startsWith("medelske") ? "Medelské" : ((p.houseId || "").startsWith("benkov") ? "Benkov" : "Dlouhomilov"));
       people.push({
         ...p,
+        era: p.era || "census",
+        isHistoricalPreCensus: Boolean(p.isHistoricalPreCensus),
+        locality: inferredLoc,
+        placeLabel: p.placeLabel || "",
         certainty: "doc",
         housesVisited: autoMeta ? autoMeta.housesVisited : [],
         variantNames: autoMeta ? autoMeta.variantNames : (p.aliases || [p.name]),
@@ -2748,6 +2777,68 @@ function renderUnifiedPaginationBar(totalCount, totalPages) {
   `;
 }
 
+// Sdílené pomocné funkce pro vyhledávání a filtrování osob napříč tabulkou, sjednocenými osobami i profily
+function matchesPersonSearchQuery(p, normSearch) {
+  if (!normSearch) return true;
+  const evText = (p.events || []).map(ev => `${ev.type || ""} ${ev.year || ""} ${ev.date || ""} ${ev.place || ""} ${ev.description || ""} ${ev.source || ""}`).join(" ");
+  const peText = (p.parishEvents || []).map(pe => `${pe.type || ""} ${pe.year || ""} ${pe.place || ""} ${pe.description || ""} ${pe.source || ""}`).join(" ");
+  const recText = (p.linkedRecords || []).map(r => `${r.fullName} ${r.occupation} ${r.relation} ${r.notes} ${r.birthPlace} ${r.houseNumber}`).join(" ");
+  const haystack = normalizeSearchText([
+    p.name,
+    p.lifeSpan,
+    ...(p.aliases || []),
+    ...(p.variantNames || []),
+    ...(p.tags || []),
+    p.role,
+    p.locality,
+    p.placeLabel,
+    p.houseNumber,
+    p.biography || p.bio || "",
+    p.father,
+    p.mother,
+    p.spouse,
+    ...(p.housesVisited || []),
+    evText,
+    peText,
+    recText
+  ].join(" "));
+  return haystack.includes(normSearch);
+}
+
+function matchesPersonHouseOrSettlement(p, houseVal) {
+  if (!houseVal || houseVal === "all") return true;
+  const recs = p.linkedRecords || [];
+  const pLoc = p.locality || (p.houseId && String(p.houseId).startsWith("medelske") ? "Medelské" : ((p.houseId || "").startsWith("benkov") ? "Benkov" : "Dlouhomilov"));
+  if (houseVal === "settlement:benkov") {
+    return pLoc === "Benkov" || (p.houseId || "").startsWith("benkov_") || recs.some(r => (r.houseId || "").startsWith("benkov_"));
+  }
+  if (houseVal === "settlement:medelske") {
+    return pLoc === "Medelské" || (p.houseId || "").startsWith("medelske_") || recs.some(r => isMedelskeRegistryRecord(r));
+  }
+  if (houseVal === "settlement:dlouhomilov") {
+    return (pLoc !== "Benkov" && pLoc !== "Medelské") || recs.some(r => !(r.houseId || "").startsWith("benkov_") && !isMedelskeRegistryRecord(r));
+  }
+  const pHouseKey = p.houseId || (p.houseNumber && p.houseNumber !== "-" ? `cp${p.houseNumber}` : null);
+  return (pHouseKey === houseVal) || (p.houseNumber && p.houseNumber === houseVal) ||
+    recs.some(r => (r.houseId || `cp${r.houseNumber}`) === houseVal || r.houseNumber === houseVal);
+}
+
+function matchesPersonCategoryAndSurname(p, catFilter, surnameFilter) {
+  const recs = p.linkedRecords || [];
+  if (catFilter && catFilter !== "all" && p.categoryKey !== catFilter) {
+    if (!recs.some(r => r.categoryKey === catFilter)) return false;
+  }
+  if (surnameFilter && surnameFilter !== "all") {
+    const sNorm = normalizeSearchText(surnameFilter);
+    const matchSur = normalizeSearchText(p.name).includes(sNorm) ||
+      (p.aliases || []).some(a => normalizeSearchText(a).includes(sNorm)) ||
+      (p.variantNames || []).some(v => normalizeSearchText(v).includes(sNorm)) ||
+      recs.some(r => normalizeSearchText(r.fullName).includes(sNorm));
+    if (!matchSur) return false;
+  }
+  return true;
+}
+
 function getFilteredUnifiedPeople() {
   const rawSearchVal = document.getElementById("registry-search-input")?.value || "";
   const normSearch = normalizeSearchText(rawSearchVal);
@@ -2755,67 +2846,41 @@ function getFilteredUnifiedPeople() {
   const yearVal = document.getElementById("registry-year-select")?.value || "all";
 
   return getAllUnifiedPeople().filter(p => {
-    if (!p.linkedRecords || p.linkedRecords.length === 0) return false;
+    const hasCensusLinks = Boolean(p.linkedRecords && p.linkedRecords.length > 0);
+    const isHist = Boolean(p.isHistoricalPreCensus);
 
-    // 1) Podfiltr hloubky propojení
-    if (currentUnifiedSubFilter === "3plus" && p.linkedRecords.length < 3) return false;
-    if (currentUnifiedSubFilter === "moved") {
+    // 1) Podfiltr hloubky propojení + podpora nejstarších historických osobností
+    if (currentUnifiedSubFilter === "historical") {
+      if (!isHist) return false;
+    } else if (currentUnifiedSubFilter === "3plus") {
+      if (!hasCensusLinks || p.linkedRecords.length < 3) return false;
+    } else if (currentUnifiedSubFilter === "moved") {
+      if (!hasCensusLinks) return false;
       const hasMove = (p.housesVisited && p.housesVisited.length > 1) ||
         new Set(p.linkedRecords.map(r => `${isMedelskeRegistryRecord(r) ? 'Medelské' : ((r.houseId || '').startsWith('benkov_') ? 'Benkov' : 'Dlouhomilov')}|${r.houseNumber}`)).size > 1;
       if (!hasMove) return false;
-    }
-    if (currentUnifiedSubFilter === "parish") {
+    } else if (currentUnifiedSubFilter === "parish") {
+      if (!hasCensusLinks) return false;
       const hasParish = p.isVerifiedProfile || (p.parishEvents && p.parishEvents.length > 0) || (p.events && p.events.some(e => !/sčítání/i.test(e.type || "")));
       if (!hasParish) return false;
+    } else {
+      // Výchozí "all": ve sčítacím režimu ukázat sjednocené osoby ze sčítání; při aktivním textovém hledání zahrnout i nejstarší historické osobnosti
+      if (!hasCensusLinks && !(isHist && normSearch.length > 0)) return false;
     }
 
     // 2) Fulltext
-    if (normSearch) {
-      const haystack = normalizeSearchText([
-        p.name,
-        ...(p.variantNames || []),
-        p.role,
-        p.locality,
-        p.houseNumber,
-        ...(p.housesVisited || []),
-        ...p.linkedRecords.map(r => `${r.fullName} ${r.occupation} ${r.relation} ${r.notes} ${r.birthPlace} ${r.houseNumber}`)
-      ].join(" "));
-      if (!haystack.includes(normSearch)) return false;
-    }
+    if (!matchesPersonSearchQuery(p, normSearch)) return false;
 
     // 3) Stavení / Osada
-    if (houseVal !== "all") {
-      if (houseVal === "settlement:benkov") {
-        if (p.locality !== "Benkov" && !p.linkedRecords.some(r => (r.houseId || "").startsWith("benkov_"))) return false;
-      } else if (houseVal === "settlement:medelske") {
-        if (p.locality !== "Medelské" && !p.linkedRecords.some(r => isMedelskeRegistryRecord(r))) return false;
-      } else if (houseVal === "settlement:dlouhomilov") {
-        if (p.locality === "Benkov" || p.locality === "Medelské") return false;
-        if (!p.linkedRecords.some(r => !(r.houseId || "").startsWith("benkov_") && !isMedelskeRegistryRecord(r))) return false;
-      } else {
-        const matchH = (p.houseId === houseVal) || p.linkedRecords.some(r => (r.houseId || `cp${r.houseNumber}`) === houseVal || r.houseNumber === houseVal);
-        if (!matchH) return false;
-      }
-    }
+    if (!matchesPersonHouseOrSettlement(p, houseVal)) return false;
 
     // 4) Rok sčítání
     if (yearVal !== "all") {
-      if (!p.linkedRecords.some(r => String(r.censusYear) === yearVal)) return false;
+      if (!p.linkedRecords || !p.linkedRecords.some(r => String(r.censusYear) === yearVal)) return false;
     }
 
-    // 5) Kategorie
-    if (currentRegistryCategoryFilter !== "all" && p.categoryKey !== currentRegistryCategoryFilter) {
-      if (!p.linkedRecords.some(r => r.categoryKey === currentRegistryCategoryFilter)) return false;
-    }
-
-    // 6) Příjmení / rod
-    if (currentRegistrySurnameFilter !== "all") {
-      const sNorm = normalizeSearchText(currentRegistrySurnameFilter);
-      const matchSur = normalizeSearchText(p.name).includes(sNorm) ||
-        (p.variantNames || []).some(v => normalizeSearchText(v).includes(sNorm)) ||
-        p.linkedRecords.some(r => normalizeSearchText(r.fullName).includes(sNorm));
-      if (!matchSur) return false;
-    }
+    // 5) Kategorie & Příjmení / rod
+    if (!matchesPersonCategoryAndSurname(p, currentRegistryCategoryFilter, currentRegistrySurnameFilter)) return false;
 
     return true;
   });
@@ -2827,10 +2892,14 @@ function renderUnifiedPeopleTable() {
   if (!tableBody) return;
 
   const people = getFilteredUnifiedPeople();
-  const totalLinkedRecs = people.reduce((sum, p) => sum + p.linkedRecords.length, 0);
+  const totalLinkedRecs = people.reduce((sum, p) => sum + (p.linkedRecords ? p.linkedRecords.length : 0), 0);
 
   if (countBadge && currentInhabitantViewMode === "unified") {
-    countBadge.textContent = `Sjednoceno: ${people.length} osob (${totalLinkedRecs} archivních zápisů)`;
+    if (currentUnifiedSubFilter === "historical") {
+      countBadge.textContent = `Historické osobnosti (1226–1787): ${people.length}`;
+    } else {
+      countBadge.textContent = `Sjednoceno: ${people.length} osob (${totalLinkedRecs} archivních zápisů)`;
+    }
   }
 
   if (people.length === 0) {
@@ -2839,7 +2908,7 @@ function renderUnifiedPeopleTable() {
       <tr>
         <td colspan="6" class="p-8 text-center text-slate-500 italic space-y-2">
           <p class="text-sm font-semibold text-slate-700">Nebyly nalezeny žádné sjednocené osoby odpovídající zadaným filtrům.</p>
-          <p class="text-xs text-slate-400">Zkuste resetovat filtry nebo otevřít nástroj <strong>Spojování osob (prob)</strong>.</p>
+          <p class="text-xs text-slate-400">Zkuste resetovat filtry, přepnout na <strong>Nejstarší z historie (1226–1787)</strong> nebo otevřít nástroj <strong>Spojování osob (prob)</strong>.</p>
         </td>
       </tr>
     `;
@@ -2854,8 +2923,11 @@ function renderUnifiedPeopleTable() {
 
   tableBody.innerHTML = pagedPeople.map(p => {
     // Sesbírat všechny varianty jmen a pravopisu
-    const variantNames = [...new Set(p.linkedRecords.map(r => r.fullName))];
-    const years = [...new Set(p.linkedRecords.map(r => r.censusYear))].sort((a, b) => a - b);
+    const recs = p.linkedRecords || [];
+    const variantNames = recs.length > 0
+      ? [...new Set(recs.map(r => r.fullName))]
+      : [...new Set([p.name, ...(p.aliases || [])])];
+    const years = [...new Set(recs.map(r => r.censusYear))].sort((a, b) => a - b);
     const badgeClass = p.categoryBadgeClass || 'bg-amber-100 text-amber-950 border-amber-300';
     const icon = p.categoryIcon || '👤';
     const catLabel = p.categoryLabel || 'Obyvatel obce';
@@ -2863,25 +2935,29 @@ function renderUnifiedPeopleTable() {
       ? p.housesVisited.join(' ➔ ')
       : null;
     const hasParish = p.isVerifiedProfile || (p.parishEvents && p.parishEvents.length > 0);
+    const placeBadgeLabel = formatPersonPlaceBadge(p);
     const birthDisplay = (p.birthDate && p.birthDate !== '-' && p.birthDate !== `*${p.birthYear}`)
       ? `<div><strong>${p.birthDate}</strong></div><div class="text-[11px] text-slate-500">${p.lifeSpan || ''}</div>`
-      : `<strong>${p.lifeSpan || p.birthYear || '-'}</strong>`;
+      : `<strong>${p.lifeSpan || (p.birthYear && p.birthYear !== '?' ? p.birthYear : '-')}</strong>`;
+    const histEvents = p.events || p.parishEvents || [];
 
     return `
-      <tr class="hover:bg-amber-50/70 transition-colors border-b border-amber-100">
+      <tr class="hover:bg-amber-50/70 transition-colors border-b border-amber-100 ${p.isHistoricalPreCensus ? 'bg-amber-50/25' : ''}">
         <td class="p-3 font-semibold text-slate-900">
           <div class="space-y-1">
             <div class="flex items-center gap-1.5 flex-wrap">
               <span class="text-amber-900 font-bold text-sm cursor-pointer hover:underline" onclick="openPersonModal('${p.id}')">${p.name}</span>
               ${p.isCustom
                 ? '<span class="text-[10px] bg-amber-200 text-amber-950 px-1.5 py-0.2 rounded font-semibold">⚡ vlastní</span>'
-                : '<span class="text-[10px] bg-emerald-100 text-emerald-900 border border-emerald-300 px-1.5 py-0.2 rounded font-bold" title="Ověřená shoda ≥ 2 nezávislých znaků (doc)">✔ doc</span>'}
-              ${hasParish ? '<span class="text-[10px] bg-indigo-100 text-indigo-900 border border-indigo-300 px-1.5 py-0.2 rounded font-bold">📜 Matrika</span>' : ''}
+                : p.isHistoricalPreCensus
+                  ? '<span class="text-[10px] bg-amber-100 text-amber-950 border border-amber-300 px-1.5 py-0.2 rounded font-bold" title="Nejstarší historicky doložená osobnost před sčítáním lidu">🏰 Historický pramen</span>'
+                  : '<span class="text-[10px] bg-emerald-100 text-emerald-900 border border-emerald-300 px-1.5 py-0.2 rounded font-bold" title="Ověřená shoda ≥ 2 nezávislých znaků (doc)">✔ doc</span>'}
+              ${hasParish && !p.isHistoricalPreCensus ? '<span class="text-[10px] bg-indigo-100 text-indigo-900 border border-indigo-300 px-1.5 py-0.2 rounded font-bold">📜 Matrika</span>' : ''}
             </div>
             ${variantNames.length > 1 ? `
               <div class="flex flex-wrap gap-1 text-[11px] text-slate-500">
                 <span>Varianty v pramenech:</span>
-                ${variantNames.map(v => `<span class="bg-amber-50 px-1.5 py-0.2 rounded border border-amber-200 italic">${v}</span>`).join('')}
+                ${variantNames.slice(0, 4).map(v => `<span class="bg-amber-50 px-1.5 py-0.2 rounded border border-amber-200 italic">${v}</span>`).join('')}
               </div>
             ` : ''}
           </div>
@@ -2891,10 +2967,16 @@ function renderUnifiedPeopleTable() {
         </td>
         <td class="p-3 text-center">
           <div class="flex flex-col items-center gap-1">
-            <button onclick="openHouseDetailFromRegistry('${p.houseId || 'cp' + p.houseNumber}')" 
-              class="text-xs font-bold text-amber-900 hover:text-amber-700 bg-amber-50 hover:bg-amber-200 border border-amber-300 px-2 py-0.5 rounded transition-all whitespace-nowrap" title="Přejít na stavení na mapě">
-              ${formatHouseLabel(p.houseId, p.houseNumber)} ↗
-            </button>
+            ${p.houseId ? `
+              <button onclick="openHouseDetailFromRegistry('${p.houseId}')" 
+                class="text-xs font-bold text-amber-900 hover:text-amber-700 bg-amber-50 hover:bg-amber-200 border border-amber-300 px-2 py-0.5 rounded transition-all" title="Přejít na stavení na mapě">
+                ${placeBadgeLabel} ↗
+              </button>
+            ` : `
+              <span class="text-xs font-semibold text-amber-950 bg-amber-50 border border-amber-200 px-2 py-0.5 rounded">
+                ${placeBadgeLabel}
+              </span>
+            `}
             ${housesTraj ? `<span class="text-[10px] font-semibold text-sky-900 bg-sky-50 border border-sky-200 px-1.5 py-0.5 rounded">🧭 ${housesTraj}</span>` : ''}
           </div>
         </td>
@@ -2906,25 +2988,45 @@ function renderUnifiedPeopleTable() {
         </td>
         <td class="p-3 text-xs" data-label="Propojené zápisy">
           <div class="space-y-1.5 max-w-md">
-            <div class="text-[11px] text-amber-950 font-bold flex items-center gap-1 flex-wrap">
-              <span>📚 Propojeno ${p.linkedRecords.length} sčítání:</span>
-              <span class="font-mono bg-amber-100 px-1.5 py-0.2 rounded text-amber-900">${years.join(' – ')}</span>
-            </div>
-            <div class="flex flex-wrap gap-1.5">
-              ${p.linkedRecords.map(r => `
-                <div class="inline-flex items-center gap-1 bg-white px-2 py-1 rounded-lg border border-amber-200 shadow-2xs text-[11px]">
-                  <span class="font-bold text-amber-950">${r.censusYear}:</span>
-                  <span class="text-slate-800 italic">${r.fullName}</span>
-                  <span class="text-slate-400 text-[10px]">(${formatHouseLabel(r.houseId, r.houseNumber)})</span>
-                  ${r.scanFile ? `
-                    <button onclick="openArchiveViewer('${r.scanFile}', '${escapeHtmlAttr(r.scanTitle || r.fullName + ' – ' + r.censusYear)}', 'ZAO Opava', '${r.scanFile}')" 
-                      class="text-[10px] text-amber-800 hover:text-amber-950 font-bold ml-0.5" title="Zobrazit archivní scan">
-                      [Scan ↗]
-                    </button>
-                  ` : ''}
-                </div>
-              `).join('')}
-            </div>
+            ${recs.length > 0 ? `
+              <div class="text-[11px] text-amber-950 font-bold flex items-center gap-1 flex-wrap">
+                <span>📚 Propojeno ${recs.length} sčítání:</span>
+                <span class="font-mono bg-amber-100 px-1.5 py-0.2 rounded text-amber-900">${years.join(' – ')}</span>
+              </div>
+              <div class="flex flex-wrap gap-1.5">
+                ${recs.map(r => `
+                  <div class="inline-flex items-center gap-1 bg-white px-2 py-1 rounded-lg border border-amber-200 shadow-2xs text-[11px]">
+                    <span class="font-bold text-amber-950">${r.censusYear}:</span>
+                    <span class="text-slate-800 italic">${r.fullName}</span>
+                    <span class="text-slate-400 text-[10px]">(${formatHouseLabel(r.houseId, r.houseNumber)})</span>
+                    ${r.scanFile ? `
+                      <button onclick="openArchiveViewer('${r.scanFile}', '${escapeHtmlAttr(r.scanTitle || r.fullName + ' – ' + r.censusYear)}', 'ZAO Opava', '${r.scanFile}')" 
+                        class="text-[10px] text-amber-800 hover:text-amber-950 font-bold ml-0.5" title="Zobrazit archivní scan">
+                        [Scan ↗]
+                      </button>
+                    ` : ''}
+                  </div>
+                `).join('')}
+              </div>
+            ` : `
+              <div class="text-[11px] text-amber-950 font-bold flex items-center gap-1 flex-wrap">
+                <span>📜 Archivní prameny (${histEvents.length}):</span>
+              </div>
+              <div class="flex flex-wrap gap-1.5">
+                ${histEvents.map(ev => `
+                  <div class="inline-flex items-center gap-1 bg-white px-2 py-1 rounded-lg border border-amber-200 shadow-2xs text-[11px]">
+                    <span class="font-bold text-amber-950">${ev.year || ev.date}:</span>
+                    <span class="text-slate-800">${ev.type || 'Archiv'}</span>
+                    ${ev.scanFile ? `
+                      <button onclick="openArchiveViewer('${ev.scanFile}', '${escapeHtmlAttr(ev.scanTitle || p.name + ' – ' + (ev.year || ''))}', '${escapeHtmlAttr(ev.source || 'Archiv')}', '${ev.scanFile}', '${escapeHtmlAttr(ev.archiveUrl || '')}')" 
+                        class="text-[10px] text-amber-800 hover:text-amber-950 font-bold ml-0.5" title="Zobrazit archivní scan">
+                        [Scan ↗]
+                      </button>
+                    ` : ''}
+                  </div>
+                `).join('')}
+              </div>
+            `}
           </div>
         </td>
         <td class="p-3 text-right">
@@ -2937,10 +3039,12 @@ function renderUnifiedPeopleTable() {
               class="px-2 py-1.5 text-xs font-bold bg-emerald-100 hover:bg-emerald-200 text-emerald-950 rounded-lg border border-emerald-300 transition-colors" title="Otevřít osobu a její ego-graf v Clustrovací laboratoři">
               <span>🕸️</span>
             </a>
-            <button onclick="openPersonLinkerModal('${p.linkedRecords[0]?.id}')" 
-              class="px-2 py-1.5 text-xs font-semibold bg-amber-100 hover:bg-amber-200 text-amber-950 rounded-lg border border-amber-300 transition-colors" title="Spravovat nebo přidat další zápisy">
-              <span>🔗</span>
-            </button>
+            ${!p.isHistoricalPreCensus && recs.length > 0 ? `
+              <button onclick="openPersonLinkerModal('${recs[0].id}')" 
+                class="px-2 py-1.5 text-xs font-semibold bg-amber-100 hover:bg-amber-200 text-amber-950 rounded-lg border border-amber-300 transition-colors" title="Spravovat nebo přidat další zápisy">
+                <span>🔗</span>
+              </button>
+            ` : ''}
           </div>
         </td>
       </tr>
@@ -2960,7 +3064,7 @@ function renderCensusRegistryTable(filteredData = null) {
   const records = filteredData || censusRegistryData;
   lastRegistryRecords = records;
 
-  if (countBadge && currentInhabitantViewMode !== "unified") {
+  if (countBadge && currentInhabitantViewMode === "table") {
     let extraFilterNote = "";
     if (currentRegistryCategoryFilter === "grunt") {
       extraFilterNote = " (Držitelé gruntů & hospodáři)";
@@ -2973,14 +3077,44 @@ function renderCensusRegistryTable(filteredData = null) {
   renderRegistryPaginationBar(records.length);
 
   if (records.length === 0) {
+    const rawSearchVal = document.getElementById("registry-search-input")?.value || "";
+    const normSearch = normalizeSearchText(rawSearchVal);
+    const histMatches = (normSearch && typeof peopleData !== "undefined")
+      ? peopleData.filter(p => matchesPersonSearchQuery(p, normSearch))
+      : [];
+
     tableBody.innerHTML = `
       <tr>
-        <td colspan="9" class="p-8 text-center text-slate-500 italic space-y-2">
-          <p class="text-sm font-semibold text-slate-700">Nebyly nalezeny žádné záznamy odpovídající zadaným filtrům.</p>
-          <p class="text-xs text-slate-400">Zkuste resetovat hledání nebo zvolit jinou kategorii / stavení.</p>
-          <button onclick="resetAllRegistryFilters()" class="mt-2 px-3 py-1.5 bg-amber-800 text-white font-bold text-xs rounded-lg shadow hover:bg-amber-900 transition-all">
-            Zobrazit všechny obyvatele (${censusRegistryData.length})
-          </button>
+        <td colspan="9" class="p-8 text-center text-slate-500 italic space-y-3">
+          <p class="text-sm font-semibold text-slate-700">Ve sčítacích operátech (1857–1921) nebyly nalezeny žádné záznamy odpovídající zadaným filtrům.</p>
+          ${histMatches.length > 0 ? `
+            <div class="max-w-2xl mx-auto p-4 bg-amber-50 border border-amber-300 rounded-xl not-italic text-left space-y-2.5 shadow-2xs">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <span class="text-xs font-bold text-amber-950">🏰 Nalezeno v nejstarších historických osobnostech &amp; biografických profilech (${histMatches.length}):</span>
+                <button onclick="setInhabitantViewMode('cards')" class="text-xs font-bold text-amber-800 hover:underline">
+                  Přepnout na Biografické profily ➔
+                </button>
+              </div>
+              <div class="flex flex-wrap gap-2">
+                ${histMatches.slice(0, 8).map(hp => `
+                  <button onclick="openPersonModal('${hp.id}')" class="px-2.5 py-1.5 rounded-lg bg-white hover:bg-amber-100 border border-amber-300 text-xs font-semibold text-amber-950 shadow-2xs transition-colors text-left">
+                    <span class="font-bold">${hp.name}</span>
+                    <span class="text-[10px] text-slate-500 ml-1">(${hp.lifeSpan})</span>
+                  </button>
+                `).join('')}
+              </div>
+            </div>
+          ` : `
+            <p class="text-xs text-slate-400">Zkuste resetovat hledání nebo zobrazit nejstarší historické osobnosti v záložce Biografické profily.</p>
+          `}
+          <div class="flex flex-wrap items-center justify-center gap-2 pt-1">
+            <button onclick="resetAllRegistryFilters()" class="px-3 py-1.5 bg-amber-800 text-white font-bold text-xs rounded-lg shadow hover:bg-amber-900 transition-all">
+              Zobrazit všechny obyvatele (${censusRegistryData.length})
+            </button>
+            <button onclick="setInhabitantViewMode('cards')" class="px-3 py-1.5 bg-amber-100 hover:bg-amber-200 text-amber-950 font-bold text-xs rounded-lg border border-amber-300 transition-all">
+              🏰 Otevřít Biografické profily (${typeof peopleData !== "undefined" ? peopleData.length : 0})
+            </button>
+          </div>
         </td>
       </tr>
     `;
@@ -3150,6 +3284,8 @@ function applyRegistryFilters() {
   renderCensusRegistryTable(filtered);
   if (currentInhabitantViewMode === "unified") {
     renderUnifiedPeopleTable();
+  } else if (currentInhabitantViewMode === "cards") {
+    renderPeopleSection();
   }
 }
 
@@ -3190,6 +3326,7 @@ function clearRegistrySearch() {
 function resetAllRegistryFilters() {
   currentRegistryCategoryFilter = "all";
   currentRegistrySurnameFilter = "all";
+  currentPeopleEraFilter = "all";
   
   const searchInput = document.getElementById("registry-search-input");
   if (searchInput) searchInput.value = "";
@@ -3202,6 +3339,16 @@ function resetAllRegistryFilters() {
 
   const catSelect = document.getElementById("registry-category-select");
   if (catSelect) catSelect.value = "all";
+
+  document.querySelectorAll(".people-era-btn").forEach(btn => {
+    if (btn.dataset.era === "all") {
+      btn.classList.add("bg-amber-800", "text-white");
+      btn.classList.remove("bg-white", "text-amber-950", "border", "border-amber-300");
+    } else {
+      btn.classList.remove("bg-amber-800", "text-white");
+      btn.classList.add("bg-white", "text-amber-950", "border", "border-amber-300");
+    }
+  });
 
   setRegistryCategoryFilter("all");
   setRegistrySurnameFilter("all");
@@ -3233,6 +3380,7 @@ function setInhabitantViewMode(mode) {
     tableView?.classList.remove("hidden");
     tableBtn?.classList.add("bg-amber-800", "text-white");
     tableBtn?.classList.remove("bg-white", "text-slate-700");
+    applyRegistryFilters();
   } else if (mode === "unified") {
     unifiedView?.classList.remove("hidden");
     unifiedBtn?.classList.add("bg-amber-800", "text-white");
@@ -3284,44 +3432,106 @@ function openHouseDetailFromRegistry(houseId) {
 // BIOGRAFICKÝ MODUL OBYVATEL & GENEALOGIE (LIDÉ, MATRIKY, SČÍTÁNÍ)
 // ==========================================================================
 
+function setPeopleEraFilter(era) {
+  currentPeopleEraFilter = era || "all";
+  document.querySelectorAll(".people-era-btn").forEach(btn => {
+    if (btn.dataset.era === currentPeopleEraFilter) {
+      btn.classList.add("bg-amber-800", "text-white");
+      btn.classList.remove("bg-white", "text-amber-950", "border", "border-amber-300");
+    } else {
+      btn.classList.remove("bg-amber-800", "text-white");
+      btn.classList.add("bg-white", "text-amber-950", "border", "border-amber-300");
+    }
+  });
+  renderPeopleSection();
+}
+
+function getFilteredPeopleCards() {
+  if (typeof peopleData === "undefined") return [];
+  const rawSearchVal = document.getElementById("registry-search-input")?.value || "";
+  const normSearch = normalizeSearchText(rawSearchVal);
+  const houseVal = document.getElementById("registry-house-select")?.value || "all";
+
+  return peopleData.filter(p => {
+    const pEra = p.era || "census";
+    if (currentPeopleEraFilter !== "all" && pEra !== currentPeopleEraFilter) return false;
+    if (!matchesPersonSearchQuery(p, normSearch)) return false;
+    if (!matchesPersonHouseOrSettlement(p, houseVal)) return false;
+    if (!matchesPersonCategoryAndSurname(p, currentRegistryCategoryFilter, currentRegistrySurnameFilter)) return false;
+    return true;
+  });
+}
+
 function renderPeopleSection(filteredPeople = null) {
   const container = document.getElementById("people-cards-grid");
   if (!container || typeof peopleData === "undefined") return;
 
-  const list = filteredPeople || peopleData;
+  const list = filteredPeople || getFilteredPeopleCards();
+  const countBadge = document.getElementById("registry-count-badge");
+  if (countBadge && currentInhabitantViewMode === "cards") {
+    countBadge.textContent = `Zobrazeno: ${list.length} z ${peopleData.length} biografických profilů`;
+  }
 
-  container.innerHTML = list.map(p => `
-    <div onclick="openPersonModal('${p.id}')" 
-      class="parchment-card p-5 rounded-2xl border border-amber-200 hover:border-amber-500 cursor-pointer transition-all hover:shadow-md flex flex-col justify-between group">
-      <div>
-        <div class="flex items-center justify-between mb-2">
-          <span class="text-xs font-bold text-amber-900 bg-amber-100 px-2.5 py-0.5 rounded-full border border-amber-300">
-            čp. ${p.houseNumber}
-          </span>
-          <span class="text-xs font-mono font-bold text-slate-600 bg-slate-100 px-2 py-0.5 rounded">
-            ${p.lifeSpan}
+  if (list.length === 0) {
+    container.innerHTML = `
+      <div class="col-span-full parchment-card p-8 rounded-2xl border border-amber-200 text-center space-y-2.5">
+        <p class="text-sm font-semibold text-slate-700">Žádný biografický profil neodpovídá zvolenému období či filtrům.</p>
+        <div class="flex justify-center gap-2">
+          <button onclick="setPeopleEraFilter('all')" class="px-3 py-1.5 text-xs font-bold bg-amber-100 hover:bg-amber-200 text-amber-950 rounded-lg border border-amber-300">
+            Zobrazit všechna období
+          </button>
+          <button onclick="resetAllRegistryFilters()" class="px-3 py-1.5 text-xs font-bold bg-amber-800 hover:bg-amber-900 text-white rounded-lg">
+            Resetovat všechny filtry
+          </button>
+        </div>
+      </div>
+    `;
+    return;
+  }
+
+  container.innerHTML = list.map(p => {
+    const placeLabel = formatPersonPlaceBadge(p);
+    const hasScan = Boolean(p.events && p.events.some(ev => ev.scanFile));
+    const eraPill = p.era === "medieval"
+      ? `<span class="px-2 py-0.5 text-[10px] font-bold rounded border bg-stone-100 text-stone-900 border-stone-300">🏰 Středověk</span>`
+      : p.era === "early_modern"
+        ? `<span class="px-2 py-0.5 text-[10px] font-bold rounded border bg-amber-50 text-amber-950 border-amber-300">📜 Raný novověk</span>`
+        : `<span class="px-2 py-0.5 text-[10px] font-bold rounded border bg-slate-100 text-slate-700 border-slate-300">📋 Éra sčítání</span>`;
+
+    return `
+      <div onclick="openPersonModal('${p.id}')" 
+        class="parchment-card p-5 rounded-2xl border border-amber-200 hover:border-amber-500 cursor-pointer transition-all hover:shadow-md flex flex-col justify-between group">
+        <div>
+          <div class="flex items-center justify-between gap-2 mb-2 flex-wrap">
+            <span class="text-xs font-bold text-amber-900 bg-amber-100 px-2.5 py-0.5 rounded-full border border-amber-300">
+              ${placeLabel}
+            </span>
+            <span class="text-xs font-mono font-bold text-slate-600 bg-slate-100 px-2 py-0.5 rounded">
+              ${p.lifeSpan}
+            </span>
+          </div>
+          <div class="mb-1.5 flex items-center gap-1.5 flex-wrap">
+            <span class="px-2 py-0.5 text-[10px] font-bold rounded border inline-flex items-center gap-1 ${p.categoryBadgeClass || 'bg-emerald-100 text-emerald-950 border-emerald-300'}">
+              <span>${p.categoryIcon || '🏡'}</span> ${p.categoryLabel || 'Držitel gruntu'}
+            </span>
+            ${eraPill}
+          </div>
+          <h3 class="text-lg font-bold text-slate-900 group-hover:text-amber-800 font-heading transition-colors">
+            ${p.name}
+          </h3>
+          <p class="text-xs text-amber-900 font-semibold mb-2">${p.role}</p>
+          <p class="text-xs text-slate-600 line-clamp-2 leading-relaxed">${p.biography || p.bio || ''}</p>
+        </div>
+
+        <div class="mt-4 pt-3 border-t border-amber-100 flex items-center justify-between text-xs">
+          <span class="text-[11px] text-slate-500">📚 ${p.events ? p.events.length : 0} archivních záznamů${hasScan ? ' • 🖼️ Sken' : ''}</span>
+          <span class="font-bold text-amber-800 flex items-center gap-1 group-hover:translate-x-1 transition-transform">
+            Zobrazit profil ➔
           </span>
         </div>
-        <div class="mb-1.5">
-          <span class="px-2 py-0.5 text-[10px] font-bold rounded border inline-flex items-center gap-1 ${p.categoryBadgeClass || 'bg-emerald-100 text-emerald-950 border-emerald-300'}">
-            <span>${p.categoryIcon || '🏡'}</span> ${p.categoryLabel || 'Držitel gruntu'}
-          </span>
-        </div>
-        <h3 class="text-lg font-bold text-slate-900 group-hover:text-amber-800 font-heading transition-colors">
-          ${p.name}
-        </h3>
-        <p class="text-xs text-amber-900 font-semibold mb-2">${p.role}</p>
-        <p class="text-xs text-slate-600 line-clamp-2 leading-relaxed">${p.biography || p.bio || ''}</p>
       </div>
-
-      <div class="mt-4 pt-3 border-t border-amber-100 flex items-center justify-between text-xs">
-        <span class="text-[11px] text-slate-500">📚 ${p.events ? p.events.length : 0} archivních záznamů</span>
-        <span class="font-bold text-amber-800 flex items-center gap-1 group-hover:translate-x-1 transition-transform">
-          Zobrazit profil ➔
-        </span>
-      </div>
-    </div>
-  `).join('');
+    `;
+  }).join('');
 }
 
 function filterPeople(type) {
@@ -3372,12 +3582,21 @@ function searchPeople(query) {
 function getEventTypeName(type) {
   if (!type) return "Archivní záznam";
   const t = type.toLowerCase();
-  if (t === "birth" || t === "narození" || t === "narozeni") return "👶 Narození a křest";
-  if (t === "marriage" || t === "sňatek" || t === "snatek" || t === "oddaní") return "💍 Sňatek a oddavky";
+  if (t === "birth" || t === "narození" || t === "narozeni" || t.includes("křest")) return "👶 Narození a křest";
+  if (t === "marriage" || t === "sňatek" || t === "snatek" || t === "oddaní" || t.includes("oddaných")) return "💍 Sňatek a oddavky";
   if (t === "death" || t === "úmrtí" || t === "umrti" || t === "zemřelí") return "⚰️ Úmrtí a pohřeb";
   if (t === "census" || t === "sčítání lidu" || t === "scitani lidu") return "📋 Sčítání lidu";
   if (t === "cadastre" || t.includes("katastr") || t.includes("pozemková")) return "📐 Stabilní katastr / Pozemková kniha";
   if (t === "land_book" || t.includes("grunt")) return "📖 Gruntovní kniha";
+  if (t.includes("listina") || t.includes("diplomat")) return "📜 Královská / vrchnostenská listina";
+  if (t.includes("zemské desky") || t.includes("zemske desky")) return "🏛️ Moravské zemské desky";
+  if (t.includes("půhon")) return "⚖️ Kniha půhonná a nálezová";
+  if (t.includes("urbář") || t.includes("urbar")) return "📘 Urbář panství Zábřeh";
+  if (t.includes("lánový") || t.includes("lanovy")) return "🌾 Lánový rejstřík (MZA D 1)";
+  if (t.includes("rektifik")) return "📏 Tereziánská rektifikační akta";
+  if (t.includes("lokace") || t.includes("dějiny")) return "🏡 Lokace a dějiny vsi";
+  if (t.includes("farní správa")) return "⛪ Farní správa a matriky";
+  if (t.includes("svědek")) return "✍️ Svědek na svatbě";
   return type;
 }
 
@@ -3394,30 +3613,31 @@ function formatFamilyMemberItem(itemText, explicitPersonId = null) {
   }
 
   if (typeof peopleData === "undefined") return itemText;
+  if (/^(?:neznám|neuvedeno|z rodu|doložen)/i.test(itemText.trim())) return itemText;
 
   const normText = normalizeSearchText(itemText);
-  const yearMatch = itemText.match(/\b(1[789]\d\d)\b/);
+  const yearMatch = itemText.match(/\b(1[2-9]\d\d)\b/);
   const mentionedYear = yearMatch ? parseInt(yearMatch[1], 10) : null;
 
   let matchedPerson = null;
 
   for (const p of peopleData) {
-    const pNormName = normalizeSearchText(p.name.replace(/\([^)]*\)/g, "").replace(/^dr\.\s*/i, ""));
+    const pNormName = normalizeSearchText(p.name.replace(/\([^)]*\)/g, "").replace(/,.*$/, "").replace(/^judr\.\s*|^dr\.\s*|^p\.\s*/i, ""));
     const pParts = pNormName.split(/\s+/).filter(Boolean);
     const firstName = pParts[0];
     const lastName = pParts[pParts.length - 1];
 
     const hasFirst = firstName && normText.includes(firstName);
-    const hasLast = lastName && (normText.includes(lastName) || normText.includes("dvorak"));
+    const hasLast = lastName && normText.includes(lastName);
 
     if (hasFirst && hasLast) {
-      if (mentionedYear && p.birthYear) {
-        if (Math.abs(mentionedYear - p.birthYear) <= 2) {
+      if (mentionedYear && p.birthYear && /^\d{4}$/.test(String(p.birthYear).trim())) {
+        if (Math.abs(mentionedYear - parseInt(p.birthYear, 10)) <= 2) {
           matchedPerson = p;
           break;
         }
       } else if (!mentionedYear) {
-        if (p.id === "p_pavel_dvorak_1750" && normText.includes("pavel")) {
+        if (p.id === "p_pavel_dvorak_1750" && normText.includes("pavel") && normText.includes("dvorak")) {
           matchedPerson = p;
           break;
         }
@@ -3468,7 +3688,7 @@ function openPersonModal(personId, updateHash = true) {
 
   const houseBadge = document.getElementById("modal-person-house-badge");
   if (houseBadge) {
-    houseBadge.textContent = formatHouseLabel(person.houseId, person.houseNumber);
+    houseBadge.textContent = formatPersonPlaceBadge(person);
   }
 
   const famLinks = (curatedPerson && autoPerson && autoPerson.linkedFamilyLinks)
@@ -3496,7 +3716,7 @@ function openPersonModal(personId, updateHash = true) {
 
   const houseEl = document.getElementById("modal-person-house");
   if (houseEl) {
-    const baseHouse = person.houseNumber ? formatHouseLabel(person.houseId, person.houseNumber) : "Neuvedeno";
+    const baseHouse = formatPersonPlaceBadge(person);
     const housesTraj = (person.housesVisited && person.housesVisited.length > 1)
       ? ` <span class="text-sky-800 font-semibold">(trajektorie: ${person.housesVisited.join(' ➔ ')})</span>`
       : '';
@@ -3515,11 +3735,18 @@ function openPersonModal(personId, updateHash = true) {
 
   const houseBtn = document.getElementById("modal-person-house-btn");
   if (houseBtn) {
-    houseBtn.onclick = () => {
-      closePersonModal();
-      openHouseDetail(person.houseId || ('cp' + person.houseNumber));
-      document.getElementById("house-detail-container")?.scrollIntoView({ behavior: "smooth" });
-    };
+    const targetHouseId = person.houseId || (person.houseNumber && person.houseNumber !== "-" ? ('cp' + person.houseNumber) : null);
+    if (!targetHouseId) {
+      houseBtn.classList.add("hidden");
+      houseBtn.onclick = null;
+    } else {
+      houseBtn.classList.remove("hidden");
+      houseBtn.onclick = () => {
+        closePersonModal();
+        openHouseDetail(targetHouseId);
+        document.getElementById("house-detail-container")?.scrollIntoView({ behavior: "smooth" });
+      };
+    }
   }
 
   // Sjednocené záznamy ze sčítání lidu a matrik (Record Linkage)
@@ -3527,10 +3754,21 @@ function openPersonModal(personId, updateHash = true) {
   const linkedCountEl = document.getElementById("modal-person-linked-count");
   if (linkedCountEl) linkedCountEl.textContent = linkedRecords.length;
 
+  const addLinkBtn = document.getElementById("modal-person-add-link-btn");
+  if (addLinkBtn) {
+    if (person.isHistoricalPreCensus) {
+      addLinkBtn.classList.add("hidden");
+    } else {
+      addLinkBtn.classList.remove("hidden");
+    }
+  }
+
   const linkedContainer = document.getElementById("modal-person-linked-records");
   if (linkedContainer) {
     if (linkedRecords.length === 0) {
-      linkedContainer.innerHTML = `<p class="text-slate-400 text-xs italic">K této osobě zatím nejsou připojeny žádné dodatečné sčítací zápisy.</p>`;
+      linkedContainer.innerHTML = person.isHistoricalPreCensus
+        ? `<p class="text-amber-900/80 text-xs italic">Historická osobnost doložená před érou sčítání lidu (1857–1921). Archivní prameny jsou zobrazeny v životní ose níže.</p>`
+        : `<p class="text-slate-400 text-xs italic">K této osobě zatím nejsou připojeny žádné dodatečné sčítací zápisy.</p>`;
     } else {
       linkedContainer.innerHTML = linkedRecords.map(rec => `
         <div class="p-2.5 bg-white rounded-lg border border-amber-200 shadow-2xs flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs">
