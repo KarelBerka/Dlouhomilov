@@ -51,11 +51,17 @@ Obsahuje obce **Dlouhomilov** (včetně osady **Medelské** v jedné řadě), **
 
 ### A. Bezpečnostní pravidla (ZÁVAZNÉ)
 1. **Zákaz scrapingu a automatizovaných smyček:** Nikdy nepouštěj hromadné skripty proti webovému rozhraní `digi.archives.cz/da/`.
-2. **Ochrana Radware Bot Manager a denní limit:**
-   * Aplikační portál `digi.archives.cz/da/` má denní limit (cca **50 dotazů/den**) a hlídá rovnoměrné intervaly mezi požadavky.
-   * Při jakémkoli projevu ochrany (HTTP `403`, `429`, `503`, hláška „Access blocked“ nebo **CAPTCHA**) **okamžitě zastav**. CAPTCHA řeší výhradně uživatel v okně prohlížeče, agent ji nikdy nesmí obcházet ani odklikávat.
-   * V prohlížeči dodržuj nepravidelné prodlevy **8–15 s** mezi otevíráním snímků.
-3. **Dlaždicový server `images.archives.cz`:** Jakmile znáš adresu `zoomifyImgPath`, samotné stahování dlaždic z `images.archives.cz` skriptem `matriky_zoomify.py` se nepočítá do denního limitu badatelny a nevyžaduje cookies (přesto ponech šetrnou prodlevu `--delay 0.20` a hlavičku `Referer: https://digi.archives.cz/`).
+2. **Sdílený stav a zámek přes Dropbox (`pracovni/zao_images_state.json` & `pracovni/zao_rate_guard.py`):**
+   * Sdílený stav v `pracovni/zao_images_state.json` synchronizovaný přes Dropbox koordinuje **oba počítače i oba projekty (matriky i sčítání 1857–1921)**.
+   * Před **každým** síťovým dotazem na `digi.archives.cz` nebo `images.archives.cz` (z Pythonu i přes prohlížeč) nejdříve zkontroluj `python -X utf8 pracovni/zao_rate_guard.py status`. Pokud je aktivní `blocked_since`, **okamžitě zastav** a na servery ZAO Opava vůbec nesahej, dokud uživatel ručně v prohlížeči neověří odblokování (teprve pak `clear-block` nebo `--clear-block`).
+   * Před dávkou v prohlížeči (`showZoomify` / `showZoomifySeparate`) převezmi zámek přes `python -X utf8 pracovni/zao_rate_guard.py acquire --label "browser_matriky"` a po skončení jej uvolni příkazem `release`.
+   * **Lokální zpracování již stažených snímků** (výřezy `--layout`, `--upscale`, `--enhance`, `--web-preview` nad lokálním `.jpg`) je 100% offline a funguje kdykoli bez ohledu na stav blokace.
+3. **Přísný zákaz souběhu a ochrana `digi.archives.cz` + `images.archives.cz`:**
+   * Jak portál `digi.archives.cz/da/` (Radware Bot Manager, denní limit cca **50 dotazů/relaci**, nepravidelné rozestupy **8–15 s** resp. **20 s** před navigací), tak obrázkový server **`images.archives.cz` mají vlastní IP/objemové limity** (`1` snímek = `~118` dlaždicových požadavků při `red=1` i více při `red=0`).
+   * Proti `images.archives.cz` smí vždy běžet jen **jedna jediná větev** – **nikdy** nestahovat současně matriky a sčítání, **nikdy** nespouštět souběžně Python downloader a prohlížeč (`showZoomify` / `showZoomifySeparate`), a **nikdy** nestahovat z obou počítačů za stejnou veřejnou IP najednou.
+   * **Rozpoznání blokace `DOČASNĚ BLOKOVÁNO / TEMP BLOCKED`:** Při přetížení vrací `images.archives.cz` na `ImageProperties.xml` chybu **`HTTP 404 Not Found`** a na dlaždice `TileGroup*/*.jpg` odpověď **`HTTP 200`** s růžovým zástupným obrázkem *„DOČASNĚ BLOKOVÁNO / TEMP BLOCKED“* (`10 347 B`, SHA-256 `21a22bc28529c2769f62c8925a8c8331d09909a7b1212e4f36b3afdaee3b7f6c`).
+   * **Povinné Fail-Fast pravidlo:** Jakmile prohlížeč nebo subagent uvidí na **1. snímku** růžové dlaždice `DOČASNĚ BLOKOVÁNO` / `TEMP BLOCKED`, musí **okamžitě zastavit už na 1. snímku** (i při `HTTP 200`!), zapsat stav `python -X utf8 pracovni/zao_rate_guard.py set-block --reason "DOČASNĚ BLOKOVÁNO v prohlížeči"` a nepokračovat v listování. Stejně tak při `HTTP 403/429/503`, `404` na `ImageProperties.xml` či CAPTCHA (`validate.perfdrive.com` / `/da/human/challenge`) okamžitě zastav – CAPTCHA řeší výhradně uživatel.
+   * **Šetrné tempo v `pracovni/matriky/matriky_zoomify.py`:** výchozí prodleva **`--delay 0.60`** s/dlaždici (v dávkách **`0.75 s`** + **`35 s`** pauza mezi snímky), společný denní strop **`50–80` snímků/den** přes `zao_rate_guard.py` (`--daily-limit 80`), povinná hlavička `Referer: https://digi.archives.cz/` a automatický SHA-256 test dlaždic na `TEMP BLOCKED`.
 4. **Záloha FamilySearch:** Řada matrik ZAO Opava je dostupná v plném rozlišení bez CAPTCHA ve sbírce *Czech Republic, Northern Moravia, Opava Archive Church Books*. Čísla snímků na FamilySearch bývají oproti ZAO posunutá – vždy ověř podle čísla folia, roku a jmen.
 
 ### B. Rychlý postup pro badatele v prohlížeči
