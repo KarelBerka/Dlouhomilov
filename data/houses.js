@@ -1603,6 +1603,7 @@ const housesData = [
           {
             "name": "Arnošt Merta",
             "relation": "Hlava rodiny / Rolník nájemník",
+            "sex": "M",
             "birthDate": "9. 7. 1855",
             "birthPlace": "Dlouhomilov",
             "religion": "římskokatolické",
@@ -1613,7 +1614,8 @@ const housesData = [
           {
             "name": "Josefa Mertová",
             "relation": "Manželka",
-            "birthDate": "14. 11. 1857",
+            "sex": "Ž",
+            "birthDate": "16. 12. 1857",
             "birthPlace": "Dlouhomilov",
             "religion": "římskokatolické",
             "nationality": "česká",
@@ -1623,17 +1625,19 @@ const housesData = [
           {
             "name": "Emil Merta",
             "relation": "Bratr hospodáře",
+            "sex": "M",
             "birthDate": "15. 6. 1870",
-            "birthPlace": "Hostivice",
+            "birthPlace": "Hrotovice",
             "religion": "římskokatolické",
             "nationality": "česká",
             "occupation": "Žák / chodí do školy",
             "literacy": "čte i píše"
           },
           {
-            "name": "Johanna Heclová",
+            "name": "Johanna Hufová",
             "relation": "Služebná děvečka",
-            "birthDate": "27. 8. 1859",
+            "sex": "Ž",
+            "birthDate": "27. 8. 1853",
             "birthPlace": "Rovensko",
             "religion": "římskokatolické",
             "nationality": "česká",
@@ -1641,10 +1645,11 @@ const housesData = [
             "literacy": "čte i píše"
           },
           {
-            "name": "Terezie Tučková",
+            "name": "Terezie Třimálková",
             "relation": "Služebná děvečka",
-            "birthDate": "11. 9. 1860",
-            "birthPlace": "Kroměříž",
+            "sex": "Ž",
+            "birthDate": "6. 9. 1860",
+            "birthPlace": "Komňátka",
             "religion": "římskokatolické",
             "nationality": "česká",
             "occupation": "Služebná při rolnictví",
@@ -1653,8 +1658,9 @@ const housesData = [
           {
             "name": "Josef Unzeitig",
             "relation": "Nádenník",
-            "birthDate": "1. 6. 1848",
-            "birthPlace": "Jestřebí",
+            "sex": "M",
+            "birthDate": "5. 6. 1848",
+            "birthPlace": "Velké Jestřebí",
             "religion": "římskokatolické",
             "nationality": "česká",
             "occupation": "Nádenník při polním rolnictví",
@@ -1663,6 +1669,7 @@ const housesData = [
           {
             "name": "František Boxan",
             "relation": "Majitel bytu č. 2 / Nádenník",
+            "sex": "M",
             "birthDate": "3. 12. 1846",
             "birthPlace": "Dlouhomilov",
             "religion": "římskokatolické",
@@ -1674,7 +1681,8 @@ const housesData = [
           {
             "name": "Anna Boxanová",
             "relation": "Manželka v bytě č. 2",
-            "birthDate": "1. 10. 1842",
+            "sex": "Ž",
+            "birthDate": "9. 10. 1842",
             "birthPlace": "Dlouhomilov",
             "religion": "římskokatolické",
             "nationality": "česká",
@@ -1685,6 +1693,7 @@ const housesData = [
           {
             "name": "Terezie Boxanová",
             "relation": "Dcera",
+            "sex": "Ž",
             "birthDate": "24. 4. 1869",
             "birthPlace": "Dlouhomilov",
             "religion": "římskokatolické",
@@ -1696,6 +1705,7 @@ const housesData = [
           {
             "name": "Anna Boxanová",
             "relation": "Dcera",
+            "sex": "Ž",
             "birthDate": "14. 2. 1873",
             "birthPlace": "Dlouhomilov",
             "religion": "římskokatolické",
@@ -1707,7 +1717,8 @@ const housesData = [
           {
             "name": "Marie Boxanová",
             "relation": "Dcera",
-            "birthDate": "7. 1. 1877",
+            "sex": "Ž",
+            "birthDate": "15. 1. 1877",
             "birthPlace": "Dlouhomilov",
             "religion": "římskokatolické",
             "nationality": "česká",
@@ -1718,7 +1729,8 @@ const housesData = [
           {
             "name": "Jan Boxan",
             "relation": "Syn",
-            "birthDate": "1. 11. 1880",
+            "sex": "M",
+            "birthDate": "9. 10. 1880",
             "birthPlace": "Dlouhomilov",
             "religion": "římskokatolické",
             "nationality": "česká",
@@ -1731,8 +1743,8 @@ const housesData = [
           "horses": 4,
           "cattle": 15,
           "pigs": 1,
-          "goats": 0,
-          "beehives": 1
+          "goats": 1,
+          "beehives": 0
         },
         "scans": [
           "assets/archives/cp7/1880_01.jpg",
@@ -6109,6 +6121,7 @@ const housesData = [
           {
             "name": "Karel Jílek",
             "relation": "Hlava rodiny / Hospodář",
+            "sex": "M",
             "birthDate": "7. 3. 1845",
             "birthPlace": "Dlouhomilov",
             "religion": "římskokatolické",
@@ -6119,6 +6132,7 @@ const housesData = [
           {
             "name": "Mariana Jílková",
             "relation": "Manželka",
+            "sex": "Ž",
             "birthDate": "22. 3. 1850",
             "birthPlace": "Svébohov",
             "religion": "římskokatolické",
@@ -6129,7 +6143,8 @@ const housesData = [
           {
             "name": "Františka Jílková",
             "relation": "Dcera",
-            "birthDate": "7. 3. 1870",
+            "sex": "Ž",
+            "birthDate": "9. 3. 1870",
             "birthPlace": "Dlouhomilov",
             "religion": "římskokatolické",
             "nationality": "česká",
@@ -6139,7 +6154,8 @@ const housesData = [
           {
             "name": "Josef Jílek",
             "relation": "Syn",
-            "birthDate": "11. 7. 1878",
+            "sex": "M",
+            "birthDate": "17. 3. 1878",
             "birthPlace": "Dlouhomilov",
             "religion": "římskokatolické",
             "nationality": "česká",
@@ -6149,7 +6165,8 @@ const housesData = [
           {
             "name": "Jan Jílek",
             "relation": "Bratr hospodáře",
-            "birthDate": "7. 7. 1833",
+            "sex": "M",
+            "birthDate": "9. 7. 1833",
             "birthPlace": "Dlouhomilov",
             "religion": "římskokatolické",
             "nationality": "česká",
@@ -6159,6 +6176,7 @@ const housesData = [
           {
             "name": "František Jílek",
             "relation": "Bratr hospodáře",
+            "sex": "M",
             "birthDate": "26. 6. 1841",
             "birthPlace": "Dlouhomilov",
             "religion": "římskokatolické",
@@ -6169,7 +6187,8 @@ const housesData = [
           {
             "name": "Josefa Hufová",
             "relation": "Služebná",
-            "birthDate": "13. 2. 1861",
+            "sex": "Ž",
+            "birthDate": "18. 2. 1861",
             "birthPlace": "Svébohov",
             "religion": "římskokatolické",
             "nationality": "česká",
@@ -6179,6 +6198,7 @@ const housesData = [
           {
             "name": "Terezie Kašparová",
             "relation": "Služebná",
+            "sex": "Ž",
             "birthDate": "12. 3. 1857",
             "birthPlace": "Kolšov",
             "religion": "římskokatolické",
@@ -6189,6 +6209,7 @@ const housesData = [
           {
             "name": "Josefa Jílková",
             "relation": "Matka hospodáře (výměnice)",
+            "sex": "Ž",
             "birthDate": "16. 2. 1819",
             "birthPlace": "Rovensko",
             "religion": "římskokatolické",
@@ -6199,6 +6220,7 @@ const housesData = [
           {
             "name": "Josef Vepřek",
             "relation": "Syn výměnice",
+            "sex": "M",
             "birthDate": "14. 5. 1849",
             "birthPlace": "Rovensko",
             "religion": "římskokatolické",
@@ -6210,10 +6232,9 @@ const housesData = [
         ],
         "livestock": {
           "horses": 2,
-          "cattle": 8,
-          "pigs": 2,
-          "goats": 0,
-          "poultry": 12
+          "cattle": 12,
+          "pigs": 0,
+          "goats": 0
         },
         "scans": [
           "assets/archives/cp10/1880_01.jpg",
@@ -7339,6 +7360,7 @@ const housesData = [
           {
             "name": "Josef Dvořák",
             "relation": "Hlava rodiny / Hospodář",
+            "sex": "M",
             "birthDate": "10. 2. 1857",
             "birthPlace": "Temenice",
             "religion": "římskokatolické",
@@ -7349,6 +7371,7 @@ const housesData = [
           {
             "name": "Anna Dvořáková",
             "relation": "Manželka",
+            "sex": "Ž",
             "birthDate": "9. 12. 1857",
             "birthPlace": "Dlouhomilov",
             "religion": "římskokatolické",
@@ -7359,6 +7382,7 @@ const housesData = [
           {
             "name": "Josef Dvořák ml.",
             "relation": "Syn",
+            "sex": "M",
             "birthDate": "3. 6. 1879",
             "birthPlace": "Dlouhomilov",
             "religion": "římskokatolické",
@@ -7369,6 +7393,7 @@ const housesData = [
           {
             "name": "Karel Dvořák",
             "relation": "Syn",
+            "sex": "M",
             "birthDate": "7. 11. 1880",
             "birthPlace": "Dlouhomilov",
             "religion": "římskokatolické",
@@ -7379,6 +7404,7 @@ const housesData = [
           {
             "name": "Genofefa Raková",
             "relation": "Služebná děvečka",
+            "sex": "Ž",
             "birthDate": "22. 9. 1864",
             "birthPlace": "Postřelmov",
             "religion": "římskokatolické",
@@ -7389,6 +7415,7 @@ const housesData = [
           {
             "name": "Beata Johnová",
             "relation": "Služebná děvečka",
+            "sex": "Ž",
             "birthDate": "8. 10. 1855",
             "birthPlace": "Bušín / Budíkov",
             "religion": "římskokatolické",
@@ -7397,23 +7424,25 @@ const housesData = [
             "literacy": "čte i píše"
           },
           {
-            "name": "Anna Fuglíková",
+            "name": "Anna Dvořáková",
+            "relation": "Babička hospodáře (výměnkářka)",
+            "sex": "Ž",
+            "birthDate": "5. 9. 1814",
+            "birthPlace": "Vyšehoří",
+            "religion": "římskokatolické",
+            "nationality": "česká",
+            "occupation": "Výměnkářka (vdova po Petru Dvořákovi)",
+            "literacy": "čte i píše"
+          },
+          {
+            "name": "Anna Fuglíčková",
             "relation": "Služebná děvečka",
+            "sex": "Ž",
             "birthDate": "1. 5. 1864",
             "birthPlace": "Rovensko",
             "religion": "římskokatolické",
             "nationality": "česká",
             "occupation": "Sloužící při rolnictví",
-            "literacy": "čte i píše"
-          },
-          {
-            "name": "Anna Dvořáková",
-            "relation": "Babička hospodáře (výměnkářka)",
-            "birthDate": "1. 9. 1814",
-            "birthPlace": "Vyšehoří",
-            "religion": "římskokatolické",
-            "nationality": "česká",
-            "occupation": "Výměnkářka (vdova po Petru Dvořákovi)",
             "literacy": "čte i píše"
           }
         ],
@@ -7421,7 +7450,7 @@ const housesData = [
           "horses": 2,
           "cattle": 12,
           "pigs": 2,
-          "goats": 0
+          "goats": 2
         },
         "scans": [
           "assets/archives/cp22/1880_01.jpg",
@@ -14641,7 +14670,7 @@ const housesData = [
             "relation": "dcera (byt 1)",
             "sex": "Ž",
             "birthYear": 1876,
-            "birthDate": "28. 7. 1876",
+            "birthDate": "28. 1. 1876",
             "birthPlace": "Dlouhomilov",
             "religion": "římskokatolické",
             "nationality": "česká",
@@ -17650,7 +17679,7 @@ const housesData = [
             "relation": "dcera (byt 3)",
             "sex": "Ž",
             "birthYear": 1859,
-            "birthDate": "2. 10. 1859",
+            "birthDate": "9. 10. 1859",
             "birthPlace": "Police",
             "religion": "římskokatolické",
             "nationality": "česká",
@@ -34043,7 +34072,7 @@ const housesData = [
             "relation": "majitel bytu (byt 1)",
             "sex": "M",
             "birthYear": 1825,
-            "birthDate": "13. 6. 1825",
+            "birthDate": "12. 6. 1825",
             "birthPlace": "Dolní Studénky",
             "religion": "římskokatolické",
             "nationality": "česká",
@@ -37753,7 +37782,7 @@ const housesData = [
             "relation": "majitel bytu (byt 2)",
             "sex": "M",
             "birthYear": 1848,
-            "birthDate": "25. 9. 1848",
+            "birthDate": "25. 7. 1848",
             "birthPlace": "Dlouhomilov",
             "religion": "římskokatolické",
             "nationality": "česká",
@@ -63364,7 +63393,7 @@ const housesData = [
             "relation": "majitel bytu (byt 1)",
             "sex": "M",
             "birthYear": 1859,
-            "birthDate": "4. 4. 1859",
+            "birthDate": "2. 4. 1859",
             "birthPlace": "Benkov (Benke), Šumperk",
             "religion": "římskokatolické",
             "nationality": "německá",
@@ -65611,7 +65640,7 @@ const housesData = [
             "relation": "majitel bytu (byt 1)",
             "sex": "M",
             "birthYear": 1862,
-            "birthDate": "27. 4. 1862",
+            "birthDate": "17. 4. 1862",
             "birthPlace": "Benkov (Benke), Šumperk",
             "religion": "římskokatolické",
             "nationality": "německá",
@@ -82500,7 +82529,7 @@ const housesData = [
             "relation": "majitel bytu",
             "sex": "M",
             "birthYear": 1825,
-            "birthDate": "2. 8. 1825",
+            "birthDate": "9. 8. 1825",
             "birthPlace": "Dlouhomilov",
             "religion": "římskokatolické",
             "nationality": "česká",
@@ -84152,7 +84181,7 @@ const housesData = [
             "sex": "Ž",
             "birthYear": 1866,
             "birthDate": "17. 12. 1866",
-            "birthPlace": "Friedrichsd.",
+            "birthPlace": "Friedrichsdorf",
             "religion": "římskokatolické",
             "nationality": "česká",
             "occupation": "nádenice v přádelně",

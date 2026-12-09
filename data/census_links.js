@@ -4,10 +4,10 @@
  */
 const censusLinksData = {
   "version": "v2",
-  "generatedAt": "2026-11-23T22:34:46.739Z",
+  "generatedAt": "2026-12-09T15:35:15.945Z",
   "stats": {
-    "linkedPeopleCount": 1327,
-    "historicalProfilesCount": 26,
+    "linkedPeopleCount": 1328,
+    "historicalProfilesCount": 25,
     "linkedRecordsCount": 3636,
     "threePlusCount": 624,
     "movedHousesCount": 540,
@@ -19,7 +19,7 @@ const censusLinksData = {
       "isVerifiedProfile": true,
       "isHistoricalPreCensus": false,
       "era": "census",
-      "placeLabel": "Dlouhomilov • čp. 22",
+      "placeLabel": "",
       "name": "Josef Dvořák st.",
       "variantNames": [
         "Josef Dvořák st.",
@@ -154,7 +154,7 @@ const censusLinksData = {
       "isVerifiedProfile": true,
       "isHistoricalPreCensus": false,
       "era": "census",
-      "placeLabel": "Dlouhomilov • čp. 22",
+      "placeLabel": "",
       "name": "Anna Dvořáková (roz. Kouřilová)",
       "variantNames": [
         "Anna Dvořáková (roz. Kouřilová)",
@@ -256,7 +256,7 @@ const censusLinksData = {
           "scanTitle": "Sňatek – Anna Dvořáková (roz. Kouřilová) (1878)"
         },
         {
-          "id": "mat_141",
+          "id": "mat_143",
           "type": "Matrika oddaných (1878)",
           "recordKind": "marriage",
           "year": 1878,
@@ -282,7 +282,7 @@ const censusLinksData = {
           "scanTitle": "Pozemková kniha Dlouhomilov (inv. 207, sn. 123) – spoluvlastnictví čp. 22 (1879/1880)"
         },
         {
-          "id": "mat_142",
+          "id": "mat_144",
           "type": "Matrika oddaných (1879)",
           "recordKind": "marriage",
           "year": 1879,
@@ -314,7 +314,7 @@ const censusLinksData = {
       "isVerifiedProfile": true,
       "isHistoricalPreCensus": false,
       "era": "census",
-      "placeLabel": "Dlouhomilov • čp. 22",
+      "placeLabel": "",
       "name": "Karel Dvořák",
       "variantNames": [
         "Karel Dvořák"
@@ -351,11 +351,11 @@ const censusLinksData = {
       ],
       "father": "Josef Dvořák st. (1857–1940), sedlák na čp. 22",
       "mother": "Anna Dvořáková roz. Kouřilová (1857–1949) z čp. 24",
-      "spouse": "Anna / Ludmila roz. Maulerová (sňatek 13. 9. 1919)",
+      "spouse": "1. Ludmila roz. Maulerová († 23. 11. 1918); 2. Anna (* 25. 7. 1890, sňatek 13. 9. 1919)",
       "children": [
-        "Ludmila Dvořáková (* 24. 3. 1916, provd. 1936 za Karla Šafáře na čp. 10)",
-        "Karel Dvořák ml. (*1918)",
-        "Drahomíra Dvořáková (*1921)"
+        "Ludmila Dvořáková (* 25. 6. 1916, provd. 1936 za Karla Šafáře na čp. 10)",
+        "Karel Dvořák ml. (* 14. 6. 1917)",
+        "Drahomíra Dvořáková (* 2. 8. 1919)"
       ],
       "linkedFamilyLinks": {
         "fatherId": "p_josef_dvorak_1857",
@@ -382,10 +382,10 @@ const censusLinksData = {
           "type": "Narození (1880)",
           "recordKind": "birth",
           "year": 1880,
-          "date": "7. listopadu 1880",
+          "date": "7. listopadu 1880 (v operátu 1921 též 2. 11. 1880)",
           "place": "Dlouhomilov čp. 22",
-          "description": "Narozen na čp. 22 jako syn sedláka Josefa Dvořáka a Anny roz. Kouřilové; ve sčítání z 31. 12. 1880 je zapsán jako dvouměsíční kojenec.",
-          "source": "ZAO Opava, Sčítání lidu 1880, karton 330, arch čp. 22.",
+          "description": "Narozen na čp. 22 jako syn sedláka Josefa Dvořáka a Anny roz. Kouřilové; ve sčítání z 31. 12. 1880 je zapsán jako dvouměsíční kojenec (křestní zápis je uložen v matrice narozených Zá II 3) [[ref:ref_zao_matriky|ZAO Zá II 3|doc]].",
+          "source": "ZAO Opava, Sčítání lidu 1880, karton 330, arch čp. 22 [[ref:ref_zao_scitani_dlouhomilov|ZAO 1880|doc]]; matrika N Zá II 3.",
           "archiveUrl": null,
           "scanFile": "assets/archives/cp22/1880-Dlouhomilov_22-a.jpg",
           "scanTitle": "Sčítací arch 1880 – kojenec Karel Dvořák (*7. 11. 1880)"
@@ -397,7 +397,7 @@ const censusLinksData = {
           "year": 1942,
           "date": "5. května 1942",
           "place": "Dlouhomilov čp. 22",
-          "description": "Zemřel na čp. 22 jako rolník ve věku 61 let, 5 měsíců a 28 dnů (sezdán 13. 9. 1919).",
+          "description": "Zemřel na čp. 22 jako rolník ve věku 61 let, 5 měsíců a 28 dnů (podruhé sezdán 13. 9. 1919) [[ref:ref_zao_matriky|ZAO Zá II 10|doc]].",
           "source": "ZAO Opava, Sbírka matrik, farnost Dlouhomilov, sign. Zá II 10 (Z 1930–1949), snímek 181 (rejstřík sn. 219).",
           "archiveUrl": null,
           "scanFile": null,
@@ -410,7 +410,7 @@ const censusLinksData = {
       "isVerifiedProfile": true,
       "isHistoricalPreCensus": false,
       "era": "census",
-      "placeLabel": "Dlouhomilov • čp. 29",
+      "placeLabel": "",
       "name": "Josef Dvořák",
       "variantNames": [
         "Josef Dvořák",
@@ -493,10 +493,10 @@ const censusLinksData = {
           "date": "15. července 1907",
           "place": "Dlouhomilov",
           "description": "Sňatek s Amálií Motykovou (* 18. 7. 1888 Bludov), bytem v Dlouhomilově čp. 29; oddával Alois Dvořák, farář na odpočinku.",
-          "source": "ZAO, matrika oddaných Dlouhomilov, sign. Zá II 7, sn. 38 (zobrazený snímek je jen stránka rejstříku).",
+          "source": "ZAO, matrika oddaných Dlouhomilov, sign. Zá II 7, sn. 38 [[ref:ref_zao_matriky|ZAO Zá II 7|doc]].",
           "archiveUrl": null,
-          "scanFile": "assets/archives/matriky/O-_I-O-_Z-_I-Z_inv_c_11248_sig_Za_II_7_1889_-_1929_Dlouhomilov-_Horni_Olesna-_Dolni_Olesna_0342.jpg",
-          "scanTitle": "Rejstřík Zá II 7 (písmeno D)"
+          "scanFile": null,
+          "scanTitle": "Matrika oddaných Zá II 7 (sn. 38 – sňatek 15. 7. 1907)"
         },
         {
           "id": "mat_60",
@@ -518,7 +518,7 @@ const censusLinksData = {
       "isVerifiedProfile": true,
       "isHistoricalPreCensus": false,
       "era": "census",
-      "placeLabel": "Dlouhomilov • čp. 29",
+      "placeLabel": "",
       "name": "Alois Dvořák",
       "variantNames": [
         "Alois Dvořák",
@@ -588,37 +588,37 @@ const censusLinksData = {
           "year": 1830,
           "date": "2. září 1830",
           "place": "Dlouhomilov čp. 29",
-          "description": "Narození a křest v kostele Všech svatých v Dlouhomilově. Otec Johann Dvořák (sedlák), matka Elisabeth roz. Frank. | Překlad: Dne 2. září 1830 narozen a pokřtěn: Alois. Náboženství: katolické, pohlaví: mužské, lože manželské. Otec: Jan (Johann) Dvořák, zdejší sedlák. Matka: Alžběta, dcera Jiřího Franka, chalupníka z Dlouhomilova.",
+          "description": "Narození a křest v kostele Všech svatých v Dlouhomilově. Otec Johann Dvořák (sedlák), matka Elisabeth roz. Frank [[ref:ref_zao_matriky|ZAO Zá II 1|doc]]. | Překlad: Dne 2. září 1830 narozen a pokřtěn: Alois. Náboženství: katolické, pohlaví: mužské, lože manželské. Otec: Jan (Johann) Dvořák, zdejší sedlák. Matka: Alžběta, dcera Jiřího Franka, chalupníka z Dlouhomilova.",
           "source": "Farní úřad Dlouhomilov, Kniha narozených 1786–1855, inv. č. 8359, sign. Zá II 1, ZAO.",
           "archiveUrl": null,
-          "scanFile": "assets/archives/matriky/N_inv_c_8359_sig_Za_II_1_1786_-_1855_Dlouhomilov-_Horni_Olesna-_Dolni_Olesna_0062.jpg",
-          "scanTitle": "Matrika narozených (1830) – křest Aloise Dvořáka"
+          "scanFile": null,
+          "scanTitle": "Matrika narozených Zá II 1 (připravujeme ověřený výřez r. 1830)"
         },
         {
           "id": "mat_46",
           "type": "Sňatek (1858)",
           "recordKind": "marriage",
           "year": 1858,
-          "date": "kolem 1858",
+          "date": "kolem 1858 [hyp]",
           "place": "Dlouhomilov",
-          "description": "Sňatek s Magdalenou (*1830).",
-          "source": "Farní matrika oddaných Dlouhomilov.",
+          "description": "Přibližná datace sňatku s Magdalenou (*1830) odvozená ze sčítání lidu [hyp].",
+          "source": "Odvozeno ze sčítání lidu 1890 (nutno ověřit v matrice O Zá II).",
           "archiveUrl": null,
           "scanFile": null,
-          "scanTitle": "Sňatek – Alois Dvořák (cca 1858)"
+          "scanTitle": "Sňatek – Alois Dvořák (cca 1858 [hyp])"
         },
         {
           "id": "mat_47",
           "type": "Úmrtí (1908)",
           "recordKind": "death",
           "year": 1908,
-          "date": "14. října 1908",
+          "date": "14. 10. 1905 / 1. 12. 1908",
           "place": "Dlouhomilov čp. 29",
-          "description": "Úmrtí ve věku 78 let na sešlost věkem. Pohřben na místním hřbitově u kostela Všech svatých. | Překlad: Zemřel 14. října 1908, pohřben 16. října. Alois Dvořák, výměnkář a bývalý sedlák v Dlouhomilově čp. 29, manželský syn Jana Dvořáka, sedláka v Dlouhomilově. Příčina úmrtí: sešlost věkem (Altersschwäche).",
-          "source": "Farní úřad Dlouhomilov, Kniha zemřelých 1889–1929, inv. č. 11248, sign. Zá II 7, ZAO.",
+          "description": "V indexu zemřelých farnosti Dlouhomilov (Zá II 7, sn. 342) figurují pod čp. 29 dvě úmrtí jmenovců Aloise Dvořáka: 14. 10. 1905 (str. 63) a 1. 12. 1908 (str. 74; Alois *4. 2. 1839, bratr Karla z čp. 77). Přesné rozlišení vyžaduje nahlédnutí do vlastní matriky Z str. 63 a 74 [inv].",
+          "source": "Farní úřad Dlouhomilov, Rejstřík zemřelých I–Z 1889–1929, inv. č. 11248, sign. Zá II 7, sn. 342 (písmeno D), ZAO [[ref:ref_zao_matriky|ZAO Zá II 7|doc]].",
           "archiveUrl": null,
           "scanFile": "assets/archives/matriky/O-_I-O-_Z-_I-Z_inv_c_11248_sig_Za_II_7_1889_-_1929_Dlouhomilov-_Horni_Olesna-_Dolni_Olesna_0342.jpg",
-          "scanTitle": "Kniha zemřelých (1908) – úmrtní zápis Aloise Dvořáka"
+          "scanTitle": "Rejstřík zemřelých Zá II 7 (písmeno D) – Alois Dvořák čp. 29 (1905 / 1908)"
         }
       ]
     },
@@ -627,7 +627,7 @@ const censusLinksData = {
       "isVerifiedProfile": true,
       "isHistoricalPreCensus": false,
       "era": "census",
-      "placeLabel": "Dlouhomilov • čp. 29",
+      "placeLabel": "",
       "name": "Amalie Dvořáková (roz. Motyková)",
       "variantNames": [
         "Amalie Dvořáková (roz. Motyková)",
@@ -638,7 +638,7 @@ const censusLinksData = {
       "sex": "F",
       "birthYear": 1888,
       "birthDate": "18. 7. 1888",
-      "deathYear": "po 1930",
+      "deathYear": "po 1947",
       "lifeSpan": "1888 – po 1947",
       "locality": "Dlouhomilov",
       "houseNumber": "29",
@@ -701,7 +701,7 @@ const censusLinksData = {
           "scanTitle": "Narození – Amalie Dvořáková (roz. Motyková) (1888)"
         },
         {
-          "id": "mat_75",
+          "id": "mat_77",
           "type": "Matrika oddaných (1907)",
           "recordKind": "marriage",
           "year": 1907,
@@ -710,8 +710,8 @@ const censusLinksData = {
           "description": "Matriční zápis sňatku: Dne 15. 7. 1907 se oženil Josef Dvořák (* 3. 6. 1879 z čp. 22, syn Josefa Dvořáka a Anny roz. Kouřilové) s Amálií Motykovou (* 18. 7. 1888 Bludov), bytem na čp. 29. Oddával P. Alois Dvořák, farář na odpočinku.",
           "source": "Matriky / Archivy (ZAO Opava)",
           "archiveUrl": null,
-          "scanFile": "assets/archives/matriky/O-_I-O-_Z-_I-Z_inv_c_11248_sig_Za_II_7_1889_-_1929_Dlouhomilov-_Horni_Olesna-_Dolni_Olesna_0342.jpg",
-          "scanTitle": "Rejstřík matriky Zá II 7 – sňatek Josefa Dvořáka a Amálie Motykové (1907)"
+          "scanFile": null,
+          "scanTitle": "Kniha oddaných Zá II 7 (sn. 38) – sňatek Josefa Dvořáka a Amálie Motykové (1907)"
         }
       ]
     },
@@ -720,12 +720,11 @@ const censusLinksData = {
       "isVerifiedProfile": true,
       "isHistoricalPreCensus": false,
       "era": "census",
-      "placeLabel": "Dlouhomilov • čp. 29",
-      "name": "JUDr. Jan Dvořák",
+      "placeLabel": "",
+      "name": "Dr. Jan Dvořák",
       "variantNames": [
-        "JUDr. Jan Dvořák",
-        "Johann Dvořák ml.",
-        "Dr. Jan Dvořák"
+        "Dr. Jan Dvořák",
+        "Johann Dvořák ml."
       ],
       "sex": "M",
       "birthYear": 1826,
@@ -749,7 +748,7 @@ const censusLinksData = {
       "categoryLabel": "Vzdělanec / Správa / Duchovní",
       "categoryIcon": "🎓",
       "categoryBadgeClass": "bg-indigo-100 text-indigo-950 border-indigo-300",
-      "role": "Doktor práv (Jurist in Prag II / JUDr.)",
+      "role": "Doktor práv (Jurist in Prag / Doktor)",
       "certainty": "doc",
       "matchReasons": [
         "Ověřený biografický a matriční profil (people.js)"
@@ -776,11 +775,11 @@ const censusLinksData = {
           "year": 1826,
           "date": "29. března 1826",
           "place": "Dlouhomilov čp. 29",
-          "description": "Narození na gruntě čp. 29.",
-          "source": "Farní matrika Dlouhomilov, ZAO.",
+          "description": "Narození na gruntě čp. 29 (dle sčítání lidu 1857 a 1869).",
+          "source": "Farní matrika Dlouhomilov (Zá II 1) & Sčítání 1857 [[ref:ref_zao_scitani_dlouhomilov|Sčítání 1857|doc]].",
           "archiveUrl": null,
-          "scanFile": "assets/archives/matriky/N_inv_c_8359_sig_Za_II_1_1786_-_1855_Dlouhomilov-_Horni_Olesna-_Dolni_Olesna_0062.jpg",
-          "scanTitle": "Křestní zápis Jana Dvořáka"
+          "scanFile": null,
+          "scanTitle": "Matrika narozených Zá II 1 (připravujeme ověřený výřez r. 1826)"
         }
       ]
     },
@@ -789,7 +788,7 @@ const censusLinksData = {
       "isVerifiedProfile": true,
       "isHistoricalPreCensus": false,
       "era": "census",
-      "placeLabel": "Dlouhomilov • čp. 29",
+      "placeLabel": "",
       "name": "Karel Dvořák",
       "variantNames": [
         "Karel Dvořák",
@@ -879,7 +878,7 @@ const censusLinksData = {
       "isVerifiedProfile": true,
       "isHistoricalPreCensus": false,
       "era": "census",
-      "placeLabel": "Dlouhomilov • čp. 22",
+      "placeLabel": "",
       "name": "Petr Dvořák",
       "variantNames": [
         "Petr Dvořák",
@@ -977,7 +976,7 @@ const censusLinksData = {
           "scanTitle": "Pozemková kniha Dlouhomilov (inv. 207, sn. 121) – koupě Petra Dvořáka 1818"
         },
         {
-          "id": "mat_138",
+          "id": "mat_140",
           "type": "Katastr / Gruntovnice (1834)",
           "recordKind": "land_record",
           "year": 1834,
@@ -1022,7 +1021,7 @@ const censusLinksData = {
       "isVerifiedProfile": true,
       "isHistoricalPreCensus": false,
       "era": "census",
-      "placeLabel": "Dlouhomilov • čp. 29",
+      "placeLabel": "",
       "name": "Johann (Jan) Dvořák",
       "variantNames": [
         "Johann (Jan) Dvořák",
@@ -1085,13 +1084,13 @@ const censusLinksData = {
           "type": "Narození (1795)",
           "recordKind": "birth",
           "year": 1795,
-          "date": "2. srpna 1795",
+          "date": "1795 (dle sčítání 1857)",
           "place": "Dlouhomilov čp. 29",
-          "description": "Křestní zápis Johannese Dvořáka (syn hospodáře Jana Dvořáka a Marianny na čp. 29) z konce 18. století v matrice Zá II 1 (farnost Dlouhomilov). Pozn.: Zápis z 2. 8. 1795 na sn. 62 (Zá II 1, N 1786–1855) náleží jinému páru jmenovců — Jiřímu (Georgovi) Dvořákovi, zahradníku/domkáři, a Alžbětě roz. Frankové; přesná identifikace křtu našeho Johanna (*1795, syna Jana a Marianny) vyžaduje přímou kontrolu příslušných listů Zá II 1.",
-          "source": "Farní matrika narozených Dlouhomilov, inv. č. 8359, sign. Zá II 1, ZAO.",
+          "description": "Syn hospodáře Jana Dvořáka (na čp. 29 od r. 1777) a Marianny; podle věku ve sčítání lidu 1857 narozen kolem r. 1795 (přesný křestní zápis v Zá II 1 je předmětem dohledání).",
+          "source": "Odvozeno ze sčítání 1857 a gruntovní knihy inv. č. 207, fol. 126v [[ref:ref_mza_pozemkove|ZAO GK inv. 207|doc]]; matrika Zá II 1 [[ref:ref_zao_matriky|ZAO Zá II 1|doc]].",
           "archiveUrl": null,
-          "scanFile": "assets/archives/matriky/N_inv_c_8359_sig_Za_II_1_1786_-_1855_Dlouhomilov-_Horni_Olesna-_Dolni_Olesna_0062.jpg",
-          "scanTitle": "Matrika narozených (1795) – rod Dvořáků"
+          "scanFile": null,
+          "scanTitle": "Matrika narozených Zá II 1 (připravujeme ověřený výřez r. 1795)"
         },
         {
           "id": "mat_42",
@@ -1101,7 +1100,7 @@ const censusLinksData = {
           "date": "3. ledna / 9. června 1819",
           "place": "Dlouhomilov čp. 29",
           "description": "Převzetí selského gruntu čp. 29 po † otci Janu Dvořákovi v ceně 2000 fl. W.W. (podíly bratru Petru 1500 fl. a matce Marianně 500 fl.) a svatební smlouva s Elisabeth Frankovou z 8. 1. 1819 / 4. 4. 1820 (2200 fl.). Zemřel 4. dubna 1868.",
-          "source": "ZAO Opava – pobočka Olomouc, fond Velkostatek Zábřeh (NAD 1549), Gruntovní kniha inv. č. 207, fol. 126v–127 (sn. 62) a fol. 131v (sn. 67).",
+          "source": "ZAO Opava – pobočka Olomouc, fond Velkostatek Zábřeh (NAD 1549), Gruntovní kniha inv. č. 207, fol. 126v–127 (sn. 62) a fol. 131v (sn. 67) [[ref:ref_mza_pozemkove|ZAO GK inv. 207|doc]].",
           "archiveUrl": null,
           "scanFile": "assets/archives/gruntovnice/zao_gk_inv207_sn062_cp29_johann_dvorak_1819.jpg",
           "scanTitle": "Pozemková kniha Dlouhomilov (inv. 207, sn. 62) – Johann Dvořák 1819/1820"
@@ -1113,11 +1112,89 @@ const censusLinksData = {
           "year": 1834,
           "date": "1834",
           "place": "Dlouhomilov čp. 29",
-          "description": "Zápis ve Stabilním katastru (Císařský povinný otisk) pro stavební parcely st. 63 (dům a dvůr) a st. 62 (stodola) jako Rustikal-Besitzer (držitel gruntu čp. 29). | Překlad: Stavební parcely st. 63 (obytný dům a dvůr) a st. 62 (stodola), usedlost čp. 29. Rustikální držitel: Jan (Johann) Dvořák, sedlák v Dlouhomilově.",
-          "source": "ÚAZK ČÚZK, Stabilní katastr 1834, sign. MOR102618340.",
+          "description": "Zákres usedlosti čp. 29 v Císařském povinném otisku stabilního katastru (1834) na stavebních parcelách st. 63 (zděné obytné stavení a dvůr) a st. 62 (stodola). Na indikační skici je zapsán Franz Dworzak, ve vceňovacím kontextu pak Johann Dvořák (1819–1868) [[ref:ref_cuzk_stabilni_katastr|ÚAZK Stabilní katastr|doc]].",
+          "source": "ÚAZK ČÚZK, Stabilní katastr 1834, sign. MOR102618340, k.ú. Lomigsdorf, parcely st. 63 a st. 62.",
           "archiveUrl": null,
           "scanFile": "assets/archives/cp29/katastr_1834_autenticky.jpg",
           "scanTitle": "Císařský povinný otisk 1834 – stavební parcely st. 63 a st. 62 (čp. 29)"
+        }
+      ]
+    },
+    {
+      "id": "p_pavel_dvorak_1750",
+      "isVerifiedProfile": true,
+      "isHistoricalPreCensus": false,
+      "era": "early_modern",
+      "placeLabel": "",
+      "name": "Pavel Dvořák (svědek 1654, držitel gruntu 1657–1679)",
+      "variantNames": [
+        "Pavel Dvořák (svědek 1654, držitel gruntu 1657–1679)"
+      ],
+      "sex": "M",
+      "birthYear": null,
+      "birthDate": "-",
+      "deathYear": null,
+      "lifeSpan": "doložen 1651–1679",
+      "locality": "Dlouhomilov",
+      "houseNumber": "29",
+      "houseId": "cp29",
+      "housesVisited": [
+        "Dlouhomilov čp. 29"
+      ],
+      "yearsObserved": [
+        1654,
+        1679
+      ],
+      "censusCount": 0,
+      "parishCount": 2,
+      "categoryKey": "grunt",
+      "categoryLabel": "Držitel gruntu / Hospodář",
+      "categoryIcon": "🏡",
+      "categoryBadgeClass": "bg-emerald-100 text-emerald-950 border-emerald-300",
+      "role": "Sedlák v Dlouhomilově doložený 1651–1679 (matrika Zábřeh/Dubicko, Lánový rejstřík & gruntovnice čp. 29)",
+      "certainty": "doc",
+      "matchReasons": [
+        "Ověřený biografický a matriční profil (people.js)"
+      ],
+      "father": "Neznámý",
+      "mother": "Neznámá",
+      "spouse": "Neznámá",
+      "children": [
+        "Jan (Hanß) Dvořák (doložen 27. 9. 1654 se svým otcem Pavlem v matrice Dubicko Zá IV 1, pag. 313; hospodář na 60 měřicích v Lánovém rejstříku 1677)"
+      ],
+      "linkedFamilyLinks": {
+        "fatherId": null,
+        "motherId": null,
+        "spouseId": null,
+        "childIds": []
+      },
+      "linkedCensusIds": [],
+      "parishEvents": [
+        {
+          "id": "mat_27",
+          "type": "Svědek na svatbě (1654)",
+          "recordKind": "land_record",
+          "year": 1654,
+          "date": "27. září 1654",
+          "place": "Dubicko / Dlouhomilov & Medelské",
+          "description": "Matrika oddaných farnosti Dubicko (sn. 160, pag. 313): Jiřík po neb. Jakubovi z Medelského bere si Anežku po neb. Janovi z Benkova („w Dubicžku“); jako svědkové zapsáni společně Pavel Dvořák z Dlouhomilova a jeho syn Hanß — přímý doklad otcovsko-synovské návaznosti doložené i v Lánovém rejstříku 1657/1677 na čp. 29. | Překlad: 27. září 1654: Poctivý mládenec Jiřík po nebožtíku Jakubovi z Medelského s poctivou děvečkou Anežkou po nebožtíku Janovi z Benkova. Oddáni v Dubicku. Svědkové: Pavel Dvořák z Dlouhomilova a Jan (Hanß), jeho syn odtudž.",
+          "source": "ZAO Opava – pobočka Olomouc, Sbírka matrik, farnost Dubicko, sign. Zá IV 1 (inv. č. 8376), sn. 160, pag. 313.",
+          "archiveUrl": "https://digi.archives.cz/da/permalink?xid=be97a52e-f13c-102f-8255-0050568c0263",
+          "scanFile": "assets/archives/zao_matriky_pred1786/zao_dubicko_zaIV1_p312_313_1653_1654_snatek.jpg",
+          "scanTitle": "Dubicko Zá IV 1 (pag. 313, 27. 9. 1654) – svědci Pavel Dvořák a syn Hanß; z Medelskýho"
+        },
+        {
+          "id": "mat_28",
+          "type": "Gruntovní kniha (1679)",
+          "recordKind": "land_record",
+          "year": 1679,
+          "date": "1679 & 13. května 1684",
+          "place": "Dlouhomilov čp. 29 (staré č. 12)",
+          "description": "Gruntovní kniha (inv. č. 164, fol. 194 / sn. 191, původní staré č. 12): oddíl „Grunt Pawla Dworžaka“, kde roku 1679 kupuje grunt po † Janu Dvořákovi jeho syn Pavel za 800 fl., a dne 13. 5. 1684 následuje koupě Jakuba Dvořáka. | Překlad: Grunt Pavla Dvořáka. Léta 1679. Při soudě, od rychtáře a konšelů prodán grunt po nebožtíku Janu Dvořákovi, Pavlovi synu jeho, za sumu 800 zl. […] Koupě Jakuba Dvořáka, léta Páně 1684 dne 13. května…",
+          "source": "Zemský archiv v Opavě – pobočka Olomouc, fond Velkostatek Zábřeh (NAD 1549), Gruntovní kniha inv. č. 164, sign. 428, fol. 194 (sn. 191).",
+          "archiveUrl": null,
+          "scanFile": "assets/archives/gruntovnice/Gruntovni_kniha_pro_vsi_Dluhomilov_a_Medelske_inv_c_164_sig_428_191.jpg",
+          "scanTitle": "Gruntovní kniha Dlouhomilov (inv. 164, fol. 194 / sn. 191) – Grunt Pavla Dvořáka (1679)"
         }
       ]
     },
@@ -1364,7 +1441,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_364",
+          "id": "mat_366",
           "type": "Matrika zemřelých (1934)",
           "recordKind": "death",
           "year": 1934,
@@ -1449,7 +1526,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_160",
+          "id": "mat_162",
           "type": "Matriční / archivní záznam",
           "recordKind": "parish_event",
           "year": 1908,
@@ -1786,7 +1863,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_147",
+          "id": "mat_149",
           "type": "Matrika zemřelých (1863)",
           "recordKind": "death",
           "year": 1863,
@@ -1952,7 +2029,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_217",
+          "id": "mat_219",
           "type": "Matrika narozených (1864)",
           "recordKind": "birth",
           "year": 1864,
@@ -1965,7 +2042,7 @@ const censusLinksData = {
           "scanTitle": "Matrika narozených (1864) – Alois Sládek (Medelské čp. 3)"
         },
         {
-          "id": "mat_527",
+          "id": "mat_529",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1949,
@@ -2055,7 +2132,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_510",
+          "id": "mat_512",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1937,
@@ -2321,7 +2398,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_175",
+          "id": "mat_177",
           "type": "Matrika narozených (1860)",
           "recordKind": "birth",
           "year": 1860,
@@ -2334,7 +2411,7 @@ const censusLinksData = {
           "scanTitle": "Matrika narozených (1860) – Amálie Šindlerová (Dlouhomilov čp. 26)"
         },
         {
-          "id": "mat_185",
+          "id": "mat_187",
           "type": "Matrika oddaných (1941)",
           "recordKind": "marriage",
           "year": 1941,
@@ -2517,7 +2594,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_305",
+          "id": "mat_307",
           "type": "Matrika narozených (1837)",
           "recordKind": "birth",
           "year": 1837,
@@ -2839,7 +2916,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_478",
+          "id": "mat_480",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1948,
@@ -2934,7 +3011,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_298",
+          "id": "mat_300",
           "type": "Matrika narozených (1863)",
           "recordKind": "birth",
           "year": 1863,
@@ -3033,7 +3110,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_502",
+          "id": "mat_504",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1938,
@@ -3213,7 +3290,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_524",
+          "id": "mat_526",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1940,
@@ -3547,7 +3624,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_559",
+          "id": "mat_561",
           "type": "Matrika oddaných (Zá II 10)",
           "recordKind": "marriage",
           "year": 1949,
@@ -3651,7 +3728,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_425",
+          "id": "mat_427",
           "type": "Matrika oddaných (1905)",
           "recordKind": "marriage",
           "year": 1905,
@@ -3989,7 +4066,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_384",
+          "id": "mat_386",
           "type": "Matrika zemřelých (1934)",
           "recordKind": "death",
           "year": 1934,
@@ -4002,7 +4079,7 @@ const censusLinksData = {
           "scanTitle": "Matrika zemřelých (1934) – František Elefant (Dlouhomilov čp. 98)"
         },
         {
-          "id": "mat_385",
+          "id": "mat_387",
           "type": "Matrika zemřelých (1936)",
           "recordKind": "death",
           "year": 1936,
@@ -4100,7 +4177,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_270",
+          "id": "mat_272",
           "type": "Matrika narozených (1865)",
           "recordKind": "birth",
           "year": 1865,
@@ -4113,7 +4190,7 @@ const censusLinksData = {
           "scanTitle": "Matrika narozených (1865) – František Gecl (Dlouhomilov čp. 44)"
         },
         {
-          "id": "mat_491",
+          "id": "mat_493",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1942,
@@ -4296,7 +4373,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_481",
+          "id": "mat_483",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1944,
@@ -4464,7 +4541,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_587",
+          "id": "mat_589",
           "type": "Matrika – rodné příjmení (Zá II 10)",
           "recordKind": "parish_note",
           "year": 1948,
@@ -4818,7 +4895,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_479",
+          "id": "mat_481",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1945,
@@ -4995,7 +5072,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_375",
+          "id": "mat_377",
           "type": "Matrika oddaných (1907)",
           "recordKind": "marriage",
           "year": 1907,
@@ -5155,7 +5232,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_493",
+          "id": "mat_495",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1938,
@@ -5656,7 +5733,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_389",
+          "id": "mat_391",
           "type": "Matrika zemřelých (1934)",
           "recordKind": "death",
           "year": 1934,
@@ -5756,7 +5833,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_189",
+          "id": "mat_191",
           "type": "Matrika narozených (1871)",
           "recordKind": "birth",
           "year": 1871,
@@ -5769,7 +5846,7 @@ const censusLinksData = {
           "scanTitle": "Matrika narozených (1871) – Jan Šafář (Dlouhomilov čp. 27)"
         },
         {
-          "id": "mat_191",
+          "id": "mat_193",
           "type": "Matrika oddaných (1904)",
           "recordKind": "marriage",
           "year": 1904,
@@ -5856,7 +5933,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_306",
+          "id": "mat_308",
           "type": "Matrika narozených (1860)",
           "recordKind": "birth",
           "year": 1860,
@@ -5958,7 +6035,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_170",
+          "id": "mat_172",
           "type": "Matrika narozených (1874)",
           "recordKind": "birth",
           "year": 1874,
@@ -5971,7 +6048,7 @@ const censusLinksData = {
           "scanTitle": "Matrika narozených (1874) – Josef Dvořák (Dlouhomilov čp. 25)"
         },
         {
-          "id": "mat_171",
+          "id": "mat_173",
           "type": "Matrika oddaných (1902)",
           "recordKind": "marriage",
           "year": 1902,
@@ -6068,7 +6145,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_414",
+          "id": "mat_416",
           "type": "Matrika zemřelých (1935)",
           "recordKind": "death",
           "year": 1935,
@@ -6486,7 +6563,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_372",
+          "id": "mat_374",
           "type": "Matriční / archivní záznam",
           "recordKind": "parish_event",
           "year": 1851,
@@ -6587,7 +6664,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_207",
+          "id": "mat_209",
           "type": "Matrika narozených (1868)",
           "recordKind": "birth",
           "year": 1868,
@@ -6682,7 +6759,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_368",
+          "id": "mat_370",
           "type": "Matrika zemřelých (1931)",
           "recordKind": "death",
           "year": 1931,
@@ -7088,7 +7165,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_163",
+          "id": "mat_165",
           "type": "Domovský / matriční záznam příchodu (1865)",
           "recordKind": "migration_record",
           "year": 1865,
@@ -7101,7 +7178,7 @@ const censusLinksData = {
           "scanTitle": "Domovský / matriční záznam příchodu (1865) – Kateřina Hrubá (Dlouhomilov čp. 20)"
         },
         {
-          "id": "mat_566",
+          "id": "mat_568",
           "type": "Matrika – rodné příjmení (Zá II 10)",
           "recordKind": "parish_note",
           "year": 1940,
@@ -7192,7 +7269,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_499",
+          "id": "mat_501",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1935,
@@ -7287,7 +7364,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_565",
+          "id": "mat_567",
           "type": "Matrika – rodné příjmení (Zá II 10)",
           "recordKind": "parish_note",
           "year": 1940,
@@ -7465,7 +7542,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_400",
+          "id": "mat_402",
           "type": "Matrika zemřelých (1937)",
           "recordKind": "death",
           "year": 1937,
@@ -7560,7 +7637,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_480",
+          "id": "mat_482",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1938,
@@ -7739,7 +7816,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_546",
+          "id": "mat_548",
           "type": "Matrika oddaných (Zá II 10)",
           "recordKind": "marriage",
           "year": 1941,
@@ -7909,7 +7986,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_462",
+          "id": "mat_464",
           "type": "Matrika narozených (1873)",
           "recordKind": "birth",
           "year": 1873,
@@ -7922,7 +7999,7 @@ const censusLinksData = {
           "scanTitle": "Matrika narozených (1873) – Rudolf Poisel (Benkov čp. 13)"
         },
         {
-          "id": "mat_463",
+          "id": "mat_465",
           "type": "Matriční / archivní záznam",
           "recordKind": "parish_event",
           "year": 1898,
@@ -8010,7 +8087,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_508",
+          "id": "mat_510",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1941,
@@ -8103,7 +8180,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_582",
+          "id": "mat_584",
           "type": "Matrika – rodné příjmení (Zá II 10)",
           "recordKind": "parish_note",
           "year": 1941,
@@ -8199,7 +8276,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_515",
+          "id": "mat_517",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1945,
@@ -8291,7 +8368,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_509",
+          "id": "mat_511",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1948,
@@ -8401,7 +8478,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_397",
+          "id": "mat_399",
           "type": "Matriční / archivní záznam",
           "recordKind": "parish_event",
           "year": 1873,
@@ -8583,7 +8660,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_373",
+          "id": "mat_375",
           "type": "Matriční / archivní záznam",
           "recordKind": "parish_event",
           "year": 1867,
@@ -8773,7 +8850,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_513",
+          "id": "mat_515",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1938,
@@ -9159,7 +9236,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_458",
+          "id": "mat_460",
           "type": "Matrika narozených (1860)",
           "recordKind": "birth",
           "year": 1860,
@@ -10198,7 +10275,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_486",
+          "id": "mat_488",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1940,
@@ -10360,7 +10437,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_307",
+          "id": "mat_309",
           "type": "Matrika narozených (1860)",
           "recordKind": "birth",
           "year": 1860,
@@ -10450,7 +10527,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_563",
+          "id": "mat_565",
           "type": "Matrika – rodné příjmení (Zá II 10)",
           "recordKind": "parish_note",
           "year": 1948,
@@ -10620,7 +10697,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_519",
+          "id": "mat_521",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1939,
@@ -10720,7 +10797,7 @@ const censusLinksData = {
       ],
       "sex": "F",
       "birthYear": 1842,
-      "birthDate": "1. 10. 1842",
+      "birthDate": "9. 10. 1842",
       "deathYear": null,
       "lifeSpan": "*1842 (doloženo 1880–1910)",
       "locality": "Dlouhomilov",
@@ -10937,7 +11014,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_522",
+          "id": "mat_524",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1944,
@@ -11099,7 +11176,7 @@ const censusLinksData = {
       ],
       "sex": "F",
       "birthYear": 1811,
-      "birthDate": "1. 9. 1814",
+      "birthDate": "5. 9. 1814",
       "deathYear": null,
       "lifeSpan": "*1811 (doloženo 1847–1890)",
       "locality": "Dlouhomilov",
@@ -11130,7 +11207,7 @@ const censusLinksData = {
         "Shoda jména (Anna Dvořáková st. ↔ Anna Dvořáková)",
         "Blízký rok narození (*1813 ↔ *1814, ±1 rok)",
         "Rodinný kontext: společný příbuzný v domácnosti (josef)",
-        "Drobná písařská odchylka dne/měsíce na témže stavení (1. 9. 1814 ↔ 5. 9. 1814)",
+        "Přesná shoda dne a měsíce narození (5.9., *1814)",
         "Matriční událost na stejném čp. (Matrika zemřelých (1847))"
       ],
       "father": null,
@@ -11146,12 +11223,12 @@ const censusLinksData = {
       "linkedCensusIds": [
         "cen_177",
         "cen_188",
-        "cen_201",
+        "cen_200",
         "cen_210"
       ],
       "parishEvents": [
         {
-          "id": "mat_140",
+          "id": "mat_142",
           "type": "Matrika zemřelých (1847)",
           "recordKind": "death",
           "year": 1847,
@@ -11396,7 +11473,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_484",
+          "id": "mat_486",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1940,
@@ -11481,7 +11558,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_457",
+          "id": "mat_459",
           "type": "Matrika narozených (1853)",
           "recordKind": "birth",
           "year": 1853,
@@ -11641,7 +11718,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_461",
+          "id": "mat_463",
           "type": "Matriční / archivní záznam",
           "recordKind": "parish_event",
           "year": 1863,
@@ -11812,7 +11889,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_293",
+          "id": "mat_295",
           "type": "Matrika narozených (1861)",
           "recordKind": "birth",
           "year": 1861,
@@ -11825,7 +11902,7 @@ const censusLinksData = {
           "scanTitle": "Matrika narozených (1861) – Anna Riedlová (Dlouhomilov čp. 49)"
         },
         {
-          "id": "mat_553",
+          "id": "mat_555",
           "type": "Matrika oddaných (Zá II 7)",
           "recordKind": "marriage",
           "year": 1907,
@@ -11838,7 +11915,7 @@ const censusLinksData = {
           "scanTitle": ""
         },
         {
-          "id": "mat_494",
+          "id": "mat_496",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1939,
@@ -12509,7 +12586,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_537",
+          "id": "mat_539",
           "type": "Matrika oddaných (Zá II 7)",
           "recordKind": "marriage",
           "year": 1908,
@@ -12522,7 +12599,7 @@ const censusLinksData = {
           "scanTitle": ""
         },
         {
-          "id": "mat_498",
+          "id": "mat_500",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1948,
@@ -12604,7 +12681,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_302",
+          "id": "mat_304",
           "type": "Matrika narozených (1865)",
           "recordKind": "birth",
           "year": 1865,
@@ -12816,7 +12893,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_194",
+          "id": "mat_196",
           "type": "Matrika oddaných (1908)",
           "recordKind": "marriage",
           "year": 1908,
@@ -12974,7 +13051,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_162",
+          "id": "mat_164",
           "type": "Domovský / matriční záznam příchodu (1865)",
           "recordKind": "migration_record",
           "year": 1865,
@@ -12987,7 +13064,7 @@ const censusLinksData = {
           "scanTitle": "Domovský / matriční záznam příchodu (1865) – Eduard Hrubý (Dlouhomilov čp. 20)"
         },
         {
-          "id": "mat_164",
+          "id": "mat_166",
           "type": "Domovský / matriční záznam příchodu (1919)",
           "recordKind": "migration_record",
           "year": 1919,
@@ -13000,7 +13077,7 @@ const censusLinksData = {
           "scanTitle": "Domovský / matriční záznam příchodu (1919) – Eduard Hrubý (Dlouhomilov čp. 20)"
         },
         {
-          "id": "mat_487",
+          "id": "mat_489",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1940,
@@ -13233,7 +13310,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_451",
+          "id": "mat_453",
           "type": "Matrika narozených (1830)",
           "recordKind": "birth",
           "year": 1830,
@@ -13399,7 +13476,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_529",
+          "id": "mat_531",
           "type": "Matrika oddaných (Zá II 10)",
           "recordKind": "marriage",
           "year": 1948,
@@ -13488,7 +13565,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_379",
+          "id": "mat_381",
           "type": "Matrika zemřelých (1934)",
           "recordKind": "death",
           "year": 1934,
@@ -13571,7 +13648,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_271",
+          "id": "mat_273",
           "type": "Matrika narozených (1888)",
           "recordKind": "birth",
           "year": 1888,
@@ -14005,7 +14082,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_367",
+          "id": "mat_369",
           "type": "Matrika zemřelých (1924)",
           "recordKind": "death",
           "year": 1924,
@@ -14213,7 +14290,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_351",
+          "id": "mat_353",
           "type": "Matriční / archivní záznam",
           "recordKind": "parish_event",
           "year": 1886,
@@ -14298,7 +14375,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_341",
+          "id": "mat_343",
           "type": "Matriční / archivní záznam",
           "recordKind": "parish_event",
           "year": 1871,
@@ -14617,7 +14694,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_155",
+          "id": "mat_157",
           "type": "Matrika oddaných (1909)",
           "recordKind": "marriage",
           "year": 1909,
@@ -14630,7 +14707,7 @@ const censusLinksData = {
           "scanTitle": "Matrika oddaných (1909) – František Žilka (Dlouhomilov čp. 13)"
         },
         {
-          "id": "mat_157",
+          "id": "mat_159",
           "type": "Domovský / matriční záznam příchodu (1915)",
           "recordKind": "migration_record",
           "year": 1915,
@@ -14719,7 +14796,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_516",
+          "id": "mat_518",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1934,
@@ -14818,7 +14895,7 @@ const censusLinksData = {
       ],
       "sex": "M",
       "birthYear": 1862,
-      "birthDate": "27. 4. 1862",
+      "birthDate": "17. 4. 1862",
       "deathYear": null,
       "lifeSpan": "*1862 (doloženo 1862–1921)",
       "locality": "Benkov",
@@ -14847,7 +14924,7 @@ const censusLinksData = {
         "Shoda roku narození (*1862)",
         "Stejné stavení (Benkov čp. 7)",
         "Rodinný kontext: shodný manžel/ka (emilie), shodné děti v domácnosti",
-        "Přesná shoda dne a měsíce narození (27.4., *1862)",
+        "Drobná písařská odchylka dne/měsíce na témže stavení (17. 4. 1862 ↔ 27. 4. 1862)",
         "Rodinný kontext: shodný manžel/ka (emilie)",
         "Matriční událost na stejném čp. (Matrika narozených (1862))"
       ],
@@ -14879,7 +14956,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_449",
+          "id": "mat_451",
           "type": "Matrika narozených (1862)",
           "recordKind": "birth",
           "year": 1862,
@@ -14977,7 +15054,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_453",
+          "id": "mat_455",
           "type": "Matrika narozených (1863)",
           "recordKind": "birth",
           "year": 1863,
@@ -15151,7 +15228,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_585",
+          "id": "mat_587",
           "type": "Matrika – rodné příjmení (Zá II 10)",
           "recordKind": "parish_note",
           "year": 1937,
@@ -15476,7 +15553,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_506",
+          "id": "mat_508",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1941,
@@ -15945,7 +16022,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_423",
+          "id": "mat_425",
           "type": "Matrika zemřelých (1939)",
           "recordKind": "death",
           "year": 1939,
@@ -16200,7 +16277,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_161",
+          "id": "mat_163",
           "type": "Domovský / matriční záznam příchodu (1888)",
           "recordKind": "migration_record",
           "year": 1888,
@@ -16213,7 +16290,7 @@ const censusLinksData = {
           "scanTitle": "Domovský / matriční záznam příchodu (1888) – Jan Hýbl (Dlouhomilov čp. 19)"
         },
         {
-          "id": "mat_485",
+          "id": "mat_487",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1938,
@@ -16269,7 +16346,7 @@ const censusLinksData = {
         "Stejné stavení (Dlouhomilov čp. 10)",
         "Rodinný kontext: společný příbuzný v domácnosti (frantisek)",
         "Rodinný kontext: společný příbuzný v domácnosti (josefa)",
-        "Drobná písařská odchylka dne/měsíce na témže stavení (14. 2. 1833 ↔ 7. 7. 1833)"
+        "Drobná písařská odchylka dne/měsíce na témže stavení (14. 2. 1833 ↔ 9. 7. 1833)"
       ],
       "father": "Josef Pilch (Pelich) (*1807)",
       "mother": "Josefa Jílková (*1818)",
@@ -16513,7 +16590,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_541",
+          "id": "mat_543",
           "type": "Matrika oddaných (Zá II 7)",
           "recordKind": "marriage",
           "year": 1923,
@@ -16818,7 +16895,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_158",
+          "id": "mat_160",
           "type": "Domovský / matriční záznam příchodu (1884)",
           "recordKind": "migration_record",
           "year": 1884,
@@ -16831,7 +16908,7 @@ const censusLinksData = {
           "scanTitle": "Domovský / matriční záznam příchodu (1884) – Jan Skoumal (Dlouhomilov čp. 15)"
         },
         {
-          "id": "mat_482",
+          "id": "mat_484",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1937,
@@ -16914,7 +16991,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_277",
+          "id": "mat_279",
           "type": "Matrika narozených (1854)",
           "recordKind": "birth",
           "year": 1854,
@@ -17283,7 +17360,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_437",
+          "id": "mat_439",
           "type": "Matriční / archivní záznam",
           "recordKind": "parish_event",
           "year": 1889,
@@ -18188,7 +18265,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_176",
+          "id": "mat_178",
           "type": "Matrika narozených (1883)",
           "recordKind": "birth",
           "year": 1883,
@@ -18201,7 +18278,7 @@ const censusLinksData = {
           "scanTitle": "Matrika narozených (1883) – Josef Sládek (Dlouhomilov čp. 26)"
         },
         {
-          "id": "mat_179",
+          "id": "mat_181",
           "type": "Matrika oddaných (1909)",
           "recordKind": "marriage",
           "year": 1909,
@@ -18277,7 +18354,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_492",
+          "id": "mat_494",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1934,
@@ -18369,7 +18446,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_554",
+          "id": "mat_556",
           "type": "Matrika oddaných (Zá II 7)",
           "recordKind": "marriage",
           "year": 1908,
@@ -18454,7 +18531,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_505",
+          "id": "mat_507",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1948,
@@ -18629,7 +18706,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_330",
+          "id": "mat_332",
           "type": "Matriční / archivní záznam",
           "recordKind": "parish_event",
           "year": 1885,
@@ -18642,7 +18719,7 @@ const censusLinksData = {
           "scanTitle": "Matriční / archivní záznam – Josefa Pavlů (Dlouhomilov čp. 70)"
         },
         {
-          "id": "mat_577",
+          "id": "mat_579",
           "type": "Matrika – rodné příjmení (Zá II 10)",
           "recordKind": "parish_note",
           "year": 1945,
@@ -18800,7 +18877,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_308",
+          "id": "mat_310",
           "type": "Matrika narozených (1882)",
           "recordKind": "birth",
           "year": 1882,
@@ -19022,7 +19099,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_159",
+          "id": "mat_161",
           "type": "Domovský / matriční záznam příchodu (1884)",
           "recordKind": "migration_record",
           "year": 1884,
@@ -19105,7 +19182,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_174",
+          "id": "mat_176",
           "type": "Matrika narozených (1829)",
           "recordKind": "birth",
           "year": 1829,
@@ -19688,7 +19765,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_297",
+          "id": "mat_299",
           "type": "Matrika narozených (1863)",
           "recordKind": "birth",
           "year": 1863,
@@ -19701,7 +19778,7 @@ const censusLinksData = {
           "scanTitle": "Matrika narozených (1863) – Klement Podhorný (Dlouhomilov čp. 50)"
         },
         {
-          "id": "mat_495",
+          "id": "mat_497",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1941,
@@ -19927,7 +20004,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_489",
+          "id": "mat_491",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1939,
@@ -20025,7 +20102,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_386",
+          "id": "mat_388",
           "type": "Matriční / archivní záznam",
           "recordKind": "parish_event",
           "year": 1881,
@@ -20038,7 +20115,7 @@ const censusLinksData = {
           "scanTitle": "Matriční / archivní záznam – Magdalena Pospíšilovi (Dlouhomilov čp. 100)"
         },
         {
-          "id": "mat_517",
+          "id": "mat_519",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1934,
@@ -20333,7 +20410,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_507",
+          "id": "mat_509",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1940,
@@ -20424,7 +20501,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_572",
+          "id": "mat_574",
           "type": "Matrika – rodné příjmení (Zá II 7)",
           "recordKind": "parish_note",
           "year": 1908,
@@ -20509,7 +20586,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_581",
+          "id": "mat_583",
           "type": "Matrika – rodné příjmení (Zá II 10)",
           "recordKind": "parish_note",
           "year": 1940,
@@ -20812,7 +20889,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_202",
+          "id": "mat_204",
           "type": "Matrika zemřelých (1916)",
           "recordKind": "death",
           "year": 1916,
@@ -21029,7 +21106,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_456",
+          "id": "mat_458",
           "type": "Matrika narozených (1872)",
           "recordKind": "birth",
           "year": 1872,
@@ -21116,7 +21193,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_521",
+          "id": "mat_523",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1948,
@@ -21279,7 +21356,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_467",
+          "id": "mat_469",
           "type": "Matriční / archivní záznam",
           "recordKind": "parish_event",
           "year": 1853,
@@ -21306,7 +21383,7 @@ const censusLinksData = {
       ],
       "sex": "M",
       "birthYear": 1859,
-      "birthDate": "4. 4. 1859",
+      "birthDate": "2. 4. 1859",
       "deathYear": null,
       "lifeSpan": "*1859 (doloženo 1859–1921)",
       "locality": "Benkov",
@@ -21335,9 +21412,9 @@ const censusLinksData = {
         "Shoda roku narození (*1859)",
         "Stejné stavení (Benkov čp. 3)",
         "Rodinný kontext: shodný manžel/ka (josefa)",
-        "Drobná písařská odchylka dne/měsíce na témže stavení (4. 4. 1859 ↔ 17. 4. 1859)",
+        "Drobná písařská odchylka dne/měsíce na témže stavení (2. 4. 1859 ↔ 17. 4. 1859)",
         "Shoda jména (Rudolf Schmid ↔ Rudolf Schmied)",
-        "Drobná písařská odchylka dne/měsíce na témže stavení (4. 4. 1859 ↔ 4. 3. 1859)",
+        "Rodinný kontext: shodný manžel/ka (josefa), shodné děti v domácnosti",
         "Matriční událost na stejném čp. (Matrika narozených (1859))"
       ],
       "father": "Johann Schmid (*1826)",
@@ -21366,7 +21443,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_433",
+          "id": "mat_435",
           "type": "Matrika narozených (1859)",
           "recordKind": "birth",
           "year": 1859,
@@ -21529,7 +21606,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_511",
+          "id": "mat_513",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1938,
@@ -21838,7 +21915,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_281",
+          "id": "mat_283",
           "type": "Matrika narozených (1890)",
           "recordKind": "birth",
           "year": 1890,
@@ -22143,7 +22220,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_353",
+          "id": "mat_355",
           "type": "Matriční / archivní záznam",
           "recordKind": "parish_event",
           "year": 1890,
@@ -22315,7 +22392,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_532",
+          "id": "mat_534",
           "type": "Matrika oddaných (Zá II 7)",
           "recordKind": "marriage",
           "year": 1907,
@@ -22407,7 +22484,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_523",
+          "id": "mat_525",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1949,
@@ -22935,7 +23012,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_358",
+          "id": "mat_360",
           "type": "Matriční / archivní záznam",
           "recordKind": "parish_event",
           "year": 1909,
@@ -23078,7 +23155,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_504",
+          "id": "mat_506",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1934,
@@ -23343,7 +23420,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_525",
+          "id": "mat_527",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1940,
@@ -23479,7 +23556,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_552",
+          "id": "mat_554",
           "type": "Matrika oddaných (Zá II 10)",
           "recordKind": "marriage",
           "year": 1930,
@@ -24768,7 +24845,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_420",
+          "id": "mat_422",
           "type": "Matrika zemřelých (1919)",
           "recordKind": "death",
           "year": 1919,
@@ -24781,7 +24858,7 @@ const censusLinksData = {
           "scanTitle": "Matrika zemřelých (1919) – Anežka roz. Hyblová (Dlouhomilov čp. 114)"
         },
         {
-          "id": "mat_531",
+          "id": "mat_533",
           "type": "Matrika oddaných (Zá II 7)",
           "recordKind": "marriage",
           "year": 1919,
@@ -25080,7 +25157,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_357",
+          "id": "mat_359",
           "type": "Matriční / archivní záznam",
           "recordKind": "parish_event",
           "year": 1895,
@@ -25629,7 +25706,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_575",
+          "id": "mat_577",
           "type": "Matrika – rodné příjmení (Zá II 10)",
           "recordKind": "parish_note",
           "year": 1934,
@@ -25984,7 +26061,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_295",
+          "id": "mat_297",
           "type": "Matrika narozených (1887)",
           "recordKind": "birth",
           "year": 1887,
@@ -26507,7 +26584,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_588",
+          "id": "mat_590",
           "type": "Matrika – rodné příjmení (Zá II 10)",
           "recordKind": "parish_note",
           "year": 1949,
@@ -26587,7 +26664,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_303",
+          "id": "mat_305",
           "type": "Matrika narozených (1865)",
           "recordKind": "birth",
           "year": 1865,
@@ -26600,7 +26677,7 @@ const censusLinksData = {
           "scanTitle": "Matrika narozených (1865) – Anna Podhorná (Dlouhomilov čp. 51)"
         },
         {
-          "id": "mat_497",
+          "id": "mat_499",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1937,
@@ -27585,7 +27662,7 @@ const censusLinksData = {
       ],
       "sex": "M",
       "birthYear": 1825,
-      "birthDate": "13. 6. 1825",
+      "birthDate": "12. 6. 1825",
       "deathYear": null,
       "lifeSpan": "*1825 (doloženo 1880–1900)",
       "locality": "Dlouhomilov",
@@ -27609,7 +27686,7 @@ const censusLinksData = {
       "certainty": "doc",
       "matchReasons": [
         "Shoda jména (Antonín Stejskal ↔ Antonín Stejskal)",
-        "Přesná shoda dne a měsíce narození (13.6., *1825)",
+        "Drobná písařská odchylka dne/měsíce na témže stavení (12. 6. 1825 ↔ 13. 6. 1825)",
         "Stejné stavení (Dlouhomilov čp. 59)",
         "Rodinný kontext: shodný manžel/ka (magdalena), shodné děti v domácnosti",
         "Shoda jména (Antonín Stejskal ↔ Antonín Stejskal st.)",
@@ -27972,7 +28049,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_583",
+          "id": "mat_585",
           "type": "Matrika – rodné příjmení (Zá II 10)",
           "recordKind": "parish_note",
           "year": 1937,
@@ -28242,7 +28319,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_584",
+          "id": "mat_586",
           "type": "Matrika – rodné příjmení (Zá II 10)",
           "recordKind": "parish_note",
           "year": 1934,
@@ -28846,7 +28923,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_198",
+          "id": "mat_200",
           "type": "Matrika narozených (1872)",
           "recordKind": "birth",
           "year": 1872,
@@ -29143,7 +29220,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_589",
+          "id": "mat_591",
           "type": "Matrika – rodné příjmení (Zá II 10)",
           "recordKind": "parish_note",
           "year": 1938,
@@ -29608,7 +29685,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_92",
+          "id": "mat_94",
           "type": "Matrika zemřelých (1923)",
           "recordKind": "death",
           "year": 1923,
@@ -29944,7 +30021,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_490",
+          "id": "mat_492",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1935,
@@ -30223,7 +30300,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_533",
+          "id": "mat_535",
           "type": "Matrika oddaných (Zá II 7)",
           "recordKind": "marriage",
           "year": 1922,
@@ -30307,7 +30384,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_321",
+          "id": "mat_323",
           "type": "Matriční / archivní záznam",
           "recordKind": "parish_event",
           "year": 1898,
@@ -30320,7 +30397,7 @@ const censusLinksData = {
           "scanTitle": "Matriční / archivní záznam – František John (Dlouhomilov čp. 58)"
         },
         {
-          "id": "mat_501",
+          "id": "mat_503",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1941,
@@ -30908,7 +30985,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_114",
+          "id": "mat_116",
           "type": "Matrika narozených (1891)",
           "recordKind": "birth",
           "year": 1891,
@@ -31479,7 +31556,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_503",
+          "id": "mat_505",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1939,
@@ -31835,7 +31912,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_327",
+          "id": "mat_329",
           "type": "Domovský / matriční záznam příchodu (1919)",
           "recordKind": "migration_record",
           "year": 1919,
@@ -34109,7 +34186,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_488",
+          "id": "mat_490",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1940,
@@ -34260,7 +34337,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_512",
+          "id": "mat_514",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1940,
@@ -34350,7 +34427,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_266",
+          "id": "mat_268",
           "type": "Matrika narozených (1860)",
           "recordKind": "birth",
           "year": 1860,
@@ -34491,7 +34568,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_262",
+          "id": "mat_264",
           "type": "Matrika narozených (1898)",
           "recordKind": "birth",
           "year": 1898,
@@ -34575,7 +34652,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_419",
+          "id": "mat_421",
           "type": "Matrika zemřelých (1919)",
           "recordKind": "death",
           "year": 1919,
@@ -34588,7 +34665,7 @@ const censusLinksData = {
           "scanTitle": "Matrika zemřelých (1919) – Jan Nosek (Dlouhomilov čp. 114)"
         },
         {
-          "id": "mat_557",
+          "id": "mat_559",
           "type": "Matrika oddaných (Zá II 7)",
           "recordKind": "marriage",
           "year": 1919,
@@ -34686,7 +34763,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_418",
+          "id": "mat_420",
           "type": "Matrika zemřelých (1906)",
           "recordKind": "death",
           "year": 1906,
@@ -34764,7 +34841,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_526",
+          "id": "mat_528",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1944,
@@ -35671,7 +35748,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_496",
+          "id": "mat_498",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1945,
@@ -36178,7 +36255,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_464",
+          "id": "mat_466",
           "type": "Matrika narozených (1858)",
           "recordKind": "birth",
           "year": 1858,
@@ -36619,7 +36696,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_209",
+          "id": "mat_211",
           "type": "Matrika narozených (1900)",
           "recordKind": "birth",
           "year": 1900,
@@ -38324,7 +38401,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_412",
+          "id": "mat_414",
           "type": "Matrika zemřelých (1945)",
           "recordKind": "death",
           "year": 1945,
@@ -38401,7 +38478,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_579",
+          "id": "mat_581",
           "type": "Matrika – rodné příjmení (Zá II 10)",
           "recordKind": "parish_note",
           "year": 1935,
@@ -38482,7 +38559,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_574",
+          "id": "mat_576",
           "type": "Matrika – rodné příjmení (Zá II 10)",
           "recordKind": "parish_note",
           "year": 1933,
@@ -39323,7 +39400,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_571",
+          "id": "mat_573",
           "type": "Matrika – rodné příjmení (Zá II 10)",
           "recordKind": "parish_note",
           "year": 1934,
@@ -39762,7 +39839,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_568",
+          "id": "mat_570",
           "type": "Matrika – rodné příjmení (Zá II 10)",
           "recordKind": "parish_note",
           "year": 1938,
@@ -39906,7 +39983,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_107",
+          "id": "mat_109",
           "type": "Matrika narozených (1888)",
           "recordKind": "birth",
           "year": 1888,
@@ -39919,7 +39996,7 @@ const censusLinksData = {
           "scanTitle": "Matrika narozených (1888) – Karel Dvořák (Dlouhomilov čp. 24)"
         },
         {
-          "id": "mat_108",
+          "id": "mat_110",
           "type": "Matrika oddaných (1920)",
           "recordKind": "marriage",
           "year": 1920,
@@ -39932,7 +40009,7 @@ const censusLinksData = {
           "scanTitle": "Matrika oddaných (1920) – Karel Dvořák (Dlouhomilov čp. 24)"
         },
         {
-          "id": "mat_110",
+          "id": "mat_112",
           "type": "Matrika zemřelých (1934)",
           "recordKind": "death",
           "year": 1934,
@@ -40011,7 +40088,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_105",
+          "id": "mat_107",
           "type": "Matrika oddaných (1878)",
           "recordKind": "marriage",
           "year": 1878,
@@ -40242,7 +40319,7 @@ const censusLinksData = {
       ],
       "sex": "M",
       "birthYear": 1848,
-      "birthDate": "25. 9. 1848",
+      "birthDate": "25. 7. 1848",
       "deathYear": null,
       "lifeSpan": "*1848 (doloženo 1880–1900)",
       "locality": "Dlouhomilov",
@@ -40266,7 +40343,7 @@ const censusLinksData = {
       "certainty": "doc",
       "matchReasons": [
         "Shoda jména (Karel Krátký ↔ Karel Krátký)",
-        "Drobná písařská odchylka dne/měsíce na témže stavení (25. 9. 1848 ↔ 15. 9. 1848)",
+        "Drobná písařská odchylka dne/měsíce na témže stavení (25. 7. 1848 ↔ 15. 9. 1848)",
         "Stejné stavení (Dlouhomilov čp. 65)",
         "Rodinný kontext: shodný manžel/ka (marie), shodné děti v domácnosti",
         "Odchylka roku narození (*1848 ↔ *1845)",
@@ -40362,7 +40439,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_91",
+          "id": "mat_93",
           "type": "Matrika zemřelých (1923)",
           "recordKind": "death",
           "year": 1923,
@@ -40447,7 +40524,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_153",
+          "id": "mat_155",
           "type": "Matrika oddaných (1864)",
           "recordKind": "marriage",
           "year": 1864,
@@ -41368,7 +41445,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_567",
+          "id": "mat_569",
           "type": "Matrika – rodné příjmení (Zá II 10)",
           "recordKind": "parish_note",
           "year": 1934,
@@ -42486,7 +42563,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_573",
+          "id": "mat_575",
           "type": "Matrika – rodné příjmení (Zá II 10)",
           "recordKind": "parish_note",
           "year": 1942,
@@ -42750,7 +42827,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_276",
+          "id": "mat_278",
           "type": "Domovský / matriční záznam příchodu (1920)",
           "recordKind": "migration_record",
           "year": 1920,
@@ -42776,7 +42853,7 @@ const censusLinksData = {
       ],
       "sex": "F",
       "birthYear": 1877,
-      "birthDate": "7. 1. 1877",
+      "birthDate": "15. 1. 1877",
       "deathYear": null,
       "lifeSpan": "*1877 (doloženo 1880–1900)",
       "locality": "Dlouhomilov",
@@ -42806,7 +42883,7 @@ const censusLinksData = {
         "Migrační vazba rodiště ↔ bydliště (Dlouhomilov ↔ Medelské)",
         "Rodinný kontext: shodní rodiče v domácnosti, shodní sourozenci v domácnosti",
         "Shodné rodiště (Dlouhomilov)",
-        "Drobná písařská odchylka dne/měsíce na témže stavení (7. 1. 1877 ↔ 15. 1. 1878)",
+        "Přesná shoda dne a měsíce narození (15.1., *1877)",
         "Rodinný kontext: shodní sourozenci v domácnosti"
       ],
       "father": "Arnošt Merta (*1855)",
@@ -43906,7 +43983,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_178",
+          "id": "mat_180",
           "type": "Matrika narozených (1893)",
           "recordKind": "birth",
           "year": 1893,
@@ -44390,7 +44467,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_257",
+          "id": "mat_259",
           "type": "Matrika narozených (1868)",
           "recordKind": "birth",
           "year": 1868,
@@ -44478,7 +44555,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_206",
+          "id": "mat_208",
           "type": "Matrika narozených (1867)",
           "recordKind": "birth",
           "year": 1867,
@@ -44491,7 +44568,7 @@ const censusLinksData = {
           "scanTitle": "Matrika narozených (1867) – Petr Člupný (Dlouhomilov čp. 30)"
         },
         {
-          "id": "mat_208",
+          "id": "mat_210",
           "type": "Domovský / matriční záznam příchodu (1898)",
           "recordKind": "migration_record",
           "year": 1898,
@@ -44762,7 +44839,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_540",
+          "id": "mat_542",
           "type": "Matrika oddaných (Zá II 7)",
           "recordKind": "marriage",
           "year": 1908,
@@ -45353,7 +45430,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_551",
+          "id": "mat_553",
           "type": "Matrika oddaných (Zá II 7)",
           "recordKind": "marriage",
           "year": 1924,
@@ -46204,7 +46281,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_278",
+          "id": "mat_280",
           "type": "Matrika narozených (1854)",
           "recordKind": "birth",
           "year": 1854,
@@ -46217,7 +46294,7 @@ const censusLinksData = {
           "scanTitle": "Matrika narozených (1854) – Terezie Soklová (Dlouhomilov čp. 45)"
         },
         {
-          "id": "mat_279",
+          "id": "mat_281",
           "type": "Matrika narozených (1882)",
           "recordKind": "birth",
           "year": 1882,
@@ -47251,7 +47328,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_167",
+          "id": "mat_169",
           "type": "Domovský / matriční záznam příchodu (1907)",
           "recordKind": "migration_record",
           "year": 1907,
@@ -47692,7 +47769,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_578",
+          "id": "mat_580",
           "type": "Matrika – rodné příjmení (Zá II 10)",
           "recordKind": "parish_note",
           "year": 1948,
@@ -48222,7 +48299,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_211",
+          "id": "mat_213",
           "type": "Matrika narozených (1909)",
           "recordKind": "birth",
           "year": 1909,
@@ -49220,7 +49297,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_549",
+          "id": "mat_551",
           "type": "Matrika oddaných (Zá II 7)",
           "recordKind": "marriage",
           "year": 1908,
@@ -49246,7 +49323,7 @@ const censusLinksData = {
       ],
       "sex": "M",
       "birthYear": 1825,
-      "birthDate": "2. 8. 1825",
+      "birthDate": "9. 8. 1825",
       "deathYear": null,
       "lifeSpan": "*1825 (doloženo 1880–1890)",
       "locality": "Medelské",
@@ -49269,7 +49346,7 @@ const censusLinksData = {
       "certainty": "doc",
       "matchReasons": [
         "Shoda jména (Alois Sládek ↔ Alois Sládek)",
-        "Drobná písařská odchylka dne/měsíce na témže stavení (2. 8. 1825 ↔ 9. 6. 1825)",
+        "Drobná písařská odchylka dne/měsíce na témže stavení (9. 8. 1825 ↔ 9. 6. 1825)",
         "Stejné stavení (Medelské čp. 31)",
         "Rodinný kontext: shodný manžel/ka (barbora)"
       ],
@@ -50048,7 +50125,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_534",
+          "id": "mat_536",
           "type": "Matrika oddaných (Zá II 7)",
           "recordKind": "marriage",
           "year": 1923,
@@ -50481,7 +50558,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_360",
+          "id": "mat_362",
           "type": "Matriční / archivní záznam",
           "recordKind": "parish_event",
           "year": 1906,
@@ -50494,7 +50571,7 @@ const censusLinksData = {
           "scanTitle": "Matriční / archivní záznam – Amálie Boxanovi (Dlouhomilov čp. 90)"
         },
         {
-          "id": "mat_530",
+          "id": "mat_532",
           "type": "Matrika oddaných (Zá II 7)",
           "recordKind": "marriage",
           "year": 1907,
@@ -50679,7 +50756,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_569",
+          "id": "mat_571",
           "type": "Matrika – rodné příjmení (Zá II 7)",
           "recordKind": "parish_note",
           "year": 1907,
@@ -50805,7 +50882,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_183",
+          "id": "mat_185",
           "type": "Matrika oddaných (1919)",
           "recordKind": "marriage",
           "year": 1919,
@@ -50878,7 +50955,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_195",
+          "id": "mat_197",
           "type": "Matrika narozených (1909)",
           "recordKind": "birth",
           "year": 1909,
@@ -51701,7 +51778,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_555",
+          "id": "mat_557",
           "type": "Matrika oddaných (Zá II 10)",
           "recordKind": "marriage",
           "year": 1937,
@@ -51828,7 +51905,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_562",
+          "id": "mat_564",
           "type": "Matrika oddaných (Zá II 7)",
           "recordKind": "marriage",
           "year": 1907,
@@ -52307,7 +52384,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_543",
+          "id": "mat_545",
           "type": "Matrika oddaných (Zá II 7)",
           "recordKind": "marriage",
           "year": 1908,
@@ -52787,7 +52864,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_113",
+          "id": "mat_115",
           "type": "Matrika narozených (1873)",
           "recordKind": "birth",
           "year": 1873,
@@ -53091,7 +53168,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_115",
+          "id": "mat_117",
           "type": "Matrika narozených (1906)",
           "recordKind": "birth",
           "year": 1906,
@@ -53272,7 +53349,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_227",
+          "id": "mat_229",
           "type": "Matrika narozených (1885)",
           "recordKind": "birth",
           "year": 1885,
@@ -53612,7 +53689,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_172",
+          "id": "mat_174",
           "type": "Matrika oddaných (1904)",
           "recordKind": "marriage",
           "year": 1904,
@@ -54284,7 +54361,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_421",
+          "id": "mat_423",
           "type": "Matrika zemřelých (1914)",
           "recordKind": "death",
           "year": 1914,
@@ -54820,7 +54897,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_539",
+          "id": "mat_541",
           "type": "Matrika oddaných (Zá II 7)",
           "recordKind": "marriage",
           "year": 1923,
@@ -55002,7 +55079,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_548",
+          "id": "mat_550",
           "type": "Matrika oddaných (Zá II 7)",
           "recordKind": "marriage",
           "year": 1907,
@@ -56727,7 +56804,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_518",
+          "id": "mat_520",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1939,
@@ -58657,7 +58734,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_286",
+          "id": "mat_288",
           "type": "Matrika narozených (1868)",
           "recordKind": "birth",
           "year": 1868,
@@ -59088,7 +59165,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_156",
+          "id": "mat_158",
           "type": "Matrika oddaných (1909)",
           "recordKind": "marriage",
           "year": 1909,
@@ -60571,7 +60648,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_550",
+          "id": "mat_552",
           "type": "Matrika oddaných (Zá II 10)",
           "recordKind": "marriage",
           "year": 1934,
@@ -60651,7 +60728,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_580",
+          "id": "mat_582",
           "type": "Matrika – rodné příjmení (Zá II 10)",
           "recordKind": "parish_note",
           "year": 1934,
@@ -61229,7 +61306,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_536",
+          "id": "mat_538",
           "type": "Matrika oddaných (Zá II 7)",
           "recordKind": "marriage",
           "year": 1907,
@@ -61418,7 +61495,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_520",
+          "id": "mat_522",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1942,
@@ -61563,7 +61640,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_369",
+          "id": "mat_371",
           "type": "Matriční / archivní záznam",
           "recordKind": "parish_event",
           "year": 1904,
@@ -61576,7 +61653,7 @@ const censusLinksData = {
           "scanTitle": "Matriční / archivní záznam – Filoména Indrovi (Dlouhomilov čp. 93)"
         },
         {
-          "id": "mat_514",
+          "id": "mat_516",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1938,
@@ -61949,7 +62026,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_210",
+          "id": "mat_212",
           "type": "Matrika narozených (1906)",
           "recordKind": "birth",
           "year": 1906,
@@ -62738,7 +62815,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_528",
+          "id": "mat_530",
           "type": "Matrika oddaných (Zá II 7)",
           "recordKind": "marriage",
           "year": 1908,
@@ -63114,7 +63191,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_538",
+          "id": "mat_540",
           "type": "Matrika oddaných (Zá II 10)",
           "recordKind": "marriage",
           "year": 1934,
@@ -63945,7 +64022,7 @@ const censusLinksData = {
       ],
       "sex": "F",
       "birthYear": 1870,
-      "birthDate": "7. 3. 1870",
+      "birthDate": "9. 3. 1870",
       "deathYear": null,
       "lifeSpan": "*1870 (doloženo 1880–1890)",
       "locality": "Dlouhomilov",
@@ -63968,7 +64045,7 @@ const censusLinksData = {
       "certainty": "doc",
       "matchReasons": [
         "Shoda jména (Františka Jílková ↔ Františka Jílková)",
-        "Drobná písařská odchylka dne/měsíce na témže stavení (7. 3. 1870 ↔ 9. 5. 1870)",
+        "Drobná písařská odchylka dne/měsíce na témže stavení (9. 3. 1870 ↔ 9. 5. 1870)",
         "Stejné stavení (Dlouhomilov čp. 10)",
         "Rodinný kontext: shodní rodiče v domácnosti, shodní sourozenci v domácnosti"
       ],
@@ -64046,7 +64123,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_561",
+          "id": "mat_563",
           "type": "Matrika oddaných (Zá II 7)",
           "recordKind": "marriage",
           "year": 1913,
@@ -66075,7 +66152,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_547",
+          "id": "mat_549",
           "type": "Matrika oddaných (Zá II 7)",
           "recordKind": "marriage",
           "year": 1913,
@@ -66609,7 +66686,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_311",
+          "id": "mat_313",
           "type": "Matriční / archivní záznam",
           "recordKind": "parish_event",
           "year": 1905,
@@ -67983,7 +68060,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_304",
+          "id": "mat_306",
           "type": "Matrika narozených (1893)",
           "recordKind": "birth",
           "year": 1893,
@@ -68315,7 +68392,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_299",
+          "id": "mat_301",
           "type": "Matrika narozených (1878)",
           "recordKind": "birth",
           "year": 1878,
@@ -68328,7 +68405,7 @@ const censusLinksData = {
           "scanTitle": "Matrika narozených (1878) – Jan Ryznar (Dlouhomilov čp. 50)"
         },
         {
-          "id": "mat_301",
+          "id": "mat_303",
           "type": "Domovský / matriční záznam příchodu (1904)",
           "recordKind": "migration_record",
           "year": 1904,
@@ -69478,7 +69555,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_556",
+          "id": "mat_558",
           "type": "Matrika oddaných (Zá II 10)",
           "recordKind": "marriage",
           "year": 1934,
@@ -71139,7 +71216,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_424",
+          "id": "mat_426",
           "type": "Matrika oddaných (1905)",
           "recordKind": "marriage",
           "year": 1905,
@@ -71386,7 +71463,7 @@ const censusLinksData = {
       ],
       "sex": "M",
       "birthYear": 1878,
-      "birthDate": "11. 7. 1878",
+      "birthDate": "17. 3. 1878",
       "deathYear": null,
       "lifeSpan": "*1878 (doloženo 1880–1890)",
       "locality": "Dlouhomilov",
@@ -71409,7 +71486,7 @@ const censusLinksData = {
       "certainty": "doc",
       "matchReasons": [
         "Shoda jména (Josef Jílek ↔ Josef Jílek)",
-        "Přesná shoda dne a měsíce narození (11.7., *1878)",
+        "Drobná písařská odchylka dne/měsíce na témže stavení (17. 3. 1878 ↔ 11. 7. 1878)",
         "Stejné stavení (Dlouhomilov čp. 10)",
         "Rodinný kontext: shodní rodiče v domácnosti, shodní sourozenci v domácnosti"
       ],
@@ -73541,7 +73618,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_326",
+          "id": "mat_328",
           "type": "Matriční / archivní záznam",
           "recordKind": "parish_event",
           "year": 1909,
@@ -74265,7 +74342,7 @@ const censusLinksData = {
       ],
       "sex": "F",
       "birthYear": 1857,
-      "birthDate": "14. 11. 1857",
+      "birthDate": "16. 12. 1857",
       "deathYear": null,
       "lifeSpan": "*1857 (doloženo 1880–1890)",
       "locality": "Dlouhomilov",
@@ -74288,7 +74365,7 @@ const censusLinksData = {
       "certainty": "doc",
       "matchReasons": [
         "Shoda jména (Josefa Mertová ↔ Josefa Mertová)",
-        "Drobná písařská odchylka dne/měsíce na témže stavení (14. 11. 1857 ↔ 13. 11. 1857)",
+        "Drobná písařská odchylka dne/měsíce na témže stavení (16. 12. 1857 ↔ 13. 11. 1857)",
         "Stejné stavení (Dlouhomilov čp. 7)",
         "Rodinný kontext: shodný manžel/ka (arnost), shodné děti v domácnosti"
       ],
@@ -75283,7 +75360,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_500",
+          "id": "mat_502",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1945,
@@ -75367,7 +75444,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_318",
+          "id": "mat_320",
           "type": "Matriční / archivní záznam",
           "recordKind": "parish_event",
           "year": 1901,
@@ -76296,7 +76373,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_125",
+          "id": "mat_127",
           "type": "Matrika oddaných (1936)",
           "recordKind": "marriage",
           "year": 1936,
@@ -77115,7 +77192,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_545",
+          "id": "mat_547",
           "type": "Matrika oddaných (Zá II 10)",
           "recordKind": "marriage",
           "year": 1933,
@@ -77538,7 +77615,7 @@ const censusLinksData = {
       ],
       "sex": "F",
       "birthYear": 1876,
-      "birthDate": "28. 7. 1876",
+      "birthDate": "28. 1. 1876",
       "deathYear": null,
       "lifeSpan": "*1876 (doloženo 1880–1890)",
       "locality": "Dlouhomilov",
@@ -77562,7 +77639,7 @@ const censusLinksData = {
       "certainty": "doc",
       "matchReasons": [
         "Shoda jména (Ludmila Krejčová ↔ Ludmila Krejčová)",
-        "Přesná shoda dne a měsíce narození (28.7., *1876)",
+        "Drobná písařská odchylka dne/měsíce na témže stavení (28. 1. 1876 ↔ 28. 7. 1876)",
         "Stejná obec (Dlouhomilov, čp. 11 ↔ čp. 13)",
         "Rodinný kontext: shodní rodiče v domácnosti, shodní sourozenci v domácnosti",
         "Shodné rodiště (Dlouhomilov)"
@@ -77891,7 +77968,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_355",
+          "id": "mat_357",
           "type": "Matriční / archivní záznam",
           "recordKind": "parish_event",
           "year": 1908,
@@ -77966,7 +78043,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_483",
+          "id": "mat_485",
           "type": "Matrika zemřelých (Zá II 10)",
           "recordKind": "death",
           "year": 1935,
@@ -78221,7 +78298,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_576",
+          "id": "mat_578",
           "type": "Matrika – rodné příjmení (Zá II 10)",
           "recordKind": "parish_note",
           "year": 1939,
@@ -79137,7 +79214,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_590",
+          "id": "mat_592",
           "type": "Matrika – rodné příjmení (Zá II 7)",
           "recordKind": "parish_note",
           "year": 1913,
@@ -79223,7 +79300,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_570",
+          "id": "mat_572",
           "type": "Matrika – rodné příjmení (Zá II 10)",
           "recordKind": "parish_note",
           "year": 1939,
@@ -79521,7 +79598,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_586",
+          "id": "mat_588",
           "type": "Matrika – rodné příjmení (Zá II 10)",
           "recordKind": "parish_note",
           "year": 1939,
@@ -81462,7 +81539,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_560",
+          "id": "mat_562",
           "type": "Matrika oddaných (Zá II 10)",
           "recordKind": "marriage",
           "year": 1938,
@@ -81596,7 +81673,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_542",
+          "id": "mat_544",
           "type": "Matrika oddaných (Zá II 10)",
           "recordKind": "marriage",
           "year": 1936,
@@ -82133,7 +82210,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_177",
+          "id": "mat_179",
           "type": "Matrika narozených (1884)",
           "recordKind": "birth",
           "year": 1884,
@@ -82146,7 +82223,7 @@ const censusLinksData = {
           "scanTitle": "Matrika narozených (1884) – Marie Borůvková (Dlouhomilov čp. 26)"
         },
         {
-          "id": "mat_180",
+          "id": "mat_182",
           "type": "Matrika oddaných (1909)",
           "recordKind": "marriage",
           "year": 1909,
@@ -82332,7 +82409,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_193",
+          "id": "mat_195",
           "type": "Matrika narozených (1905)",
           "recordKind": "birth",
           "year": 1905,
@@ -82345,7 +82422,7 @@ const censusLinksData = {
           "scanTitle": "Matrika narozených (1905) – Marie Šafářová (Dlouhomilov čp. 27)"
         },
         {
-          "id": "mat_535",
+          "id": "mat_537",
           "type": "Matrika oddaných (Zá II 7)",
           "recordKind": "marriage",
           "year": 1924,
@@ -82608,7 +82685,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_564",
+          "id": "mat_566",
           "type": "Matrika – rodné příjmení (Zá II 10)",
           "recordKind": "parish_note",
           "year": 1936,
@@ -82983,7 +83060,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_285",
+          "id": "mat_287",
           "type": "Matrika narozených (1868)",
           "recordKind": "birth",
           "year": 1868,
@@ -82996,7 +83073,7 @@ const censusLinksData = {
           "scanTitle": "Matrika narozených (1868) – Matěj Vaněk (Dlouhomilov čp. 47)"
         },
         {
-          "id": "mat_287",
+          "id": "mat_289",
           "type": "Domovský / matriční záznam příchodu (1907)",
           "recordKind": "migration_record",
           "year": 1907,
@@ -83499,7 +83576,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_544",
+          "id": "mat_546",
           "type": "Matrika oddaných (Zá II 10)",
           "recordKind": "marriage",
           "year": 1930,
@@ -83966,7 +84043,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_465",
+          "id": "mat_467",
           "type": "Matrika narozených (1879)",
           "recordKind": "birth",
           "year": 1879,
@@ -84269,7 +84346,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_558",
+          "id": "mat_560",
           "type": "Matrika oddaných (Zá II 7)",
           "recordKind": "marriage",
           "year": 1908,
@@ -84403,7 +84480,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_405",
+          "id": "mat_407",
           "type": "Matrika oddaných (1922)",
           "recordKind": "marriage",
           "year": 1922,
@@ -85226,7 +85303,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_309",
+          "id": "mat_311",
           "type": "Matrika narozených (1882)",
           "recordKind": "birth",
           "year": 1882,
@@ -85239,7 +85316,7 @@ const censusLinksData = {
           "scanTitle": "Matrika narozených (1882) – Richard Sedlák (Dlouhomilov čp. 52)"
         },
         {
-          "id": "mat_310",
+          "id": "mat_312",
           "type": "Domovský / matriční záznam příchodu (1909)",
           "recordKind": "migration_record",
           "year": 1909,
@@ -86742,7 +86819,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_431",
+          "id": "mat_433",
           "type": "Matrika narozených (1833)",
           "recordKind": "birth",
           "year": 1833,
@@ -87483,7 +87560,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_267",
+          "id": "mat_269",
           "type": "Matrika narozených (1865)",
           "recordKind": "birth",
           "year": 1865,
@@ -87630,7 +87707,7 @@ const censusLinksData = {
       ],
       "parishEvents": [
         {
-          "id": "mat_387",
+          "id": "mat_389",
           "type": "Matriční / archivní záznam",
           "recordKind": "parish_event",
           "year": 1908,
@@ -89968,84 +90045,6 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "p_pavel_dvorak_1750",
-      "isVerifiedProfile": true,
-      "isHistoricalPreCensus": true,
-      "era": "early_modern",
-      "placeLabel": "Dlouhomilov • čp. 29",
-      "name": "Pavel Dvořák (svědek 1654, držitel gruntu 1657–1679)",
-      "variantNames": [
-        "Pavel Dvořák"
-      ],
-      "sex": "M",
-      "birthYear": null,
-      "birthDate": "-",
-      "deathYear": null,
-      "lifeSpan": "doložen 1651–1679",
-      "locality": "Dlouhomilov",
-      "houseNumber": "29",
-      "houseId": "cp29",
-      "housesVisited": [
-        "Dlouhomilov čp. 29"
-      ],
-      "yearsObserved": [
-        1654,
-        1679
-      ],
-      "censusCount": 0,
-      "parishCount": 2,
-      "categoryKey": "grunt",
-      "categoryLabel": "Držitel gruntu / Hospodář",
-      "categoryIcon": "🏡",
-      "categoryBadgeClass": "bg-emerald-100 text-emerald-950 border-emerald-300",
-      "role": "Sedlák v Dlouhomilově doložený 1651–1679 (matrika Zábřeh/Dubicko, Lánový rejstřík & gruntovnice čp. 29)",
-      "certainty": "doc",
-      "matchReasons": [
-        "Nejstarší historická osobnost (people.js)"
-      ],
-      "father": "Neznámý",
-      "mother": "Neznámá",
-      "spouse": "Neznámá",
-      "children": [
-        "Jan (Hanß) Dvořák (doložen 27. 9. 1654 se svým otcem Pavlem v matrice Dubicko Zá IV 1, pag. 313; hospodář na 60 měřicích v Lánovém rejstříku 1677)"
-      ],
-      "linkedFamilyLinks": {
-        "fatherId": null,
-        "motherId": null,
-        "spouseId": null,
-        "childIds": []
-      },
-      "linkedCensusIds": [],
-      "parishEvents": [
-        {
-          "id": "mat_27",
-          "type": "Svědek na svatbě (1654)",
-          "recordKind": "land_record",
-          "year": 1654,
-          "date": "27. září 1654",
-          "place": "Dubicko / Dlouhomilov & Medelské",
-          "description": "Matrika oddaných farnosti Dubicko (sn. 160, pag. 313): Jiřík po neb. Jakubovi z Medelského bere si Anežku po neb. Janovi z Benkova („w Dubicžku“); jako svědkové zapsáni společně Pavel Dvořák z Dlouhomilova a jeho syn Hanß — přímý doklad otcovsko-synovské návaznosti doložené i v Lánovém rejstříku 1657/1677 na čp. 29. | Překlad: 27. září 1654: Poctivý mládenec Jiřík po nebožtíku Jakubovi z Medelského s poctivou děvečkou Anežkou po nebožtíku Janovi z Benkova. Oddáni v Dubicku. Svědkové: Pavel Dvořák z Dlouhomilova a Jan (Hanß), jeho syn odtudž.",
-          "source": "ZAO Opava – pobočka Olomouc, Sbírka matrik, farnost Dubicko, sign. Zá IV 1 (inv. č. 8376), sn. 160, pag. 313.",
-          "archiveUrl": "https://digi.archives.cz/da/permalink?xid=be97a52e-f13c-102f-8255-0050568c0263",
-          "scanFile": "assets/archives/zao_matriky_pred1786/zao_dubicko_zaIV1_p312_313_1653_1654_snatek.jpg",
-          "scanTitle": "Dubicko Zá IV 1 (pag. 313, 27. 9. 1654) – svědci Pavel Dvořák a syn Hanß; z Medelskýho"
-        },
-        {
-          "id": "mat_28",
-          "type": "Gruntovní kniha (1679)",
-          "recordKind": "land_record",
-          "year": 1679,
-          "date": "1679 & 13. května 1684",
-          "place": "Dlouhomilov čp. 29 (staré č. 12)",
-          "description": "Gruntovní kniha (inv. č. 164, fol. 194 / sn. 191, původní staré č. 12): oddíl „Grunt Pawla Dworžaka“, kde roku 1679 kupuje grunt po † Janu Dvořákovi jeho syn Pavel za 800 fl., a dne 13. 5. 1684 následuje koupě Jakuba Dvořáka. | Překlad: Grunt Pavla Dvořáka. Léta 1679. Při soudě, od rychtáře a konšelů prodán grunt po nebožtíku Janu Dvořákovi, Pavlovi synu jeho, za sumu 800 zl. […] Koupě Jakuba Dvořáka, léta Páně 1684 dne 13. května…",
-          "source": "Zemský archiv v Opavě – pobočka Olomouc, fond Velkostatek Zábřeh (NAD 1549), Gruntovní kniha inv. č. 164, sign. 428, fol. 194 (sn. 191).",
-          "archiveUrl": null,
-          "scanFile": "assets/archives/gruntovnice/Gruntovni_kniha_pro_vsi_Dluhomilov_a_Medelske_inv_c_164_sig_428_191.jpg",
-          "scanTitle": "Gruntovní kniha Dlouhomilov (inv. 164, fol. 194 / sn. 191) – Grunt Pavla Dvořáka (1679)"
-        }
-      ]
-    },
-    {
       "id": "p_jirik_z_medelskeho_1654",
       "isVerifiedProfile": true,
       "isHistoricalPreCensus": true,
@@ -90527,7 +90526,22 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_301",
+      "id": "sug_259",
+      "relationType": "candidate_marriage",
+      "badgeLabel": "💍 Pravděpodobný sňatek (prob)",
+      "score": 76,
+      "recordIdA": "cen_40",
+      "recordIdB": "cen_2096",
+      "clusterIdA": "cl_2057",
+      "clusterIdB": "cl_1269",
+      "reasons": [
+        "Shoda křestního jména a přesného data narození (15.1., *1877)",
+        "Změna stavu a příjmení po pravděpodobném sňatku (Marie Boxanová [1880] ➔ Marie Kantorová [1910])",
+        "Shodné rodiště (Dlouhomilov)"
+      ]
+    },
+    {
+      "id": "sug_302",
       "relationType": "candidate_marriage",
       "badgeLabel": "💍 Pravděpodobný sňatek (prob)",
       "score": 76,
@@ -90542,7 +90556,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_383",
+      "id": "sug_384",
       "relationType": "candidate_marriage",
       "badgeLabel": "💍 Pravděpodobný sňatek (prob)",
       "score": 76,
@@ -90553,21 +90567,6 @@ const censusLinksData = {
       "reasons": [
         "Shoda křestního jména a přesného data narození (29.10., *1897)",
         "Změna stavu a příjmení po pravděpodobném sňatku (Marie Jílková [1910] ➔ Marie Minářová ml. [1921])",
-        "Shodné rodiště (Dlouhomilov)"
-      ]
-    },
-    {
-      "id": "sug_431",
-      "relationType": "candidate_marriage",
-      "badgeLabel": "💍 Pravděpodobný sňatek (prob)",
-      "score": 76,
-      "recordIdA": "cen_2096",
-      "recordIdB": "cen_4975",
-      "clusterIdA": "cl_1269",
-      "clusterIdB": "cl_2057",
-      "reasons": [
-        "Shoda křestního jména a přesného data narození (15.1., *1878)",
-        "Změna stavu a příjmení po pravděpodobném sňatku (Marie Boxanová [1890] ➔ Marie Kantorová [1910])",
         "Shodné rodiště (Dlouhomilov)"
       ]
     },
@@ -91375,7 +91374,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1948",
+      "id": "sug_1954",
       "relationType": "candidate_marriage",
       "badgeLabel": "💍 Pravděpodobný sňatek (prob)",
       "score": 76,
@@ -91390,7 +91389,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1978",
+      "id": "sug_1984",
       "relationType": "candidate_merge",
       "badgeLabel": "⭐ Hraniční shoda (prob)",
       "score": 76,
@@ -92000,7 +91999,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1963",
+      "id": "sug_1969",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 74,
@@ -92016,7 +92015,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1973",
+      "id": "sug_1979",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 74,
@@ -92178,7 +92177,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_343",
+      "id": "sug_344",
       "relationType": "candidate_merge",
       "badgeLabel": "⭐ Hraniční shoda (prob)",
       "score": 70,
@@ -92193,7 +92192,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_410",
+      "id": "sug_411",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 70,
@@ -92526,7 +92525,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_396",
+      "id": "sug_397",
       "relationType": "candidate_marriage",
       "badgeLabel": "💍 Pravděpodobný sňatek (prob)",
       "score": 68,
@@ -92877,7 +92876,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1982",
+      "id": "sug_1988",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 68,
@@ -92893,7 +92892,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1984",
+      "id": "sug_1990",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 68,
@@ -92940,7 +92939,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_269",
+      "id": "sug_270",
       "relationType": "candidate_move",
       "badgeLabel": "🧭 Pravděpodobný přesun (prob)",
       "score": 66,
@@ -93556,7 +93555,7 @@ const censusLinksData = {
       ]
     },
     {
-      "id": "sug_1957",
+      "id": "sug_1963",
       "relationType": "candidate_merge",
       "badgeLabel": "⭐ Hraniční shoda (prob)",
       "score": 60,

@@ -12,6 +12,25 @@ const newsCategories = [
 
 const newsData = [
   {
+    id: "news_2026_12_09_benchmark_8_modelu_1880_1890",
+    date: "2026-12-09",
+    category: "census",
+    badge: "8-modelový slepý benchmark • Korekce 1880 & 1890 • 140 domů / 1 120 čtení",
+    badgeEn: "8-Model Blind Benchmark • 1880 & 1890 Corrections • 140 Houses / 1,120 Readings",
+    badgeDe: "8-Modell-Blind-Benchmark • Korrekturen 1880 & 1890 • 140 Häuser / 1.120 Lesungen",
+    title: "Vícemodelové slepé čtení sčítání 1880 a 1890 (140 domů / 1 120 čtení): 21 vizuálně ověřených oprav v Medelském, Dlouhomilově a Benkově + přepočet rejstříků",
+    titleEn: "Multi-Model Blind Reading of the 1880 and 1890 Censuses (140 Houses / 1,120 Readings): 21 Visually Verified Corrections in Medelské, Dlouhomilov and Benkov + Index Rebuild",
+    titleDe: "Multimodell-Blindlesung der Volkszählungen 1880 und 1890 (140 Häuser / 1.120 Lesungen): 21 visuell verifizierte Korrekturen in Medelské, Dlouhomilov und Benkov + Register-Neubau",
+    summary: "Nad archivními sčítacími archy ze ZAO Opava proběhl rozsáhlý slepý benchmark 8 konfigurací AI modelů (Gemini 4 Neon / Hydrogen / Carbon a Claude Sonnet 5.5 v režimech Medium a High) napříč 140 domy a 1 023 zapsanými obyvateli (1 120 nezávislých čtení): Medelské 1880 (21 domů, český kurent), Dlouhomilov 1880 (75 domů, český kurent) a Benkov 1890 (44 domů, německý kurent – odlišný písař). Následná vizuální kontrola na původních skenech odhalila a do databáze promítla 21 věcných oprav (Medelské 1880: čp. 31 *9. 8. 1825, čp. 35 Friedrichsdorf; Benkov 1890: čp. 3 *2. 4. 1859, čp. 7 *17. 4. 1862; Dlouhomilov 1880: 17 oprav dat narození, jmen a rodišť vč. raných rychtářských a selských gruntů čp. 7, čp. 10, čp. 22 a čp. 11, 17, 59, 65), doplnila 30 chybějících údajů pohlaví a opravila 3 tabulky hospodářských zvířat při zachování 4 matričních oprav z přiložených křestních lístků. Zároveň byly přepočteny všechny navazující indexy (5 258 sčítacích záznamů, 3 197 osobních clusterů, 1 353 propojených osob).",
+    summaryEn: "A large-scale blind paleographic benchmark across 8 AI model configurations (Gemini 4 Neon / Hydrogen / Carbon and Claude Sonnet 5.5 at Medium and High reasoning effort) covered 140 houses and 1,023 recorded inhabitants (1,120 independent readings) from SOkA Šumperk / ZAO Opava census sheets: Medelské 1880 (21 houses, Czech Kurrent), Dlouhomilov 1880 (75 houses, Czech Kurrent), and Benkov 1890 (44 houses, German Kurrent — a different scribe). Visual verification against the original scans confirmed and applied 21 factual corrections (Medelské 1880: No. 31 *9. 8. 1825, No. 35 Friedrichsdorf; Benkov 1890: No. 3 *2. 4. 1859, No. 7 *17. 4. 1862; Dlouhomilov 1880: 17 corrections to birth dates, surnames, and birthplaces across early farmsteads No. 7, No. 10, No. 22 and No. 11, 17, 59, 65), added 30 missing sex fields, and corrected 3 livestock tables while preserving 4 parish baptismal-certificate overrides. All derived indexes were rebuilt (5,258 census records, 3,197 person clusters, and 1,353 linked individuals).",
+    summaryDe: "Auf Grundlage der Zählbögen aus dem Landesarchiv Troppau (ZAO Opava) wurde ein Blind-Benchmark mit 8 KI-Modellkonfigurationen (Gemini 4 Neon / Hydrogen / Carbon und Claude Sonnet 5.5 in den Stufen Medium und High) über 140 Häuser und 1.023 Einwohner (1.120 unabhängige Lesungen) durchgeführt: Medelské 1880 (21 Häuser, tschechischer Kurrent), Dlouhomilov 1880 (75 Häuser, tschechischer Kurrent) und Benkov 1890 (44 Häuser, deutscher Kurrent – anderer Schreiber). Die anschließende Sichtprüfung am Originalscan bestätigte 21 sachliche Korrekturen (Medelské 1880: Nr. 31 *9. 8. 1825, Nr. 35 Friedrichsdorf; Benkov 1890: Nr. 3 *2. 4. 1859, Nr. 7 *17. 4. 1862; Dlouhomilov 1880: 17 Korrekturen bei Geburtsdaten, Familiennamen und Geburtsorten u. a. bei Nr. 7, 10, 22 sowie Nr. 11, 17, 59, 65), ergänzte 30 fehlende Geschlechtsangaben und berichtigte 3 Viehbestandstabellen unter Beibehaltung von 4 Taufschein-Vorrängen. Alle abgeleiteten Register wurden neu berechnet (5.258 Einträge, 3.197 Personencluster, 1.353 verknüpfte Personen).",
+    links: [
+      { label: "🗺️ Domy & sčítací archy", labelEn: "🗺️ Houses & Census Sheets", labelDe: "🗺️ Häuser & Zählbögen", href: "mapa.html" },
+      { label: "👥 Rejstřík obyvatel (5 258)", labelEn: "👥 Census Registry (5,258)", labelDe: "👥 Einwohnerregister (5.258)", href: "obyvatele.html" },
+      { label: "🕸️ Osobní clustery & síť", labelEn: "🕸️ Person Clusters & Graph", labelDe: "🕸️ Personencluster & Graph", href: "cluster.html" }
+    ]
+  },
+  {
     id: "news_2026_11_29_historicky_audit_citace_epistemika_komiks",
     date: "2026-11-29",
     category: "feature",
