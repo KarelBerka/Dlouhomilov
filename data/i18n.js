@@ -399,7 +399,7 @@ i18nData.story = {
         summary: "How the village beneath Brníčko and Zábřeh estates appears on the oldest manuscript map of 1623 and why ancestors walked across Dubicko, Zábřeh, Lesnice, and Rohle for baptisms and weddings.",
         paragraphs: [
           "Under the Lords of Boskovice and later the Žerotíns, Dlouhomilov (<em>Lomigsdorf</em>) stabilized as a sprawling mountain forest-field village beneath Bukovická Mountain (526 m) and the ruins of Brníčko Castle. The post-war <strong>Lán Cadastre</strong> of the Zábřeh estate closed on <strong>October 13, 1677</strong> (<em>MZA Brno, D 1, sign. 141, fol. 76r–77v</em>) and compared against the 1656–1657 visitation recorded full occupancy with <strong>27 householders and zero abandoned farms</strong> (<code>0</code> <em>Ödungen</em>) cultivating <strong>830 <em>Metzen</em></strong> of arable land (<code>6</code> hides <code>3 1/4</code> eighths) – led by hereditary reeve <em>Ilia Zaoralný</em> (90 <em>Metzen</em>) and large estates of <em>Dvořák</em> (<em>Hanß</em> after <em>Pavel</em>), <em>Vlček, Vokšan, Jílek</em>, and <em>Vachutka</em> – alongside the millrace (<button onclick=\"openHouseDetail('cp3')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">House No. 3</button>). Subsequent <strong>Rectification Acts (1749–1756, MZA D 2)</strong> and <strong>Dominical Declarations (1750, MZA D 3)</strong> confirmed that no manorial court (<em>Meierhof</em>) stood in the valley, the courts of <strong>Medelské</strong> (<em>Dreihöfen</em>) survived inside Dlouhomilov field names (<em>bey Medelsker grundt</em>, <em>u Medla gruntes mihle</em>) until the 1770 house numbering, and local <em>Befreytte Bauern</em> commuted corvée into cash while spinning linen yarn for the Šumperk markets; in the 19th century, small-scale iron ore mining added to local livelihoods.",
-          "An extraordinary cartographic source is <strong>Aretin's manuscript map of the Zábřeh estate from 1623</strong> (ZAO Olomouc, <em>Velkostatek Zábřeh, NAD 1549, inv. No. 831, map 1</em> – protected as Archival Cultural Monument <strong>AKP ČR No. 81</strong>). Measuring <strong>137 × 98 cm</strong> at ca. <strong>1 : 20,800</strong>, it was drawn by <strong>Pavel Aretin of Ehrenfeld</strong> during Karl I of Liechtenstein's confiscation of Ladislav Velen of Žerotín's estate; as the <strong>oldest surviving estate map in the Czech lands</strong>, it captures villages beneath Brníčko alongside Tunkl's large fishponds (Závořický 107 ha, Dubický 82.5 ha). Printed Moravian maps – <strong>Müller (1716)</strong> and <strong>Wieland (1726)</strong> – show twin <em>Lomigsdorf / Dlohomilow</em> and upland <em>Bentke</em> (Benkov), while the <strong>First Military Survey (1764–1768)</strong> draws the church, farmsteads, and path to <strong>Medelské</strong> (<em>Dreihofen</em>).",
+          "An extraordinary cartographic source is <strong>Aretin's manuscript map of the Zábřeh estate from 1623</strong> (ZAO – Olomouc Branch, <em>f. Vs Zábřeh [Velkostatek Zábřeh], inv. No. 831, map 1</em> – protected as Archival Cultural Monument <strong>AKP ČR No. 81</strong>). Measuring <strong>137 × 98 cm</strong> at ca. <strong>1 : 20,800</strong>, it was drawn by <strong>Pavel Aretin of Ehrenfeld</strong> during Karl I of Liechtenstein's confiscation of Ladislav Velen of Žerotín's estate; as the <strong>oldest surviving estate map in the Czech lands</strong>, it captures villages beneath Brníčko alongside Tunkl's large fishponds (Závořický 107 ha, Dubický 82.5 ha). Printed Moravian maps – <strong>Müller (1716)</strong> and <strong>Wieland (1726)</strong> – show twin <em>Lomigsdorf / Dlohomilow</em> and upland <em>Bentke</em> (Benkov), while the <strong>First Military Survey (1764–1768)</strong> draws the church, farmsteads, and path to <strong>Medelské</strong> (<em>Dreihofen</em>).",
           "Ecclesiastical records reveal a remarkable <strong>migration of the parish</strong>: a chapel stood in Dlouhomilov by <strong>1510</strong>, and the village was named in <strong>1585</strong>. However, the earliest surviving baptisms, marriages, and burials lie in neighboring parishes – first <strong>Dubicko</strong> (<em>Zá IV 1</em> from <strong>1617–1694</strong>, incl. weddings celebrated right <em>w Dlauhomilowie</em> in 1653 and Pavel Dvořák & son Hanß witnessing on Sept 27, 1654, and <em>Zá IV 2</em> with a dedicated <strong>1695–1722</strong> baptism section on pp. <code>948–1095</code>), occasionally <strong>Zábřeh</strong> (<em>Zá I 1, inv. No. 8332</em>, 1649–1692), <strong>Brníčko</strong> (<em>Zá VI 5</em> from 1653, where marriages of Brníčko brides such as Pavel Dvořák Jr.'s 1786 wedding were held) and <strong>Lesnice</strong> (inv. No. 8399, from 1676/1688), and already from <strong>1720–1785/1786</strong> the restored parish of <strong>Rohle</strong> (<em>Zá VIII 1, 6, 10, 14, 15</em>). After a Baroque church begun in June <strong>1707</strong> (for which <strong>64,800 bricks</strong> were fired according to account books), the present late Baroque <button onclick=\"openHouseDetail('cp1')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">Church of All Saints (No. 1)</button> was erected in <strong>1767–1770</strong> (extended with a presbytery in 1864). In <strong>1785/1786</strong> Josephinian reforms established an independent local chaplaincy at <button onclick=\"openHouseDetail('cp2')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">Rectory (No. 2)</button> (served by 26 pastors through 1986 and producing <strong>7 native priests</strong>) with registers <em>Zá II</em> for Dlouhomilov (incl. Medelské) and both Olešnás—whereas <strong>Benkov</strong> stayed with Rohle until <strong>1932</strong>—followed in <strong>1793</strong> by the <button onclick=\"openHouseDetail('cp12')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">School building (No. 12)</button>. At the turn of the century served here priest-writer <strong>Fr. František Saleský Kužela (Adam Chlumecký, 1891–1907)</strong>, founder of the St. Roch Society (1897) and Czech parish chronicle (1899), who received a congratulatory letter from <strong>Émile Zola</strong> right at the rectory."
         ],
         links: [
@@ -707,7 +707,7 @@ i18nData.story = {
         summary: "Wie die Dörfer auf der ältesten handschriftlichen Herrschaftskarte von 1623 erscheinen und warum die Vorfahren zu Taufen und Trauungen über Dubitzko, Hohenstadt, Lesnice und Rohle pilgern mussten.",
         paragraphs: [
           "Unter den Herren von Boskowitz und später den Žerotín festigte sich Lomigsdorf (<strong>Dlouhomilov</strong>) als ausgedehntes Gebirgs-Waldhufendorf unter dem Berg Bukovická (526 m ü. M.) und der Burgruine Brünles (<em>Brníčko</em>). Das am <strong>13. Oktober 1677</strong> geschlossene <strong>Lahnenregister der Herrschaft Hohenstadt</strong> (<em>MZA Brünn, D 1, Sign. 141, Fol. 76r–77v</em>) belegt im Abgleich mit der Erstvisitation von 1656–1657 die volle Besetzung aller <strong>27 Wirte ohne eine einzige Ödung</strong> (<code>0</code> <em>Ödungen</em>) auf <strong>830 Metzen</strong> Ackerland (<code>6</code> Lahnen <code>3 1/4</code> Achtel) – angeführt von Erbrichter <em>Ilia Zaoralný</em> (90 Mz.) sowie Großbauern der Familien <em>Dvořák</em> (<em>Hanß</em> nach <em>Pavel</em>), <em>Vlček, Vokšan, Jílek</em> und <em>Vachutka</em> – oberhalb des Mühlgrabens (<button onclick=\"openHouseDetail('cp3')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">Nr. 3</button>). Die <strong>Rektifikationsakten (1749–1756, MZA D 2)</strong> und die <strong>Dominikalfassion (1750, MZA D 3)</strong> beweisen, dass im Tal kein herrschaftlicher Meierhof lag, die drei Höfe von <strong>Dreihofen</strong> (<em>Medelské</em>) bis 1770 in Flurnamen der Lomigsdorfer Fassionen fortlebten (<em>bey Medelsker grundt</em>, <em>u Medla gruntes mihle</em>) und die hiesigen <em>Befreytten Bauern</em> statt Naturalrobot Geld zinsten sowie Leinengarn für den Markt in Mährisch Schönberg (Šumperk) spannen.",
-          "Eine außergewöhnliche Quelle bildet die erhaltene handschriftliche <strong>Aretin-Karte der Herrschaft Hohenstadt aus dem Jahr 1623</strong> (ZAO Olmütz, <em>Velkostatek Zábřeh, NAD 1549, Inv.-Nr. 831, Karte Nr. 1</em> – geschützt als Archiv-Kulturdenkmal <strong>AKP ČR Nr. 81</strong>). Das <strong>137 × 98 cm</strong> große kolorierte Manuskript im Maßstab ca. <strong>1 : 20 800</strong> fertigte Kartograph <strong>Pavel Aretin von Ehrenfeld</strong> bei der Konfiskation des Gutes von Ladislav Velen von Žerotín für Karl I. von Liechtenstein; als <strong>älteste erhaltene Herrschaftskarte der böhmischen Länder</strong> zeigt es neben den Dörfern um Brünles auch die Tunkl-Teichkette (Závořický 107 ha, Dubický 82,5 ha). Gedruckte Landkarten Mährens – <strong>Müller (1716)</strong> und <strong>Wieland (1726)</strong> – bilden <em>Lomigsdorf / Dlohomilow</em> und <em>Bentke</em> (Benkov) ab, während die <strong>I. Josephinische Landesaufnahme (1764–1768)</strong> Kirche, Gehöfte und den Weg nach <strong>Dreihofen / Medelské</strong> exakt zeichnet.",
+          "Eine außergewöhnliche Quelle bildet die erhaltene handschriftliche <strong>Aretin-Karte der Herrschaft Hohenstadt aus dem Jahr 1623</strong> (ZAO – Zweigstelle Olmütz, <em>f. Vs Zábřeh [Velkostatek Zábřeh], Inv.-Nr. 831, Karte Nr. 1</em> – geschützt als Archiv-Kulturdenkmal <strong>AKP ČR Nr. 81</strong>). Das <strong>137 × 98 cm</strong> große kolorierte Manuskript im Maßstab ca. <strong>1 : 20 800</strong> fertigte Kartograph <strong>Pavel Aretin von Ehrenfeld</strong> bei der Konfiskation des Gutes von Ladislav Velen von Žerotín für Karl I. von Liechtenstein; als <strong>älteste erhaltene Herrschaftskarte der böhmischen Länder</strong> zeigt es neben den Dörfern um Brünles auch die Tunkl-Teichkette (Závořický 107 ha, Dubický 82,5 ha). Gedruckte Landkarten Mährens – <strong>Müller (1716)</strong> und <strong>Wieland (1726)</strong> – bilden <em>Lomigsdorf / Dlohomilow</em> und <em>Bentke</em> (Benkov) ab, während die <strong>I. Josephinische Landesaufnahme (1764–1768)</strong> Kirche, Gehöfte und den Weg nach <strong>Dreihofen / Medelské</strong> exakt zeichnet.",
           "Die kirchlichen Quellen beleuchten die bemerkenswerte <strong>Wanderung der Pfarre</strong>: Eine Kapelle bestand bereits um <strong>1510</strong>, <strong>1585</strong> wird der Ort geistlich genannt. Die ältesten überlieferten Taufen, Trauungen und Begräbnisse der Talbewohner liegen jedoch in den Nachbarpfarren – zuerst <strong>Dubitzko / Dubicko</strong> (<em>Zá IV 1</em> bereits <strong>1617–1694</strong>, u. a. mit Trauungen <em>w Dlauhomilowie</em> 1653 sowie Pavel &amp; Hanß Dvořák als Zeugen am 27. 9. 1654, und <em>Zá IV 2</em> mit eigener Taufabteilung <strong>1695–1722</strong> auf S. <code>948–1095</code>), vereinzelt <strong>Hohenstadt / Zábřeh</strong> (<em>Zá I 1, Inv.-Nr. 8332</em>, 1649–1692), <strong>Brünles / Brníčko</strong> (<em>Zá VI 5</em> ab 1653, Traupfarre u. a. 1786), <strong>Lesnice</strong> (Inv.-Nr. 8399, ab 1676/1688) sowie bereits <strong>1720–1785/1786</strong> in der wiedererrichteten Pfarre <strong>Rohle</strong> (<em>Zá VIII 1, 6, 10, 14, 15</em>). Nach einem im Juni <strong>1707</strong> begonnenen Vorgängerbau (für den laut Rechnungen <strong>64.800 Ziegel</strong> gebrannt wurden) entstand zwischen <strong>1767 und 1770</strong> die spätbarocke <button onclick=\"openHouseDetail('cp1')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">Allerheiligenkirche (Nr. 1)</button> (mit Inventar aus dem aufgehobenen Schönberger Kloster; 1864 durch das Presbyterium erweitert). <strong>1785/1786</strong> folgte die eigene Lokalie am <button onclick=\"openHouseDetail('cp2')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">Pfarrhof (Nr. 2)</button> (bis 1986 wirkten hier 26 Seelsorger; <strong>7 gebürtige Priester</strong> stammten aus dem Dorf) mit Matriken <em>Zá II</em> für Lomigsdorf, Dreihofen und beide Olleschau – während <strong>Benke (Benkov)</strong> bis <strong>1932</strong> bei Rohle blieb –, und <strong>1793</strong> das <button onclick=\"openHouseDetail('cp12')\" class=\"text-amber-800 font-bold underline hover:text-amber-950 cursor-pointer\">Schulgebäude (Nr. 12)</button>. Um 1900 wirkte hier der Dichter-Pfarrer <strong>P. František Saleský Kužela (Adam Chlumecký, 1891–1907)</strong>, Gründer des St.-Rochus-Vereins (1897) und der tschechischen Pfarrchronik (1899), der direkt in das Dlouhomilover Pfarrhaus einen Glückwunschbrief von <strong>Émile Zola</strong> erhielt."
         ],
         links: [
@@ -1224,7 +1224,7 @@ i18nData.comic = {
               { speaker: "Shoemaker Apprentice Alois Vitásek (*1864), Saddler Jan Horníček & Seamstress Sidonie", text: "Under the vaulted porch every trade thrives—forty-five artisans and apprentices cobble boots, stitch harnesses, and tailor new coats across the village!" },
               { speaker: "Flax-Mill Laborers (Antonín Dvořák No. 2 & Albert Pláček No. 54)", text: "Sixty-three of us already spin flax in mechanical mills by day and hoe our small cottage garden plots at dusk." }
             ],
-            sourceNote: "[[ref:ref_zao_scitani_dlouhomilov|SOkA Šumperk / ZAO Opava, 1880 Census (NAD 1000, inv. No. 1476, Box 330 – all 96 houses / 735 recorded / 699 present)|doc]]: 28.7% farmers & family helpers, 16.2% farmhands & day laborers, 10.5% flax mills (63) & weavers (14), 10.3% crafts, post, school & trade (76).",
+            sourceNote: "[[ref:ref_zao_scitani_dlouhomilov|SOkA Šumperk, f. OÚ Zábřeh, inv. No. 1476, Box 330 – 1880 Census (all 96 houses / 735 recorded / 699 present)|doc]]: 28.7% farmers & family helpers, 16.2% farmhands & day laborers, 10.5% flax mills (63) & weavers (14), 10.3% crafts, post, school & trade (76).",
             actions: ["📊 1880 Demography & Census", "👥 1880 Registry", "🏡 Homestead No. 24", "🏡 Cottage No. 75 (Vitásek)"]
           },
           "panel-census-1890": {
@@ -1579,7 +1579,7 @@ i18nData.comic = {
               { speaker: "Schusterlehrling Alois Vitásek (*1864), Sattler Jan Horníček & Näherin Sidonie", text: "Unter dem Gewölbe blüht das Handwerk – fünfundvierzig Handwerker und Lehrlinge besohlen Schuhe, nähen Geschirre und schneidern neue Röcke für das Dorf!" },
               { speaker: "Spinnereitagelöhner (Antonín Dvořák Nr. 2 & Albert Pláček Nr. 54)", text: "Dreiundsechzig von uns spinnen bereits Flachs in den mechanischen Fabriken und bestellen am Abend das kleine Feld am Häusel." }
             ],
-            sourceNote: "[[ref:ref_zao_scitani_dlouhomilov|SOkA Šumperk / ZAO Troppau, Volkszählung 1880 (NAD 1000, Inv.-Nr. 1476, Karton 330 – alle 96 Häuser / 735 erfasste / 699 anw. Ew.)|doc]]: 28,7 % Bauern & Familienhelfer, 16,2 % Gesinde & Tagelöhner, 10,5 % Flachsspinnerei (63) & Weberei (14), 10,3 % Handwerk, Post, Schule & Handel (76).",
+            sourceNote: "[[ref:ref_zao_scitani_dlouhomilov|SOkA Šumperk, f. OÚ Zábřeh, Inv.-Nr. 1476, Karton 330 – Volkszählung 1880 (alle 96 Häuser / 735 erfasste / 699 anw. Ew.)|doc]]: 28,7 % Bauern & Familienhelfer, 16,2 % Gesinde & Tagelöhner, 10,5 % Flachsspinnerei (63) & Weberei (14), 10,3 % Handwerk, Post, Schule & Handel (76).",
             actions: ["📊 Demografie & Zählung 1880", "👥 Register 1880", "🏡 Anwesen Nr. 24", "🏡 Häusel Nr. 75 (Vitásek)"]
           },
           "panel-census-1890": {
@@ -2065,7 +2065,7 @@ i18nData.maps = {
       period: "Post-White Mountain Era (Thirty Years' War)",
       description: "Extraordinary color manuscript (137 × 98 cm, scale ca. 1 : 20,800) drawn in 1623 by Pavel Aretin of Ehrenfeld during the confiscation of Ladislav Velen of Žerotín's Zábřeh estate for Karl I of Liechtenstein. Depicts the villages beneath Brníčko including Dlouhomilov and the Tunkl fishpond cascade. Preserved as Archival Cultural Monument No. 81 in ZAO Olomouc (original scan not publicly available online).",
       keyFeatures: [
-        "Czech Archival Cultural Monument No. 81 (ZAO Olomouc, NAD 1549, inv. no. 831)",
+        "Czech Archival Cultural Monument No. 81 (ZAO – Olomouc Branch, f. Vs Zábřeh, inv. no. 831)",
         "Oldest surviving estate manuscript map in the Czech lands (137 × 98 cm)",
         "Detailed ca. 1 : 20,800 scale depicting villages beneath Brníčko",
         "Unique depiction of the Tunkl fishpond system around Zábřeh"
@@ -2371,7 +2371,7 @@ i18nData.maps = {
       period: "Nach dem Weißen Berg (Dreißigjähriger Krieg)",
       description: "Außergewöhnliches koloriertes Manuskript (137 × 98 cm, Maßstab ca. 1 : 20 800), gezeichnet 1623 von Pavel Aretin von Ehrenfeld anlässlich der Konfiskation der Herrschaft Hohenstadt für Karl I. von Liechtenstein. Zeigt die Dörfer unter Brünles samt Lomigsdorf sowie das Tunkl-Teichsystem. Als Archivkulturdenkmal Nr. 81 im Landesarchiv ZAO Olmütz verwahrt (Originalscan nicht frei online verfügbar).",
       keyFeatures: [
-        "Tschechisches Archivkulturdenkmal Nr. 81 (ZAO Olmütz, NAD 1549, Inv.-Nr. 831)",
+        "Tschechisches Archivkulturdenkmal Nr. 81 (ZAO – Zweigstelle Olmütz, f. Vs Zábřeh, Inv.-Nr. 831)",
         "Älteste erhaltene Herrschaftskarte der böhmischen Länder (137 × 98 cm)",
         "Detailmaßstab ca. 1 : 20 800 mit den Dörfern unter Brünles",
         "Einzigartige Darstellung des Tunkl-Teichsystems bei Hohenstadt"
@@ -2698,7 +2698,7 @@ i18nData.guide = {
         {
           locality: "3. Settlement of Benkov (Benke)",
           range: "Benkov Nos. 1 – 49",
-          cadastralNote: "Independent cadastral territory and municipality in the Šumperk District (OÚ Šumperk – I, NAD 999) until the 1960 merger; belonged ecclesiastically to Rohle until 1932. Fully processed on this portal for 1910 (45 houses, 275 residents) and 1921 (211 residents + all 45 House Summary Sheets from 219/219 scans), plus 109 Zá II parish entries across 40 houses (1889–1949)."
+          cadastralNote: "Independent cadastral territory and municipality in the Šumperk District (SOkA Šumperk, f. OÚ Šumperk I) until the 1960 merger; belonged ecclesiastically to Rohle until 1932. Fully processed on this portal for 1910 (45 houses, 275 residents) and 1921 (211 residents + all 45 House Summary Sheets from 219/219 scans), plus 109 Zá II parish entries across 40 houses (1889–1949)."
         }
       ],
       evolution: [
@@ -2728,9 +2728,9 @@ i18nData.guide = {
     },
     archives: [
       {
-        name: "Provincial Archive in Opava – Olomouc Branch (ZAO)",
+        name: "ZAO – Olomouc Branch, f. Sbírka matrik SMK (1617–1949)",
         badge: "Parish Registers B/M/D (1617–1949)",
-        description: "Primary archive for vital records of Dlouhomilov and affiliated villages [[ref:ref_zao_matriky|ZAO Parish Registers|doc]]. Fonds: Collection of Vital Registers of North Moravia – Roman Catholic Parish Offices of Dlouhomilov (from 1786 for Dlouhomilov incl. Medelské & both Olešnás; living register Zá II 9 [inv. No. 14834] kept at OÚ Brníčko), Rohle (1720–1786; Benkov remained with Rohle until 1932!), and Dubicko (1617–1722).",
+        description: "Primary archive for vital records of Dlouhomilov and affiliated villages [[ref:ref_zao_matriky|ZAO Parish Registers|doc]]: ZAO – Olomouc Branch, Collection of Vital Registers of North Moravia (f. Sbírka matrik SMK) – Roman Catholic Parish Offices of Dlouhomilov (from 1786 for Dlouhomilov incl. Medelské & both Olešnás; living register Zá II 9 [inv. No. 14834] kept at OÚ Brníčko), Rohle (1720–1786; Benkov remained with Rohle until 1932!), and Dubicko (1617–1722).",
         signatures: "Dlouhomilov: sign. Zá II 1–10 (Inv. Nos. 8359–8364, 11248, 14834; 1786–1949). Pre-1786 registers: Dubicko (Zá IV 1, 1617–1694; Zá IV 2, inv. No. 8377 baptisms 1695–1722 on pp. 948–1095), Zábřeh (Zá I 1, inv. No. 8332, 1649–1692), Brníčko (from 1653, Zá VI 5), Lesnice (inv. No. 8399, from 1676) & Rohle (Zá VIII 1, 6, 10, 14, 15, already 1720–1786; Benkov until 1932) [[ref:ref_zao_matriky_dubicko_rohle_1650_1785|Pre-1786 Registers|doc]].",
         steps: [
           "Open digi.archives.cz and select 'Vital Registers' (Matriky).",
@@ -2740,12 +2740,12 @@ i18nData.guide = {
         ]
       },
       {
-        name: "State District Archive (SOkA) Šumperk",
+        name: "SOkA Šumperk, f. OÚ Zábřeh & f. OÚ Šumperk I (Censuses, Chronicles & ONV)",
         badge: "Population Censuses, Chronicles & ONV",
-        description: "Essential source for reconstructing households (1857–1921) and 20th-century history: for Dlouhomilov & Medelské, District Office Zábřeh (NAD 1000, Aid 411) and Municipal Archive Dlouhomilov; for Benkov (Benke), District Office Šumperk – I (NAD 999, Aid 409). Also holds the Dlouhomilov Parish Chronicle (1899 [1356]–1986), municipal chronicle (from 1924), and ONV Zábřeh / ONV Šumperk fonds (boxes 679, 682, K 35 on 1948–1968 church affairs).",
-        signatures: "Dlouhomilov & Medelské (NAD 1000): Boxes 253 (1857), 300 (1869), 330 (1880), 356 (1890), 397 (1900), 436 (1910), Fascicle 3 (1921). Benkov (NAD 999): Boxes 158 (1857), 205 (1869), 247 (1880), 281 (1890), 326 (1900 – 120 scans mapped), 365 (1910 – 45 houses, 275 res.), Fascicle 2 (1921 – all 219/219 scans, 45 House Summary Sheets + 211 res.). Parish Chronicle 1899–1986; ONV Šumperk & Zábřeh.",
+        description: "Essential source for reconstructing households (1857–1921) and 20th-century history: for Dlouhomilov & Medelské, District Office Zábřeh (f. OÚ Zábřeh; Aid 411, NAD 1000) and Municipal Archive Dlouhomilov; for Benkov (Benke), District Office Šumperk – I (f. OÚ Šumperk I; Aid 409, NAD 999). Also holds the Dlouhomilov Parish Chronicle (1899 [1356]–1986), municipal chronicle (from 1924), and ONV Zábřeh / ONV Šumperk fonds (boxes 679, 682, K 35 on 1948–1968 church affairs).",
+        signatures: "f. OÚ Zábřeh (Dlouhomilov & Medelské; Aid 411, NAD 1000): Boxes 253 (inv. 1299, 1857), 300 (inv. 1392, 1869), 330 (inv. 1476, 1880), 356 (inv. 1560, 1890), 396–397 (inv. 1664, 1900), 436 (inv. 1765, 1910), Fascicle 3 (inv. 1863, 1921). f. OÚ Šumperk I (Benkov; Aid 409, NAD 999): Boxes 158 (1857), 205 (1869), 247 (1880), 281 (inv. 934, 1890), 326 (inv. 1010, 1900 – 120 scans mapped), 365 (inv. 1086, 1910 – 45 houses, 275 res.), Fascicle 2 (inv. 1163, 1921 – all 219/219 scans, 45 House Summary Sheets + 211 res.). Parish Chronicle 1899–1986; ONV Šumperk & Zábřeh.",
         steps: [
-          "On digi.archives.cz search 'Okresní úřad Zábřeh' (NAD 1000) for Dlouhomilov/Medelské or 'Okresní úřad Šumperk – I' (NAD 999) for Benkov.",
+          "On digi.archives.cz search 'Okresní úřad Zábřeh' (for Dlouhomilov/Medelské; finding-aid ref. NAD 1000) or 'Okresní úřad Šumperk – I' (for Benkov; finding-aid ref. NAD 999).",
           "Select the census year (1857–1921)—sheets are ordered sequentially by house number (Dlouhomilov Nos. 1–118, Medelské Nos. 1–5, Benkov Nos. 1–45).",
           "For 20th-century studies (parish chronicle, Sokol, postwar retribution, collectivization & church surveillance), see <a href=\"docs/kvalifikacni_prace_a_literatura.md\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline font-bold text-amber-900\">kvalifikacni_prace_a_literatura.md ↗</a>.",
           "Each house sheet lists all residents, birth dates, birthplaces, language, religion, employers, and livestock."
@@ -2754,12 +2754,12 @@ i18nData.guide = {
       {
         name: "Moravian Provincial Archive in Brno (ARON) / ZAO – Land Tables, Hide Registers & Land Books",
         badge: "Land Tables (A 3), Hide Registers & Land Books",
-        description: "Earliest estate transfers and peasant farmstead records prior to 1850. MZA Brno digital fonds (ARON portal): A 3 Estates Manuscripts – Olomouc Land Tables (inv. Nos. 82–154) & Libri citationum (KP I, IV/2, VI), D 1 Hide Registers (1656–1677), D 2 Rectification Acts (1749/1756) & D 3 Dominical Declarations (1750), alongside Jan of Boskovice's 1585 Urbar and Land Books in ZAO (NAD 1549).",
-        signatures: "1585 Zábřeh Estate Urbar of Jan of Boskovice (URB00015585: Benkov p. 47, Medelské pp. 80–81, Dlouhomilov pp. 82–84). MZA Brno (ARON): A 3 Olomouc Land Tables – Kniha XVII (inv. No. 98: 1510 fol. 10r, 1513 fol. 21v–22r) & Kniha XXX (inv. No. 111, 1589); Court Citation Books KP I, IV/2 & VI (1407–1492); D 1 Hide Registers sign. 141 (13 Oct 1677, fol. 76r–77v Lomigsdorf, fol. 79r–79v Benke); D 2 Rectification Acts Series I sign. 141 Part 1 (14 Oct 1749) & Part 2 (17 Aug 1756); D 3 Dominical Declarations sign. 172/1, box 32 (1750). Land Books (ZAO Olomouc, NAD 1549): Dlouhomilov & Medelské Inv. No. 164 (sign. 428, (1596)1635–1767), Inv. No. 207 (sign. 20000, 1768–1881), Inv. No. 225 (sign. 20118, cottages 1768–1880), Inv. No. 275 (sign. 20001, 1827–1881); Benkov (1617–1879).",
+        description: "Earliest estate transfers and peasant farmstead records prior to 1850. MZA Brno digital fonds (ARON portal): f. A 3 Estates Manuscripts – Olomouc Land Tables (inv. Nos. 82–154) & Libri citationum (KP I, IV/2, VI), f. D 1 Hide Registers (1656–1677), f. D 2 Rectification Acts (1749/1756) & f. D 3 Dominical Declarations (1750), alongside Jan of Boskovice's 1585 Urbar and Land Books in ZAO – Olomouc Branch, f. Vs Zábřeh (Velkostatek Zábřeh).",
+        signatures: "ZAO – Olomouc Branch, f. Vs Zábřeh (Aid 370, NAD 1549): 1585 Zábřeh Estate Urbar (URB00015585: Benkov p. 47, Medelské pp. 80–81, Dlouhomilov pp. 82–84); Land Books Inv. No. 164 (sign. 428, (1596)1635–1767), Inv. No. 207 (sign. 20000, 1768–1881), Inv. No. 225 (sign. 20118, cottages 1768–1880), Inv. No. 275 (sign. 20001, 1827–1881); Benkov (1617–1879). MZA Brno (ARON): f. A 3 Olomouc Land Tables – Kniha XVII (inv. No. 98: 1510 fol. 10r, 1513 fol. 21v–22r) & Kniha XXX (inv. No. 111, 1589); Court Citation Books KP I, IV/2 & VI (1407–1492); f. D 1 Hide Registers sign. 141 (13 Oct 1677, fol. 76r–77v Lomigsdorf, fol. 79r–79v Benke); f. D 2 Rectification Acts Series I sign. 141 Part 1 (14 Oct 1749) & Part 2 (17 Aug 1756); f. D 3 Dominical Declarations sign. 172/1, box 32 (1750).",
         steps: [
-          "Search CDM II–IV & XV (incl. Beneda of Dubicko 1226–1269+, perambulator terrarum 1239, druho 1229/1263, zluhones 1263–1272, MZA Brno E 7 G 191 1297), RBM II (Nos. 517 & 672), and all 32 entries of ZDO I–X (<a href=\"docs/puvod_dluhomila_a_zdo_1356_1447.md\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline font-bold text-amber-900\">puvod_dluhomila_a_zdo_1356_1447.md ↗</a>, 1226–1447), plus MZA Brno ARON fonds A 3 (inv. Nos. 82–154) and digitized CMS Libri citationum (KP IV/2 & VI) for 15th–16th century transfers and peasant flights (<a href=\"docs/zemske_desky_a_puhony_1466_1622.md\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline font-bold text-amber-900\">zemske_desky_a_puhony_1466_1622.md ↗</a>).",
-          "Use the Hide Registers (D 1 sign. 141: 1656–1657 & 1677) and Theresian Rectification Acts (D 2 sign. 141 Part 1, 1749 & Part 2, 1756; D 3 sign. 172/1, 1750) on MZA ARON for 17th–18th century settlement lists (<a href=\"docs/lanove_rejstriky_a_rektifikace_1657_1756.md\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline font-bold text-amber-900\">lanove_rejstriky_a_rektifikace_1657_1756.md ↗</a>).",
-          "Land books in ZAO Opava (Velkostatek Zábřeh fonds, NAD 1549: inv. Nos. 164, 207, 225, 275) document the unbroken succession of farm holders, marriage contracts, dower agreements (výměnky), and estate valuations from 1623 to 1881 (<a href=\"docs/gruntovni_knihy_dlouhomilov_1596_1881.md\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline font-bold text-amber-900\">gruntovni_knihy_dlouhomilov_1596_1881.md ↗</a>)."
+          "Search CDM II–IV & XV (incl. Beneda of Dubicko 1226–1269+, perambulator terrarum 1239, druho 1229/1263, zluhones 1263–1272, MZA Brno E 7 G 191 1297), RBM II (Nos. 517 & 672), and all 32 entries of ZDO I–X (<a href=\"docs/puvod_dluhomila_a_zdo_1356_1447.md\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline font-bold text-amber-900\">puvod_dluhomila_a_zdo_1356_1447.md ↗</a>, 1226–1447), plus MZA Brno ARON f. A 3 (inv. Nos. 82–154) and digitized CMS Libri citationum (KP IV/2 & VI) for 15th–16th century transfers and peasant flights (<a href=\"docs/zemske_desky_a_puhony_1466_1622.md\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline font-bold text-amber-900\">zemske_desky_a_puhony_1466_1622.md ↗</a>).",
+          "Use the Hide Registers (f. D 1 sign. 141: 1656–1657 & 1677) and Theresian Rectification Acts (f. D 2 sign. 141 Part 1, 1749 & Part 2, 1756; f. D 3 sign. 172/1, 1750) on MZA ARON for 17th–18th century settlement lists (<a href=\"docs/lanove_rejstriky_a_rektifikace_1657_1756.md\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline font-bold text-amber-900\">lanove_rejstriky_a_rektifikace_1657_1756.md ↗</a>).",
+          "Land books in ZAO – Olomouc Branch (f. Vs Zábřeh: inv. Nos. 164, 207, 225, 275) document the unbroken succession of farm holders, marriage contracts, dower agreements (výměnky), and estate valuations from 1623 to 1881 (<a href=\"docs/gruntovni_knihy_dlouhomilov_1596_1881.md\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline font-bold text-amber-900\">gruntovni_knihy_dlouhomilov_1596_1881.md ↗</a>)."
         ]
       },
       {
@@ -2853,7 +2853,7 @@ i18nData.guide = {
         {
           locality: "3. Höhendorf Benke / Benkov",
           range: "Benke Nr. 1 – 49",
-          cadastralNote: "Selbständige Katastralgemeinde und eigene Gemeinde im Bezirk Mährisch Schönberg (OÚ Šumperk – I, NAD 999) bis zur Zusammenlegung 1960; kirchlich bis 1932 bei der Pfarre Rohle. Vollständig bearbeitet für 1910 (45 Häuser, 275 Ew.) und 1921 (211 Ew. + alle 45 Haussammelbögen aus 219/219 Scans), dazu 109 Einträge in Matriken Zá II (1889–1949)."
+          cadastralNote: "Selbständige Katastralgemeinde und eigene Gemeinde im Bezirk Mährisch Schönberg (SOkA Šumperk, f. OÚ Šumperk I) bis zur Zusammenlegung 1960; kirchlich bis 1932 bei der Pfarre Rohle. Vollständig bearbeitet für 1910 (45 Häuser, 275 Ew.) und 1921 (211 Ew. + alle 45 Haussammelbögen aus 219/219 Scans), dazu 109 Einträge in Matriken Zá II (1889–1949)."
         }
       ],
       evolution: [
@@ -2883,9 +2883,9 @@ i18nData.guide = {
     },
     archives: [
       {
-        name: "Landesarchiv Troppau – Zweigstelle Olmütz (ZAO Opava)",
+        name: "ZAO – Zweigstelle Olmütz, f. Sbírka matrik SMK (1617–1949)",
         badge: "Pfarrmatriken G/T/S (1617–1949)",
-        description: "Hauptquelle für die Matrikenforschung in Lomigsdorf (Dlouhomilov), Dreihofen (Medelské) und Benke (Benkov) [[ref:ref_zao_matriky|ZAO Pfarrmatriken|doc]]. Bestände: Matrikensammlung Nordmährens – Pfarre Lomigsdorf (ab 1786 für Lomigsdorf, Dreihofen und beide Olleschau; lebendes Geburtsbuch Zá II 9 [Inv.-Nr. 14834] beim Standesamt Brníčko), Rohle (1720–1786; Benke verblieb hier bis 1932!) und Dubitzko (1617–1722).",
+        description: "Hauptquelle für die Matrikenforschung in Lomigsdorf (Dlouhomilov), Dreihofen (Medelské) und Benke (Benkov) [[ref:ref_zao_matriky|ZAO Pfarrmatriken|doc]]: ZAO – Zweigstelle Olmütz, Bestand Matrikensammlung Nordmährens (f. Sbírka matrik SMK) – Pfarre Lomigsdorf (ab 1786 für Lomigsdorf, Dreihofen und beide Olleschau; lebendes Geburtsbuch Zá II 9 [Inv.-Nr. 14834] beim Standesamt Brníčko), Rohle (1720–1786; Benke verblieb hier bis 1932!) und Dubitzko (1617–1722).",
         signatures: "Lomigsdorf: Sign. Zá II 1–10 (Inv.-Nr. 8359–8364, 11248, 14834; 1786–1949). Ältere Matriken: Dubitzko (Zá IV 1, 1617–1694; Zá IV 2, Inv.-Nr. 8377 Taufen 1695–1722 auf S. 948–1095), Hohenstadt (Zá I 1, Inv.-Nr. 8332, 1649–1692), Brünles (ab 1653, Zá VI 5), Lesnice (Inv.-Nr. 8399, ab 1676) & Rohle (Zá VIII 1, 6, 10, 14, 15, bereits 1720–1786; Benke bis 1932) [[ref:ref_zao_matriky_dubicko_rohle_1650_1785|Matriken vor 1786|doc]].",
         steps: [
           "Öffnen Sie digi.archives.cz und wählen Sie die Sektion „Matriky“ (Kirchenbücher).",
@@ -2895,12 +2895,12 @@ i18nData.guide = {
         ]
       },
       {
-        name: "Staatliches Bezirksarchiv Mährisch Schönberg (SOkA Šumperk)",
+        name: "SOkA Šumperk, f. OÚ Zábřeh & f. OÚ Šumperk I (Volkszählungen, Chroniken & ONV)",
         badge: "Volkszählungen, Chroniken & ONV",
-        description: "Grundlegende Quelle für Hausbewohner (1857–1921) und das 20. Jh.: für Lomigsdorf & Dreihofen Bezirksamt Hohenstadt (NAD 1000, Findbuch 411), für das bis 1960 selbständige Benke (Benkov) Bezirksamt Mährisch Schönberg I (NAD 999, Findbuch 409). Verwahrt zudem die tschechische Pfarrchronik (1899 [1356]–1986), Gemeindechronik (ab 1924) und die Bestände ONV Zábřeh / ONV Šumperk (K. 679, 682, K 35 zur Kirchenpolitik 1948–1968).",
-        signatures: "Lomigsdorf & Dreihofen (NAD 1000): Karton 253 (1857), 300 (1869), 330 (1880), 356 (1890), 397 (1900), 436 (1910), Fasz. 3 (1921). Benke (NAD 999): Karton 158 (1857), 205 (1869), 247 (1880), 281 (1890), 326 (1900 – 120 Scans kartiert), 365 (1910 – 45 Häuser, 275 Ew.), Fasz. 2 (1921 – alle 219/219 Scans, 45 Haussammelbögen + 211 Ew.). Pfarrchronik 1899–1986.",
+        description: "Grundlegende Quelle für Hausbewohner (1857–1921) und das 20. Jh.: für Lomigsdorf & Dreihofen Bezirksamt Hohenstadt (f. OÚ Zábřeh; Findbuch 411, NAD 1000), für das bis 1960 selbständige Benke (Benkov) Bezirksamt Mährisch Schönberg I (f. OÚ Šumperk I; Findbuch 409, NAD 999). Verwahrt zudem die tschechische Pfarrchronik (1899 [1356]–1986), Gemeindechronik (ab 1924) und die Bestände ONV Zábřeh / ONV Šumperk (K. 679, 682, K 35 zur Kirchenpolitik 1948–1968).",
+        signatures: "f. OÚ Zábřeh (Lomigsdorf & Dreihofen; Findbuch 411, NAD 1000): Karton 253 (Inv.-Nr. 1299, 1857), 300 (Inv.-Nr. 1392, 1869), 330 (Inv.-Nr. 1476, 1880), 356 (Inv.-Nr. 1560, 1890), 396–397 (Inv.-Nr. 1664, 1900), 436 (Inv.-Nr. 1765, 1910), Fasz. 3 (Inv.-Nr. 1863, 1921). f. OÚ Šumperk I (Benke; Findbuch 409, NAD 999): Karton 158 (1857), 205 (1869), 247 (1880), 281 (Inv.-Nr. 934, 1890), 326 (Inv.-Nr. 1010, 1900 – 120 Scans kartiert), 365 (Inv.-Nr. 1086, 1910 – 45 Häuser, 275 Ew.), Fasz. 2 (Inv.-Nr. 1163, 1921 – alle 219/219 Scans, 45 Haussammelbögen + 211 Ew.). Pfarrchronik 1899–1986.",
         steps: [
-          "Suchen Sie im Portal digi.archives.cz unter „Okresní úřad Zábřeh“ (NAD 1000) für Lomigsdorf/Dreihofen oder „Okresní úřad Šumperk – I“ (NAD 999) für Benke.",
+          "Suchen Sie im Portal digi.archives.cz unter „Okresní úřad Zábřeh“ (für Lomigsdorf/Dreihofen; Findbuchhinweis NAD 1000) oder „Okresní úřad Šumperk – I“ (für Benke; Findbuchhinweis NAD 999).",
           "Wählen Sie das Zählungsjahr (1857–1921); die Bögen sind nach Hausnummern geordnet (Lomigsdorf Nr. 1–118, Dreihofen Nr. 1–5, Benke Nr. 1–45).",
           "Für Studien des 20. Jh. (Pfarrchronik, Sokol, Retribution, Kollektivierung & Kirchensekretäre) siehe <a href=\"docs/kvalifikacni_prace_a_literatura.md\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline font-bold text-amber-900\">kvalifikacni_prace_a_literatura.md ↗</a>.",
           "Jeder Hausbogen enthält Namen, Geburtsdaten/-orte, Umgangssprache, Religion, Arbeitgeber und Viehbestand."
@@ -2909,12 +2909,12 @@ i18nData.guide = {
       {
         name: "Mährisches Landesarchiv Brünn (ARON) / ZAO – Landtafel, Lahnenregister & Grundbücher",
         badge: "Landtafel (A 3), Lahnenregister & Grundbücher",
-        description: "Älteste Güterübertragungen und bäuerliche Hofnachweise vor 1850. Digitale Bestände des MZA Brünn (ARON): A 3 Ständische Handschriften – Olmützer Landtafel (Inv.-Nr. 82–154) & Ladungsbücher (KP I, IV/2, VI), D 1 Lahnenregister (1656–1677), D 2 Rektifikationsakten (1749/1756) & D 3 Dominikal-Fassionen (1750) sowie Bestand Velkostatek Zábřeh (NAD 1549) – Urbar 1585 des Jan von Boskowitz & Grundbücher im ZAO.",
-        signatures: "Urbar 1585 des Jan von Boskowitz (URB00015585: Benke S. 47, Dreihofen S. 80–81, Lomigsdorf S. 82–84). MZA Brünn (ARON): A 3 Olmützer Landtafel – Kniha XVII (Inv.-Nr. 98: 1510 Fol. 10r, 1513 Fol. 21v–22r) & Kniha XXX (Inv.-Nr. 111, 1589); Ladungsbücher KP I, IV/2 & VI (1407–1492); D 1 Lahnenregister Sign. 141 (13. 10. 1677, Fol. 76r–77v Lomigsdorf, Fol. 79r–79v Benke); D 2 Rektifikationsakten Reihe I Sign. 141 Teil 1 (14. 10. 1749) & Teil 2 (17. 8. 1756); D 3 Dominikal-Fassionen Sign. 172/1, Karton 32 (1750). Grundbücher (ZAO Olmütz, NAD 1549): Lomigsdorf & Dreihofen Inv.-Nr. 164 (Sign. 428, (1596)1635–1767), Inv.-Nr. 207 (Sign. 20000, 1768–1881), Inv.-Nr. 225 (Sign. 20118, Auenhäusel 1768–1880), Inv.-Nr. 275 (Sign. 20001, 1827–1881); Benke (1617–1879).",
+        description: "Älteste Güterübertragungen und bäuerliche Hofnachweise vor 1850. Digitale Bestände des MZA Brünn (ARON): f. A 3 Ständische Handschriften – Olmützer Landtafel (Inv.-Nr. 82–154) & Ladungsbücher (KP I, IV/2, VI), f. D 1 Lahnenregister (1656–1677), f. D 2 Rektifikationsakten (1749/1756) & f. D 3 Dominikal-Fassionen (1750) sowie Bestand f. Vs Zábřeh (Velkostatek Zábřeh) – Urbar 1585 des Jan von Boskowitz & Grundbücher im ZAO – Zweigstelle Olmütz.",
+        signatures: "ZAO – Zweigstelle Olmütz, f. Vs Zábřeh (Findbuch 370, NAD 1549): Urbar 1585 des Jan von Boskowitz (URB00015585: Benke S. 47, Dreihofen S. 80–81, Lomigsdorf S. 82–84); Grundbücher Lomigsdorf & Dreihofen Inv.-Nr. 164 (Sign. 428, (1596)1635–1767), Inv.-Nr. 207 (Sign. 20000, 1768–1881), Inv.-Nr. 225 (Sign. 20118, Auenhäusel 1768–1880), Inv.-Nr. 275 (Sign. 20001, 1827–1881); Benke (1617–1879). MZA Brünn (ARON): f. A 3 Olmützer Landtafel – Kniha XVII (Inv.-Nr. 98: 1510 Fol. 10r, 1513 Fol. 21v–22r) & Kniha XXX (Inv.-Nr. 111, 1589); Ladungsbücher KP I, IV/2 & VI (1407–1492); f. D 1 Lahnenregister Sign. 141 (13. 10. 1677, Fol. 76r–77v Lomigsdorf, Fol. 79r–79v Benke); f. D 2 Rektifikationsakten Reihe I Sign. 141 Teil 1 (14. 10. 1749) & Teil 2 (17. 8. 1756); f. D 3 Dominikal-Fassionen Sign. 172/1, Karton 32 (1750).",
         steps: [
-          "Für die Ortsgründung, Benedas von Dubitzko Gefolgschaft (CDM II–IV, XV: perambulator terrarum 1239, druho 1229/1263, zluhones 1263–1272, MZA E 7 G 191 1297) und alle 32 Einträge in ZDO I–X (1226–1447) siehe <a href=\"docs/puvod_dluhomila_a_zdo_1356_1447.md\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline font-bold text-amber-900\">puvod_dluhomila_a_zdo_1356_1447.md ↗</a>; für Herrschaftsübergänge und Untertanenfluchten des 15.–16. Jh. nutzen Sie im MZA Brünn (ARON) den Bestand A 3 (Inv.-Nr. 82–154) sowie die digitalen Libri citationum (KP IV/2 & VI; <a href=\"docs/zemske_desky_a_puhony_1466_1622.md\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline font-bold text-amber-900\">zemske_desky_a_puhony_1466_1622.md ↗</a>).",
-          "Für Besitzverhältnisse nach dem Dreißigjährigen Krieg und die Theresianische Steuerrektifikation nutzen Sie auf ARON die Bestände D 1 Sign. 141 (1656–1657 & 1677), D 2 Sign. 141 Teil 1 (1749) & Teil 2 (1756) sowie D 3 Sign. 172/1 (1750; <a href=\"docs/lanove_rejstriky_a_rektifikace_1657_1756.md\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline font-bold text-amber-900\">lanove_rejstriky_a_rektifikace_1657_1756.md ↗</a>).",
-          "Die vier Grundbücher im ZAO Olmütz (Herrschaft Hohenstadt, NAD 1549: Inv.-Nr. 164, 207, 225, 275) dokumentieren die Hofwirte, Heiratsverträge, Ausgedinge und Hofschätzungen von 1623 bis 1881 (<a href=\"docs/gruntovni_knihy_dlouhomilov_1596_1881.md\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline font-bold text-amber-900\">gruntovni_knihy_dlouhomilov_1596_1881.md ↗</a>)."
+          "Für die Ortsgründung, Benedas von Dubitzko Gefolgschaft (CDM II–IV, XV: perambulator terrarum 1239, druho 1229/1263, zluhones 1263–1272, MZA E 7 G 191 1297) und alle 32 Einträge in ZDO I–X (1226–1447) siehe <a href=\"docs/puvod_dluhomila_a_zdo_1356_1447.md\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline font-bold text-amber-900\">puvod_dluhomila_a_zdo_1356_1447.md ↗</a>; für Herrschaftsübergänge und Untertanenfluchten des 15.–16. Jh. nutzen Sie im MZA Brünn (ARON) den Bestand f. A 3 (Inv.-Nr. 82–154) sowie die digitalen Libri citationum (KP IV/2 & VI; <a href=\"docs/zemske_desky_a_puhony_1466_1622.md\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline font-bold text-amber-900\">zemske_desky_a_puhony_1466_1622.md ↗</a>).",
+          "Für Besitzverhältnisse nach dem Dreißigjährigen Krieg und die Theresianische Steuerrektifikation nutzen Sie auf ARON die Bestände f. D 1 Sign. 141 (1656–1657 & 1677), f. D 2 Sign. 141 Teil 1 (1749) & Teil 2 (1756) sowie f. D 3 Sign. 172/1 (1750; <a href=\"docs/lanove_rejstriky_a_rektifikace_1657_1756.md\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline font-bold text-amber-900\">lanove_rejstriky_a_rektifikace_1657_1756.md ↗</a>).",
+          "Die vier Grundbücher im ZAO – Zweigstelle Olmütz (f. Vs Zábřeh: Inv.-Nr. 164, 207, 225, 275) dokumentieren die Hofwirte, Heiratsverträge, Ausgedinge und Hofschätzungen von 1623 bis 1881 (<a href=\"docs/gruntovni_knihy_dlouhomilov_1596_1881.md\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline font-bold text-amber-900\">gruntovni_knihy_dlouhomilov_1596_1881.md ↗</a>)."
         ]
       },
       {
@@ -3271,8 +3271,10 @@ i18nData.exactUiMap = {
     "Zajímavosti z matrik (18)": "Archival Highlights (18)",
     "Zajímavosti z matrik (19)": "Archival Highlights (19)",
     "📋 Sběrný arch domovní": "📋 House Summary Sheet",
-    "Zemský archiv v Opavě & SOkA Šumperk (fond Okresní úřad Šumperk – I, NAD 999 – Sčítání lidu 1857–1921)": "Provincial Archives Opava & SOkA Šumperk (District Office Šumperk I, NAD 999 – 1857–1921 Censuses)",
-    "Zemský archiv v Opavě & SOkA Šumperk (fond Okresní úřad Zábřeh, NAD 1000 – Sčítání lidu 1857–1921)": "Provincial Archives Opava & SOkA Šumperk (District Office Zábřeh, NAD 1000 – 1857–1921 Censuses)",
+    "SOkA Šumperk, f. OÚ Šumperk I (Sčítání lidu 1857–1921)": "SOkA Šumperk, f. OÚ Šumperk I (1857–1921 Censuses)",
+    "SOkA Šumperk, f. OÚ Zábřeh (Sčítání lidu 1857–1921)": "SOkA Šumperk, f. OÚ Zábřeh (1857–1921 Censuses)",
+    "Zemský archiv v Opavě & SOkA Šumperk (fond Okresní úřad Šumperk – I, NAD 999 – Sčítání lidu 1857–1921)": "SOkA Šumperk, f. OÚ Šumperk I (1857–1921 Censuses)",
+    "Zemský archiv v Opavě & SOkA Šumperk (fond Okresní úřad Zábřeh, NAD 1000 – Sčítání lidu 1857–1921)": "SOkA Šumperk, f. OÚ Zábřeh (1857–1921 Censuses)",
     "Komiksová kronika (12)": "Comic Chronicle (12)",
     "Komiksová kronika (14)": "Illustrated Chronicle (14)",
     "Komiksová kronika (21)": "Illustrated Chronicle (21)",
@@ -3434,6 +3436,8 @@ i18nData.exactUiMap = {
     "Demografie obce": "Village Demography",
     "Spojování osob": "Record Linkage",
     "Clustrovací aplikace ↗": "Clustering App ↗",
+    "Operáty 1857–1921 (SOkA Šumperk)": "Census Sheets 1857–1921 (SOkA Šumperk)",
+    "Potřebujete vysvětlit dobové pojmy (výměnkář, podruh, rusticus) nebo jak najít další předky v archivech (SOkA Šumperk, ZAO – pob. Olomouc)?": "Need an explanation of historical terms (výměnkář, podruh, rusticus) or how to find ancestors in the archives (SOkA Šumperk, ZAO – Olomouc Branch)?",
     "Potřebujete vysvětlit dobové pojmy (výměnkář, podruh, rusticus) nebo jak najít další předky v ZAO Opava?": "Need an explanation of historical terms (výměnkář, podruh, rusticus) or how to find ancestors in ZAO Opava?",
     "Slovníček pojmů ➔": "Historical Glossary ➔",
     "Archivní průvodce (ZAO, SOkA) ➔": "Archival Guide (ZAO, SOkA) ➔",
@@ -3521,7 +3525,7 @@ i18nData.exactUiMap = {
     "✈️ Letecké snímky (5)": "✈️ Aerial Imagery (5)",
     "Archivní metodika & Prameny & Slovníček": "Archival Methodology, Sources & Glossary",
     "Badatelský & Archivní průvodce pro Dlouhomilov": "Research & Archival Guide for Dlouhomilov, Medelské & Benkov",
-    "Přehled historického správního zařazení obce, digitálních archivních portálů (ZAO Opava, SOkA Šumperk, ČÚZK, NPÚ), návod na čtení starého písma (kurentu) a interaktivní slovníček pojmů s přímým napojením do sčítání lidu.": "Overview of the municipality's historical administrative and parish jurisdiction, digital archive portals (ZAO Opava, SOkA Šumperk, ČÚZK, NPÚ), a guide to reading German Kurrent script, and an interactive glossary linked directly to the census registry.",
+    "Přehled historického správního zařazení obce, digitálních archivních portálů (SOkA Šumperk, ZAO – pob. Olomouc, MZA Brno, ČÚZK, NPÚ), návod na čtení starého písma (kurentu) a interaktivní slovníček pojmů s přímým napojením do sčítání lidu.": "Overview of the municipality's historical administrative and parish jurisdiction, digital archive portals (SOkA Šumperk, ZAO – Olomouc Branch, MZA Brno, ČÚZK, NPÚ), a guide to reading German Kurrent script, and an interactive glossary linked directly to the census registry.",
     "Textový průvodce ↗": "Text Guide ↗",
     "Historické správní a církevní zařazení Dlouhomilova & Benkova": "Historical Administrative & Ecclesiastical Jurisdiction of Dlouhomilov & Benkov",
     "Kde bádat: Přehled archivních institucí a portálů": "Where to Research: Overview of Archival Institutions & Portals",
@@ -3557,6 +3561,7 @@ i18nData.exactUiMap = {
     "Životní dráha osoby v archivních pramenech": "Life Timeline in Archival Sources",
     "Zavřít profil": "Close Profile",
     "Archivní dokument": "Archival Document",
+    "SOkA Šumperk / ZAO – pob. Olomouc": "SOkA Šumperk / ZAO – Olomouc Branch",
     "Zemský archiv v Opavě / SOkA Šumperk": "Provincial Archive in Opava / SOkA Šumperk",
     "🏛️ Původní archiv": "🏛️ Original Archive",
     "🔍 Celý obrázek": "🔍 Full Image",
@@ -3609,6 +3614,7 @@ i18nData.exactUiMap = {
     "Komunální znak a heraldika obce Dlouhomilov & Benkov": "Municipal Coat of Arms & Heraldry of Dlouhomilov & Benkov",
     "🏡 Obec & osada:": "🏡 Municipality & Hamlet:",
     "🏛️ Farní příslušnost:": "🏛️ Parish Jurisdiction:",
+    "Matriky N/O/Z uloženy v ZAO – pob. Olomouc (f. Sbírka matrik SMK)": "Vital registers (B/M/D) held in ZAO – Olomouc Branch (f. Sbírka matrik SMK)",
     "Matriky N/O/Z uloženy v ZAO Opava": "Vital registers (B/M/D) held in ZAO Opava",
     "⚖️ Správní & soudní okres:": "⚖️ Political & Judicial District:",
     "🏛️ Památková zóna & archivy:": "🏛️ Monument Zone & Archives:",
@@ -3814,7 +3820,10 @@ i18nData.exactUiMap = {
     "Mapy & letecké snímky 1716–2026": "Maps & Aerial Imagery 1716–2026",
     "Leaflet + 21 map & LMS": "Leaflet + 21 Maps & LMS",
     "Leaflet + 27 map & LMS": "Leaflet + 27 Maps & LMS",
-    "21 historických map a leteckých snímků": "21 historical maps and aerial surveys",
+    "27 historických map a leteckých snímků": "27 historical maps and aerial surveys",
+    "Archivní citační úzus & metodika přepisu pramenů": "Archival Citation Standard & Transcription Methodology",
+    "Standard FF UPOL / ZAO / SOkA": "FF UPOL / ZAO / SOkA Standard",
+    "SOkA Šumperk, f. OÚ Zábřeh • f. OÚ Šumperk I • ZAO – pob. Olomouc, f. Sbírka matrik SMK • f. Vs Zábřeh": "SOkA Šumperk (f. OÚ Zábřeh / I) • ZAO – Olomouc (f. Sbírka matrik SMK / Vs Zábřeh)",
     "Interaktivní mapa & Stavení": "Interactive Map & Homesteads",
     "Otevřít sekci ↗": "Open Section ↗",
     "Otevřít modul →": "Open Module →",
@@ -3940,8 +3949,10 @@ i18nData.exactUiMap = {
     "Zajímavosti z matrik (18)": "Matriken-Entdeckungen (18)",
     "Zajímavosti z matrik (19)": "Matriken-Entdeckungen (19)",
     "📋 Sběrný arch domovní": "📋 Haussammelbogen",
-    "Zemský archiv v Opavě & SOkA Šumperk (fond Okresní úřad Šumperk – I, NAD 999 – Sčítání lidu 1857–1921)": "Landesarchiv Troppau & SOkA Šumperk (Bezirksamt Mährisch Schönberg I, NAD 999 – Volkszählung 1857–1921)",
-    "Zemský archiv v Opavě & SOkA Šumperk (fond Okresní úřad Zábřeh, NAD 1000 – Sčítání lidu 1857–1921)": "Landesarchiv Troppau & SOkA Šumperk (Bezirksamt Hohenstadt, NAD 1000 – Volkszählung 1857–1921)",
+    "SOkA Šumperk, f. OÚ Šumperk I (Sčítání lidu 1857–1921)": "SOkA Šumperk, f. OÚ Šumperk I (Volkszählung 1857–1921)",
+    "SOkA Šumperk, f. OÚ Zábřeh (Sčítání lidu 1857–1921)": "SOkA Šumperk, f. OÚ Zábřeh (Volkszählung 1857–1921)",
+    "Zemský archiv v Opavě & SOkA Šumperk (fond Okresní úřad Šumperk – I, NAD 999 – Sčítání lidu 1857–1921)": "SOkA Šumperk, f. OÚ Šumperk I (Volkszählung 1857–1921)",
+    "Zemský archiv v Opavě & SOkA Šumperk (fond Okresní úřad Zábřeh, NAD 1000 – Sčítání lidu 1857–1921)": "SOkA Šumperk, f. OÚ Zábřeh (Volkszählung 1857–1921)",
     "Komiksová kronika (12)": "Bilderchronik (12)",
     "Komiksová kronika (14)": "Bilderchronik (14)",
     "Komiksová kronika (21)": "Bilderchronik (21)",
@@ -4103,6 +4114,8 @@ i18nData.exactUiMap = {
     "Demografie obce": "Ortsdemographie",
     "Spojování osob": "Personenverknüpfung",
     "Clustrovací aplikace ↗": "Clustering-App ↗",
+    "Operáty 1857–1921 (SOkA Šumperk)": "Zählbögen 1857–1921 (SOkA Šumperk)",
+    "Potřebujete vysvětlit dobové pojmy (výměnkář, podruh, rusticus) nebo jak najít další předky v archivech (SOkA Šumperk, ZAO – pob. Olomouc)?": "Möchten Sie historische Begriffe (Ausgedinger, Inwohner, Rustikalist) nachschlagen oder weitere Vorfahren in den Archiven (SOkA Šumperk, ZAO – Zweigstelle Olmütz) finden?",
     "Potřebujete vysvětlit dobové pojmy (výměnkář, podruh, rusticus) nebo jak najít další předky v ZAO Opava?": "Möchten Sie historische Begriffe (Ausgedinger, Inwohner, Rustikalist) nachschlagen oder weitere Vorfahren im ZAO Opava finden?",
     "Slovníček pojmů ➔": "Historisches Glossar ➔",
     "Archivní průvodce (ZAO, SOkA) ➔": "Archivführer (ZAO, SOkA) ➔",
@@ -4190,7 +4203,7 @@ i18nData.exactUiMap = {
     "✈️ Letecké snímky (5)": "✈️ Luftbilder (5)",
     "Archivní metodika & Prameny & Slovníček": "Archivmethodik, Quellen & Glossar",
     "Badatelský & Archivní průvodce pro Dlouhomilov": "Forschungs- & Archivführer für Lomigsdorf, Dreihofen & Benke",
-    "Přehled historického správního zařazení obce, digitálních archivních portálů (ZAO Opava, SOkA Šumperk, ČÚZK, NPÚ), návod na čtení starého písma (kurentu) a interaktivní slovníček pojmů s přímým napojením do sčítání lidu.": "Übersicht der historischen Verwaltungs- und Pfarrzugehörigkeit, der digitalen Archivportale (ZAO Opava, SOkA Šumperk, ČÚZK, NPÚ), Anleitung zum Lesen der deutschen Kurrentschrift und interaktives Glossar mit direkter Verknüpfung zur Volkszählung.",
+    "Přehled historického správního zařazení obce, digitálních archivních portálů (SOkA Šumperk, ZAO – pob. Olomouc, MZA Brno, ČÚZK, NPÚ), návod na čtení starého písma (kurentu) a interaktivní slovníček pojmů s přímým napojením do sčítání lidu.": "Übersicht der historischen Verwaltungs- und Pfarrzugehörigkeit, der digitalen Archivportale (SOkA Šumperk, ZAO – Zweigstelle Olmütz, MZA Brünn, ČÚZK, NPÚ), Anleitung zum Lesen der deutschen Kurrentschrift und interaktives Glossar mit direkter Verknüpfung zur Volkszählung.",
     "Textový průvodce ↗": "Textleitfaden ↗",
     "Historické správní a církevní zařazení Dlouhomilova & Benkova": "Historische Verwaltungs- und Pfarrzugehörigkeit von Lomigsdorf & Benke",
     "Kde bádat: Přehled archivních institucí a portálů": "Wo forschen: Übersicht der Archive und Online-Portale",
@@ -4226,6 +4239,7 @@ i18nData.exactUiMap = {
     "Životní dráha osoby v archivních pramenech": "Lebensweg der Person in den Archivquellen",
     "Zavřít profil": "Profil schließen",
     "Archivní dokument": "Archivdokument",
+    "SOkA Šumperk / ZAO – pob. Olomouc": "SOkA Šumperk / ZAO – Zweigstelle Olmütz",
     "Zemský archiv v Opavě / SOkA Šumperk": "Landesarchiv Troppau (Opava) / SOkA Mährisch Schönberg",
     "🏛️ Původní archiv": "🏛️ Originalarchiv",
     "🔍 Celý obrázek": "🔍 Vollbild",
@@ -4278,6 +4292,7 @@ i18nData.exactUiMap = {
     "Komunální znak a heraldika obce Dlouhomilov & Benkov": "Gemeindewappen und Heraldik von Lomigsdorf (Dlouhomilov) & Benke (Benkov)",
     "🏡 Obec & osada:": "🏡 Gemeinde & Weiler:",
     "🏛️ Farní příslušnost:": "🏛️ Pfarrzugehörigkeit:",
+    "Matriky N/O/Z uloženy v ZAO – pob. Olomouc (f. Sbírka matrik SMK)": "Matriken G/T/S im ZAO – Zweigstelle Olmütz (f. Sbírka matrik SMK)",
     "Matriky N/O/Z uloženy v ZAO Opava": "Matriken G/T/S im Landesarchiv Troppau (ZAO Opava)",
     "⚖️ Správní & soudní okres:": "⚖️ Politischer & Gerichtsbezirk:",
     "🏛️ Památková zóna & archivy:": "🏛️ Denkmalzone & Archive:",
@@ -4483,7 +4498,10 @@ i18nData.exactUiMap = {
     "Mapy & letecké snímky 1716–2026": "Karten & Luftbilder 1716–2026",
     "Leaflet + 21 map & LMS": "Leaflet + 21 Karten & LMS",
     "Leaflet + 27 map & LMS": "Leaflet + 27 Karten & LMS",
-    "21 historických map a leteckých snímků": "21 historische Karten und Luftbilder",
+    "27 historických map a leteckých snímků": "27 historische Karten und Luftbilder",
+    "Archivní citační úzus & metodika přepisu pramenů": "Archivische Zitierweise & Transkriptionsmethodik",
+    "Standard FF UPOL / ZAO / SOkA": "Standard FF UPOL / ZAO / SOkA",
+    "SOkA Šumperk, f. OÚ Zábřeh • f. OÚ Šumperk I • ZAO – pob. Olomouc, f. Sbírka matrik SMK • f. Vs Zábřeh": "SOkA Šumperk (f. OÚ Zábřeh / I) • ZAO – Olmütz (f. Sbírka matrik SMK / Vs Zábřeh)",
     "Interaktivní mapa & Stavení": "Interaktive Karte & Höfe",
     "Otevřít sekci ↗": "Bereich öffnen ↗",
     "Otevřít modul →": "Modul öffnen →",

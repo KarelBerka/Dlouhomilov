@@ -3310,7 +3310,7 @@ const linkedPeopleForRegistry = allIdentityClusters
         date: r.birthDate && r.birthDate !== '-' ? r.birthDate : String(r.year),
         place: r.placeLabel || `${r.locality}${r.houseNumber && r.houseNumber !== '-' ? ' čp. ' + r.houseNumber : ''}`,
         description: r.notes || r.occupation || r.relation || '',
-        source: r.sourceCitation || 'Matriky / Archivy (ZAO Opava)',
+        source: r.sourceCitation || 'ZAO – pob. Olomouc, f. Sbírka matrik SMK',
         archiveUrl: r.archiveUrl || null,
         scanFile: r.scanFile || null,
         scanTitle: r.scanTitle || ''

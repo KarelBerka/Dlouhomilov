@@ -9,7 +9,7 @@ const guideData = {
     judicialDistrict: "Zábřeh",
     parish: "Dlouhomilov (kostel Všech svatých)",
     stateArchiveDistrict: "Státní okresní archiv Šumperk (SOkA Šumperk)",
-    provincialArchive: "Zemský archiv v Opavě (ZAO)",
+    provincialArchive: "Zemský archiv v Opavě – pobočka Olomouc (ZAO – pob. Olomouc)",
     heritageZone: "Vesnická památková zóna Dlouhomilov (ÚSKP 2350)",
     coatOfArms: {
       decision: "Rozhodnutí předsedy PSP ČR č. 37 ze dne 8. června 2004 (REKOS ID 4261)",
@@ -23,11 +23,11 @@ const guideData = {
   },
   archives: [
     {
-      name: "Zemský archiv v Opavě – pobočka Olomouc (ZAO)",
+      name: "ZAO – pob. Olomouc, f. Sbírka matrik SMK (1617–1949)",
       url: "https://digi.archives.cz",
       vademecumUrl: "https://vademecum.archives.cz",
       badge: "Farní matriky N/O/Z (1617–1949)",
-      description: "Hlavní pramen pro matriční výzkum obce Dlouhomilov a přifařených vsí [[ref:ref_zao_matriky|Matriky Dlouhomilov Zá II|doc]]. Fond: Sbírka matrik Severomoravského kraje – Římskokatolické farní úřady Dlouhomilov (od r. 1786 pro Dlouhomilov s Medelským a obě Olešné), Rohle (1720–1786; Benkov zde zůstal až do r. 1932!) a Dubicko (1617–1722) [[ref:ref_zao_matriky_dubicko_rohle_1650_1785|Matriky Dubicko & Rohle|doc]].",
+      description: "Hlavní pramen pro matriční výzkum obce Dlouhomilov a přifařených vsí [[ref:ref_zao_matriky|Matriky Dlouhomilov Zá II|doc]]: ZAO – pob. Olomouc, fond Sbírka matrik Severomoravského kraje (f. Sbírka matrik SMK) – Římskokatolické farní úřady Dlouhomilov (od r. 1786 pro Dlouhomilov s Medelským a obě Olešné), Rohle (1720–1786; Benkov zde zůstal až do r. 1932!) a Dubicko (1617–1722) [[ref:ref_zao_matriky_dubicko_rohle_1650_1785|Matriky Dubicko & Rohle|doc]].",
       signatures: "Dlouhomilov: sign. Zá II 1 až Zá II 10 (inv. č. 8359–8364, 11248, 14834, let 1786–1949; živá matrika Zá II 9 N 1914–1949 dosud na OÚ Brníčko). Starší farnosti: Dubicko (Zá IV 1 z let 1617–1694; Zá IV 2, inv. č. 8377 s oddílem N 1695–1722 na str. 948–1095), Zábřeh (Zá I 1, inv. č. 8332, 1649–1692), Brníčko / Lesnice (Zá VI 5, 6, 19, inv. č. 8395, 8396, 8399, 12328, od 1653/1676) a Rohle (Zá VIII 1, 6, 10, 14, 15, již 1720–1786; Benkov až do r. 1932).",
       steps: [
         "Otevřete digi.archives.cz a zvolte sekci 'Matriky' (nebo vademecum.archives.cz).",
@@ -37,13 +37,13 @@ const guideData = {
       ]
     },
     {
-      name: "Státní okresní archiv Šumperk (SOkA Šumperk)",
+      name: "SOkA Šumperk, f. OÚ Zábřeh & f. OÚ Šumperk I (Sčítání, Kroniky & ONV)",
       url: "https://vademecum.archives.cz",
       badge: "Sčítání lidu, Kroniky & ONV",
-      description: "Základní pramen pro rekonstrukci osídlení jednotlivých domů (čp.) v letech 1857–1921 a moderních dějin 20. století: pro Dlouhomilov s osadou Medelské fond Okresní úřad Zábřeh (NAD 1000, pom. 411) [[ref:ref_zao_scitani_dlouhomilov|Sčítání Dlouhomilov|doc]] a Archiv obce Dlouhomilov; pro tehdy samostatný Benkov (Benke) fond Okresní úřad Šumperk – I (NAD 999, pom. 409) [[ref:ref_zao_scitani_benkov|Sčítání Benkov|doc]]. Dále zde leží Pamětní kniha farnosti dlouhoveské (1899 [1356]–1986) [[ref:ref_zao_arcibiskupstvi_farni_kronika|Farní kronika|doc]], obecní kronika (od r. 1924) a fondy ONV Zábřeh i ONV Šumperk (k. 679, 682, K 35 pro církevní poměry 1948–1968).",
-      signatures: "Dlouhomilov & Medelské (OÚ Zábřeh, NAD 1000): karton 253 (1857), 300 (1869), 330 (inv. č. 1476, 1880 – 292 sn., kompletně přepsán celý Dlouhomilov i osada Medelské: 96 domů [92 obydlených + 4 neobydlené/zbořené: čp. 3, 19, 29, 81], 699 přít. / 735 zaps. = 100 % shoda s ČSÚ), 356 (1890 – 292 sn., 100 domů vč. širšího sčítacího okrsku Medelského s odlehlými samoty, 807 zaps. / 772 přít. os.), kartony 396–397 (inv. č. 1664, 1900 – 106 domů vč. širšího okrsku Medelského, 866 zaps. / 847 přít. os.), 436 (inv. č. 1765, 1910 – 902 zaps. / 886 přít. os.), fascikl 3 (inv. č. 1863, 1921 – 820 os.). Benkov (OÚ Šumperk – I, NAD 999): kart. 158 (1857), 205 (1869), 247 (1880), 281 (inv. č. 934, 1890 – 124 sn., všech 44 domů, 273 přít. / 288 zaps. os.), 326 (inv. č. 1010, 1900 – 43 domů, 274 zaps. os.), karton 365 (inv. č. 1086, 1910 – 45 domů, 275 os.), fascikl 2 (inv. č. 1163, 1921 – všech 219/219 sn., 45 sběrných archů domovních + 211 os.). Farní kronika 1899–1986; ONV Šumperk (k. 679, 682, K 35) & ONV Zábřeh (k. 302–307).",
+      description: "Základní pramen pro rekonstrukci osídlení jednotlivých domů (čp.) v letech 1857–1921 a moderních dějin 20. století: pro Dlouhomilov s osadou Medelské fond Okresní úřad Zábřeh (f. OÚ Zábřeh; pom. 411, NAD 1000) [[ref:ref_zao_scitani_dlouhomilov|Sčítání Dlouhomilov|doc]] a Archiv obce Dlouhomilov; pro tehdy samostatný Benkov (Benke) fond Okresní úřad Šumperk – I (f. OÚ Šumperk I; pom. 409, NAD 999) [[ref:ref_zao_scitani_benkov|Sčítání Benkov|doc]]. Dále zde leží Pamětní kniha farnosti dlouhoveské (1899 [1356]–1986) [[ref:ref_zao_arcibiskupstvi_farni_kronika|Farní kronika|doc]], obecní kronika (od r. 1924) a fondy ONV Zábřeh i ONV Šumperk (k. 679, 682, K 35 pro církevní poměry 1948–1968).",
+      signatures: "f. OÚ Zábřeh (Dlouhomilov & Medelské; pom. 411, NAD 1000): karton 253 (inv. č. 1299, 1857), 300 (inv. č. 1392, 1869), 330 (inv. č. 1476, 1880 – 292 sn., kompletně přepsán celý Dlouhomilov i osada Medelské: 96 domů [92 obydlených + 4 neobydlené/zbořené: čp. 3, 19, 29, 81], 699 přít. / 735 zaps. = 100 % shoda s ČSÚ), 356 (inv. č. 1560, 1890 – 292 sn., 100 domů vč. širšího sčítacího okrsku Medelského s odlehlými samoty, 807 zaps. / 772 přít. os.), kartony 396–397 (inv. č. 1664, 1900 – 106 domů vč. širšího okrsku Medelského, 866 zaps. / 847 přít. os.), 436 (inv. č. 1765, 1910 – 902 zaps. / 886 přít. os.), fascikl 3 (inv. č. 1863, 1921 – 820 os.). f. OÚ Šumperk I (Benkov; pom. 409, NAD 999): kart. 158 (1857), 205 (1869), 247 (1880), 281 (inv. č. 934, 1890 – 124 sn., všech 44 domů, 273 přít. / 288 zaps. os.), 326 (inv. č. 1010, 1900 – 43 domů, 274 zaps. os.), karton 365 (inv. č. 1086, 1910 – 45 domů, 275 os.), fascikl 2 (inv. č. 1163, 1921 – všech 219/219 sn., 45 sběrných archů domovních + 211 os.). Farní kronika 1899–1986; ONV Šumperk (k. 679, 682, K 35) & ONV Zábřeh (k. 302–307).",
       steps: [
-        "Na portálu digi.archives.cz vyhledejte 'Okresní úřad Zábřeh – sčítání lidu' pro Dlouhomilov/Medelské nebo 'Okresní úřad Šumperk – I' pro Benkov.",
+        "Na portálu digi.archives.cz vyhledejte 'Okresní úřad Zábřeh' (pro Dlouhomilov/Medelské; v pomůckách též pod NAD 1000) nebo 'Okresní úřad Šumperk – I' (pro Benkov; v pomůckách pod NAD 999).",
         "Zvolte příslušný sčítací rok (1857, 1869, 1880, 1890, 1900, 1910, 1921) – archy jsou řazeny vzestupně podle čísel popisných (Dlouhomilov čp. 1–118, Medelské čp. 1–5, Benkov čp. 1–45).",
         "Pro prezenční studium 20. století (farní kronika, Sokol, retribuce TNK Zábřeh, kolektivizace a církevní tajemníci) viz průvodce v <a href=\"docs/kvalifikacni_prace_a_literatura.md\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline font-bold text-amber-900\">kvalifikacni_prace_a_literatura.md ↗</a>.",
         "Každý sčítací dům obsahuje jmenný seznam obyvatel, data a místa narození, obcovací řeč, vyznání, zaměstnavatele i soupis hospodářského zvířectva."
@@ -53,8 +53,8 @@ const guideData = {
       name: "Moravský zemský archiv v Brně (ARON) / ZAO – Zemské desky, Lánové rejstříky & Gruntovnice",
       url: "https://www.mza.cz/aron/apu/d4a61780-da2e-4276-89f2-5d47d83230ba",
       badge: "Zemské desky, Lánové rejstříky & Gruntovnice",
-      description: "Prvopočátky držby před rokem 1850. Digitální fondy MZA Brno (ARON): fond A 3 Stavovské rukopisy (NKP Moravské zemské desky 1348–1642 a Knihy půhonné), D 1 Lánové rejstříky (1656–1677), D 2 Rektifikační akta (1749/1756) a D 3 Dominikální fase (1750) spolu se čtyřmi digitalizovanými gruntovními knihami Dlouhomilova (inv. č. 164, 207, 225, 275) z fondu Velkostatek Zábřeh (NAD 1549) v ZAO.",
-      signatures: "MZA Brno – ARON: fond A 3 Stavovské rukopisy – ZDO Kniha XVII (1506–1515, sn. 10/32 & 22/32), Kniha XXX–XXXII (1588–1603); D 1 Lánové rejstříky sign. 141 (1677, fol. 76r–79v); D 2 sign. 141 Část 1 (1749) & Část 2 (17. 8. 1756); D 3 sign. 172/1 (1750). Edice: Libri citationum I, IV/2, VI, VII (CMS online) & Matějek MZD II–III. Urbář 1585 (URB00015585) a Gruntovní knihy ZAO Olomouc (NAD 1549): Dlouhomilov & Medelské inv. č. 164 (sign. 428, (1596)1635–1767), inv. č. 207 (sign. 20000, 1768–1881), inv. č. 225 (sign. 20118, chalupy 1768–1880), inv. č. 275 (sign. 20001, 1827–1881); Benkov 1617–1879.",
+      description: "Prvopočátky držby před rokem 1850. Digitální fondy MZA Brno (ARON): fond A 3 Stavovské rukopisy (NKP Moravské zemské desky 1348–1642 a Knihy půhonné), f. D 1 Lánové rejstříky (1656–1677), f. D 2 Rektifikační akta (1749/1756) a f. D 3 Dominikální fase (1750) spolu se čtyřmi digitalizovanými gruntovními knihami Dlouhomilova (inv. č. 164, 207, 225, 275) v ZAO – pob. Olomouc, f. Vs Zábřeh (Velkostatek Zábřeh).",
+      signatures: "MZA Brno (ARON): f. A 3 Stavovské rukopisy – ZDO Kniha XVII (1506–1515, sn. 10/32 & 22/32), Kniha XXX–XXXII (1588–1603); f. D 1 Lánové rejstříky, sign. 141 (1677, fol. 76r–79v); f. D 2 Rektifikační akta, sign. 141 Část 1 (1749) & Část 2 (17. 8. 1756); f. D 3 Dominikální fase, sign. 172/1 (1750). Edice: Libri citationum I, IV/2, VI, VII (CMS online) & Matějek MZD II–III. ZAO – pob. Olomouc, f. Vs Zábřeh (pom. č. 370, NAD 1549): Urbář 1585 (sign. URB00015585); Gruntovní knihy Dlouhomilov & Medelské inv. č. 164, sign. 428 ((1596)1635–1767), inv. č. 207, sign. 20000 (1768–1881), inv. č. 225, sign. 20118 (chalupy 1768–1880), inv. č. 275, sign. 20001 (1827–1881); Benkov 1617–1879.",
       steps: [
         "Pro středověké a předbělohorské držitele panství (Tunklové → Trčkové → Boskovicové → Žerotínové) a spory poddaných použijte v MZA ARON fond A 3 (Zemské desky olomoucké XVII, XXX–XXXII) a edice půhonných knih na sources.cms.flu.cas.cz.",
         "Pro předbělohorský horizont využijte Urbář zábřežského panství z roku 1585 (pořízený za Jana z Boskovic na Třebové a Zábřehu: 22 usedlíků v Dlouhomilově, 8 v Medelském, 10 v Benkově).",
@@ -135,7 +135,7 @@ const guideData = {
       {
         locality: "Benkov (Benke)",
         range: "Benkov čp. 1 – 49",
-        cadastralNote: "Samostatné katastrální území a samostatná obec v okrese Šumperk (OÚ Šumperk – I, NAD 999) až do sloučení r. 1960; církevně příslušel k farnosti Rohle až do r. 1932 (poté pod Dlouhomilovem). Kompletně zpracováno v portálu za roky 1910 (45 domů, 275 os.) a 1921 (211 os. + všech 45 sběrných archů domovních z 219/219 snímků); v matrikách Zá II (1889–1949) dále podchyceno 109 zápisů ve 40 domech."
+        cadastralNote: "Samostatné katastrální území a samostatná obec v okrese Šumperk (SOkA Šumperk, f. OÚ Šumperk I) až do sloučení r. 1960; církevně příslušel k farnosti Rohle až do r. 1932 (poté pod Dlouhomilovem). Kompletně zpracováno v portálu za roky 1910 (45 domů, 275 os.) a 1921 (211 os. + všech 45 sběrných archů domovních z 219/219 snímků); v matrikách Zá II (1889–1949) dále podchyceno 109 zápisů ve 40 domech."
       }
     ],
     evolution: [

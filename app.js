@@ -1764,7 +1764,7 @@ function openArchiveViewer(scanUrl, title, sourceInfo, localPath, directArchiveU
   img.src = primaryScanUrl;
 
   if (titleEl) titleEl.textContent = title || "Archivní dokument";
-  if (sourceEl) sourceEl.textContent = sourceInfo || "Zemský archiv v Opavě / SOkA Šumperk";
+  if (sourceEl) sourceEl.textContent = sourceInfo || "SOkA Šumperk / ZAO – pob. Olomouc";
   if (pathEl) pathEl.textContent = localPath || primaryScanUrl;
   if (downloadBtn) downloadBtn.href = primaryScanUrl;
 
@@ -1806,7 +1806,7 @@ function openArchiveViewer(scanUrl, title, sourceInfo, localPath, directArchiveU
     } else if (lowerSrc.includes("mza") || lowerSrc.includes("aron") || lowerSrc.includes("lánov") || lowerSrc.includes("rektifikač") || lowerSrc.includes("mza_d1_d2")) {
       portalUrl = "https://www.mza.cz/aron/apu/d4a61780-da2e-4276-89f2-5d47d83230ba";
       portalName = "🏛️ MZA Brno – ARON";
-    } else if (lowerSrc.includes("zao") || lowerSrc.includes("matrik") || lowerSrc.includes("sčítání") || lowerSrc.includes("scitani") || lowerSrc.includes("zábřeh") || lowerSrc.includes("opav")) {
+    } else if (lowerSrc.includes("zao") || lowerSrc.includes("soka") || lowerSrc.includes("oú ") || lowerSrc.includes("vs zábřeh") || lowerSrc.includes("f. ") || lowerSrc.includes("matrik") || lowerSrc.includes("sčítání") || lowerSrc.includes("scitani") || lowerSrc.includes("zábřeh") || lowerSrc.includes("šumperk") || lowerSrc.includes("opav")) {
       portalUrl = "https://vademecum.archives.cz/vademecum/";
       portalName = "🏛️ DigiArchiv ZAO (Vademecum)";
     } else if (lowerSrc.includes("cenia")) {
@@ -3000,7 +3000,7 @@ function renderUnifiedPeopleTable() {
                     <span class="text-slate-800 italic">${r.fullName}</span>
                     <span class="text-slate-400 text-[10px]">(${formatHouseLabel(r.houseId, r.houseNumber)})</span>
                     ${r.scanFile ? `
-                      <button onclick="openArchiveViewer('${r.scanFile}', '${escapeHtmlAttr(r.scanTitle || r.fullName + ' – ' + r.censusYear)}', 'ZAO Opava', '${r.scanFile}')" 
+                      <button onclick="openArchiveViewer('${r.scanFile}', '${escapeHtmlAttr(r.scanTitle || r.fullName + ' – ' + r.censusYear)}', '${String(r.houseId || '').startsWith('benkov') ? 'SOkA Šumperk, f. OÚ Šumperk I' : 'SOkA Šumperk, f. OÚ Zábřeh'}', '${r.scanFile}')" 
                         class="text-[10px] text-amber-800 hover:text-amber-950 font-bold ml-0.5" title="Zobrazit archivní scan">
                         [Scan ↗]
                       </button>
@@ -3779,7 +3779,7 @@ function openPersonModal(personId, updateHash = true) {
           </div>
           <div class="flex items-center gap-2 shrink-0 self-end sm:self-auto">
             ${rec.scanFile ? `
-              <button onclick="openArchiveViewer('${rec.scanFile}', '${escapeHtmlAttr(rec.scanTitle || rec.fullName)}', 'ZAO Opava', '${rec.scanFile}')" class="px-2 py-1 text-[11px] font-bold bg-amber-800 hover:bg-amber-900 text-white rounded transition-colors flex items-center gap-1 shadow-2xs">
+              <button onclick="openArchiveViewer('${rec.scanFile}', '${escapeHtmlAttr(rec.scanTitle || rec.fullName)}', '${String(rec.houseId || '').startsWith('benkov') ? 'SOkA Šumperk, f. OÚ Šumperk I' : 'SOkA Šumperk, f. OÚ Zábřeh'}', '${rec.scanFile}')" class="px-2 py-1 text-[11px] font-bold bg-amber-800 hover:bg-amber-900 text-white rounded transition-colors flex items-center gap-1 shadow-2xs">
                 <span>🔍</span> Scan
               </button>
             ` : ''}
@@ -3842,7 +3842,7 @@ function openPersonModal(personId, updateHash = true) {
           title: pe.type || 'Matriční / archivní záznam',
           place: pe.place || '',
           desc: pe.description || '',
-          source: pe.source || 'Matriky / Archivy (ZAO Opava)',
+          source: pe.source || 'ZAO – pob. Olomouc, f. Sbírka matrik SMK',
           scanFile: pe.scanFile,
           scanTitle: pe.scanTitle || `${person.name} – ${pe.type}`
         });
@@ -3856,7 +3856,7 @@ function openPersonModal(personId, updateHash = true) {
           title: `📋 ${rec.fullName}${ageTxt}`,
           place: formatHouseLabel(rec.houseId, rec.houseNumber),
           desc: `Postavení: <strong>${rec.relation || '-'}</strong> | Povolání: <strong>${rec.occupation || '-'}</strong> | Narození: ${rec.birthDate || '-'} (${rec.birthPlace || '-'})`,
-          source: rec.notes || `Sčítání lidu ${rec.censusYear}, ZAO Opava`,
+          source: rec.notes || `${String(rec.houseId || '').startsWith('benkov') ? 'SOkA Šumperk, f. OÚ Šumperk I' : 'SOkA Šumperk, f. OÚ Zábřeh'}, Sčítání lidu ${rec.censusYear}`,
           scanFile: rec.scanFile,
           scanTitle: rec.scanTitle || `${rec.fullName} – Sčítání ${rec.censusYear}`
         });
@@ -3876,7 +3876,7 @@ function openPersonModal(personId, updateHash = true) {
               <p class="text-[10px] text-slate-400 font-mono mt-0.5">🏛️ <em>${item.source}</em></p>
             </div>
             ${item.scanFile ? `
-              <button onclick="openArchiveViewer('${item.scanFile}', '${escapeHtmlAttr(item.scanTitle)}', 'ZAO Opava', '${item.scanFile}')"
+              <button onclick="openArchiveViewer('${item.scanFile}', '${escapeHtmlAttr(item.scanTitle)}', '${escapeHtmlAttr(stripCitationMarkup(item.source || 'SOkA Šumperk / ZAO – pob. Olomouc'))}', '${item.scanFile}')"
                 class="px-3 py-1.5 text-xs font-bold bg-amber-800 hover:bg-amber-900 text-white rounded-lg shadow-xs flex items-center gap-1.5 self-start sm:self-center shrink-0 transition-colors">
                 <span>📜</span> <span>Zobrazit scan</span>
               </button>
@@ -4098,7 +4098,7 @@ function renderHouseDetailContent(house) {
               ? '<span class="text-[10px] font-bold text-amber-900 bg-amber-200 px-2 py-0.5 rounded-full border border-amber-400">⏳ K ověření skenem</span>'
               : '<span class="text-[10px] font-bold text-emerald-900 bg-emerald-100 px-2 py-0.5 rounded-full border border-emerald-300">✔ Ověřený archivní záznam</span>'}
           </div>
-          <p class="text-xs text-slate-500 mt-0.5">${String(house.id || '').startsWith('benkov_') ? 'Zemský archiv v Opavě & SOkA Šumperk (fond Okresní úřad Šumperk – I, NAD 999 – Sčítání lidu 1857–1921)' : 'Zemský archiv v Opavě & SOkA Šumperk (fond Okresní úřad Zábřeh, NAD 1000 – Sčítání lidu 1857–1921)'}</p>
+          <p class="text-xs text-slate-500 mt-0.5">${String(house.id || '').startsWith('benkov_') ? 'SOkA Šumperk, f. OÚ Šumperk I (Sčítání lidu 1857–1921)' : 'SOkA Šumperk, f. OÚ Zábřeh (Sčítání lidu 1857–1921)'}</p>
         </div>
         
         <div class="flex flex-wrap gap-1.5 bg-amber-100/70 p-1 rounded-lg border border-amber-300">
@@ -4362,7 +4362,7 @@ function renderCensusYearDetail(house, year) {
   ` : '';
 
   const scanButtonsHtml = (() => {
-    const srcText = (census.archiveSource || census.source || 'SOkA Šumperk / ZAO Opava').replace(/'/g, "\\'");
+    const srcText = (census.archiveSource || census.source || 'SOkA Šumperk, f. OÚ Zábřeh / f. OÚ Šumperk I').replace(/'/g, "\\'");
     const archList = Array.isArray(census.sourceArchives) && census.sourceArchives.length > 0
       ? census.sourceArchives.filter(sa => sa && sa.file).map(sa => ({
           file: String(sa.file).replace(/\\/g, '/'),
@@ -4410,7 +4410,7 @@ function renderCensusYearDetail(house, year) {
       <div class="flex flex-col sm:flex-row sm:items-center justify-between text-xs text-slate-600 bg-white/70 p-2.5 rounded-lg border border-amber-200 gap-2">
         <div>
           <span><strong>Datum soupisu:</strong> ${census.date || census.censusDate || census.year}</span> | 
-          <span>📚 <strong>Fond:</strong> ${census.archiveSource || census.source || 'SOkA Šumperk / ZAO Opava'}</span>
+          <span>📚 <strong>Fond:</strong> ${census.archiveSource || census.source || 'SOkA Šumperk, f. OÚ Zábřeh / f. OÚ Šumperk I'}</span>
         </div>
         
         ${scanButtonsHtml}
@@ -5039,7 +5039,7 @@ function renderGuideSection() {
         <div class="p-3.5 bg-amber-50/90 rounded-xl border border-amber-200 shadow-2xs">
           <span class="font-bold text-amber-950 uppercase tracking-wider text-[10px] block">🏛️ Farní příslušnost:</span>
           <strong class="text-sm text-slate-900 block mt-0.5">${j.parish}</strong>
-          <span class="text-[11px] text-slate-600 block mt-0.5">Matriky N/O/Z uloženy v ZAO Opava</span>
+          <span class="text-[11px] text-slate-600 block mt-0.5">Matriky N/O/Z uloženy v ZAO – pob. Olomouc (f. Sbírka matrik SMK)</span>
         </div>
         <div class="p-3.5 bg-amber-50/90 rounded-xl border border-amber-200 shadow-2xs">
           <span class="font-bold text-amber-950 uppercase tracking-wider text-[10px] block">⚖️ Správní & soudní okres:</span>
@@ -6120,7 +6120,7 @@ function renderReferencesSection() {
     const cTxt = {
       cs: {
         h: "✍️ Jak citovat projekt Dlouhomilov & Benkov",
-        sub: "Při dalším odborném, genealogickém nebo školním využití prosím uveďte jak primární archivní fond (ZAO Opava / ČÚZK / MZA Brno), tak odkaz na toto digitální zpracování:",
+        sub: "Při dalším odborném, genealogickém nebo školním využití prosím uveďte jak primární archivní fond (SOkA Šumperk / ZAO – pob. Olomouc / MZA Brno / ČÚZK), tak odkaz na toto digitální zpracování:",
         isoH: "Doporučená citace (ČSN ISO 690)",
         bibH: "BibTeX záznam",
         ackH: "🔬 Podpora vědeckého výzkumu (Research Acknowledgment)",
@@ -6130,7 +6130,7 @@ function renderReferencesSection() {
       },
       en: {
         h: "✍️ How to Cite the Dlouhomilov & Benkov Archive",
-        sub: "When reusing transcriptions or charts in scholarly or genealogical work, please cite both the primary archives (ZAO Opava / ČÚZK / MZA Brno) and this digital edition:",
+        sub: "When reusing transcriptions or charts in scholarly or genealogical work, please cite both the primary archives (SOkA Šumperk / ZAO – Olomouc Branch / MZA Brno / ČÚZK) and this digital edition:",
         isoH: "Recommended Citation (ČSN ISO 690)",
         bibH: "BibTeX Entry",
         ackH: "🔬 Research Support & Acknowledgment",
@@ -6140,7 +6140,7 @@ function renderReferencesSection() {
       },
       de: {
         h: "✍️ Zitierhinweis für das Projekt Dlouhomilov & Benkov",
-        sub: "Bitte geben Sie bei wissenschaftlicher oder genealogischer Weiterverwendung sowohl die Primärarchive (ZAO Opava / ČÚZK / MZA Brünn) als auch dieses Portal an:",
+        sub: "Bitte geben Sie bei wissenschaftlicher oder genealogischer Weiterverwendung sowohl die Primärarchive (SOkA Šumperk / ZAO – Zweigstelle Olmütz / MZA Brünn / ČÚZK) als auch dieses Portal an:",
         isoH: "Empfohlene Zitation (ČSN ISO 690)",
         bibH: "BibTeX-Eintrag",
         ackH: "🔬 Wissenschaftliche Förderung (Research Acknowledgment)",
@@ -6150,7 +6150,7 @@ function renderReferencesSection() {
       }
     }[lang] || {
       h: "✍️ Jak citovat projekt Dlouhomilov & Benkov",
-      sub: "Při dalším odborném, genealogickém nebo školním využití prosím uveďte jak primární archivní fond (ZAO Opava / ČÚZK / MZA Brno), tak odkaz na toto digitální zpracování:",
+      sub: "Při dalším odborném, genealogickém nebo školním využití prosím uveďte jak primární archivní fond (SOkA Šumperk / ZAO – pob. Olomouc / MZA Brno / ČÚZK), tak odkaz na toto digitální zpracování:",
       isoH: "Doporučená citace (ČSN ISO 690)",
       bibH: "BibTeX záznam",
       ackH: "🔬 Podpora vědeckého výzkumu (Research Acknowledgment)",
@@ -8686,7 +8686,16 @@ const MUNICIPALITY_COORDINATES = {
   'Chropyně': [49.3564, 17.3642, 'Chropyně na Hané (okr. Kroměříž)'],
   'Špičky': [49.5186, 17.7989, 'Špičky u Hranic (okr. Přerov)'],
   'Starý Jičín': [49.5767, 17.9622, 'Starý Jičín u Nového Jičína'],
-  'Choceň': [50.0017, 16.2231, 'Choceň (východní Čechy, okr. Ústí nad Orlicí)']
+  'Choceň': [50.0017, 16.2231, 'Choceň (východní Čechy, okr. Ústí nad Orlicí)'],
+  'Podolí Hrubé': [49.7606, 16.8669, 'Podolí u Mohelnice (Hrubé Podolí, okr. Zábřeh)'],
+  'Staré Město': [50.1614, 16.9478, 'Staré Město pod Sněžníkem (okr. Šumperk)'],
+  'Jakubovice': [49.9986, 16.8289, 'Jakubovice u Štítů (okr. Zábřeh / Šumperk)'],
+  'Lazníky': [49.5461, 17.5086, 'Lazníky u Lipníka / Přerova (okr. Hranice)'],
+  'Louka': [50.0706, 17.0908, 'Louka / Loučná nad Desnou (okr. Šumperk)'],
+  'Karviná': [49.8540, 18.5417, 'Karviná (Karvín, okr. Fryštát, Slezsko)'],
+  'Jevíčko': [49.6328, 16.7117, 'Jevíčko (okr. Moravská Třebová / Svitavy)'],
+  'Horní Cerekev': [49.3186, 15.3292, 'Horní Cerekev (okr. Počátky / Pelhřimov, Čechy)'],
+  'Vojtíškov': [50.0956, 16.8736, 'Vojtíškov (Woitzdorf), část Malé Moravy (okr. Staré Město)']
 };
 
 function normalizePlaceName(p) {
@@ -8846,6 +8855,16 @@ function normalizePlaceName(p) {
   if (s.toLowerCase().includes('palonín')) return 'Palonín';
   if (s.toLowerCase().includes('starý jičín')) return 'Starý Jičín';
   if (s.toLowerCase().includes('loučky')) return 'Loučky';
+  if (s.toLowerCase().includes('podolí hrubé') || s.toLowerCase().includes('hrubé podolí')) return 'Podolí Hrubé';
+  if (s.toLowerCase().includes('slavonov') || s.toLowerCase().includes('slavoňov')) return 'Slavoňov';
+  if (s.toLowerCase().includes('malý postřelmov') || s.toLowerCase().includes('m. postřelmov')) return 'Postřelmůvek';
+  if (s.toLowerCase().includes('karvín') || s.toLowerCase().includes('karviná')) return 'Karviná';
+  if (s.toLowerCase().includes('horní cerekev')) return 'Horní Cerekev';
+  if (s.toLowerCase().includes('vojtíškov') || s.toLowerCase().includes('woitzdorf')) return 'Vojtíškov';
+  if (s.toLowerCase().includes('staré město')) return 'Staré Město';
+  if (s.toLowerCase().includes('jakubovice')) return 'Jakubovice';
+  if (s.toLowerCase().includes('lazníky')) return 'Lazníky';
+  if (s.toLowerCase().includes('jevíčko')) return 'Jevíčko';
   if (/^okr\.\s*šumperk/i.test(s)) return 'Šumperk';
   if (/^okr\.\s*zábřeh/i.test(s)) return 'Zábřeh';
   if (/^(morava|neurčeno)/i.test(s)) return 'Dlouhomilov';

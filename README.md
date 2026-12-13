@@ -44,8 +44,10 @@ Všechny archivní dokumenty a mapy použité v projektu pocházejí z veřejný
 
 | Instituce / Archiv | Fond / Sbírka | Přímý odkaz na originál |
 | :--- | :--- | :--- |
-| **Zemský archiv v Opavě (ZAO)** | Farní úřad Dlouhomilov (Matriky N, O, Z 1786–1929) | [DigiArchiv ZAO (Vademecum)](https://vademecum.archives.cz/vademecum/) |
-| **Zemský archiv v Opavě (ZAO)** | Okresní hejtmanství / úřad Zábřeh (Sčítání lidu 1857–1921) | [DigiArchiv ZAO – Sčítací operáty](https://vademecum.archives.cz/vademecum/) |
+| **SOkA Šumperk** | `f. OÚ Zábřeh` (Dlouhomilov & Medelské) • `f. OÚ Šumperk I` (Benkov) – Sčítání lidu 1857–1921 | [DigiArchiv ZAO – Sčítací operáty](https://vademecum.archives.cz/vademecum/) |
+| **ZAO – pob. Olomouc** | `f. Sbírka matrik SMK` (Dlouhomilov `Zá II 1–10`, Rohle `Zá VIII`, Dubicko `Zá IV`) | [DigiArchiv ZAO (Vademecum)](https://vademecum.archives.cz/vademecum/) |
+| **ZAO – pob. Olomouc** | `f. Vs Zábřeh` (Urbář 1585, gruntovnice inv. č. 164, 207, 225, 275; Aretinova mapa 1623 inv. č. 831) | [DigiArchiv ZAO (Vademecum)](https://vademecum.archives.cz/vademecum/) |
+| **MZA Brno** | `f. A 3` (ZDO), `f. D 1` (Lánové rejstříky), `f. D 2` (Rektifikační akta), `f. D 3` (Dominikální fase) | [Digitální badatelna ARON](https://www.mza.cz/aron/) |
 | **Ústřední archiv zeměměřictví a katastru (ÚAZK ČÚZK)** | Stabilní katastr 1834 – Císařský otisk (sign. MOR102618340) | [Geoportál ÚAZK – k.ú. Lomigsdorf](https://ags.cuzk.cz/archiv/openmap.html?typ=skicm&idrastru=MOR102618340) |
 | **Český úřad zeměměřický a katastrální (ČÚZK)** | Státní mapa 1 : 5 000 (SMO-5), Ortofoto a Katastr nemovitostí | [Geoprohlížeč ČÚZK](https://ags.cuzk.cz/geoprohlizec/) |
 | **Mapová sbírka PřF UK & VÚGTK** | I., II. a III. vojenské mapování, Müllerova mapa Moravy (1716) | [Chartae Antiquae](https://chartae-antiquae.cz/) |
@@ -86,9 +88,9 @@ A v prohlížeči otevřít: `http://localhost:8000` (resp. `http://localhost:80
 ```text
 Dlouhomilov/
 ├── 🌐 index.html          # Hlavní rozcestník portálu, KPI přehled a sekce Aktuality
-├── 📖 pribeh.html         # Příběh obce (11 kapitol), 18 zajímavostí & 21panelový komiks
-├── 🗺️ mapa.html           # Interaktivní mapa (Leaflet), 157 stavení, GCP kalibrace & Atlas (16 map)
-├── 👥 obyvatele.html      # Stránkovaný rejstřík (5 258 záznamů), sjednocené osoby & 11 profilů
+├── 📖 pribeh.html         # Příběh obce (12 kapitol), 19 zajímavostí & 24panelový komiks
+├── 🗺️ mapa.html           # Interaktivní mapa (Leaflet), 170 stavení, GCP kalibrace & Atlas (27 map)
+├── 👥 obyvatele.html      # Stránkovaný rejstřík (5 258 sčítacích / 5 835 primárních záznamů), 36 profilů
 ├── 📊 demografie.html     # Historická demografie 1275–2026, ČSÚ 1869–2026, pyramidy & migrace
 ├── 📚 reference.html      # Katalog pramenů a literatury (ČSN ISO 690), Práce ke stažení, citace & Průvodce
 ├── 🕸️ cluster.html        # Samostatná aplikace pro Record Linkage v3, K-Means, Časovou osu & ego-grafy vztahů
@@ -100,13 +102,13 @@ Dlouhomilov/
 ├── 📁 data/               # Strukturované databáze v JavaScriptu
 │   ├── news.js            # Kronika novinek a vývoje projektu pro sekci Aktuality
 │   ├── references.js      # Katalog archivních fondů, map, statistik a literatury + citace
-│   ├── maps.js            # Metadata a georeference historických map (1716–1983)
-│   ├── houses.js          # Kartotéka stavení, gruntů a časových os držby (171 objektů)
+│   ├── maps.js            # Metadata a georeference historických map (1569–2026)
+│   ├── houses.js          # Kartotéka stavení, gruntů a časových os držby (170 objektů)
 │   ├── census_registry.js # Souborný rejstřík obyvatel ze sčítání lidu (5 258 záznamů)
 │   ├── census_links.js    # Index vazeb Record Linkage v2 (doc / prob napříč ročníky)
 │   ├── cluster_dataset.js # Datová sada osobních clusterů a heterogenního grafu znalostí
 │   ├── people.js          # Genealogické profily vybraných osobností (matriky + sčítání)
-│   ├── story.js           # Texty 11 kapitol a 18 archivních zajímavostí
+│   ├── story.js           # Texty 12 kapitol a 19 archivních zajímavostí
 │   ├── comic.js           # Data 14panelové ilustrované komiksové kroniky (5 listů I.–V.)
 │   ├── guide.js           # Metodické texty badatelského průvodce, heraldika a slovníček
 │   └── i18n.js            # Vícejazyčný engine a překlady (CZ / EN / DE)
@@ -160,5 +162,5 @@ Výzkumné workflow, paleografický přepis archiválií a propojování dat byl
 - **Data třetích stran:**
   - Podkladová mapa a budovy: © OpenStreetMap contributors (licence ODbL).
   - Katastrální a geodetická data: © ČÚZK / ÚAZK (Otevřená data a volná díla).
-  - Archivní reprodukce: Zemský archiv v Opavě (§ 27a Autorského zákona).
-- **Ochrana osobních údajů (GDPR):** Projekt obsahuje výhradně historická data již zesnulých osob (do roku 1921). V souladu s recitálem 27 nařízení GDPR se nařízení nevztahuje na osobní údaje zesnulých osob.
+  - Archivní reprodukce: SOkA Šumperk / Zemský archiv v Opavě / MZA Brno (§ 27a Autorského zákona).
+- **Ochrana osobních údajů (GDPR):** Projekt obsahuje výhradně historická data ze sčítání lidu (1857–1921) a veřejně přístupných matričních svazků po uplynutí zákonných ochranných lhůt (100 let pro matriky narozených, 75 let pro oddací a úmrtní matriky, tj. včetně úmrtních zápisů do roku 1949), bez osobních údajů žijících osob. V souladu s recitálem 27 nařízení GDPR se nařízení nevztahuje na osobní údaje zesnulých osob.

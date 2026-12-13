@@ -462,11 +462,11 @@ const historicalMapsData = [
     period: "Pobělohorské období (Třicetiletá válka)",
     scale: "cca 1 : 20 800",
     author: "Pavel Aretin z Ehrenfeldu (cca 1570 – po 1640)",
-    archive: "Zemský archiv v Opavě – pobočka Olomouc (fond Velkostatek Zábřeh, NAD 1549, inv. č. 831, mapa č. 1)",
-    annotation: "Barevný rukopis (137 × 98 cm, měřítko cca 1 : 20 800), prohlášený za archivní kulturní památku ČR č. 81. Originální sken není volně publikován online — zobrazena je ilustrační archivní karta; studijní reprodukce poskytuje ZAO Olomouc na vyžádání.",
+    archive: "ZAO – pob. Olomouc, f. Vs Zábřeh (Velkostatek Zábřeh), inv. č. 831, mapa č. 1",
+    annotation: "Barevný rukopis (137 × 98 cm, měřítko cca 1 : 20 800), prohlášený za archivní kulturní památku ČR č. 81. Originální sken není volně publikován online — zobrazena je ilustrační archivní karta; studijní reprodukce poskytuje ZAO – pob. Olomouc na vyžádání.",
     imageFile: "assets/maps/dlouhomilov_1623_aretin.jpg",
     externalUrl: "https://www.zao.archives.cz/",
-    citationIso690: "ARETIN, Pavel z Ehrenfeldu. Mapa zábřežského panství [rukopisná mapa, 137 × 98 cm, cca 1 : 20 800]. 1623. Uloženo v: Zemský archiv v Opavě – pobočka Olomouc, fond Velkostatek Zábřeh (NAD 1549), inv. č. 831, mapa č. 1 (AKP ČR č. 81). Lit.: KUCHAŘ, K. (1960); Zprávy památkové péče (2024/2).",
+    citationIso690: "ARETIN, Pavel z Ehrenfeldu. Mapa zábřežského panství [rukopisná mapa, 137 × 98 cm, cca 1 : 20 800]. 1623. Uloženo v: Zemský archiv v Opavě – pobočka Olomouc, fond Velkostatek Zábřeh (f. Vs Zábřeh, NAD 1549), inv. č. 831, mapa č. 1 (AKP ČR č. 81). Lit.: KUCHAŘ, K. (1960); Zprávy památkové péče (2024/2).",
     isOverlay: false,
     category: "regional",
     toponyms: {
@@ -476,7 +476,7 @@ const historicalMapsData = [
     },
     description: "Mimořádná rukopisná mapa zhotovená roku 1623 slavným kartografem Pavlem Aretinem z Ehrenfeldu při pobělohorské konfiskaci zábřežského panství Ladislava Velena ze Žerotína pro Karla I. z Lichtenštejna. Jako nejstarší dochovaná velkostatková mapa v českých zemích zachycuje vsi pod Brníčkem včetně Dlouhomilova (vyznačené typizovanými domky a oplocením vsí) i tunklovskou soustavu velkých rybníků (Závořický 107 ha, Dubický 82,5 ha, Hrabovský 51,2 ha, Vitošovský 11,5 ha).",
     keyFeatures: [
-      "Archivní kulturní památka ČR č. 81 (ZAO Olomouc, NAD 1549, inv. č. 831)",
+      "Archivní kulturní památka ČR č. 81 (ZAO – pob. Olomouc, f. Vs Zábřeh, inv. č. 831)",
       "Nejstarší dochovaná velkostatková mapa v českých zemích (137 × 98 cm)",
       "Detailní měřítko cca 1 : 20 800 se zákresem vsí pod Brníčkem",
       "Unikátní zákres tunklovské soustavy rybníků na Zábřežsku"

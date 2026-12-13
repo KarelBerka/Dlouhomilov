@@ -152,7 +152,7 @@
     <span class="text-xs font-bold uppercase tracking-wider text-amber-800">Pramenná základna &amp; metodika</span>
     <h2 class="text-2xl sm:text-3xl font-black font-heading text-amber-950">📚 Katalog pramenů, literatury a citační návod</h2>
     <p class="text-xs sm:text-sm text-slate-700 max-w-4xl leading-relaxed">
-      Souhrn ověřených archivních fondů (ZAO Opava, SOkA Šumperk, MZA Brno), historické kartografie (ČÚZK, Chartae Antiquae, Oldmaps), statistických řad ČSÚ (1869–2026), památkové evidence NPÚ (ÚSKP 2350) a klíčové vlastivědné literatury s předpřipravenými citacemi dle normy ČSN ISO 690.
+      Souhrn ověřených archivních fondů (SOkA Šumperk, ZAO – pob. Olomouc, MZA Brno), historické kartografie (ČÚZK, Chartae Antiquae, Oldmaps), statistických řad ČSÚ (1869–2026), památkové evidence NPÚ (ÚSKP 2350) a klíčové vlastivědné literatury s předpřipravenými citacemi dle normy ČSN ISO 690.
     </p>
     <div id="epistemic-legend-bar"></div>
   </div>
@@ -238,7 +238,7 @@
               Badatelský & Archivní průvodce pro Dlouhomilov
             </h2>
             <p class="text-xs sm:text-sm text-slate-600 max-w-3xl">
-              Přehled historického správního zařazení obce, digitálních archivních portálů (ZAO Opava, SOkA Šumperk, ČÚZK, NPÚ), návod na čtení starého písma (kurentu) a interaktivní slovníček pojmů s přímým napojením do sčítání lidu.
+              Přehled historického správního zařazení obce, digitálních archivních portálů (SOkA Šumperk, ZAO – pob. Olomouc, MZA Brno, ČÚZK, NPÚ), návod na čtení starého písma (kurentu) a interaktivní slovníček pojmů s přímým napojením do sčítání lidu.
             </p>
           </div>
           <div class="flex flex-wrap items-center gap-2 shrink-0">
@@ -274,6 +274,28 @@
           <div id="guide-content-container">
             <!-- Dynamicky plněno z app.js přes guideData.archives -->
           </div>
+        </div>
+
+        <!-- 2b. Archivní citační úzus & metodika přepisu pramenů -->
+        <div class="p-5 bg-white rounded-2xl border border-amber-300 shadow-xs space-y-3">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <h4 class="font-extrabold text-sm sm:text-base text-amber-950 flex items-center gap-2 font-heading">
+              <span>📐</span> Archivní citační úzus &amp; metodika přepisu pramenů
+            </h4>
+            <span class="text-[10px] uppercase font-mono bg-amber-100 text-amber-950 px-2.5 py-0.5 rounded-full border border-amber-300 font-bold">Standard FF UPOL / ZAO / SOkA</span>
+          </div>
+          <p class="text-xs text-slate-700 leading-relaxed">
+            Veškeré primární prameny v databázi uvádějí nejprve <strong>archiv</strong> a <strong>zkrácený název fondu</strong> (nikoli pouze číslo NAD), a poté konkrétní <strong>inv. č.</strong>, <strong>kart. / fasc.</strong> nebo <strong>sign.</strong> a číslo <strong>folia / snímku</strong> s odkazem na digitální archiv. Čísla NAD (<code>165</code>, <code>999</code>, <code>1000</code>, <code>1549</code>) a čísla pomůcek zůstávají jen jako doplňkový vyhledávací údaj v katalogu pramenů.
+          </p>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-2.5 text-[11px] font-mono bg-amber-50/70 p-3 rounded-xl border border-amber-200 text-slate-800">
+            <div><strong class="font-sans text-amber-950">Sčítání (Dlouhomilov &amp; Medelské):</strong><br>SOkA Šumperk, f. OÚ Zábřeh, inv. č. 1863, fasc. 3, sn. 160</div>
+            <div><strong class="font-sans text-amber-950">Sčítání (Benkov / Benke):</strong><br>SOkA Šumperk, f. OÚ Šumperk I, inv. č. 1163, fasc. 2, sn. 12</div>
+            <div><strong class="font-sans text-amber-950">Matriky (Dlouhomilov, Rohle, Dubicko):</strong><br>ZAO – pob. Olomouc, f. Sbírka matrik SMK (fara Dlouhomilov), inv. č. 14834, sign. Zá II 10, sn. 196</div>
+            <div><strong class="font-sans text-amber-950">Gruntovnice &amp; Katastry MZA:</strong><br>ZAO – pob. Olomouc, f. Vs Zábřeh, inv. č. 207, sign. 20000, fol. 126v • MZA Brno, f. D 1, sign. 141, fol. 76r</div>
+          </div>
+          <p class="text-xs text-slate-700 leading-relaxed">
+            <strong>Metodika přepisu a ověření:</strong> Paleografické přepisy kurentu a sčítacích archů vznikají z výřezů snímků v plném rozlišení s pomocí AI-asistovaného workflow a následnou <strong>100% ruční kontrolou proti originálním skenům</strong>. Každý údaj v portálu důsledně odděluje ověřené primární čtení (<code>[doc]</code>) od edičních či interpretačních hypotéz (<code>[hyp]</code>). Nalezené odchylky ve čtení jednotlivých zápisů lze nahlásit jedním kliknutím přes tlačítko <strong>💬 Zpětná vazba</strong> přímo u prohlížeče skenů.
+          </p>
         </div>
 
         <!-- 3. Průvodce čtením kurentu -->
@@ -339,7 +361,7 @@
         <img src="assets/icons/dlouhomilov_erb.svg" alt="Znak obce Dlouhomilov" class="w-9 h-10 object-contain bg-white/95 rounded-lg p-1 border border-amber-300/60">
         <div>
           <p class="font-heading font-bold text-amber-100 text-sm sm:text-base">Dlouhomilov &amp; Benkov (Medelské) • Historický archiv</p>
-          <p class="text-[11px] text-amber-200/75">ZAO Opava inv. č. 1863 (fasc. 3) • Stabilní katastr ČÚZK 1834 • NPÚ ÚSKP 2350 • ČSÚ 1869–2026</p>
+          <p class="text-[11px] text-amber-200/75">SOkA Šumperk, f. OÚ Zábřeh (inv. č. 1863, fasc. 3) • ZAO – pob. Olomouc • Stabilní katastr ČÚZK 1834 • NPÚ ÚSKP 2350 • ČSÚ 1869–2026</p>
         </div>
       </div>
       <div class="flex flex-wrap items-center gap-2 text-xs">
@@ -385,7 +407,7 @@
             </h3>
           </div>
           <p id="viewer-doc-source" class="text-xs text-slate-400 mt-0.5">
-            Zemský archiv v Opavě / SOkA Šumperk
+            SOkA Šumperk / ZAO – pob. Olomouc
           </p>
         </div>
 

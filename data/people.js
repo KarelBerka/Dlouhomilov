@@ -593,7 +593,7 @@ const peopleData = [
         date: "1585",
         place: "Benkov (Venkov)",
         description: "Zapsán v čele 10 usedlých hospodářů Benkova jako dědičný fojt Mikuláš v nejstarším dochovaném urbáři zábřežského panství pořízeném za Jana z Boskovic († 1. 8. 1589).",
-        source: "Urbář panství Zábřeh z roku 1585 (URB00015585, str. 47; ZAO Olomouc / MZD).",
+        source: "Urbář panství Zábřeh z roku 1585 (URB00015585, str. 47; ZAO – pob. Olomouc, f. Vs Zábřeh / MZD).",
         scanFile: null
       }
     ]
@@ -633,7 +633,7 @@ const peopleData = [
         description: "První list nejstarší gruntovní knihy Dlouhomilova dokládá pozůstalost a sirotky (Matouš, Káča) po zemřelém rychtáři Janu Berkovi před převodem rychty na Jíru Blaháčka.",
         transcription: "Letha 1623. Prži cžasu S. Jana Wedle Porůczenstwi Jana Berky Rychtarže Dlauchomilowskeho, Kaupil Rychtů Gira Blahaczek z Lesznicze(?) kterýž se s Wdowau oženil, Za Summů 750 zl.",
         translation: "Léta 1623 při sv. Janu dle závěti Jana Berky, rychtáře dlouhomilovského, koupil rychtu Jíra Blaháček z Lesnice(?), který se oženil s vdovou, za sumu 750 zlatých.",
-        source: "ZAO Opava – pobočka Olomouc, fond Velkostatek Zábřeh (NAD 1549), Gruntovní kniha inv. č. 164, fol. 1 (sn. 4).",
+        source: "ZAO – pob. Olomouc, f. Vs Zábřeh, Gruntovní kniha inv. č. 164, fol. 1 (sn. 4).",
         scanFile: "assets/archives/gruntovnice/zao_gk_inv164_sn004_cp7_rychta_1623.jpg",
         scanTitle: "Gruntovní kniha Dlouhomilov (inv. 164, fol. 1 / sn. 4) – Rychta Jana Berky a Jíry Blaháčka 1623"
       }
@@ -673,7 +673,7 @@ const peopleData = [
         place: "Dlouhomilov čp. 7 (staré č. 1)",
         description: "Koupě zákupní rychty po Janu Berkovi roku 1623 za 750 zl. (splátky 1623–1636) a její předání zeti Janu Jílkovi dne 30. října 1665.",
         transcription: "Leta Panie 1665 dne 30. Octobris Kaupil Jan Gilků od Tczana sweho Giržika Blahaczka Rychta tutho Rychtů se wssim Pržisslusstenstwim za Summů – 750 zl. m.",
-        source: "ZAO Opava – pobočka Olomouc, Gruntovní kniha inv. č. 164, fol. 1 (sn. 4).",
+        source: "ZAO – pob. Olomouc, f. Vs Zábřeh, Gruntovní kniha inv. č. 164, fol. 1 (sn. 4).",
         scanFile: "assets/archives/gruntovnice/zao_gk_inv164_sn004_cp7_rychta_1623.jpg",
         scanTitle: "Gruntovní kniha Dlouhomilov (inv. 164, fol. 1) – koupě a držba Jíry Blaháčka (1623–1665)"
       },
@@ -723,7 +723,7 @@ const peopleData = [
         place: "Dlouhomilov čp. 22",
         description: "Dva navazující zápisy na prvním dochovaném foliu usedlosti čp. 22: koupě Jíry Bokšana ml. po † Jiříku Bokšanovi roku 1623 (400 fl.) a obnova zpustlého gruntu synem Janem Bokšanem roku 1651.",
         transcription: "Letha 1623. Po Neb: Girowi Bokssanowi kaupil Grunt Gira Syn geho za Summu 400 fl. Zawdal 100 fl. ... Letha Panie 1651 ... prodaly Gruntů pustey po Neb: Giržikowi Bokssanowi, kteregde Kaupil Jan Syn geho ... za Summu 400 fl. m.",
-        source: "ZAO Opava – pobočka Olomouc, Gruntovní kniha inv. č. 164, fol. 77 (sn. 75).",
+        source: "ZAO – pob. Olomouc, f. Vs Zábřeh, Gruntovní kniha inv. č. 164, fol. 77 (sn. 75).",
         scanFile: "assets/archives/gruntovnice/zao_gk_inv164_sn075_cp22_boksan_1623_1651.jpg",
         scanTitle: "Gruntovní kniha Dlouhomilov (inv. 164, fol. 77 / sn. 75) – Grunt Bokšanů 1623 & 1651"
       }
@@ -762,7 +762,7 @@ const peopleData = [
         date: "22. listopadu 1653 & 15. února 1654",
         place: "Dubicko / Benkov & Rohle",
         description: "Svědectví „Jana Sskůna Rychtáře z Benkowa“ (22. 11. 1653) a sňatek jeho vlastní dcery Mariny s Matoušem po neb. Lorencovi z Benkova (15. 2. 1654).",
-        source: "ZAO Opava – pobočka Olomouc, farnost Dubicko, sign. Zá IV 1 (inv. č. 8376), sn. 160, pag. 312–313.",
+        source: "ZAO – pob. Olomouc, f. Sbírka matrik SMK (fara Dubicko), sign. Zá IV 1 (inv. č. 8376), sn. 160, pag. 312–313.",
         scanFile: "assets/archives/zao_matriky_pred1786/zao_dubicko_zaIV1_p312_313_1653_1654_snatek.jpg",
         scanTitle: "Dubicko Zá IV 1 (pag. 312–313, 1653–1654) – Jan Schön (Sskůn), rychtář z Benkova",
         archiveUrl: "https://digi.archives.cz/da/permalink?xid=be97a52e-f13c-102f-8255-0050568c0263"
@@ -814,7 +814,7 @@ const peopleData = [
         description: "Sňatek Jiříka z Medelského a Anežky z Benkova; svědky jsou Pavel Dvořák a jeho syn Hanß z Dlouhomilova — přímý matriční doklad názvu „z Medelskýho“ i Dvořákovy rodové linie.",
         transcription: "27. Septembris [1654]: p. m. Giržjk po n. Jakubowi Jůkorowj(?) z Medelskýho, s p. d. Angškau po n. Janowj Geisslerowj(?) z Benkowa. Copulati w Dubicžku. Testes: Pawel Dworžák z Dlauhomilowa a Hanß geho Syn [Odtudž].",
         translation: "27. září 1654: Poctivý mládenec Jiřík po nebožtíku Jakubovi z Medelského s poctivou děvečkou Anežkou po nebožtíku Janovi z Benkova. Oddáni v Dubicku. Svědkové: Pavel Dvořák z Dlouhomilova a Jan (Hanß), jeho syn odtudž.",
-        source: "ZAO Opava – pobočka Olomouc, Sbírka matrik, farnost Dubicko, sign. Zá IV 1 (inv. č. 8376), sn. 160, pag. 313.",
+        source: "ZAO – pob. Olomouc, f. Sbírka matrik SMK (fara Dubicko), sign. Zá IV 1 (inv. č. 8376), sn. 160, pag. 313.",
         scanFile: "assets/archives/zao_matriky_pred1786/zao_dubicko_zaIV1_p312_313_1653_1654_snatek.jpg",
         scanTitle: "Dubicko Zá IV 1 (pag. 313, 27. 9. 1654) – Jiřík z Medelského & Anežka z Benkova; svědci Pavel a Hanß Dvořákovi",
         archiveUrl: "https://digi.archives.cz/da/permalink?xid=be97a52e-f13c-102f-8255-0050568c0263"
@@ -850,7 +850,7 @@ const peopleData = [
         description: "Matrika oddaných farnosti Dubicko (sn. 160, pag. 313): Jiřík po neb. Jakubovi z Medelského bere si Anežku po neb. Janovi z Benkova („w Dubicžku“); jako svědkové zapsáni společně Pavel Dvořák z Dlouhomilova a jeho syn Hanß — přímý doklad otcovsko-synovské návaznosti doložené i v Lánovém rejstříku 1657/1677 na čp. 29.",
         transcription: "27. Septembris [1654]: p. m. Giržjk po n. Jakubowi [...] z Medelskýho, s p. d. Angškau po n. Janowj [...] z Benkowa. Copulati w Dubicžku. Testes: Pawel Dworžák z Dlauhomilowa a Hanß geho Syn [Odtudž].",
         translation: "27. září 1654: Poctivý mládenec Jiřík po nebožtíku Jakubovi z Medelského s poctivou děvečkou Anežkou po nebožtíku Janovi z Benkova. Oddáni v Dubicku. Svědkové: Pavel Dvořák z Dlouhomilova a Jan (Hanß), jeho syn odtudž.",
-        source: "ZAO Opava – pobočka Olomouc, Sbírka matrik, farnost Dubicko, sign. Zá IV 1 (inv. č. 8376), sn. 160, pag. 313.",
+        source: "ZAO – pob. Olomouc, f. Sbírka matrik SMK (fara Dubicko), sign. Zá IV 1 (inv. č. 8376), sn. 160, pag. 313.",
         scanFile: "assets/archives/zao_matriky_pred1786/zao_dubicko_zaIV1_p312_313_1653_1654_snatek.jpg",
         scanTitle: "Dubicko Zá IV 1 (pag. 313, 27. 9. 1654) – svědci Pavel Dvořák a syn Hanß; z Medelskýho",
         archiveUrl: "https://digi.archives.cz/da/permalink?xid=be97a52e-f13c-102f-8255-0050568c0263"
@@ -863,7 +863,7 @@ const peopleData = [
         description: "Gruntovní kniha (inv. č. 164, fol. 194 / sn. 191, původní staré č. 12): oddíl „Grunt Pawla Dworžaka“, kde roku 1679 kupuje grunt po † Janu Dvořákovi jeho syn Pavel za 800 fl., a dne 13. 5. 1684 následuje koupě Jakuba Dvořáka.",
         transcription: "Grunt Pawla Dworžaka. Letha 1679. Prži Saudě, od Rychtarže a Konselůw Prodan Grunt po Neb: Janowi Dworžakowi, Pawlowi Synu geho za Summu 800 fl. […] Kup Jakuba Dworžaka. Letha Panie 1684 dne 13. Maj. Kaupil Jakub Dworžak od Rychtarže a Konsselů grůnt po Neb: Pawla Dworžaka w Summie za 800 zl. m.",
         translation: "Grunt Pavla Dvořáka. Léta 1679. Při soudě, od rychtáře a konšelů prodán grunt po nebožtíku Janu Dvořákovi, Pavlovi synu jeho, za sumu 800 zl. […] Koupě Jakuba Dvořáka, léta Páně 1684 dne 13. května…",
-        source: "Zemský archiv v Opavě – pobočka Olomouc, fond Velkostatek Zábřeh (NAD 1549), Gruntovní kniha inv. č. 164, sign. 428, fol. 194 (sn. 191).",
+        source: "ZAO – pob. Olomouc, f. Vs Zábřeh, Gruntovní kniha inv. č. 164, sign. 428, fol. 194 (sn. 191).",
         scanFile: "assets/archives/gruntovnice/Gruntovni_kniha_pro_vsi_Dluhomilov_a_Medelske_inv_c_164_sig_428_191.jpg",
         scanTitle: "Gruntovní kniha Dlouhomilov (inv. 164, fol. 194 / sn. 191) – Grunt Pavla Dvořáka (1679)"
       }
@@ -1020,7 +1020,7 @@ const peopleData = [
         place: "Dlouhomilov čp. 22",
         description: "Památná koupě gruntu čp. 22 od Jiříka Boxana za 400 fl. m. za rychtáře Martina Skaličky se svatební dohodou pro Petrových synů a Boxanovu dceru Barboru.",
         transcription: "Za ten tento Spůsob prodawa swůg Grunt Giržik Boxan Petrowj Dworžakowj. On Giržik ma Dczery a Peter Dworžak třj Syný, a tak aby sobě wzal ten Grůnt geden Cžass a Grunt pržedně gest pomieněneg Barborži, dibi gedena nechtiela a nebo sie nechcziel strati oba Grunt...",
-        source: "ZAO Opava – pobočka Olomouc, Gruntovní kniha inv. č. 164, fol. 80–82 (sn. 78–80).",
+        source: "ZAO – pob. Olomouc, f. Vs Zábřeh, Gruntovní kniha inv. č. 164, fol. 80–82 (sn. 78–80).",
         scanFile: "assets/archives/gruntovnice/zao_gk_inv164_sn080_cp22_dvorak_1741_dolozka.jpg",
         scanTitle: "Gruntovní kniha Dlouhomilov (inv. 164, fol. 82 / sn. 80) – rodinná doložka Petra Dvořáka a Jiříka Boxana (1741)"
       },
@@ -1030,7 +1030,7 @@ const peopleData = [
         date: "18. ledna 1755",
         place: "Dlouhomilov čp. 22",
         description: "Předání gruntu čp. 22 synu Pavlu Dvořákovi st. (choť Barbora roz. Boxanová) za 400 fl. m. s výměnkem pro Petra Dvořáka a zmiňovanými syny Václavem a Františkem.",
-        source: "ZAO Opava – pobočka Olomouc, Gruntovní kniha inv. č. 164, fol. 84–85 (sn. 82–83) & inv. 207, fol. 273.",
+        source: "ZAO – pob. Olomouc, f. Vs Zábřeh, Gruntovní kniha inv. č. 164, fol. 84–85 (sn. 82–83) & inv. 207, fol. 273.",
         scanFile: "assets/archives/gruntovnice/zao_gk_inv164_sn082_cp22_pavel_dvorak_1755.jpg",
         scanTitle: "Gruntovní kniha Dlouhomilov (inv. 164, sn. 82) – převod na Pavla Dvořáka (1755)"
       }
@@ -1069,7 +1069,7 @@ const peopleData = [
         date: "1. listopadu 1752 (splátky 1769–1789)",
         place: "Dlouhomilov čp. 7",
         description: "„Kup Floriana Merta“ — koupě dědičné rychty po † Martinu Skaličkovi za 750 zl. m. s výslovným odkazem na starou gruntovní knihu pod č. 1 („w starey Grůntownij Knige sub Nro 1“).",
-        source: "ZAO Opava – pobočka Olomouc, fond Velkostatek Zábřeh (NAD 1549), Gruntovní kniha inv. č. 207, fol. 4 (sn. 4).",
+        source: "ZAO – pob. Olomouc, f. Vs Zábřeh, Gruntovní kniha inv. č. 207, fol. 4 (sn. 4).",
         scanFile: "assets/archives/gruntovnice/zao_gk_inv207_sn004_cp7_merta_1752.jpg",
         scanTitle: "Pozemková kniha Dlouhomilov (inv. 207, fol. 4 / sn. 4) – Kup Floriána Merty na rychtě čp. 7 (1752)"
       }
@@ -1108,7 +1108,7 @@ const peopleData = [
         date: "leden 1786 – 1787+",
         place: "Dlouhomilov (farnost Zá II)",
         description: "Založení a vedení první samostatné oddací knihy nové lokálie („Trauungs-Buch von Lomigsdorff 1786–1787“, Zá II 4, pag. 1) včetně přípisu o sňatku vlastního bratra Josepha Schuberta na rychtě čp. 7 („frater meus germanus... a me copulatus“).",
-        source: "ZAO Opava – pobočka Olomouc, Sbírka matrik, farnost Dlouhomilov, sign. Zá II 4 (inv. č. 8362), sn. 2, pag. 1.",
+        source: "ZAO – pob. Olomouc, f. Sbírka matrik SMK (fara Dlouhomilov), sign. Zá II 4 (inv. č. 8362), sn. 2, pag. 1.",
         scanFile: "assets/archives/zao_matriky_pred1786/zao_dlouhomilov_zaII4_p1_1786_1787_snatky.jpg",
         scanTitle: "Dlouhomilov Zá II 4 (pag. 1, 1786–1787) – první zápisy lokalisty P. Franze Schuberta",
         archiveUrl: "https://digi.archives.cz/da/permalink?xid=be979dd6-f13c-102f-8255-0050568c0263"
@@ -1138,7 +1138,7 @@ const peopleData = [
     spouse: "1. Anna Dvořáková († 12. 12. 1850, matka Josefa *1816); 2. Anna Dvořáková (*1811/1814 Vyšehoří, svatební smlouva březen 1855)",
     children: ["Josef Dvořák (*1816 Dlouhomilov, hospodář v Temenici a na čp. 22)"],
     aliases: ["Petr Dvořák", "Peter Dworžak", "Peter Dvořák"],
-    linkedCensusIds: ["cen_176", "cen_187"],
+    linkedCensusIds: ["cen_175", "cen_186"],
     biography: "Sedlák a pozdější výměnkář na rodovém gruntě čp. 22, syn Pavla Dvořáka ml. (* 9. 9. 1763) a Mariny roz. Weinlichové z Brníčka. Dne 1. 5. 1818 koupil statek čp. 22 od otce Pavla za 2500 fl. W.W. (inv. č. 207, fol. 274). Originální křestní zápis jeho otce v matrice farnosti Rohle (Zá VIII 1, pag. 405) vyvrátil dřívější omyl o otcovství Jiřího Dvořáka: Petrův děd byl sedlák Pavel Dvořák st. s manželkou Barborou roz. Boxanovou. Dne 7. 1. 1847 předal Petr grunt synovi Josefu Dvořákovi (*1816) za 2400 fl. C.M.; odevzdací listina ze 31. 1. 1851 po jeho 1. manželce Anně Dvořákové (zemřelé 12. 12. 1850) převádí její pohledávku 400 fl. C.M. přímo na syna Josefa. V březnu 1855 uzavřel svatební smlouvu s 2. manželkou Annou z Vyšehoří (*1811/1814), s níž pak žil na výměnku čp. 22 až do své smrti 9. 12. 1878 ve věku 84 let.",
     events: [
       {
@@ -1149,7 +1149,7 @@ const peopleData = [
         description: "Matrika narozených farnosti Rohle (sn. 207, pag. 405): pokřtěn Paulus, syn sedláka Pavla Dvořáka st. („Paulus Dworžak rusticus Dlomilovio“) a jeho manželky Barbory — přímý doklad opravující starší domněnku o otcovství Jiřího Dvořáka.",
         transcription: "In Septembri 1763 | Dies: 9 | Baptizans: A. R. D. Parochus. | Baptizatus: Paulus | Parentes: Paulus Dworžak rusticus Dlomilovio, Barbara . | Patrini: Wenceslaus [...] et Marina uxor [Georgii(?)] Dworžak rustici Dlomilovio.",
         translation: "V září 1763, dne 9.: Křtící velebníček pan farář. Pokřtěný: Pavel. Rodiče: Pavel Dvořák, sedlák v Dlouhomilově, a Barbora. Kmotři: Václav [...] a Marina, manželka [Jiřího?] Dvořáka, sedláka v Dlouhomilově.",
-        source: "ZAO Opava – pobočka Olomouc, Sbírka matrik, farnost Rohle, sign. Zá VIII 1 (inv. č. 8409), sn. 207, pag. 405 (index Zá VIII 14 fol. 405).",
+        source: "ZAO – pob. Olomouc, f. Sbírka matrik SMK (fara Rohle), sign. Zá VIII 1 (inv. č. 8409), sn. 207, pag. 405 (index Zá VIII 14 fol. 405).",
         scanFile: "assets/archives/zao_matriky_pred1786/zao_rohle_zaVIII1_p405_1763_pavel_dvorak.jpg",
         scanTitle: "Rohle Zá VIII 1 (pag. 405, 9. 9. 1763) – křest Pavla Dvořáka, syna Pavla a Barbory",
         archiveUrl: "https://digi.archives.cz/da/permalink?xid=be97b69a-f13c-102f-8255-0050568c0263"
@@ -1169,7 +1169,7 @@ const peopleData = [
         date: "1. května / 8. srpna 1818",
         place: "Dlouhomilov čp. 22",
         description: "Koupě selského gruntu čp. 22 od otce Pavla Dvořáka za 2500 fl. W.W. (330 fl. hotově, 300 fl. sirotčí dluh, 870 fl. po vkladu, 1000 fl. v deseti splátkách po 100 fl. v letech 1819–1828; Urkundenbuch N. I. Fol. 170).",
-        source: "ZAO Opava – pobočka Olomouc, fond Velkostatek Zábřeh (NAD 1549), Gruntovní kniha inv. č. 207, fol. 274–274v (sn. 121–122).",
+        source: "ZAO – pob. Olomouc, f. Vs Zábřeh, Gruntovní kniha inv. č. 207, fol. 274–274v (sn. 121–122).",
         scanFile: "assets/archives/gruntovnice/zao_gk_inv207_sn121_cp22_petr_dvorak_1818.jpg",
         scanTitle: "Pozemková kniha Dlouhomilov (inv. 207, sn. 121) – koupě Petra Dvořáka 1818"
       },
@@ -1179,7 +1179,7 @@ const peopleData = [
         date: "7. ledna 1847 / 1851 / 1855",
         place: "Dlouhomilov čp. 22",
         description: "Prodej usedlosti synu Josefu Dvořákovi (*1816) za 2400 fl. C.M. (podíly bratru Johannovi 1600 fl., otci Petrovi 400 fl., Anně Dvořákové 400 fl. a výměnek strýci Ignáci). Odevzdací listina ze 31. 1. 1851 po 1. manželce Anně († 12. 12. 1850) převádí její podíl 400 fl. C.M. na syna Josefa; 14. 3. / 5. 4. 1855 vložena svatební smlouva s 2. manželkou Annou.",
-        source: "ZAO Opava – pobočka Olomouc, fond Velkostatek Zábřeh (NAD 1549), Gruntovní kniha inv. č. 207, fol. 274v–275 (sn. 122).",
+        source: "ZAO – pob. Olomouc, f. Vs Zábřeh, Gruntovní kniha inv. č. 207, fol. 274v–275 (sn. 122).",
         scanFile: "assets/archives/gruntovnice/zao_gk_inv207_sn122_cp22_josef_dvorak_1847_anna_1850.jpg",
         scanTitle: "Pozemková kniha Dlouhomilov (inv. 207, sn. 122) – předání 1847, úmrtí Anny 1850 a sňatek 1855"
       },
@@ -1189,7 +1189,7 @@ const peopleData = [
         date: "25. listopadu 1857",
         place: "Dlouhomilov čp. 22",
         description: "Zapsán v bytě č. II jako Peter Dworžak (*1793, Grundbesitzer) s manželkou Annou (*1811). Jako majitel domu je v záhlaví archu uveden jeho syn Josef Dvořák.",
-        source: "ZAO Opava, Sčítání lidu 1857, karton 253, dům čp. 22 (snímek b).",
+        source: "SOkA Šumperk, f. OÚ Zábřeh, Sčítání lidu 1857, karton 253, dům čp. 22 (snímek b).",
         scanFile: "assets/archives/cp22/1857-Dlouhomilov_22-b.jpg",
         scanTitle: "Sčítací arch 1857 – Petr Dvořák (*1793) na čp. 22"
       },
@@ -1199,7 +1199,7 @@ const peopleData = [
         date: "31. prosince 1869",
         place: "Dlouhomilov čp. 22",
         description: "Zapsán na řádku 10 jako sedlácký výměnkář Petr Dvořák (*1793) s manželkou Annou (*1813 Vyšehoří) v domácnosti svého syna Josefa Dvořáka (*1816), který se s rodinou vrátil z Temenice.",
-        source: "ZAO Opava, Sčítání lidu 1869, karton 300, dům čp. 22 (snímek b).",
+        source: "SOkA Šumperk, f. OÚ Zábřeh, Sčítání lidu 1869, karton 300, dům čp. 22 (snímek b).",
         scanFile: "assets/archives/cp22/1869-Dlouhomilov_22-b.jpg",
         scanTitle: "Sčítací arch 1869 – výměnkář Petr Dvořák (*1793) a rodina Josefa Dvořáka (*1816)"
       },
@@ -1209,7 +1209,7 @@ const peopleData = [
         date: "9. prosince 1878",
         place: "Dlouhomilov čp. 22",
         description: "Zemřel na čp. 22 ve věku 84 let jako výměnkář, syn Pavla Dvořáka a Mariany roz. Weinlichové.",
-        source: "ZAO Opava, Sbírka matrik, farnost Dlouhomilov, sign. Zá II 5 (Z), snímek 147.",
+        source: "ZAO – pob. Olomouc, f. Sbírka matrik SMK (fara Dlouhomilov), sign. Zá II 5 (Z), snímek 147.",
         scanFile: null
       }
     ]
@@ -1234,7 +1234,7 @@ const peopleData = [
     spouse: "Elisabeth Frank (*cca 1800, svatební smlouva 1819/1820)",
     children: ["Dr. Jan Dvořák (*1826)", "Alois Dvořák (*1830)", "Karel Dvořák (*1839)"],
     aliases: ["Johann (Jan) Dvořák", "Johann Dworák", "Johann Dvořák", "Jan Dvořák", "Johann Dworžak"],
-    linkedCensusIds: ["cen_333"],
+    linkedCensusIds: ["cen_332"],
     biography: "Hospodář na gruntě čp. 29 v první polovině 19. století (1819–1868) [[ref:ref_mza_pozemkove|ZAO GK inv. 207|doc]]. Pozemková kniha (inv. č. 207, fol. 126v–127) dokládá, že grunt převzal po † otci Janovi 3. ledna / 9. června 1819 za 2000 fl. W.W. (s podíly pro bratra Petra a matku Mariannu) a s manželkou Alžbětou roz. Frankovou uzavřel svatební smlouvu (8. 1. 1819 / 4. 4. 1820). Zemřel 4. dubna 1868 (odevzdací listina pro syna Karla z 29. 8. 1868, inv. 207 fol. 131v). Jeho nejstarší syn Jan vystudoval práva v Praze a získal titul doktora práv [[ref:ref_zao_scitani_dlouhomilov|Sčítání 1857 & 1869|doc]].",
     events: [
       {
@@ -1253,7 +1253,7 @@ const peopleData = [
         date: "3. ledna / 9. června 1819",
         place: "Dlouhomilov čp. 29",
         description: "Převzetí selského gruntu čp. 29 po † otci Janu Dvořákovi v ceně 2000 fl. W.W. (podíly bratru Petru 1500 fl. a matce Marianně 500 fl.) a svatební smlouva s Elisabeth Frankovou z 8. 1. 1819 / 4. 4. 1820 (2200 fl.). Zemřel 4. dubna 1868.",
-        source: "ZAO Opava – pobočka Olomouc, fond Velkostatek Zábřeh (NAD 1549), Gruntovní kniha inv. č. 207, fol. 126v–127 (sn. 62) a fol. 131v (sn. 67) [[ref:ref_mza_pozemkove|ZAO GK inv. 207|doc]].",
+        source: "ZAO – pob. Olomouc, f. Vs Zábřeh, Gruntovní kniha inv. č. 207, fol. 126v–127 (sn. 62) a fol. 131v (sn. 67) [[ref:ref_mza_pozemkove|ZAO GK inv. 207|doc]].",
         scanFile: "assets/archives/gruntovnice/zao_gk_inv207_sn062_cp29_johann_dvorak_1819.jpg",
         scanTitle: "Pozemková kniha Dlouhomilov (inv. 207, sn. 62) – Johann Dvořák 1819/1820"
       },
@@ -1273,7 +1273,7 @@ const peopleData = [
         date: "31. října 1857",
         place: "Dlouhomilov čp. 29",
         description: "Zapsán jako Hausbesitzer / Grundbesitzer. Na archu jsou uvedeni synové Johann (*1826, Jurist in Prag) a Karl (*1839) [[ref:ref_zao_scitani_dlouhomilov|Sčítání 1857|doc]].",
-        source: "ZAO, Sčítání lidu 1857, karton 253, dům čp. 29.",
+        source: "SOkA Šumperk, f. OÚ Zábřeh, Sčítání lidu 1857, karton 253, dům čp. 29.",
         scanFile: "assets/archives/cp29/su1000_c_pom_411_inv_c_1299_karton_253_null_dlouhomilov_serie_cp_1_80_1857_0119.jpg",
         scanTitle: "Sčítací arch 1857 – Johann Dvořák"
       }
@@ -1299,7 +1299,7 @@ const peopleData = [
     spouse: "Neuvedeno",
     children: [],
     aliases: ["Dr. Jan Dvořák", "JUDr. Jan Dvořák", "Johann Dworák", "Johann Dvořák", "Jan Dvořák"],
-    linkedCensusIds: ["cen_334", "cen_341"],
+    linkedCensusIds: ["cen_333", "cen_340"],
     biography: "Syn sedláka Johanna Dvořáka z čp. 29. Získal vysokoškolské právnické vzdělání v Praze. Ve sčítání 1857 je zaznamenán jako 'Jurist in Prag II', ve sčítání 1869 u bratra Karla jako doktor práv ('Doktor') [[ref:ref_zao_scitani_dlouhomilov|Sčítání 1857 & 1869|doc]].",
     events: [
       {
@@ -1318,7 +1318,7 @@ const peopleData = [
         date: "31. října 1857",
         place: "Dlouhomilov čp. 29 / Praha",
         description: "Poznámka ve sčítacím archu: 'Jurist in Prag' (studující právník v Praze).",
-        source: "ZAO, Sčítání 1857, karton 253, snímek 0120.",
+        source: "SOkA Šumperk, f. OÚ Zábřeh, Sčítání 1857, karton 253, snímek 0120.",
         scanFile: "assets/archives/cp29/su1000_c_pom_411_inv_c_1299_karton_253_null_dlouhomilov_serie_cp_1_80_1857_0120.jpg",
         scanTitle: "Sčítací arch 1857 – záznam Jurist in Prag"
       },
@@ -1328,7 +1328,7 @@ const peopleData = [
         date: "31. prosince 1869",
         place: "Dlouhomilov čp. 29",
         description: "Zapsán u bratra Karla Dvořáka jako 'Jan Dvořák, bratr, doktor'.",
-        source: "ZAO, Sčítání 1869, karton 300, snímek 0106.",
+        source: "SOkA Šumperk, f. OÚ Zábřeh, Sčítání 1869, karton 300, snímek 0106.",
         scanFile: "assets/archives/cp29/su1000_c_pom_411_inv_c_1392_karton_300_null_dlouhomilov_serie_cp_1_80_1869_0106.jpg",
         scanTitle: "Sčítací arch 1869 – Dr. Jan Dvořák"
       }
@@ -1354,7 +1354,7 @@ const peopleData = [
     spouse: "Magdalena Dvořáková (*1830)",
     children: ["Jan Dvořák (*1866)", "Emílie Dvořáková (*1870)", "Josef Dvořák (*1874)"],
     aliases: ["Alois Dvořák", "Alois Dworák", "Aloisius Dworzak"],
-    linkedCensusIds: ["cen_345", "cen_362"],
+    linkedCensusIds: ["cen_344", "cen_361"],
     biography: "Významný hospodář selského gruntu čp. 29 ve druhé polovině 19. století [[ref:ref_zao_scitani_dlouhomilov|Sčítání 1890|doc]]. Vedle zemědělství provozoval tkalcovství. V rejstříku zemřelých Dlouhomilov (Zá II 7) jsou u jména Alois Dvořák na čp. 29 uvedeny dva zápisy (14. 10. 1905, str. 63, a 1. 12. 1908, str. 74) [[ref:ref_zao_matriky|ZAO Zá II 7|doc]].",
     events: [
       {
@@ -1365,7 +1365,7 @@ const peopleData = [
         description: "Narození a křest v kostele Všech svatých v Dlouhomilově. Otec Johann Dvořák (sedlák), matka Elisabeth roz. Frank [[ref:ref_zao_matriky|ZAO Zá II 1|doc]].",
         transcription: "Den 2. September 1830 geboren und getauft: Aloisius. Religion: katholisch, Geschlecht: männlich, ehelich. Vater: Johann Dworzak, Bauer allda. Mutter: Elisabeth Tochter des Georg Frank, Gärtlers von Lomigsdorf.",
         translation: "Dne 2. září 1830 narozen a pokřtěn: Alois. Náboženství: katolické, pohlaví: mužské, lože manželské. Otec: Jan (Johann) Dvořák, zdejší sedlák. Matka: Alžběta, dcera Jiřího Franka, chalupníka z Dlouhomilova.",
-        source: "Farní úřad Dlouhomilov, Kniha narozených 1786–1855, inv. č. 8359, sign. Zá II 1, ZAO.",
+        source: "ZAO – pob. Olomouc, f. Sbírka matrik SMK (fara Dlouhomilov), inv. č. 8359, sign. Zá II 1 (N 1786–1855).",
         scanFile: null,
         scanTitle: "Matrika narozených Zá II 1 (připravujeme ověřený výřez r. 1830)"
       },
@@ -1384,7 +1384,7 @@ const peopleData = [
         date: "31. prosince 1890",
         place: "Dlouhomilov čp. 29",
         description: "Zapsán jako hlava rodiny a hospodář (rolník a tkadlec) s manž. Magdalenou a dětmi Janem, Josefem a Emílií [[ref:ref_zao_scitani_dlouhomilov|ZAO 1890|doc]].",
-        source: "Sčítání lidu 1890, fond Okresní hejtmanství Zábřeh, ZAO.",
+        source: "SOkA Šumperk, f. OÚ Zábřeh, Sčítání lidu 1890.",
         scanFile: "assets/archives/cp29/su1000_c_pom_411_inv_c_1560_karton_356_null_dlouhomilov_serie_cp_1_3_50_52_53_1890_0084.jpg",
         scanTitle: "Sčítací arch 1890 – domácnost Aloise Dvořáka"
       },
@@ -1394,7 +1394,7 @@ const peopleData = [
         date: "14. 10. 1905 / 1. 12. 1908",
         place: "Dlouhomilov čp. 29",
         description: "V indexu zemřelých farnosti Dlouhomilov (Zá II 7, sn. 342) figurují pod čp. 29 dvě úmrtí jmenovců Aloise Dvořáka: 14. 10. 1905 (str. 63) a 1. 12. 1908 (str. 74; Alois *4. 2. 1839, bratr Karla z čp. 77). Přesné rozlišení vyžaduje nahlédnutí do vlastní matriky Z str. 63 a 74 [inv].",
-        source: "Farní úřad Dlouhomilov, Rejstřík zemřelých I–Z 1889–1929, inv. č. 11248, sign. Zá II 7, sn. 342 (písmeno D), ZAO [[ref:ref_zao_matriky|ZAO Zá II 7|doc]].",
+        source: "ZAO – pob. Olomouc, f. Sbírka matrik SMK (fara Dlouhomilov), inv. č. 11248, sign. Zá II 7 (I-Z), sn. 342 (písmeno D) [[ref:ref_zao_matriky|ZAO Zá II 7|doc]].",
         scanFile: "assets/archives/matriky/O-_I-O-_Z-_I-Z_inv_c_11248_sig_Za_II_7_1889_-_1929_Dlouhomilov-_Horni_Olesna-_Dolni_Olesna_0342.jpg",
         scanTitle: "Rejstřík zemřelých Zá II 7 (písmeno D) – Alois Dvořák čp. 29 (1905 / 1908)"
       }
@@ -1420,7 +1420,7 @@ const peopleData = [
     spouse: "Karolína Dvořáková (*1840, roz. z Poděbrad)",
     children: ["Oswald Dvořák (*1866)", "Emilie Dvořáková (*1868)", "Paulina Dvořáková (*1869)"],
     aliases: ["Karel Dvořák", "Karl Dworák", "Karl Dvořák"],
-    linkedCensusIds: ["cen_335", "cen_336"],
+    linkedCensusIds: ["cen_334", "cen_335"],
     biography: "Hospodář na gruntě čp. 29 v 60. letech 19. století [[ref:ref_mza_pozemkove|ZAO GK inv. 207|doc]]; ve sčítání lidu z roku 1869 je na jeho usedlosti vykázán chov 49 ovcí a tažných koní [[ref:ref_zao_scitani_dlouhomilov|Sčítání 1869|doc]]. Poznámka o působení v Hrotovicích (která je v téže době archivně doložena u rychtáře Jana Merty na čp. 7) není u Karla Dvořáka z čp. 29 v tamních pramenech ověřena [inv].",
     events: [
       {
@@ -1439,7 +1439,7 @@ const peopleData = [
         date: "31. prosince 1869",
         place: "Dlouhomilov čp. 29",
         description: "Hlava rodiny na usedlosti. Sčítací arch obsahuje podrobný soupis polního hospodářství a chovaného zvířectva.",
-        source: "ZAO, Sčítání 1869, karton 300, snímky 0105–0108.",
+        source: "SOkA Šumperk, f. OÚ Zábřeh, Sčítání 1869, karton 300, snímky 0105–0108.",
         scanFile: "assets/archives/cp29/su1000_c_pom_411_inv_c_1392_karton_300_null_dlouhomilov_serie_cp_1_80_1869_0105.jpg",
         scanTitle: "Sčítací arch 1869 – Karel Dvořák"
       },
@@ -1449,7 +1449,7 @@ const peopleData = [
         date: "29. srpna 1868 / 8. května 1869",
         place: "Dlouhomilov čp. 29",
         description: "Dědictví selského gruntu čp. 29 spolu s činžovní loukou Haltýř v ceně 6000 fl. po otci Johannu Dvořákovi zemřelém 4. 4. 1868 (zmiňuje sourozence Johanna, Annu, Mariannu a Terezii; navazující zápůjčky a exekuce z let 1873–1878).",
-        source: "ZAO Opava – pobočka Olomouc, fond Velkostatek Zábřeh (NAD 1549), Gruntovní kniha inv. č. 207, fol. 131v–133 (sn. 67–68).",
+        source: "ZAO – pob. Olomouc, f. Vs Zábřeh, Gruntovní kniha inv. č. 207, fol. 131v–133 (sn. 67–68).",
         scanFile: "assets/archives/gruntovnice/zao_gk_inv207_sn067_cp29_karl_dvorak_1868.jpg",
         scanTitle: "Pozemková kniha Dlouhomilov (inv. 207, sn. 67) – odevzdací listina Karla Dvořáka 1868/1869"
       }
@@ -1475,7 +1475,7 @@ const peopleData = [
     spouse: "Anna Dvořáková roz. Kouřilová (* 9. 12. 1857 čp. 24 – † 29. 5. 1949 čp. 22), sňatek 29. 7. 1878",
     children: ["Josef Dvořák (* 3. 6. 1879, hospodář na čp. 29)", "Karel Dvořák (* 7. 11. 1880, hospodář na čp. 22)", "Anna Dvořáková (* 20. 11. 1885)", "Marie Anna Dvořáková (* 7. 5. 1888)", "Jaromír Dvořák (* 27. 7. 1890)", "Ludmila Podhorná roz. Dvořáková (* 21. 4. 1893)", "Bernardina Dvořáková (* 17. 10. 1895)"],
     aliases: ["Josef Dvořák", "Josef Dvořák st.", "Joseph Dworzak"],
-    linkedCensusIds: ["cen_182", "cen_194", "cen_202", "cen_212", "cen_220", "cen_237"],
+    linkedCensusIds: ["cen_181", "cen_193", "cen_201", "cen_211", "cen_219", "cen_236"],
     biography: "Narodil se 9. února 1857 v Temenici u Šumperka, kde tehdy jeho rodiče Josef (*1816) a Anna (*1828) Dvořákovi z Dlouhomilova čp. 22 hospodařili. Kolem roku 1869 se s rodiči a sourozenci vrátil na rodový grunt čp. 22 v Dlouhomilově. Dne 29. července 1878 se při dvojité svatbě oženil s Annou Kouřilovou ze sousedního gruntu čp. 24 (zatímco jeho bratr Karel si vzal její sestru Ludmilu) a více než čtyřicet let vedl hospodářství čp. 22. Jeho nejstarší syn Josef (*1879) přešel sňatkem roku 1907 na čp. 29, mladší syn Karel (*1880) převzal rodný grunt čp. 22. Zemřel na výměnku čp. 22 dne 10. července 1940 ve věku 83 let.",
     events: [
       {
@@ -1484,7 +1484,7 @@ const peopleData = [
         date: "9. února 1857",
         place: "Temenice čp. 35 (u Šumperka)",
         description: "Narozen v Temenici čp. 35 jako syn sedláka Josefa Dvořáka (*1816) a Anny roz. Dvořákové (*1828).",
-        source: "ZAO Opava, Sbírka matrik, farnost Šumperk (Temenice), sign. Šu XVI 13, snímek 160.",
+        source: "ZAO – pob. Olomouc, f. Sbírka matrik SMK (fara Šumperk (Temenice)), sign. Šu XVI 13, snímek 160.",
         scanFile: null
       },
       {
@@ -1493,7 +1493,7 @@ const peopleData = [
         date: "31. prosince 1869",
         place: "Dlouhomilov čp. 22",
         description: "Zapsán jako dvanáctiletý žák v rodině otce Josefa Dvořáka (*1816) a děda Petra Dvořáka (*1793) po návratu rodiny z Temenice na čp. 22.",
-        source: "ZAO Opava, Sčítání lidu 1869, karton 300, arch čp. 22.",
+        source: "SOkA Šumperk, f. OÚ Zábřeh, Sčítání lidu 1869, karton 300, arch čp. 22.",
         scanFile: "assets/archives/cp22/1869-Dlouhomilov_22-b.jpg",
         scanTitle: "Sčítací arch 1869 – Dlouhomilov čp. 22"
       },
@@ -1503,7 +1503,7 @@ const peopleData = [
         date: "29. července 1878",
         place: "Dlouhomilov (čp. 22 a čp. 24)",
         description: "Dvojitá svatba v Dlouhomilově: Josef Dvořák (*1857) si bere Annu Kouřilovou (*1857) z čp. 24 a jeho bratr Karel si bere její sestru Ludmilu.",
-        source: "ZAO Opava, Sbírka matrik, farnost Dlouhomilov, sign. Zá II 5 (O), snímek 30.",
+        source: "ZAO – pob. Olomouc, f. Sbírka matrik SMK (fara Dlouhomilov), sign. Zá II 5 (O), snímek 30.",
         scanFile: null
       },
       {
@@ -1512,7 +1512,7 @@ const peopleData = [
         date: "8. května 1879 / vklad 2. března 1880",
         place: "Dlouhomilov čp. 22",
         description: "Postupní smlouvou s otcem Josefem Dvořákem (*1816) nabývají spoluvlastnictví gruntu čp. 22 v ceně 6500 fl. ö.W. (včetně pozemku/domku Haltýř fol. 123) po jedné polovině Josef Dvořák (*1857) a Anna roz. Kouřilová (*1857), se zajištěním odbytného 3000 fl. ö.W. a výměnku pro rodiče.",
-        source: "ZAO Opava – pobočka Olomouc, fond Velkostatek Zábřeh (NAD 1549), Gruntovní kniha inv. č. 207, fol. 275v (sn. 123).",
+        source: "ZAO – pob. Olomouc, f. Vs Zábřeh, Gruntovní kniha inv. č. 207, fol. 275v (sn. 123).",
         scanFile: "assets/archives/gruntovnice/zao_gk_inv207_sn123_cp22_josef_anna_dvorak_1879.jpg",
         scanTitle: "Pozemková kniha Dlouhomilov (inv. 207, sn. 123) – převod na Josefa a Annu Dvořákovy 1879/1880"
       },
@@ -1522,7 +1522,7 @@ const peopleData = [
         date: "31. prosince 1880",
         place: "Dlouhomilov čp. 22",
         description: "Mladý sedlák a hospodář na čp. 22 s manželkou Annou, syny Josefem (*1879) a Karlem (*1880), 3 děvečkami a babičkou Annou (*1814) na výměnku.",
-        source: "ZAO Opava, Sčítání lidu 1880, karton 330, arch čp. 22.",
+        source: "SOkA Šumperk, f. OÚ Zábřeh, Sčítání lidu 1880, karton 330, arch čp. 22.",
         scanFile: "assets/archives/cp22/1880-Dlouhomilov_22-a.jpg",
         scanTitle: "Sčítací arch 1880 – Josef Dvořák na čp. 22"
       },
@@ -1532,7 +1532,7 @@ const peopleData = [
         date: "31. prosince 1890",
         place: "Dlouhomilov čp. 22",
         description: "Hospodář na čp. 22 s manželkou Annou, 5 dětmi a přilepeným křestním listem syna Josefa (*1879).",
-        source: "ZAO Opava, Sčítání lidu 1890, karton 356, arch čp. 22.",
+        source: "SOkA Šumperk, f. OÚ Zábřeh, Sčítání lidu 1890, karton 356, arch čp. 22.",
         scanFile: "assets/archives/cp22/1890-Dlouhomilov_22-a.jpg",
         scanTitle: "Sčítací arch 1890 – Josef Dvořák na čp. 22"
       },
@@ -1542,7 +1542,7 @@ const peopleData = [
         date: "31. prosince 1900",
         place: "Dlouhomilov čp. 22",
         description: "Sedlák na čp. 22 s manželkou Annou a 7 dětmi (s přilepeným křestním listem syna Jaromíra *1890).",
-        source: "ZAO Opava, Sčítání lidu 1900, karton 397, arch čp. 22.",
+        source: "SOkA Šumperk, f. OÚ Zábřeh, Sčítání lidu 1900, karton 397, arch čp. 22.",
         scanFile: "assets/archives/cp22/1900-Dlouhomilov_22-a.jpg",
         scanTitle: "Sčítací arch 1900 – Josef Dvořák na čp. 22"
       },
@@ -1552,7 +1552,7 @@ const peopleData = [
         date: "31. prosince 1910",
         place: "Dlouhomilov čp. 22",
         description: "Majitel gruntu čp. 22 s manželkou Annou a 6 dětmi.",
-        source: "ZAO Opava, Sčítání lidu 1910, karton 436, arch čp. 22.",
+        source: "SOkA Šumperk, f. OÚ Zábřeh, Sčítání lidu 1910, karton 436, arch čp. 22.",
         scanFile: "assets/archives/cp22/1910-Dlouhomilov_22-Dvorak-a.jpg",
         scanTitle: "Sčítací arch 1910 – Josef Dvořák na čp. 22"
       },
@@ -1562,7 +1562,7 @@ const peopleData = [
         date: "15. února 1921",
         place: "Dlouhomilov čp. 22",
         description: "Rolnický výměnkář v bytě č. 2 na čp. 22 s manželkou Annou, dcerami Ludmilou Podhornou a Bernardinou a vnukem Jaromírem.",
-        source: "SOkA Šumperk / ZAO, Sčítání lidu 1921, fascikl 3, arch čp. 22.",
+        source: "SOkA Šumperk, f. OÚ Zábřeh, Sčítání lidu 1921, fascikl 3, arch čp. 22.",
         scanFile: "assets/archives/cp22/1921-Dlouhomilov_22a-Dvorak.jpg",
         scanTitle: "Sčítací arch 1921 – Dlouhomilov čp. 22"
       },
@@ -1572,7 +1572,7 @@ const peopleData = [
         date: "10. července 1940",
         place: "Dlouhomilov čp. 22",
         description: "Zemřel na čp. 22 jako selský výměnkář ve věku 83 let, 5 měsíců a 1 dne.",
-        source: "ZAO Opava, Sbírka matrik, farnost Dlouhomilov, sign. Zá II 10 (Z 1930–1949), snímek 178.",
+        source: "ZAO – pob. Olomouc, f. Sbírka matrik SMK (fara Dlouhomilov), sign. Zá II 10 (Z 1930–1949), snímek 178.",
         scanFile: null
       }
     ]
@@ -1597,7 +1597,7 @@ const peopleData = [
     spouse: "Josef Dvořák st. (1857–1940), sňatek 29. 7. 1878",
     children: ["Josef Dvořák (* 3. 6. 1879, čp. 29)", "Karel Dvořák (* 7. 11. 1880, čp. 22)", "Anna Dvořáková (* 20. 11. 1885)", "Marie Anna Dvořáková (* 7. 5. 1888)", "Jaromír Dvořák (* 27. 7. 1890)", "Ludmila Podhorná roz. Dvořáková (* 21. 4. 1893)", "Bernardina Dvořáková (* 17. 10. 1895)"],
     aliases: ["Anna Dvořáková", "Anna Kouřilová", "Anna Dworzak"],
-    linkedCensusIds: ["cen_195", "cen_203", "cen_213", "cen_221", "cen_238"],
+    linkedCensusIds: ["cen_194", "cen_202", "cen_212", "cen_220", "cen_237"],
     biography: "Narodila se 9. prosince 1857 na památkově chráněném gruntě čp. 24 jako dcera sedláka Františka Kouřila a Mariany roz. Vlčkové. Dne 29. července 1878 se při dvojité svatbě provdala za Josefa Dvořáka (*1857) ze sousedního gruntu čp. 22, zatímco její sestra Ludmila si vzala jeho bratra Karla (kteří po smrti otce Františka Kouřila 11. 8. 1878 převzali grunt čp. 24). Na čp. 22 vychovala sedm dětí a dožila se úctyhodného věku 91 let († 29. května 1949).",
     events: [
       {
@@ -1606,7 +1606,7 @@ const peopleData = [
         date: "9. prosince 1857",
         place: "Dlouhomilov čp. 24",
         description: "Narozena na čp. 24 jako dcera dědičného sedláka Františka Kouřila a Mariany roz. Vlčkové.",
-        source: "ZAO Opava, Sbírka matrik, farnost Dlouhomilov, sign. Zá II 2 (N 1856–1864), snímek 12.",
+        source: "ZAO – pob. Olomouc, f. Sbírka matrik SMK (fara Dlouhomilov), sign. Zá II 2 (N 1856–1864), snímek 12.",
         scanFile: null
       },
       {
@@ -1615,7 +1615,7 @@ const peopleData = [
         date: "29. července 1878",
         place: "Dlouhomilov (čp. 24 a čp. 22)",
         description: "Dvojitá svatba sester Anny a Ludmily Kouřilových z čp. 24 s bratry Josefem a Karlem Dvořákovými z čp. 22.",
-        source: "ZAO Opava, Sbírka matrik, farnost Dlouhomilov, sign. Zá II 5 (O), snímek 30.",
+        source: "ZAO – pob. Olomouc, f. Sbírka matrik SMK (fara Dlouhomilov), sign. Zá II 5 (O), snímek 30.",
         scanFile: null
       },
       {
@@ -1624,7 +1624,7 @@ const peopleData = [
         date: "8. května 1879 / vklad 2. března 1880",
         place: "Dlouhomilov čp. 22",
         description: "Postupní smlouvou s Josefem Dvořákem (*1816) nabývají spoluvlastnické právo na grunt čp. 22 (6500 fl. ö.W. vč. Haltýře) po jedné polovině Josef Dvořák (*1857) a Anna roz. Kouřilová (*1857).",
-        source: "ZAO Opava – pobočka Olomouc, fond Velkostatek Zábřeh (NAD 1549), Gruntovní kniha inv. č. 207, fol. 275v (sn. 123).",
+        source: "ZAO – pob. Olomouc, f. Vs Zábřeh, Gruntovní kniha inv. č. 207, fol. 275v (sn. 123).",
         scanFile: "assets/archives/gruntovnice/zao_gk_inv207_sn123_cp22_josef_anna_dvorak_1879.jpg",
         scanTitle: "Pozemková kniha Dlouhomilov (inv. 207, sn. 123) – spoluvlastnictví čp. 22 (1879/1880)"
       },
@@ -1634,7 +1634,7 @@ const peopleData = [
         date: "31. prosince 1880",
         place: "Dlouhomilov čp. 22",
         description: "Zapsána jako manželka hospodáře a spolumajitelka rolnictví na čp. 22.",
-        source: "ZAO Opava, Sčítání lidu 1880, karton 330, arch čp. 22.",
+        source: "SOkA Šumperk, f. OÚ Zábřeh, Sčítání lidu 1880, karton 330, arch čp. 22.",
         scanFile: "assets/archives/cp22/1880-Dlouhomilov_22-a.jpg",
         scanTitle: "Sčítací arch 1880 – Anna Dvořáková na čp. 22"
       },
@@ -1644,7 +1644,7 @@ const peopleData = [
         date: "15. února 1921",
         place: "Dlouhomilov čp. 22",
         description: "Zapsána s manželem Josefem na výměnku v bytě č. 2 na čp. 22.",
-        source: "SOkA Šumperk / ZAO, Sčítání lidu 1921, fascikl 3, arch čp. 22.",
+        source: "SOkA Šumperk, f. OÚ Zábřeh, Sčítání lidu 1921, fascikl 3, arch čp. 22.",
         scanFile: "assets/archives/cp22/1921-Dlouhomilov_22a-Dvorak.jpg",
         scanTitle: "Sčítací arch 1921 – Dlouhomilov čp. 22"
       },
@@ -1654,7 +1654,7 @@ const peopleData = [
         date: "29. května 1949",
         place: "Dlouhomilov čp. 22",
         description: "Zemřela na čp. 22 jako rolnice-výměnice, vdova po Josefu Dvořákovi, v požehnaném věku 91 let, 5 měsíců a 20 dnů.",
-        source: "ZAO Opava, Sbírka matrik, farnost Dlouhomilov, sign. Zá II 10 (Z 1930–1949), snímek 198 (rejstřík sn. 219).",
+        source: "ZAO – pob. Olomouc, f. Sbírka matrik SMK (fara Dlouhomilov), sign. Zá II 10 (Z 1930–1949), snímek 198 (rejstřík sn. 219).",
         scanFile: null
       }
     ]
@@ -1679,7 +1679,7 @@ const peopleData = [
     spouse: "Amálie Dvořáková roz. Motyková (* 18. 7. 1888 Bludov), sňatek 15. 7. 1907",
     children: ["Josef Dvořák ml. (* 28. 6. 1913)", "Marie Dvořáková (* 15. 6. 1920)"],
     aliases: ["Josef Dvořák", "Joseph Dworzak"],
-    linkedCensusIds: ["cen_196", "cen_204", "cen_365", "cen_374"],
+    linkedCensusIds: ["cen_195", "cen_203", "cen_364", "cen_373"],
     biography: "Narodil se 3. 6. 1879 na rodovém gruntě čp. 22 jako syn Josefa Dvořáka z Temenice a Anny roz. Kouřilové. Sňatkem s Amálií Motykovou (1907), která bydlela na čp. 29, se stal hospodářem usedlosti čp. 29. Zemřel tam 8. 9. 1938. Pozor: Josef Dvořák * 8. 4. 1874, syn Aloise a Magdaleny (čp. 29 v roce 1890), je jiná osoba.",
     events: [
       {
@@ -1688,7 +1688,7 @@ const peopleData = [
         date: "3. června 1879",
         place: "Dlouhomilov čp. 22",
         description: "Narození a křest v Dlouhomilově.",
-        source: "ZAO, matrika narozených Dlouhomilov, sign. Zá II 3, fol. 63 (zobrazený snímek je jen stránka rejstříku).",
+        source: "ZAO – pob. Olomouc, f. Sbírka matrik SMK (fara Dlouhomilov), sign. Zá II 3, fol. 63 (zobrazený snímek je jen stránka rejstříku).",
         scanFile: "assets/archives/matriky/N_inv_c_8361_sig_Za_II_3_1864_-_1890_Dlouhomilov-_Horni_Olesna-_Dolni_Olesna_0287.jpg",
         scanTitle: "Rejstřík narozených Zá II 3 (písmeno D)"
       },
@@ -1698,7 +1698,7 @@ const peopleData = [
         date: "15. července 1907",
         place: "Dlouhomilov",
         description: "Sňatek s Amálií Motykovou (* 18. 7. 1888 Bludov), bytem v Dlouhomilově čp. 29; oddával Alois Dvořák, farář na odpočinku.",
-        source: "ZAO, matrika oddaných Dlouhomilov, sign. Zá II 7, sn. 38 [[ref:ref_zao_matriky|ZAO Zá II 7|doc]].",
+        source: "ZAO – pob. Olomouc, f. Sbírka matrik SMK (fara Dlouhomilov), sign. Zá II 7, sn. 38 [[ref:ref_zao_matriky|ZAO Zá II 7|doc]].",
         scanFile: null,
         scanTitle: "Matrika oddaných Zá II 7 (sn. 38 – sňatek 15. 7. 1907)"
       },
@@ -1708,7 +1708,7 @@ const peopleData = [
         date: "31. prosince 1910",
         place: "Dlouhomilov čp. 29",
         description: "Zapsán jako rolnický majitel se svou ženou Amalií, tchyní Amalií Motykovou a čeledí.",
-        source: "ZAO, Sčítání 1910, karton 436, snímek 0083.",
+        source: "SOkA Šumperk, f. OÚ Zábřeh, Sčítání 1910, karton 436, snímek 0083.",
         scanFile: "assets/archives/cp29/su1000_c_pom_411_inv_c_1765_karton_436_null_dlouhomilov_serie_cp_1_115_1910_0083.jpg",
         scanTitle: "Sčítací arch 1910 – Josef Dvořák"
       },
@@ -1718,7 +1718,7 @@ const peopleData = [
         date: "15. února 1921",
         place: "Dlouhomilov čp. 29",
         description: "První sčítání lidu ČSR: samostatný rolník a majitel usedlosti s manž. Amalií, dětmi Josefem a Marií a 4 zaměstnanci.",
-        source: "SOkA Šumperk / ZAO, Sčítání 1921, fascikl 3, snímek 0160.",
+        source: "SOkA Šumperk, f. OÚ Zábřeh, Sčítání 1921, fascikl 3, snímek 0160.",
         scanFile: "assets/archives/cp29/su1000_c_pom_411_inv_c_1863_fascikl_3_null_dlouhomilov_serie_cp_1_118_1921_0160.jpg",
         scanTitle: "Sčítací arch 1921 – Josef Dvořák"
       },
@@ -1728,7 +1728,7 @@ const peopleData = [
         date: "8. září 1938",
         place: "Dlouhomilov čp. 29",
         description: "Úmrtí hospodáře Josefa Dvořáka na usedlosti čp. 29 ve věku 59 let, 3 měsíců a 5 dnů (syn Josefa Dvořáka, rolníka v Dlouhomilově čp. 22, a Anny roz. Kouřilové; sezdán 15. 7. 1907).",
-        source: "ZAO Opava, Sbírka matrik, farnost Dlouhomilov, sign. Zá II 10 (Z 1930–1949), snímek 175 (rejstřík sn. 219).",
+        source: "ZAO – pob. Olomouc, f. Sbírka matrik SMK (fara Dlouhomilov), sign. Zá II 10 (Z 1930–1949), snímek 175 (rejstřík sn. 219).",
         scanFile: null
       }
     ]
@@ -1753,7 +1753,7 @@ const peopleData = [
     spouse: "1. Ludmila roz. Maulerová († 23. 11. 1918); 2. Anna (* 25. 7. 1890, sňatek 13. 9. 1919)",
     children: ["Ludmila Dvořáková (* 25. 6. 1916, provd. 1936 za Karla Šafáře na čp. 10)", "Karel Dvořák ml. (* 14. 6. 1917)", "Drahomíra Dvořáková (* 2. 8. 1919)"],
     aliases: ["Karel Dvořák", "Karl Dworzak"],
-    linkedCensusIds: ["cen_197", "cen_205", "cen_214", "cen_222", "cen_228"],
+    linkedCensusIds: ["cen_196", "cen_204", "cen_213", "cen_221", "cen_227"],
     biography: "Druhorozený syn Josefa Dvořáka (*1857) a Anny roz. Kouřilové (*1857) na čp. 22, mladší bratr Josefa Dvořáka (*1879) z čp. 29 [[ref:ref_zao_scitani_dlouhomilov|Sčítání 1880–1921|doc]]. Zatímco starší bratr Josef přešel roku 1907 sňatkem na čp. 29, Karel zůstal na rodném gruntě čp. 22; po úmrtí první ženy Ludmily roz. Maulerové († 23. 11. 1918) se 13. 9. 1919 oženil s Annou (* 25. 7. 1890) a statek vedl až do své smrti 5. května 1942 [[ref:ref_zao_matriky|ZAO Zá II 10|doc]]. Jeho dcera Ludmila (*1916) se roku 1936 provdala za souseda Karla Šafáře z gruntu čp. 10.",
     events: [
       {
@@ -1762,7 +1762,7 @@ const peopleData = [
         date: "7. listopadu 1880 (v operátu 1921 též 2. 11. 1880)",
         place: "Dlouhomilov čp. 22",
         description: "Narozen na čp. 22 jako syn sedláka Josefa Dvořáka a Anny roz. Kouřilové; ve sčítání z 31. 12. 1880 je zapsán jako dvouměsíční kojenec (křestní zápis je uložen v matrice narozených Zá II 3) [[ref:ref_zao_matriky|ZAO Zá II 3|doc]].",
-        source: "ZAO Opava, Sčítání lidu 1880, karton 330, arch čp. 22 [[ref:ref_zao_scitani_dlouhomilov|ZAO 1880|doc]]; matrika N Zá II 3.",
+        source: "SOkA Šumperk, f. OÚ Zábřeh, Sčítání lidu 1880, karton 330, arch čp. 22 [[ref:ref_zao_scitani_dlouhomilov|ZAO 1880|doc]]; matrika N Zá II 3.",
         scanFile: "assets/archives/cp22/1880-Dlouhomilov_22-a.jpg",
         scanTitle: "Sčítací arch 1880 – kojenec Karel Dvořák (*7. 11. 1880)"
       },
@@ -1772,7 +1772,7 @@ const peopleData = [
         date: "15. února 1921",
         place: "Dlouhomilov čp. 22",
         description: "Samostatný rolník a majitel usedlosti čp. 22 s druhou manželkou Annou (* 25. 7. 1890), dětmi Ludmilou (*1916), Karlem (*1917), Drahomírou (*1919) a 4 čeledními silami [[ref:ref_zao_scitani_dlouhomilov|ZAO 1921|doc]].",
-        source: "SOkA Šumperk / ZAO, Sčítání lidu 1921, fascikl 3, arch čp. 22.",
+        source: "SOkA Šumperk, f. OÚ Zábřeh, Sčítání lidu 1921, fascikl 3, arch čp. 22.",
         scanFile: "assets/archives/cp22/1921-Dlouhomilov_22a-Dvorak.jpg",
         scanTitle: "Sčítací arch 1921 – hospodář Karel Dvořák na čp. 22"
       },
@@ -1782,7 +1782,7 @@ const peopleData = [
         date: "5. května 1942",
         place: "Dlouhomilov čp. 22",
         description: "Zemřel na čp. 22 jako rolník ve věku 61 let, 5 měsíců a 28 dnů (podruhé sezdán 13. 9. 1919) [[ref:ref_zao_matriky|ZAO Zá II 10|doc]].",
-        source: "ZAO Opava, Sbírka matrik, farnost Dlouhomilov, sign. Zá II 10 (Z 1930–1949), snímek 181 (rejstřík sn. 219).",
+        source: "ZAO – pob. Olomouc, f. Sbírka matrik SMK (fara Dlouhomilov), sign. Zá II 10 (Z 1930–1949), snímek 181 (rejstřík sn. 219).",
         scanFile: null
       }
     ]
@@ -1807,7 +1807,7 @@ const peopleData = [
     spouse: "Josef Dvořák (1879–1938), sňatek 15. 7. 1907",
     children: ["Josef Dvořák ml. (* 28. 6. 1913)", "Marie Dvořáková (* 15. 6. 1920)"],
     aliases: ["Amalie Dvořáková", "Amalie Motyková", "Amálie Dvořáková", "Amalia Dworzak"],
-    linkedCensusIds: ["cen_357", "cen_366", "cen_375"],
+    linkedCensusIds: ["cen_356", "cen_365", "cen_374"],
     biography: "Pocházela z rodu Motyků z Bludova. V Dlouhomilově vedla velkou selskou domácnost a podílela se na správě hospodářství usedlosti čp. 29.",
     events: [
       {
@@ -1816,7 +1816,7 @@ const peopleData = [
         date: "18. července 1888",
         place: "Bludov čp. 224",
         description: "Narozena v Bludově jako dcera koláře Antonína Motyky a Amálie roz. Dvořákové.",
-        source: "ZAO, matrika narozených Bludov 1888 (inv. č. 8055), str. 48.",
+        source: "ZAO – pob. Olomouc, f. Sbírka matrik SMK (fara Bludov), inv. č. 8055, str. 48.",
         scanFile: null
       },
       {
@@ -1825,7 +1825,7 @@ const peopleData = [
         date: "31. prosince 1910",
         place: "Dlouhomilov čp. 29",
         description: "Zapsána jako manželka hospodáře.",
-        source: "ZAO, Sčítání 1910.",
+        source: "SOkA Šumperk, f. OÚ Zábřeh, Sčítání 1910.",
         scanFile: "assets/archives/cp29/su1000_c_pom_411_inv_c_1765_karton_436_null_dlouhomilov_serie_cp_1_115_1910_0083.jpg",
         scanTitle: "Sčítací arch 1910"
       },
@@ -1835,7 +1835,7 @@ const peopleData = [
         date: "15. února 1921",
         place: "Dlouhomilov čp. 29",
         description: "Zapsána v sčítacím archu ČSR 1921.",
-        source: "SOkA Šumperk / ZAO, Sčítání 1921.",
+        source: "SOkA Šumperk, f. OÚ Zábřeh, Sčítání 1921.",
         scanFile: "assets/archives/cp29/su1000_c_pom_411_inv_c_1863_fascikl_3_null_dlouhomilov_serie_cp_1_118_1921_0160.jpg",
         scanTitle: "Sčítací arch 1921"
       }

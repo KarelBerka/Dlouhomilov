@@ -1,6 +1,6 @@
 # Summary_Dlouhomilov.md
 
-Aktualizovano: 2026-11-23
+Aktualizovano: 2026-12-13
 
 ---
 
@@ -17,6 +17,17 @@ Staticka webova aplikace (Leaflet.js + Tailwind CSS) nasazena pres GitHub Pages.
 ---
 
 ## HOTOVO
+
+### Aktualizace 2026-12-13 (Promítnutí vizuálně ověřených oprav Vln 1–4 pro sčítání 1890–1921 napříč 550 domy & přepočet rejstříků)
+- **Kompletní aplikace oprav Vln 1–4 do `data/houses.js` (`1890`, `1900`, `1910`, `1921` — všech `550` zbývajících domů z celkových `690` domů benchmarku `1880–1921`):**
+  - **Vlna 1 (`1890` Dlouhomilov + Medelské, `100` domů):** **`76` faktických oprav** vč. úplné vizuální rekonstrukce raných přepisů rychty **`čp. 7`** (`023_L–025_R`, `16` přít. / `17` zaps., čeledíni *Domes, Stark, Poiselová, Smékalová, Neseler*, učitelka *Teresie Sestlerová* nepřítomná v Litovli, hostinský *František Vlček* s manž. Sofií) a gruntu **`čp. 10`** (`034_L–035_R`, přesně `10` osob vč. *Anny Leharové, Františky Kleiblové, Ludmily Süsové*), opravy `čp. 22` (*Cecilie Pospíšilová*), zachování vizuálně ověřeného příjmení *Ston* na `čp. 44` (`089_L` r. 1880), doplnění všech chybějících polí `sex` (`1 094/1 094`) a **`93` tabulek dobytka** (`+90` nově doplněných + `3` opravené `cp7, cp10, cp22` bez nearchivního `poultry`).
+  - **Vlna 2 (`1900` Medelské + Benkov + Dlouhomilov, `149` domů):** **`50` faktických oprav** vč. doplnění vynechané dcery *Agáty Poislové* (`*23. 12. 1875`, `present: false`, `deferred: true`) na `čp. 39`, vícerádkových oprav (`cp51`, `benkov_cp6` *Liedermann*, `benkov_cp14` *Keßler*, `benkov_cp18` r. 1–3 *Nedvězí*, `benkov_cp30` *Nedvězí*, `cp78` *Podolí Hrubé*, `cp94` *Šolc*), obohacení **`905` záznamů** (plus `11` faktických = **`997` přesných dat `D. M. YYYY`** v r. 1900 oproti původním `81`), **`49` příznaků `present: false`** a **`99` nově doplněných tabulek dobytka** (při ochraně `medelske_cp2` a `cp62`).
+  - **Vlna 3 (`1910` Benkov + Dlouhomilov + Medelské, `146` domů):** **`157` faktických oprav** (`64` Benkov + `93` Dlouhomilov/Medelské při zachování zdokumentovaného sjednocení *Jarolím Sokl* na `čp. 9`), doplnění **`1 162` polí `sex`**, označení **`48` nepřítomných osob** (`44` z `3/3` konsenzu + `4` škrtnutí vojíni `cp104/105/109/113`) a **`14` tabulek dobytka** (vč. vizuálně ověřené drůbeže na `cp10/22/29` a ochrany `benkov_cp13` 8 úlů i manifestové mezery `cp4`).
+  - **Vlna 4 (`1921` Benkov + Dlouhomilov + Medelské, `155` domů):** **`60` faktických oprav** (`23` Benkov + `35` Dlouhomilov + `2` *Lenzinger* na `benkov_cp26` dle `128_L`), doplnění **`911` polí `sex`** a sjednocení všech `113` starších `'mužské'/'ženské'` na jednotné `'M'/'Ž'` (při zachování stávajících dat bez mazání 1921 `livestock`).
+- **Přepočet rejstříků, přemapování `cen_*` ID, geokódování a Record Linkage:**
+  - `data/census_registry.js` přegenerován (`5 258` záznamů; `byMismatch = 0`), bezpečně přemapováno a 100% ověřeno všech `32` `linkedCensusIds` v `data/people.js` i všech `122` unikátních matričních kotev v `data/matriky_verified_doc.json` (po úpravě `cp10 1890` `11→10` a přidání `cp39 1900` *Agáty* s `deferred: true`).
+  - V `app.js` doplněno geokódování všech `11` nových rodišť (*Podolí Hrubé, Slavonov/Slavoňov, Staré Město, Jakubovice, Lazníky, Louka, Malý Postřelmov→Postřelmůvek, Karvín/Karviná, Jevíčko, Horní Cerekev, Vojtíškov* — **`0` nerozpoznaných z `5 258` záznamů**).
+  - Po přepočtu v `build_clusters.js`: **`1 361` propojených osob** v `data/census_links.js` (`+8`), **`3 695` propojených záznamů** (`70,3 %` fondu), **`160` kandidátů `prob`**, **`3 147` osobních clusterů** (`1 396` vícezáznamových `doc`), znalostní graf **`3 743` uzlů a `19 032` hran** a doplněna trojjazyčná aktualita v `data/news.js`.
 
 ### Aktualizace 2026-11-23 (Integrace ověřených matričních nálezů 1889–1949 & 1709–1757, sjednocení Atlasu 27 map)
 - **Integrace matričních nálezů `doc` (`data/matriky_verified_doc.json`, `build_clusters.js`, `app.js`):**
